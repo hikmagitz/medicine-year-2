@@ -13,24 +13,39 @@
   <button id="menu" class="plain" aria-expanded="false" aria-controls="nav">Lessons</button>
   <a class="brand" href="#home">Medicine, year 2</a>
   <label class="search"><span class="sr">Search all lessons</span>
-    <input id="search" type="search" placeholder="Search, e.g. kidney" autocomplete="off"></label>
+    <input id="search" type="search" placeholder="Search, e.g. kidney" aria-keyshortcuts="/" autocomplete="off"></label>
   <button id="theme" class="plain">Dark</button>
+  <i id="readbar"></i>
 </header>
 <div class="shell">
   <nav id="nav" aria-label="Lessons"></nav>
   <main id="main" tabindex="-1"></main>
 </div>
-<dialog id="zoom"><form method="dialog"><button>Close</button></form><img alt=""><p></p></dialog>
+<div id="tabs" role="navigation" aria-label="Main">
+  <a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11L12 4l9 7v9h-6v-6H9v6H3z"/></svg>Home</a>
+  <button><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Lessons</button>
+  <a href="#cards"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h13v12H3zM8 8V4h13v12h-5"/></svg>Cards<b class="count"></b></a>
+  <a href="#quiz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Quiz</a>
+  <a href="#atlas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 16l6-5 4 3 3-2 5 4"/></svg>Pictures</a>
+</div>
+<dialog id="zoom"><form method="dialog"><button>Close</button><button type="button" data-step="-1">Previous</button><button type="button" data-step="1">Next</button></form><img alt=""><div class="big"></div><p></p></dialog>
 <noscript>This site needs JavaScript.</noscript>
 <script src="subjects.js"></script>
 <script src="physiology/content.js"></script>
 <script src="physiology/figures.js"></script>
+<script src="physiology/content-2.js"></script>
+<script src="physiology/figures-2.js"></script>
 <script src="physiology/widgets.js"></script>
 <script src="histology/content.js"></script>
 <script src="histology/figures.js"></script>
+<script src="histology/content-2.js"></script>
+<script src="histology/figures-2.js"></script>
 <script src="histology/widgets.js"></script>
 <script src="anatomy/content.js"></script>
+<script src="anatomy/content-2.js"></script>
 <script src="anatomy/widgets.js"></script>
+<script src="tools.js"></script>
+<script src="drawings.js"></script>
 <script src="sync.js"></script>
 <script src="app.js"></script>
 </body>

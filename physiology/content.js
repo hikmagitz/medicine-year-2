@@ -572,7 +572,7 @@ window.LESSONS.push(
   ]
 },
 {
-  id: 'sleep', system: 'lungs', title: 'Breathing disorders in sleep',
+  id: 'sleep', system: 'rest', title: 'Breathing disorders in sleep',
   deck: 'respiratory sleep disturbances  –C4',
   goal: 'Recognize obstructive and central apnea, grade severity, and link apnea to the heart.',
   sections: [
