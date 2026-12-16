@@ -91,7 +91,7 @@
   function home() {
     const l = last.get() || L[0], d = due().length, miss = allQ().filter(q => S.missed[q.key]).length, fresh = L.filter(x => x.new && state(x) === 'new'), next = of(l.subject)[of(l.subject).indexOf(l) + 1];
     const go = mastered(l) && next ? next : l, bact = allCards(`own/${BACT}`).length;
-    main.innerHTML = `<h1>${last.get() ? 'Welcome back' : 'Your second-year lectures, ready to revise'}</h1>
+    main.innerHTML = `<div class="hero"><h1>${last.get() ? 'Welcome back' : 'Your second-year lectures, ready to revise'}</h1><img class="logo" src="logo/utms.png" alt="" width="800" height="477"></div>
       <div class="today"><a class="go" data-system="${go.system}" href="#lesson-${go.id}"><span>${last.get() ? go === l ? 'Continue reading' : 'Next lesson' : 'Start here'}</span><b>${go.title}</b><em>${SUB[go.subject].name}</em></a>
         <a href="#cards"><span>Flashcards</span><b>${d} due</b><em>${d ? 'About 20 cards per session' : 'Nothing to review now'}</em></a>
         <a href="#quiz"><span>Quiz</span><b>${miss ? `${miss} missed` : 'Mixed quiz'}</b><em>${miss ? 'Retry the ones you missed' : 'Questions from every subject'}</em></a></div>` +
