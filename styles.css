@@ -107,6 +107,12 @@ figcaption{font-size:15px;color:var(--soft);margin-top:6px}
 .numbers div{background:var(--panel);padding:12px 14px}.numbers dt{font-size:14.5px;color:var(--soft)}.numbers dd{margin:0;font:600 20px var(--head)}
 .check{background:var(--warnbg);color:var(--warnink);border-radius:6px;padding:14px 18px;margin:12px 0}.check p{margin:4px 0 0}
 
+/* My own cards */
+.own{max-width:760px}.own label{display:block;margin:0 0 14px;font-weight:600}.own input:not([type=file]),.own textarea,.own select{display:block;width:100%;margin-top:6px;padding:10px 12px;border:1px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-weight:400}.own textarea{resize:vertical;line-height:1.45}
+.own .panel{margin:24px 0 34px;padding:22px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}.own .panel h2{margin-top:0}.own .pick{max-width:340px}#paste{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}#paste summary{font-weight:600;cursor:pointer;min-height:32px}#say:empty,#preview:empty{display:none}
+.own label.btn{margin:0;position:relative;cursor:pointer}.own label.btn input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}.own label.btn:focus-within{outline:3px solid var(--accent);outline-offset:2px}.own button:disabled{opacity:.5;cursor:default}
+.mine{list-style:none;padding:0;margin:14px 0 0}.mine li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 18px;margin:0;padding:16px 0;border-top:1px solid var(--line)}.mine li>div:first-child{flex:1 1 300px;min-width:0}.mine form{flex:1}.mine .row{margin:0;align-self:flex-start}.mine p{margin:4px 0}.mine b,.mine p,.card p{overflow-wrap:anywhere;white-space:pre-line}
+
 /* Widgets */
 .scroll{overflow-x:auto}.ecgrid{fill:none;stroke:var(--dr);stroke-width:.7}.ecg{fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linejoin:round}.hit .area{fill:var(--dr)}.hit .ecg{stroke:var(--drs)}.two{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:center}
 .tubein{fill:var(--dr);stroke:var(--drs);stroke-width:2}.prof{fill:var(--drs);fill-opacity:.55}.bar0{fill:var(--line)}.bar1{fill:var(--accent)}.arrows path{stroke-width:9}.arrows .out{stroke:var(--drs)}.arrows .in{stroke:var(--dbs)}.arrows .net{stroke-width:14}

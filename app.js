@@ -30,10 +30,21 @@
 
   const last = { get: () => { try { return byId(localStorage.getItem(KEY + '-last')); } catch { } }, set: id => { try { localStorage.setItem(KEY + '-last', id); } catch { } } };
 
+  // Cards the reader writes. The text has its own storage entry, so "Reset all progress" never deletes it.
+  const OWN = KEY + '-own';
+  const own = {
+    get() { try { const v = JSON.parse(localStorage.getItem(OWN)); return Array.isArray(v) ? v : []; } catch { return []; } },
+    put(v) { try { localStorage.setItem(OWN, JSON.stringify(v)); return true; } catch { return false; } }
+  };
+  const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+  const isOwn = id => id === 'own' || !!id && id.startsWith('own/');
+  const ownLink = t => `#cards-${encodeURIComponent(`own/${t}`).replace(/-/g, '%2D')}`;
+  const ownCards = id => own.get().filter(c => !id || id === 'own' || c.s === id.slice(4)).map(c => ({ key: `own:${c.id}`, l: { title: esc(c.s), system: '' }, q: esc(c.q), a: esc(c.a) }));
+
   // Flashcards move up a box when known; each box waits longer.
   const WAIT = [0, 1, 3, 7, 14, 30];
   const within = id => L.filter(l => !id || l.id === id || l.subject === id);
-  const allCards = id => within(id).flatMap(l => l.cards.map((c, i) => ({ key: `${l.id}:${i}`, l, q: c[0], a: c[1] })));
+  const allCards = id => isOwn(id) ? ownCards(id) : [...within(id).flatMap(l => l.cards.map((c, i) => ({ key: `${l.id}:${i}`, l, q: c[0], a: c[1] }))), ...(id ? [] : ownCards())];
   const due = id => allCards(id).filter(c => !S.cards[c.key] || S.cards[c.key].due <= Date.now());
   const allQ = id => within(id).flatMap(l => l.quiz.map((q, i) => ({ key: `${l.id}:${i}`, l, ...q })));
   const mastered = l => !!S.read[l.id] && (S.best[l.id] || 0) >= 80;
@@ -54,7 +65,7 @@
     here = cur;
     const a = (h, t) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}</a>`;
     const top = (h, t, n) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}${n ? ` <b class="count">${n}</b>` : ''}</a>`, n = due().length;
-    $('#nav').innerHTML = top('', 'Home') + top('cards', 'Flashcards', n) + top('quiz', 'Mixed quiz') + top('atlas', 'Pictures') + top('checks', 'Ask your lecturer') +
+    $('#nav').innerHTML = top('', 'Home') + top('cards', 'Flashcards', n) + top('own', 'My own cards') + top('quiz', 'Mixed quiz') + top('atlas', 'Pictures') + top('checks', 'Ask your lecturer') +
       names.map(n => `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, `${SUB[n].name} overview`)}${Object.entries(SUB[n].groups).map(([s, t]) => `<div data-system="${s}"><h2>${t}</h2>${of(n).filter(l => l.system === s).map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join('')}</div>`).join('')}</details>`).join('');
     document.querySelectorAll('#tabs a').forEach(x => x.toggleAttribute('aria-current', x.hash === `#${cur || 'home'}`));
     $('#tabs .count').textContent = n > 99 ? '99+' : n || '';
@@ -86,6 +97,7 @@
       `<div class="subjects">${names.map(s => `<section class="subject" data-system="${of(s)[0].system}"><h2><a href="#${s}">${SUB[s].name}</a></h2>${bar(s)}<p class="note">${count(s)} lessons mastered</p><p>${Object.values(SUB[s].groups).join(', ')}</p><div class="row"><a class="btn" href="#${s}">Open</a><a class="btn" href="#quiz-${s}">Quiz</a></div></section>`).join('')}</div>` +
       (fresh.length ? `<section class="group"><h2>New lessons</h2><ul class="new">${fresh.map(x => `<li data-system="${x.system}"><a href="#lesson-${x.id}">${x.title}</a> <span class="note">${SUB[x.subject].name}</span></li>`).join('')}</ul></section>` : '') +
       `<section class="group"><h2>Pictures</h2><p class="note">Labelled drawings. Open one and hide its labels to test yourself.</p><div class="strip">${drawIds.filter((_, i) => i % 4 === 1).map(tile).join('')}</div><p><a href="#atlas">See all ${drawIds.length} drawings</a></p></section>
+      <section class="group"><h2>My own cards</h2><p class="note">Write or paste questions from any course. They are reviewed together with the other flashcards.</p><a class="btn" href="#own">Open my cards</a></section>
       <div class="row" style="margin-top:40px"><button id="reset">Reset all progress</button></div><p class="note" id="sync"></p>`;
     syncNote();
     $('#reset').onclick = () => { 
@@ -225,14 +237,14 @@
   /* ---------- Flashcards ---------- */
   function cards(id, all) {
     const l = id && byId(id); let deck = shuffle(all ? allCards(id) : due(id)).slice(0, all || l ? undefined : 20), done = 0;
-    const total = deck.length, title = l ? l.title : SUB[id] ? `${SUB[id].name} flashcards` : 'Today\'s flashcards';
+    const total = deck.length, title = l ? l.title : SUB[id] ? `${SUB[id].name} flashcards` : isOwn(id) ? esc(id.slice(4)) || 'My own cards' : 'Today\'s flashcards';
     const step = () => {
       nav(id ? null : 'cards');
       if (!deck.length) {
         keys = null;
         const left = due(id).length;
         main.innerHTML = `<div class="practice"><h1>${total ? 'Session finished' : 'Nothing due'}</h1><p class="lead">${total ? `You reviewed ${total} cards. ` : ''}${left ? `${left} more are due.` : 'The next cards will appear when they are due.'}</p>
-          <div class="row">${left ? '<button class="primary" id="more">Keep going</button>' : ''}<button id="all">Review all cards anyway</button><a class="btn" href="#home">Overview</a></div></div>`;
+          <div class="row">${left ? '<button class="primary" id="more">Keep going</button>' : ''}<button id="all">Review all cards anyway</button><a class="btn" href="#${isOwn(id) ? 'own' : 'home'}">${isOwn(id) ? 'My own cards' : 'Overview'}</a></div></div>`;
         if ($('#more')) $('#more').onclick = () => cards(id); $('#all').onclick = () => cards(id, true); return;
       }
       const c = deck[0];
@@ -250,7 +262,7 @@
       };
       $('#ask button').onclick = show; const [no, yes] = main.querySelectorAll('#rate button'); no.onclick = () => rate(false); yes.onclick = () => rate(true);
       keys = e => {
-        if (e.target.matches('input')) return;
+        if (e.target.matches('input, textarea, select')) return;
         const open = !$('#rate').hidden;
         if (e.code === 'Space' && !open) { e.preventDefault(); show(); } else if (open && e.key === '1') rate(false); else if (open && e.key === '2') rate(true);
       };
@@ -259,8 +271,87 @@
   }
   document.addEventListener('keydown', e => {
     if (e.ctrlKey || e.metaKey || e.altKey || $('#zoom').open) return;
-    if (e.key === '/' && !e.target.matches('input')) { e.preventDefault(); $('#search').focus(); } else if (keys) keys(e);
+    if (e.key === '/' && !e.target.matches('input, textarea, select')) { e.preventDefault(); $('#search').focus(); } else if (keys) keys(e);
   });
+
+  /* ---------- My own cards ---------- */
+  // One card per line. A tab (copied table), "::", "|" or ";" separates the question from the answer.
+  function readLines(text) {
+    const good = [], bad = [];
+    for (const line of text.split(/\r?\n/)) {
+      if (!line.trim()) continue;
+      const sep = ['\t', '::', '|', ';'].find(s => line.includes(s)), i = sep ? line.indexOf(sep) : -1;
+      const q = line.slice(0, i).trim(), a = i < 0 ? '' : line.slice(i + sep.length).trim();
+      if (q && a) good.push({ q, a }); else bad.push(line);
+    }
+    return { good, bad };
+  }
+  let topic = '', filter = '';
+  function ownPage(say = '', undo) {
+    const all = own.get(), topics = [...new Set(all.map(c => c.s))].sort((a, b) => a.localeCompare(b)), n = due('own').length;
+    if (!topics.includes(filter)) filter = '';
+    const many = k => `${k} card${k === 1 ? '' : 's'}`, shown = all.filter(c => !filter || c.s === filter).reverse();
+    main.innerHTML = `<div class="own"><h1>My own cards</h1><p class="lead">Add questions from any course. They come back for review just before you forget them.</p>
+      ${all.length ? `<div class="row"><a class="btn primary" href="#cards-own">Review my cards (${n} due)</a></div>` : ''}
+      <p id="say" role="status">${say}</p>${undo ? '<button id="undo">Undo</button>' : ''}
+      <section class="panel"><h2>Add cards</h2>
+        <label>Subject or topic<input id="topic" list="topics" maxlength="60" autocomplete="off" value="${esc(topic)}"></label><datalist id="topics">${topics.map(t => `<option value="${esc(t)}">`).join('')}</datalist>
+        <form id="one"><label>Question<textarea id="q" rows="2"></textarea></label><label>Answer<textarea id="a" rows="3"></textarea></label><button class="primary">Add card</button></form>
+        <details id="paste"><summary>Paste many cards at once</summary>
+          <p>Put one card on each line: the question, then <b>::</b>, then the answer. You can also copy a two-column table from Word or Excel.</p>
+          <label>Cards<textarea id="bulk" rows="8" placeholder="Normal resting heart rate :: 60 to 100 per minute"></textarea></label><p class="note" id="preview" role="status"></p><button class="primary" id="addbulk" disabled>Add cards</button></details></section>
+      ${all.length ? `<section><h2>Your cards</h2>${topics.length > 1 ? `<label class="pick">Show<select id="filter"><option value="">All topics (${all.length})</option>${topics.map(t => `<option value="${esc(t)}" ${t === filter ? 'selected' : ''}>${esc(t)} (${all.filter(c => c.s === t).length})</option>`).join('')}</select></label>` : ''}
+        ${filter ? `<p><a href="${ownLink(filter)}">Review only ${esc(filter)} (${due(`own/${filter}`).length} due)</a></p>` : ''}
+        <ul class="mine">${shown.map(c => `<li data-id="${esc(c.id)}"><div><b>${esc(c.q)}</b><p>${esc(c.a)}</p><span class="note">${esc(c.s)}</span></div><div class="row"><button data-edit>Edit</button><button data-del>Delete</button></div></li>`).join('')}</ul></section>` : '<p class="note">You have no cards yet.</p>'}
+      <section class="panel"><h2>Backup and other devices</h2><p>Your cards are saved only in this browser. They are not published on the website, and clearing your browser data deletes them. Save a backup file, then open it on your phone or another computer.</p>
+        <div class="row"><button id="export" ${all.length ? '' : 'disabled'}>Save backup file</button><label class="btn">Open backup file<input id="import" type="file" accept=".json,application/json"></label></div></section></div>`;
+    const commit = (v, text, back) => { const ok = own.put(v); ownPage(ok ? text : 'This browser could not save the change. Its storage may be full or blocked.', ok && back); nav('own'); return ok; };
+    const named = () => topic.trim() || 'My cards';
+    $('#topic').oninput = e => { topic = e.target.value; };
+    $('#one').onsubmit = e => {
+      e.preventDefault(); const q = $('#q').value.trim(), a = $('#a').value.trim();
+      if (!q || !a) { $('#say').textContent = 'Write both a question and an answer.'; (q ? $('#a') : $('#q')).focus(); return; }
+      if (commit([...own.get(), { id: newId(), s: named(), q, a }], `Card added to ${esc(named())}.`)) $('#q').focus(); else { $('#q').value = q; $('#a').value = a; }
+    };
+    $('#bulk').oninput = () => {
+      const { good, bad } = readLines($('#bulk').value);
+      $('#preview').textContent = good.length || bad.length ? `${many(good.length)} ready.${bad.length ? ` ${bad.length} line${bad.length === 1 ? ' has' : 's have'} no answer, for example: ${bad[0].slice(0, 60)}` : ''}` : '';
+      $('#addbulk').disabled = !good.length; $('#addbulk').textContent = good.length ? `Add ${many(good.length)}` : 'Add cards';
+    };
+    $('#addbulk').onclick = () => {
+      const text = $('#bulk').value, { good, bad } = readLines(text);
+      const ok = commit([...own.get(), ...good.map(c => ({ id: newId(), s: named(), ...c }))], `${many(good.length)} added to ${esc(named())}.${bad.length ? ' The lines without an answer are still in the box.' : ''}`);
+      if (!ok || bad.length) { $('#paste').open = true; $('#bulk').value = ok ? bad.join('\n') : text; $('#bulk').oninput(); }
+    };
+    if ($('#filter')) $('#filter').onchange = e => { filter = e.target.value; ownPage(); $('#filter').focus(); };
+    if (undo) $('#undo').onclick = () => { const v = own.get(); v.splice(undo.i, 0, undo.c); commit(v, 'Card restored.'); };
+    main.querySelectorAll('.mine li').forEach(li => {
+      const id = li.dataset.id;
+      li.querySelector('[data-del]').onclick = () => { const v = own.get(), i = v.findIndex(c => c.id === id); if (i < 0) return ownPage(); const [c] = v.splice(i, 1); if (commit(v, 'Card deleted.', { i, c })) $('#undo').focus(); };
+      li.querySelector('[data-edit]').onclick = () => {
+        const c = own.get().find(c => c.id === id); if (!c) return ownPage();
+        li.innerHTML = `<form><label>Topic<input maxlength="60" value="${esc(c.s)}"></label><label>Question<textarea rows="2">${esc(c.q)}</textarea></label><label>Answer<textarea rows="3">${esc(c.a)}</textarea></label><div class="row"><button class="primary">Save</button><button type="button">Cancel</button></div></form>`;
+        const [q, a] = li.querySelectorAll('textarea'), s = li.querySelector('input'); q.focus();
+        li.querySelector('[type=button]').onclick = () => ownPage();
+        li.querySelector('form').onsubmit = e => {
+          e.preventDefault(); if (!q.value.trim() || !a.value.trim()) return (q.value.trim() ? a : q).focus();
+          commit(own.get().map(x => x.id === id ? { ...x, s: s.value.trim() || 'My cards', q: q.value.trim(), a: a.value.trim() } : x), 'Card saved.');
+        };
+      };
+    });
+    $('#export').onclick = () => {
+      const u = URL.createObjectURL(new Blob([JSON.stringify({ type: 'medicine-y2-cards', cards: own.get() }, null, 1)], { type: 'application/json' }));
+      Object.assign(document.createElement('a'), { href: u, download: 'my-cards.json' }).click(); setTimeout(() => URL.revokeObjectURL(u), 5000);
+    };
+    $('#import').onchange = async e => {
+      try {
+        const d = JSON.parse(await e.target.files[0].text()), text = v => typeof v === 'string' && v.trim();
+        if (d.type !== 'medicine-y2-cards' || !Array.isArray(d.cards)) throw 0;
+        const v = own.get(), have = new Set(v.map(c => c.id)), add = d.cards.filter(c => c && text(c.id) && text(c.q) && text(c.a) && !have.has(c.id) && have.add(c.id)).map(c => ({ id: c.id, s: text(c.s) || 'My cards', q: c.q, a: c.a }));
+        commit([...v, ...add], add.length ? `${many(add.length)} added from the backup.` : 'Every card in this backup is already here.');
+      } catch { $('#say').textContent = 'This is not a backup file from this page.'; scrollTo(0, 0); }
+    };
+  }
 
   /* ---------- Lecturer list and search ---------- */
   function checks() {
@@ -270,10 +361,11 @@
   const index = L.flatMap(l => [...l.sections.map((s, i) => ({ l, i, h: s.h, t: strip_(s.html) })), ...l.cards.map(c => ({ l, h: c[0], t: c[1] }))]);
   function search(v) {
     const words = v.toLowerCase().split(/\s+/).filter(Boolean);
-    const hits = index.filter(x => words.every(w => (x.h + ' ' + x.t).toLowerCase().includes(w))).sort((x, y) => (y.l.subject === subject) - (x.l.subject === subject)).slice(0, 60);
+    const mine = own.get().map(c => ({ l: { system: '', title: esc(c.s) }, h: esc(c.q), t: c.a, own: 1 }));
+    const hits = [...index, ...mine].filter(x => words.every(w => (x.h + ' ' + x.t).toLowerCase().includes(w))).sort((x, y) => (y.l.subject === subject) - (x.l.subject === subject)).slice(0, 60);
     main.innerHTML = `<div class="prose"><h1>Results for “${esc(v)}”</h1><p class="lead">${hits.length ? `${hits.length} found` : 'Nothing found. Try a shorter word, such as “calcium” or “kidney”.'}</p><ul class="hits">${hits.map(x => {
       const p = Math.max(0, x.t.toLowerCase().indexOf(words[0]) - 60);
-      return `<li data-system="${x.l.system}"><a href="#lesson-${x.l.id}${x.i != null ? `-s${x.i}` : ''}">${x.h}</a><br><span class="note">${SUB[x.l.subject].name}: ${x.l.title}</span><br>${p ? '…' : ''}${esc(x.t.slice(p, p + 190))}${x.t.length > p + 190 ? '…' : ''}</li>`;
+      return `<li data-system="${x.l.system}"><a href="#${x.own ? 'own' : `lesson-${x.l.id}${x.i != null ? `-s${x.i}` : ''}`}">${x.h}</a><br><span class="note">${x.own ? 'My own cards' : SUB[x.l.subject].name}: ${x.l.title}</span><br>${p ? '…' : ''}${esc(x.t.slice(p, p + 190))}${x.t.length > p + 190 ? '…' : ''}</li>`;
     }).join('')}</ul></div>`;
   }
   $('#search').oninput = e => { const v = e.target.value.trim(); keys = null; onscroll = null; if (v.length > 1) { main.removeAttribute('data-system'); search(v); } else if (!v) route(); };
@@ -281,12 +373,13 @@
   /* ---------- Router ---------- */
   function route() {
     keys = null; onscroll = null; $('#readbar').style.width = 0;
-    const [p, id, at] = location.hash.replace(/^#(home$)?/, '').split('-'), l = byId(id);
+    const [p, raw, at] = location.hash.replace(/^#(home$)?/, '').split('-'); let id = raw; try { id = raw && decodeURIComponent(raw); } catch { }
+    const l = byId(id);
     main.removeAttribute('data-system'); if (l) main.dataset.system = l.system;
     subject = l ? l.subject : SUB[id] ? id : SUB[p] ? p : null;
     nav(p === 'lesson' ? `lesson-${id}` : p === 'atlas' ? p : id ? null : p || ''); scrollTo(0, 0);
-    document.title = `${p === 'atlas' ? 'Pictures' : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].name : 'Medicine, year 2'}`;
-    if (p === 'lesson' && l) lesson(l, at); else if (p === 'quiz') quiz((l || SUB[id]) && id); else if (p === 'cards') cards((l || SUB[id]) && id); else if (p === 'checks') checks(); else if (p === 'atlas') atlas(id); else if (SUB[p]) subjectPage(p); else home();
+    document.title = `${p === 'atlas' ? 'Pictures' : p === 'own' || isOwn(id) ? 'My own cards' : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].name : 'Medicine, year 2'}`;
+    if (p === 'lesson' && l) lesson(l, at); else if (p === 'quiz') quiz((l || SUB[id]) && id); else if (p === 'cards') cards((l || SUB[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own') ownPage(); else if (p === 'atlas') atlas(id); else if (SUB[p]) subjectPage(p); else home();
   }
   addEventListener('hashchange', () => { $('#search').value = ''; route(); });
   $('.skip').onclick = e => { e.preventDefault(); main.focus(); };
