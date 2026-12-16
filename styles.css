@@ -51,7 +51,7 @@ main{padding:38px clamp(18px,4vw,60px) 90px;min-width:0}
 .today{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin:24px 0 34px}
 .today a{display:flex;flex-direction:column;gap:4px;padding:20px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);text-decoration:none}.today a:hover{border-color:var(--accent)}
 .today span,.today em{font-style:normal;color:var(--soft);font-size:15.5px}.today b{font:600 23px/1.25 var(--head)}.today .go{background:var(--accent);border-color:var(--accent);color:var(--panel)}.today .go span,.today .go em{color:inherit}
-.subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
 .subject{display:flex;flex-direction:column;padding:20px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}.subject h2{margin:0}.subject h2 a{color:var(--ink);text-decoration:none}.subject p{margin:0 0 8px}.subject .row{margin:auto 0 0}
 .segs{display:flex;gap:3px;margin:14px 0 8px;max-width:760px}.segs i{flex:1;height:12px;border-radius:3px;background:var(--line)}.segs .part{background:linear-gradient(0deg,var(--accent) 50%,var(--line) 50%)}.segs .done{background:var(--accent)}
 .tiles,ul.new{list-style:none;padding:0;margin:14px 0 0}.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
@@ -145,6 +145,7 @@ dialog img{max-width:92vw;max-height:78vh;margin-top:10px;background:#fff}dialog
 
 .count{display:inline-block;min-width:24px;padding:0 7px;border-radius:12px;background:var(--accent);color:var(--panel);font-size:13.5px;font-weight:600;text-align:center}nav [aria-current] .count{background:var(--panel);color:var(--accent)}.count:empty{display:none}
 .dot{display:inline-block;width:10px;height:10px;margin-right:9px;border:1.5px solid var(--soft);border-radius:50%}.dot.part{background:linear-gradient(90deg,var(--accent) 50%,transparent 50%);border-color:var(--accent)}.dot.done{background:var(--accent);border-color:var(--accent)}[aria-current] .dot{border-color:var(--panel)}
+nav .cat{border-top:1px solid var(--line);margin-top:10px;padding:4px 0 10px}nav .cat a{font:600 18px/1.35 var(--head)}nav .tools{border-top:1px solid var(--line);padding-top:8px}
 #tabs{display:none}
 nav details{border-top:1px solid var(--line);margin-top:10px;padding-top:4px}
 nav summary{padding:10px;min-height:44px;font:600 18px/1.35 var(--head);cursor:pointer;border-radius:6px}nav summary:hover{background:var(--bg)}
