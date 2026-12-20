@@ -101,6 +101,18 @@ window.SUBJECTS = {
   "about": "Lectures 1 to 8 and the practical case studies.",
   "term": "y2s1"
  },
+ "anat2": {
+  "name": "Anatomy",
+  "term": "y1s2",
+  "groups": {
+   "yb1": "Exam topics I: skull development, face, mouth, larynx and heart development",
+   "yb2": "Exam topics II: skull, cavities, neck muscles, vessels, cranial nerves and glands",
+   "yb3": "Exam topics III: lungs, pleura, mediastinum, heart and thoracic vessels and nerves"
+  },
+  "source": "Covers",
+  "said": "The topic list",
+  "about": "All 159 final exam topics of the second semester (academic year 2025–2026 list), one page each: head and neck development, the skull and its cavities, neck muscles, vessels, cranial nerves and glands, then the lungs, pleura, mediastinum and heart. The explanations come from standard anatomy, not from the lectures: check details with your own course."
+ },
  "anat1": {
   "name": "Anatomy",
   "term": "y1s1",

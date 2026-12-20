@@ -1,0 +1,946 @@
+@ 1
+# Principal (main) bronchi
+- The trachea divides at the **carina** (T4–T5).
+- **Right main bronchus**: **shorter (about 2.5 cm)**, **wider**, **more vertical** (about 25° from the midline); gives the **upper lobe bronchus** before entering the hilum (**eparterial**: above the pulmonary artery), then the **intermediate bronchus** → middle and lower lobe bronchi.
+- **Left main bronchus**: **longer (about 5 cm)**, narrower, more horizontal (about 45°); passes **under the aortic arch** and in front of the oesophagus and descending aorta; divides into the **upper** (with the **lingular** bronchus) and **lower lobe bronchi** (**hyparterial**: below the artery).
+# Bronchial tree
+- Main (primary) → **lobar (secondary)**: 3 right, 2 left → **segmental (tertiary)**: 10 per lung → many generations → **bronchioles** (no cartilage, no glands, about 1 mm) → **terminal bronchioles** → **respiratory bronchioles** → alveolar ducts → alveolar sacs → **alveoli**.
+- About **23 generations** in total; conducting zone (to terminal bronchioles: **dead space**) and respiratory zone.
+# Clinical significance
+- **Inhaled foreign bodies** go into the **right main bronchus** (wider, more vertical) and often the **right lower lobe** (posterior basal segment when upright; posterior upper lobe segment when lying).
+- **Carina**: very sensitive (cough reflex); **widening of the carina** on bronchoscopy = enlarged subcarinal nodes (lung cancer) or left atrial enlargement.
+- **Bronchoscopy**, endobronchial intubation (tube too deep → right main bronchus: left lung collapse).
+? Why do inhaled objects usually enter the right main bronchus? = It is wider, shorter and more vertical.
+? How many lobar bronchi are there on each side? = Three on the right, two on the left.
+! An endotracheal tube pushed too far usually enters the… = Right main bronchus | Left main bronchus | Oesophagus | Right upper lobe bronchus only = Causing left lung collapse.
+
+@ 2
+# Right pulmonary root (hilum): intrinsic relations
+- The root = structures entering and leaving the lung at the **hilum**, wrapped in a **pleural sleeve** (with the **pulmonary ligament** hanging below).
+- **Contents**: **main bronchus** (and the **upper lobe bronchus** above), **pulmonary artery**, **two pulmonary veins** (superior and inferior), **bronchial arteries and veins**, **pulmonary plexus** nerves, **lymph vessels** and **bronchopulmonary (hilar) nodes**.
+- **Arrangement on the right**:
+- **From above down**: **upper lobe (eparterial) bronchus** → **pulmonary artery** → **intermediate bronchus** → **inferior pulmonary vein** (lowest).
+- **From front to back**: **superior pulmonary vein** → **pulmonary artery** → **bronchus** ("**VAB**").
+- The **inferior pulmonary vein** is the **lowest** structure (in the upper part of the pulmonary ligament).
+# Clinical significance
+- **Hilar enlargement** on X-ray: nodes (lymphoma, **sarcoidosis**, TB, lung cancer), pulmonary artery dilatation.
+- **Pneumonectomy / lobectomy**: the order of structures guides dissection; the **right upper lobe bronchus** comes off very early (only about 2.5 cm from the carina).
+- **Pulmonary ligament** is divided to free the lower lobe; the inferior vein must be identified there.
+? Which bronchus on the right lies above the pulmonary artery? = The right upper lobe (eparterial) bronchus.
+? What is the order of hilar structures from front to back? = Pulmonary vein, pulmonary artery, bronchus.
+! The lowest structure of the lung root is the… = Inferior pulmonary vein | Pulmonary artery | Main bronchus | Bronchial artery = It lies at the top of the pulmonary ligament.
+
+@ 3
+# Left pulmonary root (hilum): intrinsic relations
+- Same components as the right: main bronchus, pulmonary artery, two pulmonary veins, bronchial vessels, nerves, lymphatics and hilar nodes.
+- **Arrangement on the left**:
+- **From above down**: **pulmonary artery** (the **highest** structure: arches over the bronchus) → **main bronchus** (**hyparterial**: no eparterial bronchus) → **inferior pulmonary vein**.
+- **From front to back**: **superior pulmonary vein** → **pulmonary artery** → **bronchus** (same VAB rule).
+- The **superior pulmonary vein** is most anterior (and lower than the artery); the **inferior vein** is lowest.
+# Comparison
+|! | Right | Left |
+| Highest structure | Upper lobe (eparterial) bronchus | Pulmonary artery |
+| Bronchi at hilum | Two (upper lobe + intermediate) | One main bronchus |
+| Front to back | Vein, artery, bronchus | Vein, artery, bronchus |
+| Lowest | Inferior pulmonary vein | Inferior pulmonary vein |
+# Clinical significance
+- **Left hilum is normally higher** than the right on a chest X-ray (left pulmonary artery arches over the bronchus): a lower left hilum suggests **collapse** of the left lower lobe or upward pull on the right.
+- Surgical dissection of the left hilum; tumours invading the artery (left upper lobe cancer, **left recurrent laryngeal nerve** nearby under the arch).
+? What is the highest structure in the left lung root? = The left pulmonary artery.
+? Why is the left hilum higher than the right on X-ray? = The left pulmonary artery arches over the left main bronchus.
+! The left lung has no eparterial bronchus because… = The pulmonary artery passes above the main bronchus | It has no upper lobe | The bronchus divides inside the mediastinum | The aorta replaces it = Its upper lobe bronchus is below the artery.
+
+@ 4
+# Extrinsic relations of the lung roots
+- **Common**: **phrenic nerve** passes **in front** of each root (with the pericardiacophrenic vessels); **vagus nerve** passes **behind** each root (forms the posterior pulmonary plexus, then the oesophageal plexus); **anterior and posterior pulmonary plexuses**; **pulmonary ligament** below.
+- **Right root**:
+- **In front**: **superior vena cava**, part of the **right atrium**, phrenic nerve.
+- **Above**: **arch of the azygos vein** (hooks over the root to join the SVC).
+- **Behind**: **azygos vein**, **vagus nerve**, oesophagus (partly).
+- **Left root**:
+- **In front**: phrenic nerve, pericardiacophrenic vessels.
+- **Above**: **arch of the aorta** (with the **left recurrent laryngeal nerve** hooking under it at the ligamentum arteriosum).
+- **Behind**: **descending thoracic aorta**, left vagus.
+# Clinical significance
+- **Hilar lung cancer** may invade: the **phrenic nerve** (raised paralysed hemidiaphragm), the **left recurrent laryngeal nerve** (hoarseness: left tumours), the **SVC** (**SVC obstruction**: right tumours), the **azygos**, oesophagus (dysphagia).
+- **Sympathetic chain** further back (Pancoast).
+- Surgical landmarks during **pneumonectomy** (phrenic in front, vagus behind).
+? Which nerve passes in front of the lung root and which behind? = Phrenic nerve in front, vagus nerve behind.
+? What arches over the right lung root? = The azygos vein.
+! A left hilar tumour causing hoarseness is involving the… = Left recurrent laryngeal nerve | Phrenic nerve | Right vagus | Sympathetic trunk = It hooks under the aortic arch above the left root.
+
+@ 5
+# Microstructure of the respiratory tree
+- **Trachea and bronchi**: **pseudostratified ciliated columnar epithelium** with **goblet cells** (mucociliary escalator), **seromucous glands**, hyaline **cartilage** (rings; plates in bronchi), smooth muscle.
+- **Bronchioles** (below about 1 mm): **no cartilage, no glands**; epithelium simple ciliated columnar → cuboidal; **club (Clara) cells** (secrete surfactant-like proteins, detoxify, stem cells); smooth muscle relatively thick (**bronchoconstriction**).
+- **Terminal bronchioles**: last purely conducting part.
+- **Respiratory bronchioles**: alveoli open from their walls.
+- **Alveolar ducts, sacs, alveoli**: about **300–500 million alveoli**; surface about **70–100 m²**.
+# Alveolar wall
+- **Type I pneumocytes**: flat, cover about **95% of the surface**: gas exchange.
+- **Type II pneumocytes**: cuboidal, **surfactant** (reduces surface tension, prevents collapse), stem cells for type I.
+- **Alveolar macrophages** (dust cells), **pores of Kohn** (collateral ventilation), capillary network, elastic fibres.
+- **Blood–air barrier** (about **0.5 µm**): surfactant, type I cell, fused **basement membranes**, capillary endothelium.
+# Clinical significance
+- **Smoking**: paralyses cilia, goblet cell hyperplasia (**chronic bronchitis**), destroys alveolar walls (**emphysema**: lost surface, lost elastic recoil).
+- **Asthma**: bronchiolar smooth muscle constriction, mucus, inflammation.
+- **Neonatal RDS** (no surfactant), **ARDS**; **pulmonary fibrosis** (thick barrier: poor diffusion); **cystic fibrosis** (thick mucus).
+? Which cells produce surfactant? = Type II pneumocytes.
+? Which airways lack cartilage and glands? = Bronchioles.
+! Most of the alveolar surface is covered by… = Type I pneumocytes | Type II pneumocytes | Club cells | Goblet cells = Thin cells for gas exchange.
+
+@ 6
+# Right lung: external features
+- **Larger** and **shorter** (liver below) and **wider** than the left; **3 lobes**: **upper, middle, lower**; **2 fissures**: **oblique** and **horizontal**.
+- **Apex**: rises **2–3 cm above the medial third of the clavicle** into the neck (covered by the cervical pleura and **suprapleural membrane**).
+- **Base (diaphragmatic surface)**: concave, on the right dome of the diaphragm (over the liver).
+- **Costal surface**: convex, marked by ribs.
+- **Mediastinal surface**: **hilum**; impressions of the heart (**right atrium**: shallow cardiac impression), **SVC**, **azygos arch** (groove over the hilum), **oesophagus** (behind the hilum), **trachea**, **right brachiocephalic vein**, IVC.
+- **Borders**: anterior (sharp, straight), inferior (sharp), posterior (rounded).
+# Relations
+- **Apex**: **subclavian artery** (groove), **brachial plexus lower trunk**, **sympathetic trunk/stellate ganglion**, 1st rib.
+- **Base**: diaphragm → **liver**.
+# Clinical significance
+- **Pancoast tumour** of the apex: shoulder and arm pain (C8–T1), **Horner syndrome**, hand wasting.
+- **Aspiration pneumonia/abscess**: usually **right lung** (right bronchus).
+- **Penetrating neck wounds** above the clavicle may reach the apex (pneumothorax); subclavian line insertion.
+? How many lobes and fissures has the right lung? = Three lobes and two fissures (oblique and horizontal).
+? Which structure grooves the right lung above its hilum? = The arch of the azygos vein.
+! The apex of the lung lies about 2–3 cm above the… = Medial third of the clavicle | Sternal angle | First costal cartilage | Jugular notch only = It projects into the root of the neck.
+
+@ 7
+# Left lung: external features
+- **Smaller** (the heart occupies more of the left side), **longer** and **narrower**; **2 lobes**: **upper** and **lower**; **one oblique fissure**.
+- **Cardiac notch**: a deep notch in the **anterior border** of the upper lobe (exposing the pericardium); below it the **lingula** (tongue-like part of the upper lobe: equivalent of the right middle lobe).
+- **Mediastinal surface**: **hilum**; deep **cardiac impression** (**left ventricle**), grooves for the **arch of the aorta** (above the hilum) and the **descending thoracic aorta** (behind the hilum), **left subclavian artery**, left common carotid, **oesophagus** (lower, in front of the aorta), left brachiocephalic vein.
+- **Apex** and **base** as on the right (base over the left dome: **spleen, stomach fundus**, left lobe of the liver).
+# Relations
+- In front: heart and pericardium (**cardiac notch**: area of **absolute cardiac dullness**).
+- Behind the hilum: descending aorta; above: aortic arch.
+# Clinical significance
+- **Cardiac notch**: site for **pericardiocentesis** and intracardiac injections (left 5th–6th intercostal space near the sternum), avoiding the lung.
+- **Lingular pneumonia** blurs the left heart border on X-ray; **left lower lobe collapse** behind the heart ("sail sign").
+- Splenic or gastric disease may irritate the left base.
+? What is the lingula? = The tongue-like lower part of the left upper lobe, below the cardiac notch.
+? Which grooves mark the left lung's mediastinal surface? = Those of the aortic arch and descending aorta (and left subclavian artery, oesophagus).
+! The cardiac notch lies on the… = Anterior border of the left upper lobe | Posterior border of the left lung | Right middle lobe | Base of the left lung = It exposes the pericardium.
+
+@ 8
+# Fissures
+- **Oblique fissure** (both lungs): from about the **spinous process of T2–T3** (posteriorly; the level of the **medial end of the scapular spine** with the arm by the side), runs around the side, crossing the **5th rib in the midaxillary line**, ends at the **6th costal cartilage** in front (near the midclavicular line). With the arm raised above the head, it follows the **medial border of the scapula**.
+- **Horizontal fissure** (right only): from the oblique fissure in the **midaxillary line** at the **5th rib**, horizontally forward along the **4th costal cartilage** to the sternum.
+- Fissures may be **incomplete** (common) or there may be **accessory fissures** (azygos lobe, inferior accessory fissure).
+# Lobes
+- **Right**: **upper** (above the horizontal and oblique fissures), **middle** (between them, in front), **lower** (below the oblique: mostly **posterior**).
+- **Left**: **upper** (with the lingula) and **lower**.
+- Most of the **lower lobe is heard from the back**; the **middle lobe from the front** (right side below the 4th cartilage); the upper lobes from the front above.
+# Clinical significance
+- **Auscultation** and **percussion** must match the lobes: posterior chest = mainly lower lobes; right anterior lower chest = middle lobe; axilla = all lobes on the right.
+- Fissures on X-ray: **horizontal fissure** visible on PA films (displaced in collapse); **lobar pneumonia** limited by fissures.
+- **Incomplete fissures** affect lobectomy (air leaks) and the spread of infection; **azygos lobe**: a normal variant.
+? Where does the horizontal fissure run? = Along the 4th costal cartilage from the sternum to the midaxillary line at the 5th rib.
+? Which lobe is mainly examined from the back of the chest? = The lower lobe.
+! The oblique fissure starts posteriorly at about the level of… = T2–T3 spinous process | T7 spinous process | T12 | C7 = It ends at the 6th costal cartilage in front.
+
+@ 9
+# Bronchopulmonary segments
+- The **functional units** of the lung: each is supplied by a **segmental (tertiary) bronchus** and a **segmental branch of the pulmonary artery**, which run **together in the centre**; the **pulmonary veins run between segments** (intersegmental) and drain neighbouring segments.
+- Pyramid-shaped, apex toward the hilum, base on the lung surface; separated by connective tissue septa; **surgically removable** (segmentectomy).
+- **Right lung: 10 segments**:
+- **Upper lobe**: apical, posterior, anterior (3).
+- **Middle lobe**: lateral, medial (2).
+- **Lower lobe**: superior (apical), medial basal, anterior basal, lateral basal, posterior basal (5).
+- **Left lung: 8–10 segments** (some fused):
+- **Upper lobe**: **apicoposterior**, anterior, **superior and inferior lingular** (4).
+- **Lower lobe**: superior, **anteromedial basal**, lateral basal, posterior basal (4–5).
+# Clinical significance
+- **Aspiration** in the supine patient → **posterior segment of the right upper lobe** and **superior segment of the right lower lobe**; upright → **posterior/basal segments of the right lower lobe**.
+- **Postural drainage** (bronchiectasis, cystic fibrosis): position the patient so the segment drains by gravity.
+- **Segmentectomy** for small cancers; tumours/infections limited to segments on CT; bronchoscopy navigation.
+? What runs in the centre of a bronchopulmonary segment? = The segmental bronchus and segmental pulmonary artery.
+? How many segments has the right lung? = Ten.
+! Which segment is most often affected by aspiration in a person lying on their back? = Superior segment of the right lower lobe (or posterior upper lobe) | Medial segment of the middle lobe | Lingula | Anterior basal segment of the left lower lobe = The posterior bronchi point downward when supine.
+
+@ 10
+# Pulmonary trunk
+- Arises from the **conus arteriosus** (infundibulum) of the **right ventricle**, at the **left 2nd intercostal space / 3rd costal cartilage** near the sternum (pulmonary valve).
+- About **5 cm** long, 3 cm wide; inside the fibrous pericardium (shares the **serous pericardium sleeve** with the ascending aorta: **transverse pericardial sinus** behind them).
+- Runs **up, back and to the left**, first in front of then to the left of the **ascending aorta**; divides in the **concavity of the aortic arch** at about **T4–T5** into the **right** and **left pulmonary arteries**.
+- **Ligamentum arteriosum** (remnant of the ductus arteriosus): from the beginning of the **left pulmonary artery** to the underside of the **aortic arch**; the **left recurrent laryngeal nerve** hooks under it; the **superficial cardiac plexus** lies here.
+# Pulmonary veins
+- Usually **four** (superior and inferior on each side), **no valves**, carrying **oxygenated blood** to the **left atrium** (back wall); intersegmental course in the lung; the right veins pass behind the SVC and right atrium.
+- Myocardial sleeves extend onto the veins near the atrium.
+# Clinical significance
+- **Pulmonary embolism**: clot at the bifurcation (**saddle embolus**) or in branches → sudden breathlessness, right heart strain, death.
+- **Patent ductus arteriosus** (machinery murmur, left 2nd space).
+- **Atrial fibrillation** often starts in the **pulmonary vein sleeves** → **pulmonary vein isolation** (ablation).
+- Pulmonary hypertension; **anomalous pulmonary venous return**.
+? Where does the pulmonary trunk divide? = In the concavity of the aortic arch at about T4–T5.
+? Where do the pulmonary veins end? = In the back of the left atrium (usually four veins).
+! Atrial fibrillation ablation targets the… = Pulmonary vein openings (pulmonary vein isolation) | Coronary sinus | SA node | Pulmonary trunk = Ectopic beats start in the vein sleeves.
+
+@ 11
+# Bronchial (nutritive) circulation
+- Supplies the **bronchial tree** (to the respiratory bronchioles), **connective tissue**, **visceral pleura** (part), lymph nodes, walls of pulmonary vessels (vasa vasorum), vagus branches.
+- **Bronchial arteries**: small; **left**: usually **two**, directly from the **descending thoracic aorta**; **right**: usually **one**, from the **3rd right posterior intercostal artery** (or the aorta / upper left bronchial). They run on the **back of the bronchi**.
+- **Bronchial veins**: drain the larger bronchi and hilum → **azygos** (right) and **accessory hemiazygos/hemiazygos** or left superior intercostal (left); the deeper part drains into the **pulmonary veins** (a small **physiological right-to-left shunt**: oxygen-poor blood enters the left atrium).
+- **Anastomoses** between bronchial and pulmonary circulations at the capillary level.
+# Functional points
+- The lung has a **dual blood supply**: pulmonary (gas exchange, low pressure) and bronchial (nutrition, systemic pressure): **pulmonary infarction is uncommon** after embolism if the bronchial flow is good (occurs with heart failure).
+- About 1–2% of cardiac output.
+# Clinical significance
+- **Massive haemoptysis** usually comes from **bronchial arteries** (systemic pressure: bronchiectasis, TB, tumours, aspergilloma) → **bronchial artery embolisation** (careful: a spinal branch may arise from them → spinal cord ischaemia).
+- **Lung transplant**: the bronchial arteries are usually not reconnected → **airway anastomosis ischaemia**.
+- Bronchial circulation enlarges in chronic inflammation and pulmonary artery obstruction.
+? Where do the left bronchial arteries usually arise? = Directly from the descending thoracic aorta (usually two).
+? Why is pulmonary infarction uncommon after a small pulmonary embolus? = The lung also receives blood from the bronchial arteries.
+! Massive haemoptysis is usually treated by embolising the… = Bronchial arteries | Pulmonary veins | Pulmonary trunk | Azygos vein = They bleed at systemic pressure.
+
+@ 12
+# Pulmonary innervation
+- **Anterior and posterior pulmonary plexuses** at the lung roots (posterior larger), formed by:
+- **Parasympathetic**: **vagus nerves** (preganglionic; ganglia in the plexus and bronchial walls) → **bronchoconstriction**, **increased mucus secretion** (glands), pulmonary vasodilatation (slight).
+- **Sympathetic**: postganglionic fibres from the **T2–T5** sympathetic ganglia (and cervical ganglia) → **bronchodilatation** (mainly through circulating adrenaline on **β2 receptors**; few direct fibres), pulmonary vasoconstriction, less secretion.
+- **Visceral afferents** (mostly with the **vagus**): **stretch receptors** (Hering–Breuer reflex), **cough reflex** (irritant receptors in the bronchial mucosa), J receptors (alveolar wall, pulmonary congestion), chemoreceptors. Some pain afferents with sympathetic nerves.
+- **Visceral pleura** and lung tissue: **no pain fibres** for ordinary pain (insensitive); **parietal pleura** is very sensitive (intercostal and phrenic nerves).
+# Clinical significance
+- **Asthma** treatment: **β2 agonists** (salbutamol) dilate; **antimuscarinics** (ipratropium, tiotropium) block vagal bronchoconstriction (COPD); **β-blockers** may trigger bronchospasm.
+- **Cough** from irritation of vagal afferents (foreign bodies, tumours, reflux).
+- **Lung transplant**: denervated lung: **no cough reflex below the anastomosis** (aspiration risk).
+- **Pain** in lung disease arises when the **parietal pleura** is involved (pleurisy, tumour invasion).
+? What is the effect of vagal stimulation on the bronchi? = Bronchoconstriction and more mucus secretion.
+? Why are lung tumours often painless early? = The lung tissue and visceral pleura lack ordinary pain fibres.
+! Ipratropium relieves bronchospasm by blocking… = Muscarinic receptors of vagal fibres | β2 receptors | α1 receptors | Histamine receptors only = It removes parasympathetic bronchoconstriction.
+
+@ 13
+# Pleura
+- A closed serous sac around each lung: **visceral pleura** (covers the lung surface, dips into the fissures; inseparable from the lung) and **parietal pleura** (lines the thoracic wall); they meet at the **hilum** (root sleeve) and form the **pulmonary ligament** below it.
+- **Parietal pleura parts**: **costal**, **diaphragmatic**, **mediastinal**, **cervical** (**pleural dome/cupula**: rises **2–3 cm above the medial third of the clavicle**, covered by the **suprapleural membrane (Sibson fascia)**: from C7 to the 1st rib).
+- **Pleural cavity**: a potential space with **5–10 mL** of serous fluid: lubrication and **surface tension** couples the lung to the chest wall; **negative pressure** (about −5 cm H₂O).
+# Nerves and pain
+- **Parietal pleura**: **somatic** innervation, **very sensitive**: **costal** and **peripheral diaphragmatic**: **intercostal nerves** (pain felt on the chest wall/abdomen wall: lower intercostals → abdominal pain); **mediastinal** and **central diaphragmatic**: **phrenic nerve** (pain referred to the **neck and shoulder tip**, C3–C5).
+- **Visceral pleura**: autonomic, **insensitive to pain**.
+# Pleuritic chest pain
+- **Sharp**, localised pain **worse on deep breathing and coughing** (inflamed parietal layers rub: **pleural rub**): pneumonia, pulmonary embolism, viral pleurisy, pneumothorax.
+# Thoracentesis (pleural tap)
+- **Site**: **mid- to posterior axillary line** (or posteriorly at the scapular line), **1–2 spaces below the upper level of the fluid** (usually the **7th–9th space**), **above the upper border of the rib** (avoids the VAN bundle under the rib above); not below the 9th space (liver, spleen, diaphragm).
+- Layers: skin → fat → serratus anterior/latissimus → intercostal muscles → endothoracic fascia → **parietal pleura**.
+- Risks: pneumothorax, bleeding, organ puncture, re-expansion oedema.
+? Why is a pleural needle inserted just above a rib? = To avoid the intercostal vein, artery and nerve under the rib above.
+? Where is pain from the central diaphragmatic pleura felt? = At the shoulder tip and neck (phrenic nerve, C3–C5).
+! Pleuritic chest pain is typically… = Sharp and worse on deep breathing | Dull and constant | Relieved by inspiration | Felt only in the arm = Inflamed parietal pleura is very sensitive.
+
+@ 14
+# Costomediastinal recess
+- A small **reserve space** where the **costal pleura** turns back as the **mediastinal pleura** behind the **sternum**, mainly on the left at the **cardiac notch** (left 4th–6th costal cartilages); the lung edge enters it only in deep inspiration.
+# Surface anatomy of the pleura and lungs (anterior parts)
+- **Pleura**: from the **cervical pleura** (2–3 cm above the medial clavicle) behind the **sternoclavicular joint** → to the **midline at the sternal angle (2nd cartilage)**.
+- **Right pleura**: goes down along the midline to the **6th costal cartilage** (xiphisternal joint), then turns laterally.
+- **Left pleura**: goes down in the midline to the **4th cartilage**, then **deviates laterally** (about 2.5 cm) to the **6th cartilage** because of the heart: the **cardiac notch of the pleura**.
+- **Lungs**: follow the pleura in front but the **left lung's cardiac notch is larger** (lateral to the pleural notch).
+# Clinical significance
+- The **bare area of the pericardium** (left 4th–5th spaces near the sternum) is not covered by lung or pleura: **pericardiocentesis** and **intracardiac** injections can be done here without a pneumothorax; **area of absolute cardiac dullness**.
+- **Median sternotomy**: the pleurae approach each other behind the sternum (may be opened by mistake).
+- **Internal thoracic artery** lies in front of the pleura lateral to the sternum.
+- Anterior pneumothorax (supine X-ray: deep sulcus) collects in the anterior recesses.
+? Where does the left pleura turn away from the midline? = At the 4th costal cartilage (cardiac notch).
+? Why can pericardiocentesis be done near the left sternal edge without a pneumothorax? = The pleura and lung are deflected there (cardiac notch), leaving the pericardium bare.
+! The right pleura descends in the midline to the level of the… = 6th costal cartilage | 4th costal cartilage | 2nd costal cartilage | 10th rib = The left turns out at the 4th.
+
+@ 15
+# Costodiaphragmatic recess
+- The **lowest and largest** pleural recess: where the **costal pleura** turns onto the **diaphragmatic pleura**; about **5 cm** deep in the axilla in quiet breathing; the lungs **do not fill it** except in deep inspiration.
+# Surface anatomy (lower limits): "6, 8, 10, 12" and "2 ribs lower"
+|! Line | Lung (lower border) | Pleura (lower limit) |
+| Midclavicular | **6th rib** | **8th rib** |
+| Midaxillary | **8th rib** | **10th rib** |
+| Paravertebral / scapular | **10th rib** (T10) | **12th rib** (T12) |
+- The **pleura extends about 2 ribs below the lungs**; behind, the pleura reaches **below the 12th rib** medially (risk in kidney surgery: the pleura may lie below the 12th rib near the spine).
+- Lung borders move **5–6 cm** in deep breathing.
+# Clinical significance
+- **Pleural effusion** collects first in the costodiaphragmatic recess: **blunting of the costophrenic angle** on an upright X-ray (more than about 200–300 mL); **stony dull** percussion at the base.
+- **Thoracentesis** targets this recess (**7th–9th space** in the posterior axillary line), avoiding going below the 9th space (liver, spleen).
+- **Renal surgery** (posterior approach, 12th rib resection) or liver biopsy may enter the pleura → **pneumothorax**.
+- Stab wounds of the lower chest can injure both the pleura and abdominal organs (thoracoabdominal wounds).
+% Lung lower border (midclavicular / midaxillary / paravertebral) | 6th / 8th / 10th rib
+% Pleura lower limit | 8th / 10th / 12th rib
+? Where is the lower limit of the pleura in the midaxillary line? = The 10th rib.
+? Where does a pleural effusion first collect? = In the costodiaphragmatic recess (blunting of the costophrenic angle).
+! Why can a posterior approach to the kidney cause a pneumothorax? = The pleura extends below the 12th rib near the spine | The kidney touches the lung | The diaphragm is absent | The ribs are fused = The costodiaphragmatic recess reaches low.
+
+@ 16
+# Mediastinum: definition and limits
+- The **central compartment of the thorax** between the two pleural sacs: contains the heart, great vessels, trachea, oesophagus, thymus, nerves, lymphatics.
+- **Limits**: **front**: **sternum** (and costal cartilages); **back**: **thoracic vertebrae** (T1–T12); **sides**: **mediastinal pleura**; **above**: the **superior thoracic aperture** (thoracic inlet: T1, 1st ribs, manubrium); **below**: the **diaphragm**.
+# Subdivisions
+- An imaginary **transverse thoracic plane** through the **sternal angle** and the **T4–T5 disc** divides it into:
+- **Superior mediastinum** (above the plane).
+- **Inferior mediastinum** (below), subdivided by the **pericardium** into:
+- **Anterior** (between the sternum and pericardium).
+- **Middle** (the **pericardium and heart**, roots of the great vessels, phrenic nerves).
+- **Posterior** (behind the pericardium, in front of T5–T12).
+- The sternal angle plane is also the level of the **arch of the aorta** (start and end), **tracheal bifurcation**, azygos entering the SVC, ligamentum arteriosum, thoracic duct crossing to the left, cardiac plexus.
+# Clinical significance
+- **Mediastinal shift**: the mediastinum is mobile: moves **away** from a **tension pneumothorax** or large effusion (trachea deviates away: compresses the other lung and kinks the great veins → shock) and **toward** a collapsed lung (atelectasis) or after pneumonectomy.
+- **Mediastinal widening** on X-ray: **aortic dissection/rupture** (trauma), lymphoma, nodes, goitre.
+- **Mediastinitis** (oesophageal perforation, cardiac surgery, spread of neck infections).
+- **Mediastinal masses** by compartment (see each part).
+? What divides the superior from the inferior mediastinum? = The transverse thoracic plane through the sternal angle and the T4–T5 disc.
+? In which direction does the mediastinum shift in a tension pneumothorax? = Away from the affected side.
+! The middle mediastinum contains… = The pericardium and heart | The thymus | The oesophagus | The thoracic duct = Bounded by the fibrous pericardium.
+
+@ 17
+# Superior mediastinum
+- From the **thoracic inlet** to the **sternal angle plane** (T4–T5); in front: manubrium; behind: T1–T4.
+- **Contents** (front to back, in layers):
+- **Thymus** (or remnant).
+- **Veins**: **brachiocephalic veins** (the left crosses obliquely behind the manubrium), upper **SVC**, left superior intercostal vein.
+- **Arteries**: **arch of the aorta** and its branches: **brachiocephalic trunk**, **left common carotid**, **left subclavian**.
+- **Nerves**: **phrenic** and **vagus** nerves, **left recurrent laryngeal** nerve, cardiac nerves.
+- **Trachea** (with nodes), then **oesophagus**, **thoracic duct** (left of the oesophagus), and the longus colli muscles.
+- Mnemonic (front to back): "**PVT Left BATTLE**": Phrenic, Vagus, Thymus, Left recurrent, Brachiocephalic veins, Aortic arch, Thoracic duct, Trachea, Lymph nodes, Esophagus.
+# Clinical significance
+- **SVC obstruction** (bronchial carcinoma, lymphoma, nodes): swollen face and arms, distended neck and chest veins, headache.
+- **Aortic arch aneurysm**: hoarseness (left recurrent laryngeal), dysphagia, stridor (tracheal compression), tracheal tug.
+- **Retrosternal goitre**, thymoma, lymphoma.
+- Neck infections spread down into the superior mediastinum (fascial spaces).
+? Which vein crosses obliquely behind the manubrium? = The left brachiocephalic vein.
+? Which three branches arise from the aortic arch? = Brachiocephalic trunk, left common carotid and left subclavian arteries.
+! An aortic arch aneurysm causing hoarseness compresses the… = Left recurrent laryngeal nerve | Right recurrent laryngeal nerve | Phrenic nerve | Sympathetic trunk = It hooks under the arch.
+
+@ 18
+# Anterior mediastinum
+- The narrow space **between the body of the sternum** (and transversus thoracis) and the **pericardium**, below the sternal angle; continuous with the superior mediastinum.
+- **Contents**: loose connective tissue, **sternopericardial ligaments** (superior and inferior), **lower part of the thymus** (in children: large; adults: fatty remnant), **parasternal (internal thoracic) lymph nodes** and the anterior mediastinal nodes, branches of the **internal thoracic vessels** (mediastinal branches).
+- In infants the thymus can extend down over the pericardium.
+# Clinical significance
+- **Anterior mediastinal masses** ("**4 Ts**"): **Thymoma** (associated with **myasthenia gravis**), **Teratoma** (germ cell tumours), **Thyroid** (retrosternal goitre, extends from above), **Terrible lymphoma**.
+- Present with chest pain, cough, breathlessness, SVC syndrome; dangerous under general anaesthesia (airway collapse).
+- **Thymectomy** (via sternotomy or thoracoscopy) in myasthenia gravis.
+- **Pneumomediastinum** (air in the mediastinum: asthma, oesophageal rupture): crunching sound with the heartbeat (**Hamman sign**), subcutaneous emphysema.
+- **Anterior approach** to the heart (sternotomy) passes through it; **substernal pain** of mediastinitis after cardiac surgery.
+? What are the main contents of the anterior mediastinum? = Thymus (remnant), sternopericardial ligaments, lymph nodes, connective tissue.
+? Which anterior mediastinal tumour is linked to myasthenia gravis? = Thymoma.
+! The "4 Ts" of anterior mediastinal masses are… = Thymoma, teratoma, thyroid, terrible lymphoma | Trachea, thymus, thoracic duct, tumours | Tuberculosis, trauma, thrombosis, tamponade | Tetralogy, transposition, truncus, tricuspid = Remember by location.
+
+@ 19
+# Middle mediastinum
+- The **largest** subdivision of the inferior mediastinum: the **pericardium** and everything inside it.
+- **Contents**:
+- **Heart** within the **pericardium** (fibrous and serous).
+- **Roots of the great vessels**: **ascending aorta**, **pulmonary trunk** and its division into **right and left pulmonary arteries**, lower half of the **SVC** (and arch of the azygos entering it), terminal **IVC**, **pulmonary veins**.
+- **Phrenic nerves** with the **pericardiacophrenic vessels** (between the fibrous pericardium and mediastinal pleura, in front of the lung roots).
+- **Tracheal bifurcation** and **main bronchi** (and the **tracheobronchial lymph nodes**), the **cardiac plexus** (deep part).
+# Clinical significance
+- **Pericardial effusion and tamponade**; **pericarditis**.
+- **Cardiomegaly** on chest X-ray (cardiothoracic ratio above 0.5).
+- **Middle mediastinal masses**: **lymph node enlargement** (lymphoma, sarcoidosis, TB, metastases), **bronchogenic** and **pericardial cysts**, aortic root aneurysm.
+- **Phrenic nerve** may be damaged during cardiac surgery (cold cardioplegia) → raised hemidiaphragm.
+- **Cardiac surgery** and bypass operate here (aortic and right atrial cannulation).
+? What does the middle mediastinum contain? = The heart and pericardium, roots of the great vessels, phrenic nerves, main bronchi and nodes.
+? Where do the phrenic nerves run in the middle mediastinum? = Between the fibrous pericardium and mediastinal pleura, in front of the lung roots.
+! A bronchogenic cyst is usually found in the… = Middle mediastinum | Anterior mediastinum | Posterior mediastinum only | Superior mediastinum only = Near the carina.
+
+@ 20
+# Posterior mediastinum: contents
+- Behind the **pericardium** and the **diaphragm** (posterior parts), in front of the **T5–T12** vertebrae, between the mediastinal pleurae.
+- **Contents**:
+- **Oesophagus** with the **oesophageal plexus** (vagus nerves: left in front, right behind lower down).
+- **Descending thoracic aorta** and its branches (posterior intercostal, bronchial, oesophageal, superior phrenic).
+- **Azygos** vein (right), **hemiazygos** and **accessory hemiazygos** veins (left).
+- **Thoracic duct** (between the aorta and azygos, behind the oesophagus).
+- **Posterior mediastinal lymph nodes**.
+- **Thoracic sympathetic trunks** and **splanchnic nerves** (greater, lesser, least): strictly they lie **lateral**, in the paravertebral gutters, often included.
+- Mnemonic: "**DATES**" (Descending aorta, Azygos, Thoracic duct, Esophagus, Sympathetic chain/splanchnics).
+# Relations
+- The **left atrium** lies **directly in front of the oesophagus** (separated by the oblique pericardial sinus).
+# Clinical significance
+- **Posterior mediastinal masses**: **neurogenic tumours** (schwannoma, neurofibroma, neuroblastoma in children: from the sympathetic chain/nerve roots), oesophageal tumours, **hiatus hernia**, aortic aneurysm, paravertebral abscess (TB).
+- **Left atrial enlargement** (mitral stenosis) indents the oesophagus (barium swallow) → dysphagia; **transoesophageal echocardiography** images the left atrium well.
+- **Oesophageal rupture** (Boerhaave) → mediastinitis; **aortic dissection** (tearing back pain).
+? What does the mnemonic "DATES" stand for in the posterior mediastinum? = Descending aorta, azygos, thoracic duct, oesophagus, sympathetic chain/splanchnic nerves.
+? Which heart chamber lies directly in front of the oesophagus? = The left atrium.
+! Neurogenic tumours of the mediastinum are typically found in the… = Posterior mediastinum | Anterior mediastinum | Middle mediastinum | Superior mediastinum only = From the sympathetic chain and nerve roots.
+
+@ 21
+# Gateways of the posterior mediastinum
+- **Upward** into the **superior mediastinum** and then the **neck**: oesophagus, thoracic duct, vagus nerves, sympathetic trunks, the **retrovisceral (retro-oesophageal) space** and **danger space** (continuous with the retropharyngeal space).
+- **Downward** through the **diaphragm**:
+- **Aortic hiatus** (**T12**, behind the median arcuate ligament, not truly in the diaphragm): **aorta**, **thoracic duct**, often the **azygos vein**.
+- **Oesophageal hiatus** (**T10**, in the right crus): **oesophagus**, **anterior and posterior vagal trunks**, oesophageal branches of the left gastric vessels, lymphatics.
+- **Caval opening** (**T8**, in the central tendon: not part of the posterior mediastinum; with the right phrenic nerve branches).
+- **Crura**: **greater** and **lesser** (and least) **splanchnic nerves** pierce them; sympathetic trunks pass **behind the medial arcuate ligament**; hemiazygos through the left crus.
+- **Sideways**: intercostal spaces (intercostal vessels and nerves), intervertebral foramina (spinal nerves; tumours grow through: "dumbbell" tumours).
+- Mnemonic: "**I 8 10 Eggs At 12**": IVC T8, oesophagus T10, aorta T12.
+# Clinical significance
+- **Hiatus hernia** through the **oesophageal hiatus**: **sliding** (most common: GE junction slides up: reflux) or **paraoesophageal (rolling)** (fundus beside the oesophagus: risk of strangulation).
+- Infections spread from the **neck to the mediastinum** (retropharyngeal abscess → **mediastinitis**) and from the mediastinum to the retroperitoneum.
+- **Thoracic duct injury** → **chylothorax**.
+? At which vertebral level does the oesophagus pass through the diaphragm? = T10.
+? What passes through the aortic hiatus? = The aorta, thoracic duct and often the azygos vein (T12).
+! A paraoesophageal (rolling) hiatus hernia is dangerous because… = The stomach may strangulate | It always causes reflux only | It compresses the aorta | It blocks the thoracic duct = The fundus herniates beside the oesophagus.
+
+@ 22
+# Sternocostal (anterior) surface of the heart
+- Formed mainly by the **right ventricle** (about 2/3), plus the **right atrium** (right part, with the **right auricle**), part of the **left ventricle** (left strip) and the **left auricle** (upper left).
+- **Coronary (atrioventricular) sulcus** separates the atria from the ventricles: contains the **right coronary artery** (right) and circumflex/great cardiac vein (left).
+- **Anterior interventricular sulcus**: separates the right and left ventricles: **LAD artery** and **great cardiac vein**; reaches the inferior border to the right of the apex (**incisura apicis**).
+- **Conus arteriosus** (infundibulum) leading to the **pulmonary trunk**; **ascending aorta** behind and to the right.
+- Largely covered by the **lungs and pleura**, except the **bare area** (cardiac notch).
+# Diaphragmatic (inferior) surface
+- Formed by the **left ventricle** (about 2/3) and **right ventricle** (1/3), separated by the **posterior interventricular sulcus** (**posterior interventricular artery** and **middle cardiac vein**); rests on the **central tendon** of the diaphragm (liver and stomach below).
+- The **coronary sinus** runs at its junction with the base (posterior AV groove).
+# Clinical significance
+- **Anterior wall infarction** (LAD) affects the sternocostal LV and septum; **inferior wall infarction** (RCA) affects the diaphragmatic surface (ECG II, III, aVF).
+- **Penetrating chest wounds** (left parasternal) mainly hit the **right ventricle**.
+- The right ventricle lies directly behind the sternum: **CPR compressions** squeeze it.
+? Which chamber forms most of the sternocostal surface? = The right ventricle.
+? What runs in the posterior interventricular sulcus? = The posterior interventricular artery and the middle cardiac vein.
+! The diaphragmatic surface of the heart is formed mainly by the… = Left ventricle | Right atrium | Left atrium | Right auricle = With part of the right ventricle.
+
+@ 23
+# Left border (pulmonary surface) of the heart
+- Formed mainly by the **left ventricle** and, above, the **left auricle**; rounded and oblique; faces the **left lung** (cardiac impression) → also called the **left (pulmonary) surface**.
+- Runs from the left auricle down to the **apex**.
+- On a **PA chest X-ray** the **left heart border** shows (top to bottom): **aortic knuckle (arch)**, **pulmonary trunk**, **left auricle** (left atrial appendage), **left ventricle**.
+# Right border
+- Formed by the **right atrium** alone; slightly convex; between the **SVC** (above) and **IVC** (below).
+- On X-ray the right border shows the **SVC** (upper) and the **right atrium** (lower).
+# Inferior (acute) border
+- Sharp, nearly horizontal: mainly the **right ventricle** (+ a little LV at the apex); called the **acute margin** (right marginal artery). The left border is the **obtuse margin** (obtuse marginal branches).
+# Clinical significance
+- **X-ray reading**: **left atrial enlargement** (mitral stenosis) **straightens the left border** (prominent auricle), double right border, splayed carina; **left ventricular enlargement** displaces the apex down and out; **right atrial enlargement** enlarges the right border.
+- **Loss of the left border silhouette**: **lingular** pneumonia/collapse; loss of the right border: **middle lobe** disease (silhouette sign).
+- Pericardial effusion: "flask/globular" heart.
+? Which chamber forms the right border of the heart? = The right atrium.
+? Which structures form the left heart border on a PA chest X-ray? = Aortic knuckle, pulmonary trunk, left auricle and left ventricle.
+! Loss of the right heart border on X-ray suggests disease of the… = Right middle lobe | Right lower lobe | Lingula | Left lower lobe = Silhouette sign.
+
+@ 24
+# Base of the heart (posterior surface)
+- Faces **backward and to the right**; formed mainly by the **left atrium** (with the four **pulmonary veins**) and a small part of the **right atrium** (SVC and IVC openings).
+- Lies opposite **T5–T8** (T6–T9 when lying), in front of the **oesophagus** and descending aorta; separated from them by the **oblique pericardial sinus**.
+- The great arteries leave from the **upper (superior) border**, not the base.
+# Apex
+- Formed by the **left ventricle**; points **down, forward and to the left**; lies behind the **left 5th intercostal space**, about **9 cm from the midline** (at or medial to the **midclavicular line**).
+- **Apex beat**: the lowest and most lateral point where the cardiac impulse is felt (normally 5th left ICS, midclavicular).
+# Clinical significance
+- **Displaced apex beat** (down and out): **left ventricular dilatation** (heart failure, aortic/mitral regurgitation), mediastinal shift; **heaving** apex (LVH, pressure overload: aortic stenosis, hypertension); **tapping** apex (mitral stenosis); impalpable apex (obesity, emphysema, pericardial effusion, **dextrocardia**).
+- **Mitral area** for auscultation is at the apex.
+- **Left atrial enlargement** (base) compresses the oesophagus and the left main bronchus (splayed carina).
+? Which chamber forms the base of the heart? = Mainly the left atrium.
+? Where is the normal apex beat? = In the left 5th intercostal space in the midclavicular line.
+! An apex beat displaced down and to the left suggests… = Left ventricular dilatation | Right atrial enlargement | Normal heart | Pulmonary stenosis = E.g. heart failure or regurgitant valve disease.
+
+@ 25
+# Structure of the heart wall
+- **Endocardium**: endothelium + subendothelial connective tissue; the **subendocardial layer** contains the **conducting system** (Purkinje fibres), vessels and nerves; continuous with the endothelium of the vessels; forms the **valves**.
+- **Myocardium**: cardiac muscle (striated, branching, single central nucleus, **intercalated discs** with desmosomes, fascia adherens and **gap junctions**); thickness: atria thin (2–3 mm), **right ventricle** about **3–5 mm**, **left ventricle** about **10–15 mm** (3 times thicker: systemic pressure). Ventricular fibres in **spiral** layers (superficial, middle circular, deep): twisting contraction.
+- **Atrial myocardium**: secretes **atrial natriuretic peptide (ANP)** (granules) on stretch.
+- **Epicardium**: the **visceral layer of serous pericardium** (mesothelium + subepicardial fat with coronary vessels and nerves).
+- **Fibrous skeleton**: rings around the valves; separates atrial and ventricular muscle electrically.
+# Clinical significance
+- **Myocardial infarction**: subendocardial (inner layer most vulnerable: furthest from epicardial coronaries, highest pressure) vs **transmural**.
+- **Endocarditis** (valves: vegetations), **myocarditis**, **pericarditis**.
+- **Cardiomyopathies**: hypertrophic (thick septum), dilated, restrictive.
+- **LV hypertrophy** in hypertension/aortic stenosis; RV hypertrophy in pulmonary hypertension.
+% Left ventricle wall | about 10–15 mm
+% Right ventricle wall | about 3–5 mm
+? Which layer of the heart wall contains the Purkinje fibres? = The subendocardial layer of the endocardium.
+? Which part of the myocardium is most vulnerable to ischaemia? = The subendocardial layer.
+! The epicardium is the same as the… = Visceral layer of serous pericardium | Fibrous pericardium | Parietal serous pericardium | Endocardium = Covered by mesothelium.
+
+@ 26
+# Relations of the heart
+- Lies in the **middle mediastinum** inside the pericardium, **one-third right and two-thirds left** of the midline, obliquely (long axis down, forward and left).
+- **Front**: **sternum** (body), **costal cartilages 3–6**, the **thymus** remnant above, **internal thoracic vessels**, **transversus thoracis**; the **anterior borders of the lungs and pleurae** cover most of it except the **bare area** (cardiac notch).
+- **Behind**: **oesophagus** (directly behind the **left atrium**), **descending thoracic aorta**, **azygos**, **thoracic duct**, vagus nerves, T5–T8 vertebrae.
+- **Sides**: **mediastinal pleura** and **lungs** (cardiac impressions), **phrenic nerves** with pericardiacophrenic vessels.
+- **Below**: **central tendon** of the diaphragm → **liver** (left lobe) and **fundus of the stomach**.
+- **Above**: great vessels (aorta, pulmonary trunk, SVC), tracheal bifurcation (behind the pulmonary bifurcation).
+# Clinical significance
+- **Transoesophageal echo** images the left atrium and mitral valve from behind (very close).
+- **Left atrial enlargement** → dysphagia (oesophagus), hoarseness (Ortner syndrome: left recurrent laryngeal compressed).
+- **Atrioesophageal fistula** after ablation (rare, deadly).
+- **CPR**: compression of the heart between the sternum and the vertebrae.
+- **Subxiphoid** approach to the pericardium (liver below); stab wounds.
+? Which structure lies directly behind the left atrium? = The oesophagus.
+? What lies below the heart, beneath the diaphragm? = The left lobe of the liver and the fundus of the stomach.
+! Why does transoesophageal echocardiography show the left atrium so well? = The oesophagus lies directly behind it | The probe enters the atrium | The lungs are removed | The sternum is transparent = Only the pericardium separates them.
+
+@ 27
+# Right atrium
+- Receives venous blood from the **SVC** (upper), **IVC** (lower: with the rudimentary **Eustachian valve**), **coronary sinus** (with the **Thebesian valve**), anterior cardiac veins and smallest cardiac veins.
+- **Two parts**, separated **inside** by the **crista terminalis** (ridge) and **outside** by the **sulcus terminalis**:
+- **Sinus venarum** (smooth part, back): from the **sinus venosus** (right horn); receives the venae cavae.
+- **Atrium proper** and **right auricle** (rough part, front): **pectinate muscles**; from the primitive atrium.
+- **Interatrial septum**: **fossa ovalis** (floor = septum primum) with the **limbus** (margin = septum secundum).
+- **Intervenous tubercle** (between the vena caval openings: directs SVC blood toward the tricuspid in the fetus).
+- **Triangle of Koch** (AV node); **SA node** at the top of the crista terminalis; **right AV (tricuspid) orifice** in front.
+# Clinical significance
+- **Central venous catheters** tip at the **cavoatrial junction**; pacemaker leads pass through the right atrium.
+- **Atrial septal defects** (fossa ovalis area: secundum ASD), **patent foramen ovale** (paradoxical embolism).
+- **Right atrial enlargement** (tricuspid disease, pulmonary hypertension): tall P waves (P pulmonale).
+- **Atrial flutter** circuit around the tricuspid annulus (cavotricuspid isthmus ablation).
+- The **auricle** can be a site of thrombus (less than the left).
+? What separates the smooth and rough parts of the right atrium? = The crista terminalis (inside) / sulcus terminalis (outside).
+? What is the fossa ovalis? = The depression in the interatrial septum where the foramen ovale was (floor = septum primum).
+! Pectinate muscles are found in the… = Right auricle and atrium proper | Sinus venarum | Right ventricle | Left atrium only = The rough anterior part.
+
+@ 28
+# Left atrium
+- Forms most of the **base** of the heart; the most **posterior** chamber; receives **four pulmonary veins** (no valves) in its smooth posterior wall.
+- **Smooth-walled** mostly (from the absorbed pulmonary vein tissue); the **left auricle** (long, narrow, tubular, hooked) has **pectinate muscles** and lies beside the pulmonary trunk.
+- **Interatrial septum**: on the left side the **valve of the foramen ovale** (a crescent: septum primum edge).
+- **Left AV (mitral) orifice** in front-below.
+- Wall a little thicker than the right atrium.
+# Relations
+- Behind: **oesophagus** (oblique pericardial sinus between), descending aorta; above: **left main bronchus** and tracheal bifurcation (subcarinal nodes); in front: ascending aorta and pulmonary trunk (transverse sinus between).
+# Clinical significance
+- **Left atrial appendage (auricle) thrombus** in **atrial fibrillation** → **stroke** (embolism): anticoagulation or **LAA occlusion** devices.
+- **Mitral stenosis/regurgitation** → **left atrial enlargement**: **dysphagia** (oesophagus), **splayed carina** (raised left main bronchus), **hoarseness** (Ortner), AF, straight left heart border; P mitrale on ECG.
+- **Pulmonary vein isolation** for AF; **transseptal puncture** through the fossa ovalis for left-sided procedures.
+- **Left atrial myxoma** (most common primary cardiac tumour, attached to the fossa ovalis area): fainting, emboli.
+? Where do thrombi form in atrial fibrillation? = In the left atrial appendage (auricle).
+? Which chamber receives the four pulmonary veins? = The left atrium.
+! Enlargement of the left atrium may cause difficulty swallowing because it compresses the… = Oesophagus | Trachea | Thoracic duct | Phrenic nerve = It lies directly behind.
+
+@ 29
+# Right ventricle
+- Forms most of the **sternocostal surface** and the **inferior border**; crescent-shaped in section (wraps around the LV); wall about **3–5 mm**.
+- **Inflow part**: rough, with **trabeculae carneae**; **papillary muscles**: **anterior** (largest), **posterior**, **septal** (small/variable) → **chordae tendineae** → cusps of the **tricuspid valve**.
+- **Septomarginal trabecula (moderator band)**: from the septum to the base of the anterior papillary muscle: carries the **right bundle branch** (shortcut for conduction); prevents overdistension.
+- **Outflow part**: **conus arteriosus (infundibulum)**: smooth, funnel-shaped, leads to the **pulmonary valve**; separated from the inflow by the **supraventricular crest** (crista supraventricularis).
+- **Tricuspid valve**: anterior, posterior, septal cusps.
+# Clinical significance
+- **RV hypertrophy** (pulmonary hypertension, pulmonary stenosis, **tetralogy of Fallot**): right axis deviation, parasternal heave.
+- **Right ventricular infarction** (RCA): hypotension, raised JVP, clear lungs: give fluids, avoid nitrates.
+- **Infundibular stenosis** in tetralogy of Fallot; **arrhythmogenic RV cardiomyopathy**.
+- Pacemaker leads placed in the **RV apex/septum**; endomyocardial biopsy from the RV.
+- Directly behind the sternum: most often hit in stab wounds.
+? What does the moderator band carry? = The right bundle branch.
+? What is the conus arteriosus? = The smooth outflow part of the right ventricle leading to the pulmonary trunk.
+! Which papillary muscle is the largest in the right ventricle? = Anterior | Posterior | Septal | Conal = The moderator band reaches its base.
+
+@ 30
+# Left ventricle
+- Forms the **apex**, most of the **left border** and the **diaphragmatic surface**; **circular** in section; wall about **10–15 mm** (3× the RV).
+- **Inflow part**: dense, fine **trabeculae carneae**; **two strong papillary muscles**: **anterior (anterolateral)** and **posterior (posteromedial)** → chordae → both cusps of the **mitral valve**.
+- **Outflow part**: **aortic vestibule**: smooth wall below the **aortic valve**; its septal wall includes the **membranous septum**.
+- **Anterior cusp of the mitral valve** separates inflow from outflow (fibrous continuity with the aortic valve).
+- **Interventricular septum**: mostly **muscular** (thick, bulges into the RV), upper **membranous** part (thin; VSDs).
+- Pumps against systemic pressure (about **120/80 mmHg**).
+# Clinical significance
+- **LV hypertrophy** (hypertension, **aortic stenosis**): heaving apex, ECG voltage criteria; diastolic dysfunction.
+- **LV dilatation** and heart failure (post-MI, regurgitation, cardiomyopathy): displaced apex, low ejection fraction.
+- **Papillary muscle rupture** after infarction (posteromedial: single blood supply from the PDA) → acute **mitral regurgitation**.
+- **Hypertrophic cardiomyopathy**: asymmetric septal thickening → LV outflow obstruction (sudden death in athletes).
+- **LV aneurysm and thrombus** after anterior MI.
+? How many papillary muscles are in the left ventricle? = Two: anterolateral and posteromedial.
+? Which papillary muscle ruptures more easily after infarction and why? = The posteromedial, because it has a single blood supply.
+! The smooth outflow part of the left ventricle is the… = Aortic vestibule | Conus arteriosus | Sinus venarum | Infundibulum = Below the aortic valve.
+
+@ 31
+# Fibrous skeleton of the heart
+- Dense collagen framework at the **base of the ventricles**, around the **four valve orifices**:
+- **Four fibrous rings (anuli fibrosi)**: around the **tricuspid**, **mitral**, **aortic** and **pulmonary** orifices.
+- **Right fibrous trigone (central fibrous body)**: between the aortic, mitral and tricuspid rings; joins the **membranous septum**; pierced by the **AV bundle (His)**.
+- **Left fibrous trigone**: between the aortic and mitral rings.
+- **Conus tendon** (between the aortic and pulmonary rings).
+- **Membranous part of the interventricular septum**.
+# Functions
+- **Keeps the valve openings open** and prevents overdistension; **attachment** for the valve cusps and the atrial and ventricular **muscle fibres** (both start/end here).
+- **Electrical insulation** between atria and ventricles: impulses pass **only through the AV bundle** (via the central fibrous body).
+# Clinical significance
+- **Accessory pathways** (bundle of **Kent**) cross the fibrous rings → **Wolff–Parkinson–White** syndrome (pre-excitation, delta wave, re-entrant tachycardia) → ablation.
+- **Calcification of the rings** with age (**mitral annular calcification**): can extend to the conduction system → **heart block**.
+- **Valve surgery** (aortic or mitral replacement) near the central fibrous body risks **AV block** (His bundle).
+- **Infective endocarditis** may form **ring (root) abscesses** → heart block.
+? What passes through the central fibrous body? = The atrioventricular bundle (of His).
+? Why is the fibrous skeleton important electrically? = It insulates atria from ventricles, so impulses pass only via the AV bundle.
+! An accessory pathway crossing the fibrous rings causes… = Wolff–Parkinson–White syndrome | Complete heart block | Sinus bradycardia | Atrial flutter only = Pre-excitation of the ventricles.
+
+@ 32
+# Atrioventricular valves
+- **Tricuspid (right)**: **three cusps**: **anterior** (largest), **posterior**, **septal**; orifice admits about **3 fingers** (about 4–6 cm²/ circumference ~11 cm).
+- **Mitral (bicuspid, left)**: **two cusps**: **anterior (aortic)** (large, between inflow and outflow, continuous with the aortic valve) and **posterior** (mural, scalloped); orifice admits about **2 fingers** (area **4–6 cm²**).
+- **Valve apparatus**: **annulus**, **cusps** (endocardial folds with a fibrous core), **chordae tendineae** (attached to the free edges and ventricular surfaces), **papillary muscles** (contract during systole to **stop cusp eversion** into the atria: they do not open the valve).
+- **Closure** at the start of ventricular systole → **first heart sound (S1)**; open in diastole (passive).
+# Clinical significance
+- **Mitral stenosis** (mostly **rheumatic fever**): orifice below 1.5 cm² → left atrial enlargement, AF, pulmonary congestion; **mid-diastolic rumble** with opening snap at the apex.
+- **Mitral regurgitation** (prolapse, papillary muscle rupture after MI, endocarditis, dilated LV): **pansystolic murmur** at the apex radiating to the **axilla**.
+- **Mitral valve prolapse** (myxomatous; Marfan): midsystolic click.
+- **Tricuspid regurgitation** (RV dilatation, **IV drug users' endocarditis**): pansystolic murmur at the left lower sternal edge, giant v waves in the JVP, pulsatile liver.
+- Repair (**annuloplasty**, chordal replacement), **transcatheter** clips, replacement.
+? How many cusps has the mitral valve? = Two (anterior and posterior).
+? What do the papillary muscles prevent? = Eversion (prolapse) of the cusps into the atria during systole.
+! The murmur of mitral regurgitation is… = Pansystolic at the apex radiating to the axilla | Diastolic at the left sternal edge | Ejection systolic at the right 2nd space | Continuous machinery = Blood leaks back into the left atrium.
+
+@ 33
+# Arterial (semilunar) valves
+- **Pulmonary valve**: three **semilunar cusps** (**anterior**, **right**, **left**) at the start of the pulmonary trunk; highest and most anterior valve (left 3rd costal cartilage).
+- **Aortic valve**: three cusps (**right** (coronary), **left** (coronary), **posterior** (non-coronary)); behind each cusp a dilatation: **aortic sinus (of Valsalva)**; the **right coronary artery** arises from the **right sinus**, the **left coronary** from the **left sinus**.
+- **Cusp structure**: thin, pocket-like; **nodule** (Arantius) in the middle of the free edge and thin **lunules** on each side: they meet tightly when closed.
+- **No chordae**: they close by **back-flow** of blood at the end of systole → **second heart sound (S2)** (aortic A2 + pulmonary P2; physiological splitting on inspiration).
+- The coronary arteries fill mainly in **diastole** (when the cusps close and the myocardium relaxes).
+# Clinical significance
+- **Aortic stenosis** (elderly calcific; **bicuspid valve** in younger people, about 1–2% of population): **ejection systolic murmur** at the **right 2nd intercostal space** radiating to the **carotids**; angina, syncope, heart failure; slow-rising pulse → **valve replacement** (surgical or **TAVI**).
+- **Aortic regurgitation** (root dilatation: Marfan, syphilis; endocarditis; bicuspid): **early diastolic murmur** at the left sternal edge, **collapsing (water-hammer) pulse**, wide pulse pressure.
+- **Pulmonary stenosis** (congenital, Noonan, tetralogy).
+- **Sinus of Valsalva aneurysm** (rupture into the right heart).
+? From which aortic sinus does the right coronary artery arise? = The right (anterior) aortic sinus.
+? What closes the semilunar valves? = The back-flow of blood at the end of systole (no chordae).
+! An ejection systolic murmur at the right 2nd intercostal space radiating to the carotids suggests… = Aortic stenosis | Mitral regurgitation | Mitral stenosis | Tricuspid regurgitation = Often calcific in the elderly.
+
+@ 34
+# Fibrous pericardium
+- A tough, inelastic **conical sac** around the heart; **base** fused with the **central tendon of the diaphragm** (pericardiacophrenic ligament); **apex** blends with the **adventitia of the great vessels** (aorta, pulmonary trunk, SVC) and the **pretracheal fascia**.
+- **Sternopericardial ligaments** attach it to the back of the sternum.
+- **Prevents overfilling** (sudden distension) and anchors the heart.
+# Serous pericardium
+- **Parietal layer**: lines the inside of the fibrous pericardium.
+- **Visceral layer (epicardium)**: covers the heart and roots of the great vessels.
+- Mesothelium; the two layers are continuous at the **reflections** around the great vessels.
+# Pericardial cavity
+- Potential space between the parietal and visceral serous layers with **15–50 mL** of serous fluid (lubrication: frictionless beating).
+# Vessels and nerves
+- **Blood**: **pericardiacophrenic** (internal thoracic), musculophrenic, bronchial, oesophageal, superior phrenic arteries.
+- **Nerves**: **phrenic nerves** (C3–C5) for the fibrous and **parietal** serous layers (**pain** referred to the **shoulder tip/neck**); the **visceral layer is insensitive** to pain (autonomic, vagus and sympathetic).
+# Clinical significance
+- **Pericarditis**: sharp chest pain, **better leaning forward**, worse lying flat and on breathing; **pericardial friction rub**; ECG: widespread **saddle-shaped ST elevation**.
+- **Constrictive pericarditis** (TB, after surgery/radiation): stiff, thick pericardium limits filling (Kussmaul sign, pericardial knock).
+- **Pericardial effusion** (see tamponade); **pericardiectomy**.
+? With which structure does the base of the fibrous pericardium fuse? = The central tendon of the diaphragm.
+? Which nerve carries pain from the parietal pericardium? = The phrenic nerve (pain referred to the shoulder tip).
+! The pain of pericarditis is typically relieved by… = Sitting up and leaning forward | Lying flat | Deep inspiration | Exertion = Unlike angina, it is positional.
+
+@ 35
+# Pericardial reflections
+- The serous pericardium is reflected around the great vessels in **two tubes (sleeves)**:
+- **Arterial sleeve**: around the **ascending aorta** and **pulmonary trunk** together.
+- **Venous sleeve**: around the **SVC, IVC** and the **four pulmonary veins**.
+# Pericardial sinuses
+- **Transverse pericardial sinus**: a passage **between the two sleeves**: **in front**: ascending aorta and pulmonary trunk; **behind**: SVC, left atrium (and pulmonary veins). Formed when the heart tube folds.
+- **Oblique pericardial sinus**: a **blind recess behind the left atrium**, bounded by the venous reflection around the **pulmonary veins and IVC** (inverted J/U shape); opens below/right into the main cavity; behind it: the **oesophagus** and the fibrous pericardium.
+- Other recesses: postcaval, around the pulmonary veins.
+# Clinical significance
+- **Cardiac surgery**: a finger or **ligature/clamp passed through the transverse sinus** encircles the **aorta and pulmonary trunk**: allows **cross-clamping** of the aorta and placement of bypass cannulas (CABG, valve surgery).
+- The **oblique sinus** is where blood/fluid collects behind the heart after surgery (posterior effusion, localised tamponade).
+- **Pericardial effusions** first fill the dependent posterior parts; posterior collections are seen on echo behind the LV.
+- Explains how the heart can be "lifted" during surgery to reach its back.
+? Which vessels lie in front of the transverse pericardial sinus? = The ascending aorta and pulmonary trunk.
+? Where is the oblique pericardial sinus? = Behind the left atrium, bounded by the reflections around the pulmonary veins and IVC.
+! During cardiac surgery a clamp is passed through the transverse sinus to… = Encircle the aorta and pulmonary trunk | Reach the left atrium | Open the coronary sinus | Ligate the pulmonary veins = For aortic cross-clamping.
+
+@ 36
+# Relations of the heart to the thoracic cage (surface anatomy)
+- **Projection of the borders** (outline on the chest wall):
+- **Upper border**: from the **left 2nd costal cartilage** (about 1–2 cm from the sternum) to the **right 3rd costal cartilage** (about 1 cm from the sternum).
+- **Right border**: from the right 3rd to the **right 6th costal cartilage**, about 1–2 cm lateral to the sternum (slightly convex).
+- **Inferior border**: from the right 6th costal cartilage to the **apex** (left 5th ICS, midclavicular line, ~9 cm from midline), passing behind the xiphisternal joint.
+- **Left border**: from the apex up to the left 2nd costal cartilage (convex).
+# Cardiac dullness (percussion)
+- **Relative (deep) cardiac dullness**: the **true size** of the heart partly covered by the lungs: corresponds to the outline above (right border ~1–2 cm right of the sternum, upper border at the 3rd rib/2nd space, left border near the midclavicular line).
+- **Absolute (superficial) cardiac dullness**: the **bare area** of the heart **not covered by lung** (cardiac notch): a small area behind the **left half of the lower sternum** and left **4th–6th cartilages**: right border = **left sternal edge**, upper = **4th costal cartilage**, left = a line from there to the apex; below merges with liver dullness.
+# Clinical significance
+- **Enlarged relative dullness**: cardiomegaly, pericardial effusion (also widened absolute dullness).
+- **Reduced or absent absolute dullness**: **emphysema** (hyperinflated lungs cover the heart), pneumothorax.
+- Percussion is now complemented by **X-ray** (cardiothoracic ratio) and **echocardiography**.
+? Where does the upper border of the heart project? = From the left 2nd costal cartilage to the right 3rd costal cartilage.
+? What is absolute cardiac dullness? = The area where the heart touches the chest wall without lung in between (bare area).
+! Absolute cardiac dullness disappears in… = Emphysema | Pericardial effusion | Left ventricular hypertrophy | Mitral stenosis = Hyperinflated lungs cover the heart.
+
+@ 37
+# Relations of the pericardium to the thoracic cage
+- The pericardial sac projects slightly larger than the heart outline: from the **2nd intercostal space** (upper limit, around the great vessels at the level of the sternal angle) to the **6th costal cartilage/xiphisternal joint** (base on the diaphragm); laterally a little beyond the heart borders.
+- **Bare area of the pericardium**: behind the **lower left half of the sternum** and the left **4th–5th (6th) costal cartilages and intercostal spaces**, where the pleura is reflected away (cardiac notch).
+# Pain in acute pericarditis
+- The **parietal pericardium** is supplied by the **phrenic nerves (C3–C5)**: pain is **retrosternal/precordial**, sharp, **referred to the neck and shoulder tip (trapezius ridge)**; worse on **inspiration, coughing, lying flat**, better **sitting up and leaning forward**; friction rub (scratchy, best at the left lower sternal edge with the patient leaning forward).
+# Cardiac tamponade
+- Fluid/blood in the pericardial cavity (rigid fibrous pericardium) **compresses the heart** → poor filling → low cardiac output.
+- **Beck's triad**: **hypotension**, **raised JVP**, **muffled heart sounds**; **pulsus paradoxus** (fall of systolic BP > 10 mmHg on inspiration), tachycardia, Kussmaul sign; echo: diastolic collapse of the right chambers. Causes: trauma (stab), aortic dissection, ventricular rupture after MI, malignancy, cardiac surgery.
+# Pericardiocentesis (anatomical bases)
+- **Subxiphoid (Larrey/Marfan) approach** (most used): needle **in the angle between the xiphoid and the left costal margin**, directed **upward and backward at about 30–45° toward the left shoulder** (tip of the left scapula): passes through skin, linea alba/rectus, diaphragm attachment → pericardium; avoids the pleura, lungs, internal thoracic artery, coronary arteries. **Echo-guided**, ECG monitoring (ST elevation if the needle touches the myocardium).
+- **Parasternal approach**: left **5th intercostal space** close to the sternum (bare area), staying close to the sternum (internal thoracic artery about 1–2 cm lateral).
+? What is Beck's triad? = Hypotension, raised JVP and muffled heart sounds (cardiac tamponade).
+? Where is the needle inserted for subxiphoid pericardiocentesis? = In the angle between the xiphoid and left costal margin, aimed at the left shoulder.
+! Pulsus paradoxus is a sign of… = Cardiac tamponade | Aortic stenosis | Mitral regurgitation | Heart block = Systolic pressure falls over 10 mmHg on inspiration.
+
+@ 38
+# Projection of the cardiac valves on the thoracic cage
+- The valves lie **behind the sternum** along an oblique line from the left 3rd costal cartilage to the right 6th; the order from **above-left to below-right** is "**PAM T**":
+|! Valve | Anatomical projection |
+| **Pulmonary** | Behind the **left 3rd costal cartilage** at the sternal border (highest, most anterior) |
+| **Aortic** | Behind the **left half of the sternum** at the level of the **3rd intercostal space** |
+| **Mitral** | Behind the **left half of the sternum** at the **4th costal cartilage** |
+| **Tricuspid** | Behind the **middle of the sternum** at the level of the **4th intercostal space** (to the 5th) |
+- They are close together and deep; sounds are best heard where the blood **flow carries them**, not over the valves themselves (see auscultation areas).
+# Clinical significance
+- Explains why the **auscultation areas differ** from the anatomical positions.
+- **Prosthetic valves** and calcification seen on X-ray: on a lateral film, aortic valve above and in front of the mitral.
+- Echocardiography windows (parasternal, apical) chosen to see the valves.
+? Which valve is projected highest on the chest wall? = The pulmonary valve (behind the left 3rd costal cartilage).
+? Where does the mitral valve project? = Behind the left half of the sternum at the 4th costal cartilage.
+! Which valve lies behind the middle of the sternum at the 4th intercostal space? = Tricuspid | Mitral | Aortic | Pulmonary = The lowest and most right-sided.
+
+@ 39
+# Dorsal (posterior) limit of the heart: Giacomini vertebrae
+- On the **back**, the heart projects onto the **thoracic vertebrae** between **T5 (T4) and T8**: the "**Giacomini vertebrae**" (a classical landmark used in Romanian/European teaching).
+- **Upper limit**: about the **T4–T5** level (base of the heart: left atrium, roots of the great vessels; **sternal angle plane**).
+- **Lower limit**: about **T8** (diaphragmatic surface, level of the **caval opening**).
+- In the **supine** position the heart moves about one vertebra lower (T6–T9).
+- **Left atrium** is the posterior chamber: it projects on **T5–T8** in front of the oesophagus and descending aorta.
+- The **apex** is anterior and does not reach the back.
+# Clinical significance
+- **Posterior cardiac percussion/auscultation**: heart sounds and some murmurs (e.g. **coarctation**, PDA, mitral regurgitation radiating to the back) are heard in the **interscapular** region at these levels.
+- **Left atrial enlargement** projects to the right of the spine (double contour) and pushes the oesophagus back (barium swallow at T6–T8).
+- **Radiotherapy** fields and **CT** levels for the heart; posterior approach procedures (oesophagus, aorta) at T5–T8 are close to the heart.
+- The pain of myocardial ischaemia may be felt **between the shoulder blades** (T4–T5 dermatomes).
+? Which vertebrae correspond to the posterior projection of the heart? = About T5 (T4) to T8: the Giacomini vertebrae.
+? Which chamber lies directly in front of these vertebrae, separated by the oesophagus? = The left atrium.
+! Lying down, the heart's posterior projection moves… = About one vertebra lower | Two vertebrae higher | It does not change | To the cervical spine = Organs descend slightly when supine.
+
+@ 40
+# Auscultation areas of the heart valves
+- Sounds are heard best **downstream** of each valve, where the blood carries the sound to the chest wall:
+|! Area | Location |
+| **Aortic** | **Right 2nd intercostal space** at the sternal edge (and **Erb's point**: left 3rd ICS for aortic regurgitation) |
+| **Pulmonary** | **Left 2nd intercostal space** at the sternal edge |
+| **Tricuspid** | **Left 4th–5th intercostal space** at the lower left sternal edge (or over the xiphoid) |
+| **Mitral** | **Apex**: **left 5th intercostal space, midclavicular line** |
+- Mnemonic "**All Physicians Take Money**" (aortic, pulmonary, tricuspid, mitral) going from right 2nd space in a "Z" to the apex.
+- **Erb's point** (left 3rd ICS): many murmurs are heard here; S2 splitting.
+# Technique
+- **Diaphragm**: high-pitched sounds (S1, S2, regurgitant murmurs). **Bell**: low-pitched (S3, S4, **mitral stenosis** rumble).
+- Positions: **left lateral** (mitral stenosis), **sitting forward in expiration** (aortic regurgitation); **inspiration** increases right-sided murmurs (**Carvallo** sign), expiration left-sided.
+- Timing with the **carotid pulse** (systole).
+# Clinical significance
+- Murmur **radiation**: aortic stenosis → **carotids**; mitral regurgitation → **axilla**.
+- **Third heart sound** (rapid filling: heart failure; normal in the young), **fourth** (stiff ventricle).
+- Pericardial **friction rub**; **prosthetic valve** clicks.
+? Where is the aortic area? = The right 2nd intercostal space at the sternal edge.
+? Where is the mitral area? = At the apex: left 5th intercostal space, midclavicular line.
+! The murmur of mitral stenosis is heard best with the… = Bell at the apex with the patient on the left side | Diaphragm at the right 2nd space | Bell at the xiphoid with the patient standing | Diaphragm at the left 2nd space = A low-pitched diastolic rumble.
+
+@ 41
+# Ascending aorta
+- About **5 cm** long; begins at the **aortic orifice** of the left ventricle behind the **left half of the sternum at the 3rd intercostal space**; ascends forward and to the right to the level of the **right 2nd costal cartilage / sternal angle**, where it becomes the arch.
+- **Inside the fibrous pericardium** (shares the arterial sleeve with the pulmonary trunk: **transverse sinus** behind).
+- **Aortic bulb** with the three **aortic sinuses (Valsalva)** at its root; the **sinotubular junction** above.
+- **Branches**: only the **right** and **left coronary arteries** (from the right and left sinuses).
+# Relations
+- **Front**: pulmonary trunk (at first), **right auricle**, pericardium, thymus remnant, sternum.
+- **Behind**: **left atrium**, **right pulmonary artery**, right main bronchus.
+- **Right**: **SVC**, right atrium. **Left**: pulmonary trunk, left atrium.
+# Clinical significance
+- **Aortic dissection type A** (ascending aorta, Stanford A): **tearing chest pain** radiating to the back, BP difference between arms, aortic regurgitation, **tamponade**, coronary occlusion → **emergency surgery**.
+- **Aortic root dilatation/aneurysm** (Marfan, bicuspid valve, hypertension, syphilis) → aortic regurgitation; root replacement (Bentall).
+- **Cannulation site** for cardiopulmonary bypass; cross-clamp in surgery; **CABG** proximal anastomoses.
+? What are the only branches of the ascending aorta? = The right and left coronary arteries.
+? At what level does the ascending aorta become the arch? = At the right 2nd costal cartilage / sternal angle.
+! Type A aortic dissection involves the… = Ascending aorta | Descending aorta only | Abdominal aorta only | Pulmonary trunk = Usually needs emergency surgery.
+
+@ 42
+# Aortic arch
+- Continues the ascending aorta at the **right 2nd sternocostal joint / sternal angle**; arches **upward, backward and to the left** over the **root of the left lung**, reaching up to the **middle of the manubrium**; ends at the **left side of T4–T5** (sternal angle plane) as the descending aorta.
+- Lies entirely in the **superior mediastinum**.
+- **Branches** (from its convexity, right to left): **brachiocephalic trunk** (→ right subclavian + right common carotid), **left common carotid**, **left subclavian** (variations: common origin of brachiocephalic and left common carotid: "bovine arch", about 10–20%; **thyroidea ima**; vertebral directly from the arch).
+# Relations
+- **Front and left**: left pleura and lung, **left phrenic** and **left vagus** nerves (cross it), superficial cardiac plexus, left superior intercostal vein.
+- **Behind and right**: **trachea**, **oesophagus**, **left recurrent laryngeal nerve** (hooks under it at the **ligamentum arteriosum**), **thoracic duct**, deep cardiac plexus, T4.
+- **Above**: its branches, **left brachiocephalic vein** (crosses in front of the branches).
+- **Below**: **pulmonary bifurcation**, **ligamentum arteriosum**, **left main bronchus**, left recurrent laryngeal nerve.
+- **Baroreceptors** in the wall (aortic depressor nerve, vagus); **aortic bodies** (chemoreceptors).
+# Clinical significance
+- **Aortic arch aneurysm**: hoarseness (left recurrent laryngeal), dysphagia, stridor, **tracheal tug** (Oliver sign).
+- **Traumatic aortic rupture** (deceleration) at the **isthmus** (just distal to the left subclavian, fixed by the ligamentum arteriosum): widened mediastinum.
+- **Coarctation** (near the ligamentum arteriosum), **right-sided** or **double arch** (vascular rings).
+? What are the three branches of the aortic arch? = Brachiocephalic trunk, left common carotid and left subclavian arteries.
+? Where does traumatic aortic rupture usually occur? = At the isthmus, just distal to the left subclavian artery (near the ligamentum arteriosum).
+! Which nerve hooks under the arch of the aorta? = Left recurrent laryngeal nerve | Right recurrent laryngeal nerve | Left phrenic nerve | Right vagus = Around the ligamentum arteriosum.
+
+@ 43
+# Descending thoracic aorta
+- From the **left side of T4–T5** (end of the arch) to the **aortic hiatus** of the diaphragm at **T12**, where it becomes the **abdominal aorta**.
+- In the **posterior mediastinum**: begins on the left of the vertebral bodies and moves **toward the midline** as it descends (in front of the spine at T12).
+# Branches
+- **Visceral**: **bronchial** (left, usually 2), **oesophageal** (4–5), **pericardial**, **mediastinal**.
+- **Parietal**: **posterior intercostal arteries 3–11** (right ones cross behind the oesophagus, azygos, thoracic duct), **subcostal arteries**, **superior phrenic** arteries.
+- **Great anterior radicular artery (Adamkiewicz)** (usually from a left posterior intercostal artery **T9–T12**): main supply of the **lower spinal cord** (anterior spinal artery).
+# Relations
+- **Front**: **left lung root**, **pericardium** (left atrium), **oesophagus** (lower: oesophagus crosses in front from right to left).
+- **Behind**: vertebral column, **hemiazygos** veins.
+- **Right**: **oesophagus** (above), **thoracic duct**, **azygos vein**.
+- **Left**: left lung and pleura.
+# Clinical significance
+- **Type B aortic dissection** (descending): tearing interscapular pain: usually medical/endovascular treatment (**TEVAR**).
+- **Thoracic aortic aneurysm** repair or stenting: risk of **paraplegia** (artery of Adamkiewicz occlusion).
+- **Coarctation**: intercostal collaterals (rib notching).
+- **Oesophageal** relation: aorto-oesophageal fistula (rare), TOE views the descending aorta.
+? Where does the descending thoracic aorta pass through the diaphragm? = Through the aortic hiatus at T12.
+? Why can thoracic aortic surgery cause paraplegia? = It may compromise the artery of Adamkiewicz supplying the lower spinal cord.
+! The oesophagus crosses the descending aorta… = In front, from right to left | Behind, from left to right | It never crosses | Above the arch only = Lower in the thorax.
+
+@ 44
+# Superior vena cava (SVC)
+- About **7 cm** long, no valves; formed behind the **right 1st costal cartilage** by the union of the **right and left brachiocephalic veins**; descends along the right side of the ascending aorta; enters the **pericardium** at the right 2nd cartilage; opens into the **upper right atrium** at the **right 3rd costal cartilage**.
+- **Tributaries**: brachiocephalic veins, **azygos vein** (enters from behind just before the pericardium, at T4, over the right lung root), small pericardial and mediastinal veins.
+- Drains the **head, neck, upper limbs, thoracic wall** (and via the azygos part of the posterior abdominal wall).
+# Relations
+- **Front**: right lung and pleura, internal thoracic vessels, thymus.
+- **Behind**: **right lung root**, **trachea** (right side), **right vagus** nerve.
+- **Right**: **right phrenic nerve** (runs down on it), right pleura.
+- **Left**: **ascending aorta**, brachiocephalic trunk.
+# Clinical significance
+- **SVC obstruction (syndrome)**: **lung cancer** (right, especially small cell), **lymphoma**, mediastinal nodes, thrombosis (catheters, pacemaker leads): **swollen face, neck and arms**, plethora, **distended veins over the chest** (collaterals via **azygos**, internal thoracic, **thoracoepigastric** → IVC), headache, worse bending forward; **Pemberton sign**. Treatment: stenting, radiotherapy, chemotherapy.
+- **Central venous catheters** tip at the **cavoatrial junction**; pacing leads.
+- **Persistent left SVC** (0.3–0.5%: drains into the coronary sinus).
+? Where is the SVC formed? = Behind the right 1st costal cartilage by the union of the brachiocephalic veins.
+? Which nerve runs down on the right side of the SVC? = The right phrenic nerve.
+! The commonest cause of SVC obstruction is… = Lung cancer (and lymphoma) | Heart failure | Liver cirrhosis | Pregnancy = Compression by a mediastinal tumour.
+
+@ 45
+# Azygos venous system
+- **Azygos vein**: begins in the abdomen (from the **right ascending lumbar** and **right subcostal** veins, or the back of the IVC); enters the thorax through the **aortic hiatus** (or right crus); ascends on the **right of the vertebral bodies** (T12–T4), behind the oesophagus, right of the thoracic duct and aorta; arches **over the right lung root** at T4 to join the **SVC**.
+- **Tributaries**: **right posterior intercostal veins** (4–11; 2–3 via the right superior intercostal vein), right subcostal, **hemiazygos** and **accessory hemiazygos** (crossing behind the aorta at T7–T9), oesophageal, bronchial, mediastinal, pericardial veins.
+- **Hemiazygos vein** (left, lower): from the left ascending lumbar/subcostal veins; drains left posterior intercostals 9–11; crosses to the azygos at about **T9**.
+- **Accessory hemiazygos vein** (left, upper): left posterior intercostals 4–8; crosses at about **T7–T8**; left 2–3 drain via the **left superior intercostal vein** to the left brachiocephalic vein.
+- **No valves**; communicates with the **vertebral venous plexuses**.
+# Clinical significance
+- **Collateral route** between the **IVC and SVC** (cavo-caval anastomosis): enlarges in **IVC or SVC obstruction** (azygos continuation of the IVC in some anomalies).
+- **Oesophageal veins** → azygos: part of the **portosystemic anastomosis** at the lower oesophagus (**varices** in portal hypertension).
+- **Azygos lobe** (variant fissure on the right upper lobe); dilated azygos on X-ray (heart failure, raised venous pressure).
+- **Batson plexus** link: spread of tumours and infection to the spine.
+? Where does the azygos vein end? = In the SVC, after arching over the right lung root at T4.
+? Which veins cross behind the aorta to join the azygos? = The hemiazygos and accessory hemiazygos veins.
+! The azygos system connects the… = SVC and IVC systems | Portal and splenic veins only | Pulmonary and systemic veins | Coronary sinus and SVC = An important collateral route.
+
+@ 46
+# Oesophagus
+- Muscular tube about **25 cm** long, from the **pharynx at C6** (cricoid) to the **cardia of the stomach** at **T11** (40 cm from the incisors); **cervical**, **thoracic** and **abdominal** (1–2 cm) parts.
+- **Wall**: non-keratinised **stratified squamous** epithelium, submucosal glands; muscle: **upper third skeletal**, middle mixed, **lower third smooth**; no serosa (adventitia) except the abdominal part.
+- **Constrictions** (from incisors): **15 cm** (cricopharyngeus, C6), **22.5–25 cm** (**aortic arch** and **left main bronchus**, T4–T5), **40 cm** (**oesophageal hiatus**/lower sphincter, T10).
+- **Course and relations (thorax)**: behind the trachea (and left recurrent laryngeal nerve in the groove), then behind the **left main bronchus**, **pericardium/left atrium**; to the **right of the aorta** above, then **in front** of it and to the left below; **azygos** (right), **thoracic duct** (behind/left); **vagal plexus** on it (left vagus in front, right behind); passes the diaphragm at **T10**.
+- **Blood**: inferior thyroid (cervical), **aortic oesophageal branches** and bronchial (thoracic), **left gastric** and left inferior phrenic (abdominal). **Veins**: inferior thyroid, **azygos/hemiazygos** and **left gastric (portal)**: **portosystemic anastomosis**. **Lymph**: deep cervical, posterior mediastinal, left gastric/coeliac.
+# Clinical significance
+- **Foreign bodies** and **corrosive strictures** at the constrictions; **Zenker** diverticulum above cricopharyngeus.
+- **Oesophageal varices** (portal hypertension): bleeding at the lower end.
+- **GORD**, **Barrett oesophagus** (metaplasia → adenocarcinoma, lower third); squamous carcinoma (middle third: smoking, alcohol); **achalasia** (failed LOS relaxation).
+- **Boerhaave rupture** (vomiting): left lower posterior wall → mediastinitis.
+% Length | about 25 cm
+% Constrictions from the incisors | 15, 25 and 40 cm
+? Where are the three constrictions of the oesophagus? = At the cricopharyngeus (C6), the aortic arch/left main bronchus (T4–T5) and the diaphragm (T10).
+? Why do varices form at the lower oesophagus? = It is a portosystemic anastomosis between left gastric (portal) and azygos (systemic) veins.
+! Boerhaave syndrome is rupture of the oesophagus usually at the… = Left posterolateral lower wall | Cervical part | Upper third, front wall | Abdominal part only = After forceful vomiting.
+
+@ 47
+# Thoracic duct
+- The **largest lymph vessel** (about **45 cm**); drains lymph from the **whole body except the right upper quadrant** (right side of the head and neck, right upper limb, right thorax).
+- Begins in the abdomen at about **L1–L2** from the **cisterna chyli** (union of the **lumbar** and **intestinal** trunks), behind the right crus, to the right of the aorta.
+- **Course**: enters the thorax through the **aortic hiatus (T12)**, between the **aorta (left)** and **azygos vein (right)**, behind the oesophagus; at **T5 (T4–T6)** it **crosses to the left**; ascends along the left edge of the oesophagus into the neck; arches at **C7** behind the carotid sheath and in front of the vertebral artery, sympathetic trunk, subclavian artery and phrenic nerve; ends at the **left venous angle** (junction of the **left internal jugular** and **left subclavian** veins).
+- Receives the **left jugular, subclavian and bronchomediastinal trunks**, posterior intercostal lymph.
+- Several **valves**; carries about **2–4 L/day** of lymph and **chyle** (fat from the gut, milky).
+# Clinical significance
+- **Chylothorax**: injury (oesophagectomy, cardiac surgery, trauma, lymphoma) → milky pleural effusion (high triglycerides): **left** if injured **above T5**, **right** if below.
+- **Chylous leak in the neck** after left neck dissection (venous angle).
+- **Virchow's node** (left supraclavicular): abdominal cancer spread retrograde via the duct.
+- Thoracic duct ligation or embolisation for persistent chylothorax.
+? Where does the thoracic duct end? = At the junction of the left internal jugular and left subclavian veins (left venous angle).
+? At what level does the thoracic duct cross from right to left? = About T5.
+! A milky pleural effusion with high triglycerides after oesophageal surgery suggests… = Chylothorax from thoracic duct injury | Empyema | Haemothorax | Transudate = Chyle leaking into the pleura.
+
+@ 48
+# Right lymphatic duct
+- A short trunk (about **1 cm**), or often just separate trunks, at the **root of the right side of the neck**.
+- Formed by the **right jugular trunk** (right head and neck), **right subclavian trunk** (right upper limb) and **right bronchomediastinal trunk** (right thorax, right lung, right part of the heart, right upper liver surface via the diaphragm).
+- Ends at the **right venous angle** (junction of the **right internal jugular** and **right subclavian** veins), lying on scalenus anterior.
+# Territory
+- **Right upper quadrant** of the body: right side of the head and neck, right upper limb, right side of the thorax (including the **right lung**, most of the heart's lymph and the **left lower lobe** partly), convex upper surface of the liver.
+- The rest of the body (about 3/4) drains through the **thoracic duct**.
+# Clinical significance
+- **Right-sided chylothorax** usually comes from the **thoracic duct below T5**, not the right duct.
+- **Right neck dissection**: injury at the right venous angle → lymph leak (smaller than on the left).
+- Lymph from the lungs crosses: **left lower lobe** lymph may drain to **right** paratracheal nodes (important in lung cancer staging).
+- **Breast cancer** in the right breast: lymph via the right subclavian trunk (axillary) and right bronchomediastinal (parasternal) trunks.
+? Which three trunks form the right lymphatic duct? = The right jugular, right subclavian and right bronchomediastinal trunks.
+? What part of the body does the right lymphatic duct drain? = The right upper quadrant: right head and neck, right upper limb, right thorax.
+! The right lymphatic duct ends at the… = Junction of the right internal jugular and right subclavian veins | Cisterna chyli | Azygos vein | Left venous angle = The right venous angle.
+
+@ 49
+# Parietal thoracic lymph nodes
+- Drain the **thoracic wall** (and the breast, diaphragm, upper abdominal wall).
+- **Parasternal (internal thoracic) nodes**: along the **internal thoracic vessels** (in the upper intercostal spaces, near the sternum): drain the **medial breast**, anterior chest wall, upper anterior abdominal wall (via superior epigastric), the anterior diaphragm and the liver's upper surface → **bronchomediastinal trunks** (or directly into the venous angle).
+- **Intercostal nodes**: in the posterior intercostal spaces near the heads/necks of the ribs: drain the **posterolateral chest wall** and parietal pleura → upper: **thoracic duct**; lower: **cisterna chyli** (descending trunk).
+- **Diaphragmatic (phrenic) nodes**: on the thoracic surface of the diaphragm: **anterior** (behind the xiphoid: liver, diaphragm), **lateral** (near the phrenic nerves), **posterior** (near the crura): → parasternal, posterior mediastinal nodes.
+- Also **axillary nodes** for the lateral chest wall and breast (pectoral group).
+# Clinical significance
+- **Breast cancer** of **medial quadrants** spreads to **parasternal nodes** (may cross to the other side): considered in staging and radiotherapy (internal mammary chain).
+- **Pleural mesothelioma** and chest wall tumours spread to intercostal nodes.
+- **Liver and abdominal** disease may enlarge diaphragmatic nodes (cardiophrenic nodes in lymphoma, ovarian cancer).
+? Which lymph nodes lie along the internal thoracic vessels? = The parasternal (internal thoracic) nodes.
+? Where do the lower intercostal nodes drain? = Into the cisterna chyli (descending trunk).
+! Medial breast cancers may spread to the… = Parasternal nodes | Popliteal nodes | Inguinal nodes | Submental nodes = Along the internal thoracic vessels.
+
+@ 50
+# Visceral thoracic lymph nodes
+- **Anterior (prevascular) mediastinal nodes**: in front of the great vessels/brachiocephalic veins: thymus, pericardium, thyroid.
+- **Posterior mediastinal nodes**: along the oesophagus and descending aorta: oesophagus, back of the pericardium, diaphragm → thoracic duct.
+- **Tracheobronchial nodes** (lungs and airways):
+- **Pulmonary (intrapulmonary)** nodes along the bronchi in the lung → **bronchopulmonary (hilar) nodes** at the hilum → **tracheobronchial**:
+- **Inferior tracheobronchial (subcarinal)** under the carina; **superior tracheobronchial** in the angles between trachea and main bronchi.
+- **Paratracheal nodes** along the trachea → **bronchomediastinal trunks**.
+- Lymph from the **left lower lobe** often goes to the **right** paratracheal nodes; the right lung drains to right nodes.
+- **Superficial (subpleural) and deep** lymphatic plexuses of the lung meet at the hilum.
+# Clinical significance
+- **Lung cancer staging (TNM)**: hilar (N1), ipsilateral mediastinal/subcarinal (N2), contralateral or supraclavicular (N3); **EBUS** or mediastinoscopy biopsy.
+- **Subcarinal node enlargement** widens the carinal angle (X-ray, bronchoscopy).
+- **Black (anthracotic) nodes** in city dwellers/smokers; **sarcoidosis** (bilateral hilar lymphadenopathy), **TB** (Ghon complex), **lymphoma**.
+- Enlarged nodes compress the **left recurrent laryngeal nerve**, SVC, oesophagus, bronchi.
+? Where are the inferior tracheobronchial nodes? = Below the carina (subcarinal nodes).
+? What does bilateral hilar lymphadenopathy commonly suggest? = Sarcoidosis (also lymphoma, TB).
+! Lymph from the left lower lobe may drain to the… = Right paratracheal nodes | Left axillary nodes | Inguinal nodes | Cervical nodes only = Important in staging.
+
+@ 51
+# Thoracic sympathetic trunk
+- A chain of **11–12 ganglia** on each side, lying on the **heads of the ribs** (upper) and the sides of the vertebral bodies (lower), behind the **parietal pleura**; continuous with the cervical trunk (stellate ganglion: 1st thoracic + inferior cervical) above and the lumbar trunk below (passes **behind the medial arcuate ligament**).
+- Each ganglion: **white ramus communicans** (preganglionic, myelinated: T1–L2 only) and **grey ramus** (postganglionic to the spinal nerve: sweat glands, vessels, hair muscles).
+- **Branches**:
+- **Upper 5 ganglia (T1–T5)**: **cardiac**, **pulmonary**, **oesophageal** and **aortic** branches (to the cardiac and pulmonary plexuses).
+- **Splanchnic nerves** (preganglionic fibres that pass through without synapse): **greater splanchnic (T5–T9)** → **coeliac ganglion**; **lesser splanchnic (T10–T11)** → **aorticorenal/superior mesenteric** ganglia; **least splanchnic (T12)** → **renal plexus**. They pierce the **crura** of the diaphragm.
+# Clinical significance
+- **Thoracoscopic sympathectomy** (T2–T3) for **palmar hyperhidrosis** (complication: compensatory sweating, Horner if T1 damaged).
+- **Coeliac plexus block** / splanchnic nerve block for **pancreatic cancer pain**.
+- **Referred pain**: visceral pain travels with sympathetic afferents → dermatomes of the same segments (heart T1–T4, stomach T6–T9, appendix T10).
+- **Pancoast tumour** → stellate ganglion → Horner syndrome; **neuroblastoma** from the chain in children.
+? Which ganglia form the greater splanchnic nerve? = T5–T9.
+? Where do the splanchnic nerves synapse? = In the prevertebral (coeliac, aorticorenal, superior mesenteric) ganglia.
+! Thoracoscopic sympathectomy for palmar sweating targets the… = T2–T3 ganglia | T10–T12 ganglia | Superior cervical ganglion | Coeliac ganglion = Avoid T1 to prevent Horner syndrome.
+
+@ 52
+# Phrenic nerve in the thorax
+- Enters through the **superior thoracic aperture** between the **subclavian artery and vein**, crossing in front of the **internal thoracic artery**; descends **in front of the lung root**, between the **fibrous pericardium** and the **mediastinal pleura**, with the **pericardiacophrenic vessels**.
+- **Right phrenic nerve**: on the **right brachiocephalic vein → SVC → right atrium (pericardium)** → **IVC**; passes through the **caval opening (T8)** or the central tendon near it.
+- **Left phrenic nerve**: crosses the **arch of the aorta** (in front of the left vagus), along the **left ventricle** (pericardium over the left border) → pierces the **muscular left dome** of the diaphragm (longer course).
+- **Motor**: the **only motor nerve to the diaphragm**; **sensory**: mediastinal pleura, **fibrous and parietal pericardium**, **central diaphragmatic pleura and peritoneum** (and some to the liver capsule and gallbladder via the coeliac plexus).
+# Clinical significance
+- **Referred pain to the shoulder tip** (C4) from pericarditis, diaphragmatic pleurisy, **subphrenic** collections, liver/gallbladder disease.
+- **Phrenic nerve palsy**: **raised hemidiaphragm** on X-ray, **paradoxical movement** on fluoroscopic sniff test; causes: **lung cancer** invading the nerve (hilar tumours), mediastinal nodes, **cardiac surgery** (cold injury), central line placement, herpes zoster.
+- **Hiccups**; **phrenic nerve crush/pacing**; it is preserved during pneumonectomy and pericardiectomy.
+? Which phrenic nerve passes through the caval opening? = The right phrenic nerve (with or near the IVC at T8).
+? What does a raised hemidiaphragm with paradoxical movement suggest? = Phrenic nerve palsy.
+! The phrenic nerves pass… = In front of the lung roots | Behind the lung roots | Through the aortic hiatus | Behind the oesophagus = The vagus nerves pass behind.
+
+@ 53
+# Vagus nerve in the thorax
+- **Right vagus**: enters the thorax **in front of the right subclavian artery** (after giving the **right recurrent laryngeal nerve**, which hooks under the subclavian); descends on the **right side of the trachea**, behind the **SVC** and the **right brachiocephalic vein**; passes **behind the right lung root** (posterior pulmonary plexus) → reaches the **back of the oesophagus** → **oesophageal plexus** → **posterior vagal trunk** (mainly right fibres).
+- **Left vagus**: descends between the **left common carotid** and **left subclavian** arteries; crosses the **left side of the aortic arch** (behind the left phrenic nerve), gives the **left recurrent laryngeal nerve** (hooks under the arch **behind the ligamentum arteriosum** and ascends in the tracheo-oesophageal groove); passes **behind the left lung root** → **front of the oesophagus** → **anterior vagal trunk** (mainly left fibres).
+- Both trunks pass through the **oesophageal hiatus (T10)**.
+- **Branches in the thorax**: cardiac (to the cardiac plexus), pulmonary (anterior and posterior pulmonary plexuses), **oesophageal plexus**, recurrent laryngeal.
+- **Rotation of the stomach** (fetus) explains why the left vagus becomes anterior and the right posterior.
+# Clinical significance
+- **Left recurrent laryngeal nerve palsy** (hoarseness) from **lung cancer** at the left hilum/aortopulmonary window, **aortic aneurysm**, mediastinal nodes, **left atrial enlargement** (Ortner syndrome), PDA ligation.
+- **Vagotomy** (truncal, selective) in old ulcer surgery → gastric stasis.
+- **Bradycardia and syncope** from vagal stimulation (visceral manipulation, vasovagal); **oesophagectomy** damages the vagi (delayed gastric emptying).
+? Where does the left recurrent laryngeal nerve hook? = Under the arch of the aorta, behind the ligamentum arteriosum.
+? Why does the left vagus become the anterior vagal trunk? = Because of the rotation of the stomach during development.
+! The vagus nerves pass in relation to the lung roots… = Behind them | In front of them | Through the hilum | Above only = The phrenic nerves pass in front.

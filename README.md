@@ -12,6 +12,8 @@ Open `index.html` in a browser. No installation is needed.
 - Anatomy has one page for each of the 135 final exam topics (lists I–III). Edit `anatomy/topics/ex1.txt`–`ex3.txt`, then run `python anatomy/topics/build.py` to rebuild `anatomy/topics.js`.
 - `subjects.js` holds the subject names, lesson groups and the year and semester (`term`) of each subject. The order of subjects in each semester is set in `ORDER` at the top of `app.js`.
 - Year 1 lessons are written in `year1/src/*.txt` (one block per lesson starting with `@ id | group | Title`; the line format is described in `tools/mini.py`). Run `python year1/build.py` to rebuild `year1/*.js`.
+- Year 1 anatomy has one page for each final exam topic: 180 in semester 1 (`year1/anatomy/a1.txt`–`a3.txt`) and 159 in semester 2 (`b1.txt`–`b3.txt`); official titles are in `year1/anatomy/titles.json`. Run `python year1/anatomy/build.py` to rebuild `year1/anat1.js` and `year1/anat2.js`.
+- After adding lesson groups to `subjects.js`, run `python tools/colors.py` to add their colours to `styles.css`.
 - `python tools/colors.py` adds colours for new lesson groups to `styles.css`.
 - `widgets-2.js` holds the tools of the primary health care and behavioural science lessons.
 - Search covers lessons, sections, flashcards and key words. Key words are the terms in bold in each lesson.

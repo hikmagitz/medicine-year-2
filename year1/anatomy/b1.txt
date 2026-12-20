@@ -1,0 +1,965 @@
+@ 1
+# Resistance structures of the neurocranium
+- The skull vault and base are not equally strong: forces are carried along thickened **buttresses (pillars and arches)** between thinner areas.
+- **Vault**: arches running from the **frontal**, **parietal** and **occipital** regions toward the base; the vault bones have two compact plates (outer and inner tables) with **diploë** between.
+- **Base**: strong **pillars**: **crista galli** and the **lesser wings of the sphenoid** (anterior), the **petrous parts of the temporal bones** (middle, very dense), the **occipital crest** and the borders of the **foramen magnum** (posterior). Converge on the **body of the sphenoid** (central keystone).
+- **Weak areas** between them: thin plates with many foramina: **cribriform plate**, **orbital plates**, **middle cranial fossa floor** (squamous temporal), **posterior fossa** lateral to the crest.
+# Clinical significance
+- **Skull base fractures** run through the weak areas between the pillars: anterior fossa → CSF rhinorrhoea, "raccoon eyes"; middle fossa → **Battle sign** (mastoid bruising), CSF otorrhoea, facial nerve palsy; posterior fossa.
+- **Pterion**: thinnest part of the lateral vault, over the **anterior branch of the middle meningeal artery** → **extradural haematoma**.
+? Which bone is the central keystone of the skull base pillars? = The body of the sphenoid.
+? Why is the pterion clinically important? = It is thin and overlies the middle meningeal artery (extradural haematoma).
+! A fracture of the anterior cranial fossa often causes… = CSF rhinorrhoea and periorbital bruising | Battle sign | CSF otorrhoea | Facial nerve palsy only = The cribriform plate is a weak area.
+
+@ 2
+# Resistance structures of the viscerocranium
+- The facial skeleton is light (sinuses) but has vertical and horizontal **buttresses** that carry chewing forces to the skull base.
+- **Vertical pillars**: **frontonasal (canine) pillar** (canine region → frontal process of the maxilla → frontal bone), **zygomatic pillar** (first molar region → zygoma → frontal and temporal bones), **pterygoid pillar** (maxillary tuberosity → pterygoid process → sphenoid).
+- **Horizontal arches**: supraorbital margins, infraorbital margins and zygomatic arches, **hard palate**, alveolar arches; the **mandible** is a separate arch.
+- **Weak areas**: anterior wall of the maxillary sinus, orbital floor, nasal bones.
+# Clinical significance (fractures)
+- **Le Fort I**: horizontal, above the teeth (palate moves).
+- **Le Fort II**: pyramidal: through the nasal bones, orbital floor, maxilla.
+- **Le Fort III**: **craniofacial disjunction**: the face separates from the skull through the orbits and zygomatic arches.
+- **Orbital blow-out fracture** (floor into the maxillary sinus): diplopia, inferior rectus entrapment, numb cheek (infraorbital nerve).
+- **Zygomatic (tripod)** fractures; nasal fractures (most common facial fracture).
+? Which facial fracture separates the whole face from the skull base? = Le Fort III (craniofacial disjunction).
+? What is a blow-out fracture? = A fracture of the orbital floor into the maxillary sinus.
+! The zygomatic pillar carries forces from the… = First molar region to the frontal and temporal bones | Canine to the frontal bone | Palate to the sphenoid | Mandible to the occiput = It runs through the zygoma.
+
+@ 3
+# Cranial anthropometry
+- Measuring the skull and head to compare shapes, growth and populations.
+- **Landmarks**: **glabella** (between the brows), **opisthocranion** (most posterior point), **euryon** (most lateral points), **nasion**, **bregma**, **lambda**, **inion**, **vertex**, **gnathion**, **zygion**, **porion**.
+- **Cephalic (cranial) index** = maximum breadth (eurion–eurion) ÷ maximum length (glabella–opisthocranion) × 100:
+|! Index | Type |
+| below 75 | **Dolichocephalic** (long head) |
+| 75–80 | **Mesocephalic** |
+| above 80 | **Brachycephalic** (short, broad head) |
+- **Facial index** (face height / bizygomatic width) and **nasal index**; head **circumference** (occipitofrontal).
+# Clinical significance
+- **Head circumference** in children: **microcephaly** and **macrocephaly** (hydrocephalus).
+- **Craniosynostosis** changes the shape: **scaphocephaly** (sagittal suture: long narrow head), **brachycephaly** (both coronal sutures), **plagiocephaly** (one side), **trigonocephaly** (metopic).
+- Forensic identification; planning of craniofacial surgery.
+? How is the cephalic index calculated? = Maximum breadth ÷ maximum length × 100.
+? Premature closure of which suture causes scaphocephaly? = The sagittal suture.
+! A cephalic index above 80 describes a… = Brachycephalic skull | Dolichocephalic skull | Mesocephalic skull | Microcephalic skull = Short and broad.
+
+@ 4
+# Desmocranium
+- The part of the skull formed by **intramembranous ossification** (directly in mesenchyme, no cartilage): the **vault (calvaria)**: frontal, parietal bones, squamous temporal, upper occipital (interparietal), and most of the **face** (viscerocranium: maxilla, zygomatic, nasal, lacrimal, vomer, mandible mostly).
+- Origins: **neural crest** (face, frontal) and **paraxial mesoderm** (parietal, occipital).
+- The bones stay separated at birth by **sutures** (fibrous joints) and **fontanelles**: allow **moulding** of the head at birth and **brain growth**.
+# Fontanelles
+- **Anterior (bregmatic)**: diamond-shaped, between the two frontal and two parietal bones; closes at about **18 months** (12–24).
+- **Posterior (lambdoid)**: triangular, between the parietal and occipital bones; closes at about **2–3 months**.
+- **Sphenoidal (anterolateral)** and **mastoid (posterolateral)**: close in the first year.
+# Clinical significance
+- **Bulging** anterior fontanelle: raised intracranial pressure (meningitis, hydrocephalus); **sunken**: dehydration.
+- **Delayed closure**: rickets, hypothyroidism, hydrocephalus; **early closure**: craniosynostosis.
+- Ultrasound of the brain through the anterior fontanelle; sagittal sinus sampling (historical).
+% Anterior fontanelle closes | about 18 months
+% Posterior fontanelle closes | about 2–3 months
+? Which bones form the desmocranium? = The vault bones and most facial bones (intramembranous ossification).
+? What does a sunken fontanelle suggest? = Dehydration.
+! The anterior fontanelle usually closes at about… = 18 months | 2 months | 6 years | Birth = The posterior one closes at 2–3 months.
+
+@ 5
+# Chondrocranium
+- The **cartilaginous** part of the skull that forms the **base** by **endochondral ossification**.
+- Divided by the tip of the **notochord** (at the future **dorsum sellae**) into the **chordal (parachordal)** and **prechordal** segments.
+# Chordal segment (posterior)
+- Derived from **paraxial mesoderm** (sclerotomes of the **occipital somites**) around the notochord: **parachordal cartilages**.
+- Forms the **basi-occipital** (basilar part of the occipital bone), the **exoccipitals** (condyles), **foramen magnum** surroundings and, with the **otic capsules** (around the inner ear), the **petrous and mastoid parts of the temporal bone**.
+- The **hypoglossal canal** shows the fused occipital segments (their nerves form CN XII).
+# Clinical significance
+- **Chordoma** (notochord remnants) at the clivus.
+- **Basilar invagination** and **platybasia** (abnormal skull base: compresses the brainstem), occipitalisation of the atlas, **Chiari malformation** (small posterior fossa: cerebellar tonsils herniate).
+- The **spheno-occipital synchondrosis** grows until about 16–18 years (closure used to estimate age).
+? Which part of the skull base forms from the chordal segment? = The occipital bone (basilar and lateral parts) and the petrous/mastoid temporal (otic capsule).
+? What tumour arises from notochord remnants at the clivus? = Chordoma.
+! The chordal chondrocranium comes from… = Paraxial mesoderm of occipital somites | Neural crest | Surface ectoderm | Endoderm = The prechordal part comes from neural crest.
+
+@ 6
+# Prechordal segment of the chondrocranium
+- In front of the notochord tip; derived mainly from **neural crest**.
+- **Hypophyseal (polar) cartilages** → body of the **sphenoid** (sella turcica area).
+- **Trabeculae cranii** → ethmoid (with the **nasal capsule**: lateral masses, cribriform plate, nasal septum, conchae).
+- **Orbitosphenoids** → **lesser wings**; **alisphenoids** → **greater wings** of the sphenoid.
+# Development of the hypophysis (pituitary gland)
+- Double origin (week 3–4):
+- **Rathke's pouch**: an upgrowth of **oral ectoderm** (stomodeum roof) → **adenohypophysis** (anterior lobe, pars intermedia, pars tuberalis).
+- **Infundibulum**: a downgrowth of **neuroectoderm** from the floor of the diencephalon → **neurohypophysis** (posterior lobe, stalk).
+- Rathke's pouch loses its connection with the mouth (stalk degenerates); the sphenoid cartilages close around it in the **sella turcica**.
+# Clinical significance
+- **Craniopharyngioma**: from remnants of Rathke's pouch (children: visual field defects, endocrine problems, calcified).
+- **Pharyngeal hypophysis** (ectopic tissue in the nasopharynx roof), persistent **craniopharyngeal canal** in the sphenoid.
+- **Rathke cleft cyst**.
+? From what does the anterior pituitary develop? = Rathke's pouch, an outgrowth of oral ectoderm.
+? Which tumour arises from Rathke's pouch remnants? = Craniopharyngioma.
+! The posterior pituitary develops from… = Neuroectoderm of the diencephalon (infundibulum) | Oral ectoderm | Endoderm of the pharynx | Neural crest = Rathke's pouch gives the anterior lobe.
+
+@ 7
+# Face development (weeks 4–10)
+- Five **facial prominences** surround the **stomodeum** (primitive mouth), mostly **neural crest** mesenchyme:
+- **Frontonasal prominence** (one, above): forehead, nose bridge; with the **nasal placodes** → **medial and lateral nasal prominences**.
+- **Maxillary prominences** (two, from the 1st arch): cheeks, lateral upper lip, maxilla, secondary palate.
+- **Mandibular prominences** (two, 1st arch): lower lip, chin, lower jaw.
+- **Medial nasal prominences** merge → **intermaxillary segment**: **philtrum** of the upper lip, premaxilla (4 incisors), **primary palate**, nasal tip.
+- **Lateral nasal prominences** → alae of the nose; **nasolacrimal groove** (between lateral nasal and maxillary) → **nasolacrimal duct**.
+- **Palate**: **primary palate** (intermaxillary) + **secondary palate** (palatal shelves of the maxillary prominences, rise to horizontal and fuse at week **7–10**); **incisive foramen** marks the boundary.
+- Nose: **nasal pits** deepen → nasal cavities; **oronasal membrane** ruptures → **primitive choanae**.
+# Clinical significance
+- **Cleft lip**: failure of the **maxillary prominence to fuse with the medial nasal prominence** (lateral to the philtrum; unilateral or bilateral).
+- **Cleft palate**: failure of the palatal shelves to fuse (behind the incisive foramen) or with the primary palate.
+- Causes: genes, smoking, alcohol, anticonvulsants (phenytoin), retinoids, folate deficiency.
+? Which prominences form the philtrum of the upper lip? = The merged medial nasal prominences (intermaxillary segment).
+? Failure of which fusion causes cleft lip? = Maxillary prominence with the medial nasal prominence.
+! The secondary palate forms from… = Palatal shelves of the maxillary prominences | Medial nasal prominences | Mandibular prominences | Frontonasal prominence only = They fuse in weeks 7–10.
+
+@ 8
+# Anomalies in skull development
+- **Craniosynostosis**: premature fusion of sutures (about 1 in 2000): growth stops across the fused suture and goes on parallel to it:
+- **Sagittal** (most common) → **scaphocephaly** (long narrow head).
+- **Both coronal** → **brachycephaly** (short, tall: **turricephaly/acrocephaly** "tower skull"), one coronal → anterior **plagiocephaly**.
+- **Metopic** → **trigonocephaly** (keel-shaped forehead).
+- Lambdoid → posterior plagiocephaly.
+- Syndromes (**FGFR** mutations): **Crouzon**, **Apert** (with syndactyly), Pfeiffer.
+- **Microcephaly** (small brain: Zika, rubella, alcohol, genetic) and **macrocephaly** (**hydrocephalus**: large head, wide sutures, bulging fontanelle).
+- **Anencephaly / acrania**: failure of the cranial neuropore to close: no vault, brain exposed and destroyed (incompatible with life).
+- **Cranial meningocele, meningoencephalocele, meningohydroencephalocele**: herniation through a defect (usually occipital).
+- **Achondroplasia**: large vault with a small base and foramen magnum.
+- **Cleidocranial dysplasia**: delayed closure of fontanelles, absent clavicles.
+# Clinical significance
+- Surgery for craniosynostosis in infancy to allow brain growth and avoid raised pressure; positional plagiocephaly (sleeping on the back) is not synostosis.
+? Which suture fuses early in scaphocephaly? = The sagittal suture.
+? What causes anencephaly? = Failure of the cranial neuropore to close.
+! Apert syndrome combines craniosynostosis with… = Syndactyly of hands and feet | Cleft lip | Absent clavicles | Polydactyly only = An FGFR2 mutation.
+
+@ 9
+# Anomalies in face development
+- **Cleft lip** (± palate): about 1 in 700–1000; more in boys; unilateral (left more) or bilateral; maxillary and medial nasal prominences fail to fuse.
+- **Cleft palate** (isolated): more in girls; palatal shelves fail to rise or fuse (late fusion in girls); feeding problems, speech, middle ear infections.
+- **Median cleft lip** (rare): incomplete merging of the medial nasal prominences.
+- **Oblique facial cleft**: nasolacrimal groove stays open (lip to the eye).
+- **Macrostomia / microstomia** (maxillary and mandibular prominences fuse too little or too much).
+- **Holoprosencephaly**: midline loss (single eye: cyclopia, single nostril): alcohol, sonic hedgehog defects.
+# First arch syndrome
+- Abnormal migration of **neural crest cells into the 1st pharyngeal arch**: underdeveloped face:
+- **Treacher Collins syndrome** (mandibulofacial dysostosis, TCOF1): **small mandible and zygomas**, down-slanting eyes, notched lower eyelids, malformed ears, conductive deafness.
+- **Pierre Robin sequence**: **micrognathia** → tongue falls back (**glossoptosis**) → **cleft palate** (U-shaped) and airway obstruction.
+- **Hemifacial microsomia** (Goldenhar): one side small, ear and eye defects.
+? What is the first arch syndrome? = Malformations of 1st arch derivatives due to abnormal neural crest migration (e.g. Treacher Collins, Pierre Robin).
+? What triad defines the Pierre Robin sequence? = Micrognathia, glossoptosis and cleft palate.
+! Treacher Collins syndrome mainly affects… = Mandible, zygomatic bones and ears | Heart and great vessels | Limbs | Thyroid and parathyroids = A first arch disorder.
+
+@ 10
+# Pharyngeal (branchial) arches: overview
+- In weeks **4–5**, **six pairs** of arches (the 5th disappears; humans have 1, 2, 3, 4, 6) form on the side of the head and neck around the **primitive pharynx**.
+- Each arch is covered by **ectoderm** outside and **endoderm** inside, with a **mesenchymal core** (mesoderm for muscles, **neural crest** for skeleton and connective tissue).
+- Each arch has: its own **cartilage**, **muscles**, **cranial nerve** and **aortic arch artery**.
+- Between arches: **clefts (grooves)** outside (ectoderm) and **pouches** inside (endoderm).
+# Summary
+|! Arch | Nerve | Skeleton (examples) | Muscles (examples) |
+| 1 (mandibular) | **V3** | Meckel cartilage: malleus, incus | Muscles of mastication |
+| 2 (hyoid) | **VII** | Reichert: stapes, styloid, lesser horn of hyoid | Facial expression |
+| 3 | **IX** | Greater horn and lower body of hyoid | Stylopharyngeus |
+| 4 | **X (superior laryngeal)** | Thyroid, cuneiform cartilages | Pharyngeal constrictors, cricothyroid |
+| 6 | **X (recurrent laryngeal)** | Cricoid, arytenoid, corniculate | Intrinsic laryngeal muscles |
+# Clinical significance
+- Explains the nerve supply of adult structures and the patterns of **branchial cysts, sinuses and fistulas**, DiGeorge syndrome, first arch syndrome.
+? Which nerve supplies the derivatives of the 2nd arch? = The facial nerve (CN VII).
+? What forms the inner lining of the pharyngeal pouches? = Endoderm.
+! The skeletal elements of the arches come mainly from… = Neural crest | Endoderm | Surface ectoderm | Notochord = Muscles come from mesoderm.
+
+@ 11
+# First pharyngeal arch (mandibular arch)
+- **Cartilage**: **Meckel's cartilage** (most disappears; the mandible forms around it by membranous ossification).
+- **Skeletal derivatives**: **malleus** and **incus**, **sphenomandibular ligament**, anterior ligament of the malleus; maxilla, zygoma, squamous temporal, **mandible** (by membrane bone, from arch mesenchyme).
+- **Muscles**: **muscles of mastication** (temporalis, masseter, medial and lateral pterygoids), **mylohyoid**, **anterior belly of digastric**, **tensor tympani**, **tensor veli palatini**.
+- **Nerve**: **trigeminal, mandibular division (V3)** (maxillary division for the maxillary prominence).
+- **Artery**: 1st aortic arch → part of the **maxillary artery**.
+- Also forms the **anterior two-thirds of the tongue** (lingual swellings) and contributes to the **external ear** (hillocks 1–3).
+# Clinical significance
+- **First arch syndrome**: Treacher Collins, Pierre Robin.
+- Trigeminal (V3) block anaesthetises the territory (mandibular teeth, lower lip, tongue).
+? Which ear ossicles come from the 1st arch? = The malleus and incus.
+? What nerve supplies the muscles of the 1st arch? = The mandibular nerve (V3).
+! Which muscle is NOT a derivative of the 1st arch? = Posterior belly of digastric | Tensor tympani | Mylohyoid | Masseter = It comes from the 2nd arch (facial nerve).
+
+@ 12
+# Second pharyngeal arch (hyoid arch)
+- **Cartilage**: **Reichert's cartilage**.
+- **Skeletal derivatives**: **stapes** (most), **styloid process**, **stylohyoid ligament**, **lesser horn** and **upper part of the body of the hyoid**.
+- **Muscles**: **muscles of facial expression** (including platysma, buccinator, occipitofrontalis, auricular muscles), **stapedius**, **stylohyoid**, **posterior belly of digastric**.
+- **Nerve**: **facial nerve (CN VII)**.
+- **Artery**: 2nd aortic arch → **stapedial** and hyoid arteries (mostly disappear).
+- Its growth over the lower arches covers the 2nd–4th clefts, forming the **cervical sinus** (normally disappears).
+- Contributes hillocks 4–6 of the **auricle**.
+# Clinical significance
+- **Facial nerve palsy** (Bell's palsy, parotid tumours): paralysis of all 2nd arch muscles of the face, **hyperacusis** (stapedius).
+- **Eagle syndrome**: elongated styloid process / calcified stylohyoid ligament (throat pain).
+- **Branchial cyst/fistula** from the cervical sinus (2nd cleft): along the anterior border of sternocleidomastoid.
+? Which ear ossicle comes from the 2nd arch? = The stapes.
+? Which muscle of the middle ear comes from the 2nd arch? = Stapedius.
+! The muscles of facial expression are supplied by the… = Facial nerve | Mandibular nerve | Glossopharyngeal nerve | Hypoglossal nerve = Nerve of the 2nd arch.
+
+@ 13
+# Third pharyngeal arch
+- **Skeletal derivatives**: **greater horn** and **lower part of the body of the hyoid**.
+- **Muscle**: **stylopharyngeus** (only one).
+- **Nerve**: **glossopharyngeal nerve (CN IX)**.
+- **Artery**: 3rd aortic arch → **common carotid artery** and first part of the **internal carotid** artery.
+- Its mesenchyme also forms part of the **posterior third of the tongue** (copula/hypobranchial eminence, which overgrows the 2nd arch: hence sensation by IX).
+# Related pouch
+- **3rd pharyngeal pouch**: **inferior parathyroid glands** (dorsal part) and **thymus** (ventral part): they migrate down, the parathyroid "overtaking" those of the 4th pouch.
+# Clinical significance
+- **Glossopharyngeal nerve** testing: **gag reflex** (afferent IX, efferent X), taste on the posterior third of the tongue.
+- **Glossopharyngeal neuralgia** (sharp pain in the throat and ear).
+- **DiGeorge syndrome** (22q11 deletion): 3rd and 4th pouches fail: no thymus (T-cell deficiency), no parathyroids (**hypocalcaemia**), heart outflow defects, facial anomalies.
+? What is the only muscle derived from the 3rd arch? = Stylopharyngeus.
+? Which artery comes from the 3rd aortic arch? = The common carotid and the first part of the internal carotid.
+! The 3rd pharyngeal pouch forms the… = Inferior parathyroids and thymus | Superior parathyroids | Palatine tonsil | Middle ear cavity = They migrate below the 4th pouch parathyroids.
+
+@ 14
+# Fourth and sixth pharyngeal arches
+- Their cartilages fuse to form the **laryngeal cartilages**: **thyroid**, **cricoid**, **arytenoid**, **corniculate**, **cuneiform** (4th: thyroid and cuneiform; 6th: cricoid, arytenoids, corniculates).
+- **4th arch**: muscles: **pharyngeal constrictors**, **cricothyroid**, **levator veli palatini**, palatopharyngeus, palatoglossus; nerve: **superior laryngeal branch of the vagus (X)**; artery: left: **arch of the aorta**; right: proximal **right subclavian** artery.
+- **6th arch**: muscles: **intrinsic muscles of the larynx** (except cricothyroid); nerve: **recurrent laryngeal nerve (X)**; artery: **pulmonary arteries** (proximal) and, on the left, the **ductus arteriosus**.
+- **5th arch**: rudimentary, disappears.
+- Muscles mostly from the **occipital somites**/paraxial mesoderm; skeleton from lateral plate mesoderm (laryngeal cartilages).
+# Clinical significance
+- **Asymmetric course of the recurrent laryngeal nerves**: left loops under the **ductus arteriosus/aortic arch** (6th arch, persists on the left); right loops under the **right subclavian** (4th arch; 5th and 6th distal parts disappear on the right).
+- Recurrent laryngeal nerve injury (thyroid surgery, aortic aneurysm, lung cancer): hoarseness.
+- **4th pouch**: superior parathyroids, ultimobranchial body (**C cells** of the thyroid).
+? Which nerve supplies the intrinsic laryngeal muscles (6th arch)? = The recurrent laryngeal nerve.
+? Why does the left recurrent laryngeal nerve hook under the aortic arch? = It loops under the 6th arch artery, which persists on the left as the ductus arteriosus.
+! The cricothyroid muscle derives from the… = 4th arch (superior laryngeal nerve) | 6th arch | 3rd arch | 2nd arch = The only intrinsic laryngeal muscle not supplied by the recurrent nerve.
+
+@ 15
+# Pharyngeal pouches (endoderm)
+- **1st**: **tubotympanic recess** → **tympanic cavity**, **auditory (pharyngotympanic) tube**, mastoid antrum; inner layer of the tympanic membrane.
+- **2nd**: **palatine tonsil** (epithelium, crypts) and the tonsillar fossa.
+- **3rd**: **inferior parathyroids** (dorsal) and **thymus** (ventral).
+- **4th**: **superior parathyroids** (dorsal) and the **ultimobranchial body** (→ **parafollicular C cells** of the thyroid: calcitonin).
+# Pharyngeal clefts (ectoderm)
+- **1st cleft**: **external acoustic meatus** (and outer layer of the tympanic membrane).
+- **2nd–4th clefts**: covered by the growing 2nd arch → **cervical sinus**, which normally disappears.
+# Clinical significance
+- **Branchial (lateral cervical) cyst**: remnant of the cervical sinus (2nd cleft): painless swelling at the **anterior border of sternocleidomastoid**, upper third; may become infected.
+- **Branchial fistula**: from the skin along the anterior border of SCM, between the internal and external carotids, over IX and XII, into the **tonsillar fossa** (2nd pouch).
+- **Preauricular sinus / first cleft anomalies** (near the ear, related to the facial nerve).
+- **DiGeorge syndrome** (3rd and 4th pouches): absent thymus and parathyroids.
+- **Ectopic parathyroid or thymus** tissue along the migration path (anterior mediastinum).
+? What does the 1st pharyngeal pouch become? = The tympanic cavity and auditory tube.
+? Where does a branchial cyst usually appear? = At the anterior border of sternocleidomastoid in the upper neck.
+! A complete branchial fistula opens internally into the… = Tonsillar fossa | External acoustic meatus | Piriform recess | Foramen caecum = The 2nd pouch area.
+
+@ 16
+# Tongue development (week 4)
+- **Anterior two-thirds (oral part)**: from the **1st arch**: two **lateral lingual swellings** and a median **tuberculum impar**; the lateral swellings overgrow and fuse (**median sulcus**).
+- **Posterior third (pharyngeal part)**: from the **copula** (2nd arch) and mainly the **hypobranchial eminence** (3rd and 4th arches); the 3rd arch overgrows the 2nd.
+- Boundary: **sulcus terminalis** (V-shaped) with the **foramen caecum** at its apex (origin of the thyroid).
+- **Muscles**: from **occipital somites** (myoblasts migrating with the **hypoglossal nerve**).
+# Nerve supply (explained by development)
+- **General sensation**: anterior 2/3: **lingual nerve (V3)**; posterior 1/3: **glossopharyngeal (IX)**; root near the epiglottis: **vagus (X)**.
+- **Taste**: anterior 2/3: **chorda tympani (VII)**; posterior 1/3 and vallate papillae: **IX**; epiglottis: X.
+- **Motor**: all muscles **hypoglossal (XII)** except **palatoglossus (vagus X)**.
+# Clinical significance
+- **Ankyloglossia (tongue-tie)**: short frenulum.
+- **Macroglossia** (Down syndrome, hypothyroidism, Beckwith–Wiedemann), **bifid tongue**, **lingual thyroid** at the foramen caecum.
+? Which nerve carries taste from the anterior two-thirds of the tongue? = The chorda tympani (facial nerve).
+? Where do the tongue muscles come from? = Occipital somites (with the hypoglossal nerve).
+! The only tongue muscle not supplied by the hypoglossal nerve is… = Palatoglossus | Genioglossus | Styloglossus | Hyoglossus = Supplied by the vagus (pharyngeal plexus).
+
+@ 17
+# Thyroid gland development
+- The first endocrine gland to develop (about **day 24**).
+- Begins as a thickening of **endoderm** in the floor of the pharynx at the **foramen caecum** (between the tuberculum impar and copula).
+- Descends in front of the pharyngeal gut, the **hyoid bone** and the laryngeal cartilages as a **bilobed diverticulum**, connected to the tongue by the **thyroglossal duct**.
+- Reaches its final place in front of the trachea by **week 7**; the duct disappears (week 7–10); its lower end may persist as the **pyramidal lobe** (about 50%).
+- **Follicles** and **colloid** appear in week 10; thyroid hormone from week 10–12.
+- **C cells** (parafollicular) come from the **ultimobranchial body** (4th pouch, neural crest origin).
+# Clinical significance
+- **Thyroglossal duct cyst**: the commonest congenital neck mass: **midline**, near the **hyoid**, **moves up when the tongue is protruded** and on swallowing; removed with the middle of the hyoid (**Sistrunk operation**).
+- **Ectopic thyroid**: **lingual thyroid** at the foramen caecum (may be the only thyroid tissue: check before removal); along the descent path.
+- **Agenesis/hypoplasia** → **congenital hypothyroidism** (screened at birth: heel-prick TSH): untreated → intellectual disability and growth failure.
+? Where does the thyroid gland originate? = From endoderm of the pharyngeal floor at the foramen caecum.
+? Why does a thyroglossal cyst move up when the tongue is protruded? = It is attached to the tract of the thyroglossal duct, connected to the tongue.
+! Parafollicular C cells come from the… = Ultimobranchial body (4th pouch) | Foramen caecum | 2nd pouch | Thyroglossal duct = They make calcitonin.
+
+@ 18
+# Temporomandibular joint (TMJ): anatomy
+- **Synovial**, **bicondylar** (condylar) joint between the **mandibular fossa** and **articular tubercle (eminence)** of the temporal bone and the **head (condyle) of the mandible**.
+- Articular surfaces covered by **fibrocartilage** (not hyaline: develops from membrane bone).
+- **Articular disc**: fibrocartilage, biconcave, divides the joint into an **upper** (gliding) and **lower** (hinge) compartment; attached to the capsule and to the **lateral pterygoid** (upper head) in front, and to the **bilaminar zone** (retrodiscal tissue) behind.
+- **Capsule**: loose above, tight below.
+- **Ligaments**: **lateral (temporomandibular)** ligament (main), **sphenomandibular** and **stylomandibular** (accessory).
+- **Nerve**: **auriculotemporal** and **masseteric** nerves (V3). **Blood**: superficial temporal and maxillary arteries.
+# Clinical significance
+- **Dislocation** (yawning, opening wide): the condyle slides **anterior to the articular eminence** and cannot return (muscle spasm): reduced by pressing **down and back** on the molars.
+- **TMJ dysfunction** (temporomandibular disorders): clicking, pain, limited opening, bruxism, **disc displacement**.
+- Pain referred to the ear (auriculotemporal nerve); fractures of the condylar neck (blow to the chin).
+? What type of cartilage covers the TMJ surfaces? = Fibrocartilage.
+? Which muscle attaches to the front of the TMJ disc? = The lateral pterygoid (upper head).
+! A dislocated mandible is reduced by pushing the jaw… = Downward and backward | Upward and forward | Laterally | Straight forward = The condyle must pass back over the articular eminence.
+
+@ 19
+# TMJ biomechanics
+- Two movements combine:
+- **Lower compartment** (disc–condyle): **hinge rotation** of the condyle (first 20–25 mm of opening).
+- **Upper compartment** (disc–temporal bone): **gliding (translation)** of the disc and condyle forward onto the articular eminence (wide opening).
+- **Opening (depression)**: rotation, then forward translation; **lateral pterygoid** pulls the condyle and disc forward; **digastric**, geniohyoid, mylohyoid open (gravity helps).
+- **Closing (elevation)**: **masseter**, **temporalis**, **medial pterygoid**; disc returns back (elastic bilaminar zone).
+- **Protrusion**: both lateral and medial pterygoids. **Retrusion**: posterior temporalis fibres (and deep masseter).
+- **Lateral (grinding) movements**: lateral pterygoid of one side moves the condyle forward and inward (**non-working side**), while the other condyle rotates (**working side**).
+- Normal maximum opening: about **40–50 mm** (3 fingers).
+# Clinical significance
+- **Trismus** (inability to open): infections (molar abscess), tetanus, tumours, TMJ ankylosis.
+- **Clicking**: anterior disc displacement with reduction; **locking**: without reduction.
+- **Bruxism**: overloads the joint.
+- Bilateral joint: problems on one side affect the other.
+% Normal mouth opening | about 40–50 mm
+? Which muscle protrudes the mandible and opens the mouth? = The lateral pterygoid.
+? Which compartment of the TMJ allows gliding? = The upper compartment (between disc and temporal bone).
+! Which muscles close the jaw? = Masseter, temporalis and medial pterygoid | Lateral pterygoid and digastric | Mylohyoid and geniohyoid | Buccinator and orbicularis oris = Powerful elevators.
+
+@ 20
+# Temporalis
+- **Origin**: floor of the **temporal fossa** (below the inferior temporal line) and the **temporal fascia**.
+- **Insertion**: **coronoid process** and the front of the ramus of the mandible; passes **deep to the zygomatic arch**.
+- **Innervation**: **deep temporal nerves** (V3, anterior division).
+- **Blood**: deep temporal arteries (maxillary), middle temporal artery.
+# Actions
+- **Elevates the mandible** (closing); **posterior (horizontal) fibres retract** it; keeps the jaw at rest; side-to-side grinding.
+# Relations
+- Covered by the temporal fascia (attached to the zygomatic arch), the superficial temporal vessels and auriculotemporal nerve.
+- Its fibres are fan-shaped: anterior vertical, posterior nearly horizontal.
+# Clinical significance
+- **Temporal headache** and bruxism (tenderness).
+- **Temporalis flap** (reconstruction of the orbit, palate, facial reanimation).
+- Visible wasting in severe weight loss (temporal hollowing) and myotonic dystrophy.
+- Felt contracting above the zygomatic arch when clenching (testing V3 motor function).
+? Where does temporalis insert? = The coronoid process and anterior ramus of the mandible.
+? Which fibres of temporalis retract the mandible? = The posterior (horizontal) fibres.
+! Temporalis is supplied by the… = Deep temporal nerves (V3) | Facial nerve | Auriculotemporal nerve | Maxillary nerve = Branches of the anterior division of V3.
+
+@ 21
+# Masseter
+- **Superficial part**: from the anterior two-thirds of the lower border of the **zygomatic arch** (and zygomatic process of the maxilla) → **angle** and lower lateral **ramus** of the mandible.
+- **Deep part**: from the deep surface and posterior third of the arch → upper ramus and coronoid process.
+- **Innervation**: **masseteric nerve** (V3) through the mandibular notch.
+- **Blood**: masseteric artery (maxillary), transverse facial, facial arteries.
+# Actions
+- **Elevates the mandible** (powerful closing); superficial fibres help protrusion, deep fibres retraction.
+- The most powerful muscle relative to its size (bite force).
+# Relations
+- Covered by the **parotid gland** and its **duct** (crosses the muscle and turns medially at its front border to pierce buccinator), **transverse facial artery**, branches of the **facial nerve**.
+- **Buccal fat pad** in front.
+# Clinical significance
+- **Masseteric hypertrophy** (bruxism): square jaw; treated with botulinum toxin.
+- Infections spread into the **masseteric (submasseteric) space** from lower molars → **trismus**.
+- Parotid duct palpable on the masseter when the teeth are clenched.
+? Where does the masseter insert? = The lateral surface of the ramus and angle of the mandible.
+? Which duct crosses the masseter? = The parotid (Stensen) duct.
+! Which nerve supplies the masseter? = Masseteric nerve (V3) | Facial nerve | Buccal nerve | Lingual nerve = The facial nerve only crosses over it.
+
+@ 22
+# Medial pterygoid
+- **Deep head**: medial surface of the **lateral pterygoid plate**; **superficial head**: maxillary tuberosity and pyramidal process of the palatine bone.
+- **Insertion**: **medial surface of the angle and ramus** of the mandible (mirror of the masseter: "**pterygomasseteric sling**").
+- **Innervation**: **nerve to medial pterygoid** (V3, main trunk; also supplies tensor tympani and tensor veli palatini).
+- **Actions**: **elevates** the mandible; **protrudes** it (with the lateral pterygoid); side-to-side grinding.
+# Lateral pterygoid
+- **Upper head**: infratemporal surface of the **greater wing of the sphenoid**; **lower head**: **lateral surface of the lateral pterygoid plate**.
+- **Insertion**: **pterygoid fovea** on the neck of the condyle, and the **articular disc and capsule** of the TMJ.
+- **Innervation**: nerve to lateral pterygoid (V3, anterior division).
+- **Actions**: **opens the mouth** (pulls the condyle and disc forward), **protrudes**; one side → moves the jaw to the **opposite** side (grinding).
+# Relations
+- In the **infratemporal fossa**: the **maxillary artery** passes superficial or deep to the lateral pterygoid; the **lingual** and **inferior alveolar** nerves emerge at its lower border, between it and the medial pterygoid.
+# Clinical significance
+- **Condylar neck fracture**: the condyle is pulled **forward and medially** by the lateral pterygoid.
+- **Inferior alveolar nerve block**: needle into the **pterygomandibular space** (between medial pterygoid and ramus).
+- Infections of the pterygomandibular space → trismus.
+? Which muscle opens the mouth and is attached to the TMJ disc? = Lateral pterygoid.
+? What is the pterygomasseteric sling? = The masseter and medial pterygoid inserting on both sides of the mandibular angle.
+! When the left lateral pterygoid contracts alone, the chin moves to the… = Right | Left | Up | Back = Grinding movements.
+
+@ 23
+# Teeth: overview and morphology
+- Parts: **crown** (covered by enamel, above the gum), **neck (cervix)**, **root(s)** in the **alveolus** (covered by cementum), **pulp cavity** (pulp chamber + root canals, apical foramen).
+- Types: **incisors** (cutting), **canines** (tearing, longest root), **premolars** (2 cusps), **molars** (grinding, 3–5 cusps; upper molars 3 roots, lower molars 2 roots).
+- Surfaces: **vestibular** (labial/buccal), **oral** (lingual/palatal), **mesial** and **distal** (contact), **occlusal** or incisal.
+- **Gomphosis**: fixed in the alveolus by the **periodontal ligament**.
+# Dental tissues
+- **Enamel**: hardest tissue of the body (96% hydroxyapatite), from **ectoderm** (ameloblasts); no repair.
+- **Dentin**: bulk of the tooth, from **neural crest** (odontoblasts), sensitive (tubules), forms throughout life (secondary dentin).
+- **Cementum**: covers the root; anchors periodontal fibres.
+- **Pulp**: connective tissue with vessels and nerves.
+- **Periodontium**: gingiva, periodontal ligament, cementum, alveolar bone.
+# Clinical significance
+- **Caries** (bacteria acid on enamel → dentin → pulp: **pulpitis**, abscess), **periodontitis** (bone loss, loose teeth).
+- **Dental abscess** spreading to spaces of the face and neck (**Ludwig's angina** from lower molars).
+- **Nerve supply**: upper teeth: **superior alveolar nerves** (V2); lower teeth: **inferior alveolar** nerve (V3): anaesthesia.
+? Which dental tissue is the hardest in the body? = Enamel.
+? Which nerve supplies the lower teeth? = The inferior alveolar nerve (V3).
+! Odontoblasts, which form dentin, come from… = Neural crest | Surface ectoderm | Endoderm | Paraxial mesoderm = Enamel comes from ectoderm (ameloblasts).
+
+@ 24
+# Deciduous dentition (primary, milk teeth)
+- **20 teeth**: per quadrant 2 incisors, 1 canine, 2 molars: formula **2-1-2** (I2 C1 M2).
+- Eruption from about **6 months** (lower central incisors) to about **2–2.5 years** (second molars).
+- Smaller, whiter, thinner enamel, larger pulps, spread roots (room for permanent buds).
+# Permanent dentition
+- **32 teeth**: per quadrant 2 incisors, 1 canine, 2 premolars, 3 molars: **2-1-2-3**.
+- Eruption: **first molar at about 6 years** ("6-year molar", behind the milk teeth: not a replacement), incisors 6–8, premolars and canines 10–12, **second molar about 12**, **third molar (wisdom tooth) 17–25** (often impacted).
+- **Mixed dentition**: 6–12 years.
+# Notation
+- **FDI system**: two digits: quadrant (1 upper right, 2 upper left, 3 lower left, 4 lower right; 5–8 for milk teeth) + tooth (1 central incisor → 8 third molar). E.g. **36** = lower left first molar.
+# Clinical significance
+- Teething; delayed eruption (hypothyroidism, rickets, cleidocranial dysplasia).
+- **Impacted third molars**: pericoronitis; inferior alveolar and lingual nerve injury at extraction.
+- **Tetracycline** staining; fluorosis; age estimation (forensic).
+% Deciduous teeth | 20
+% Permanent teeth | 32
+% First permanent molar | about 6 years
+? What is the dental formula of the deciduous teeth (per quadrant)? = 2 incisors, 1 canine, 2 molars.
+? What is tooth 36 in the FDI system? = The lower left first molar.
+! Which permanent tooth erupts first, without replacing a milk tooth? = First molar | Central incisor | Canine | Second premolar = The "6-year molar".
+
+@ 25
+# Oral cavity: lateral walls (cheeks)
+- Layers: **skin** → subcutaneous tissue with the **buccal fat pad** (Bichat) → **buccinator** muscle with the **buccopharyngeal fascia** → submucosa with **buccal glands** → **mucosa** (non-keratinised stratified squamous).
+- **Buccinator**: from the alveolar processes of the maxilla and mandible opposite the molars and the **pterygomandibular raphe** → corner of the mouth (modiolus); **facial nerve (buccal branch)**; keeps food between the teeth, blowing, sucking.
+- **Parotid duct** pierces the buccinator and opens on a **papilla opposite the upper second molar**.
+- **Nerves**: sensory: **buccal nerve (V3)** (not the buccal branch of VII); motor: facial nerve.
+- **Vessels**: facial artery, buccal artery (maxillary), transverse facial artery.
+- **Oral vestibule**: between the cheeks/lips and the teeth/gums.
+# Clinical significance
+- **Buccal space infection** (upper molars): swelling of the cheek.
+- **Cheek biting**, **lichen planus**, **leukoplakia** (premalignant), **buccal carcinoma** (tobacco and betel chewing).
+- **Koplik spots** (measles) opposite the molars.
+- Parotid duct cannulation (sialography) at the papilla.
+? Where does the parotid duct open? = On a papilla opposite the upper second molar.
+? Which nerve gives sensation to the cheek mucosa? = The buccal nerve (V3).
+! The buccinator is supplied by the… = Facial nerve | Buccal nerve of V3 | Hypoglossal nerve | Glossopharyngeal nerve = The buccal nerve (V3) is sensory only.
+
+@ 26
+# Inferior wall (floor of the mouth)
+- **Mylohyoid** muscle (the oral diaphragm, from the mylohyoid line to the hyoid and midline raphe; **nerve to mylohyoid**, V3), **geniohyoid** above it (C1 via XII), **anterior belly of digastric** below.
+- Above the mylohyoid (sublingual space): **sublingual gland**, **submandibular duct** (Wharton), deep part of the **submandibular gland**, **lingual nerve** (crosses under the duct: "double crossing"), **hypoglossal nerve**, lingual artery and vein.
+- **Sublingual folds** and **caruncles** (openings of the submandibular ducts beside the frenulum), **frenulum of the tongue**.
+# Anterior wall (lips)
+- Layers: **skin**, **orbicularis oris** (sphincter, facial nerve), **labial glands**, **mucosa**; **vermilion border** (red, thin, very vascular).
+- **Superior and inferior labial arteries** (facial artery) form a ring near the mucosa.
+- Sensory: **infraorbital nerve** (V2: upper lip), **mental nerve** (V3: lower lip).
+- **Lymph**: upper lip and lateral lower lip → **submandibular** nodes; central lower lip → **submental** nodes.
+# Clinical significance
+- **Ludwig's angina**: spreading cellulitis of the submandibular and sublingual spaces (lower molar infection) → tongue pushed up, **airway obstruction**.
+- **Ranula** (mucous cyst of the sublingual gland), **submandibular stones**.
+- **Lip cancer** (lower lip, sun exposure) spreading to submental/submandibular nodes.
+? Which muscle forms the floor of the mouth? = The mylohyoid.
+? Where does lymph from the centre of the lower lip drain? = To the submental nodes.
+! Ludwig's angina is dangerous because… = Swelling of the floor of the mouth obstructs the airway | It causes facial palsy | It spreads to the brain directly | It affects only the lips = Spreading cellulitis of the submandibular spaces.
+
+@ 27
+# Tongue
+- **Parts**: tip, body (anterior 2/3, oral), **root** (posterior 1/3, pharyngeal), separated by the **sulcus terminalis** with the **foramen caecum**.
+- **Papillae**: **filiform** (most numerous, no taste buds), **fungiform**, **vallate** (8–12, in front of the sulcus terminalis, many taste buds), **foliate** (sides). Posterior third: **lingual tonsil**.
+- **Extrinsic muscles**: **genioglossus** (protrudes; prevents the tongue falling back), **hyoglossus** (depresses), **styloglossus** (retracts, elevates), **palatoglossus** (elevates root).
+- **Intrinsic muscles**: longitudinal, transverse, vertical: change shape.
+- **Nerves**: motor **XII** (palatoglossus: X); general sensation: lingual (V3) / IX; taste: chorda tympani (VII) / IX.
+- **Blood**: **lingual artery** (deep to hyoglossus); **lymph**: tip → submental; sides → submandibular; root → deep cervical (both sides); midline lymph crosses.
+# Clinical significance
+- **Hypoglossal nerve lesion**: on protrusion the tongue **deviates to the side of the lesion** (unopposed genioglossus of the healthy side); wasting, fasciculations (LMN).
+- **Tongue cancer** (lateral border): early, bilateral lymph spread.
+- Sublingual drug absorption (glyceryl trinitrate): thin mucosa, rich veins.
+- In unconscious patients the tongue falls back: **jaw thrust** pulls genioglossus forward.
+? Which muscle protrudes the tongue? = Genioglossus.
+? To which side does the tongue deviate in a hypoglossal nerve lesion? = Toward the side of the lesion.
+! Which papillae have no taste buds? = Filiform papillae | Vallate papillae | Fungiform papillae | Foliate papillae = They are the most numerous.
+
+@ 28
+# Nasopharynx
+- Upper part of the pharynx **behind the nasal cavities** (choanae), above the **soft palate**; always open (bony walls); respiratory epithelium.
+- **Roof and posterior wall**: under the sphenoid body and basilar occipital; contains the **pharyngeal tonsil** (adenoids).
+- **Lateral walls**: **opening of the auditory (pharyngotympanic) tube** (level of the inferior concha), surrounded by the **torus tubarius** with the **tubal tonsil**; **salpingopharyngeal fold**; **pharyngeal recess** (fossa of **Rosenmüller**) behind the torus.
+- **Floor**: upper surface of the soft palate; **pharyngeal isthmus** (closed in swallowing by the soft palate and the **Passavant ridge**).
+- **Waldeyer's ring**: pharyngeal, tubal, palatine and lingual tonsils.
+- **Nerves**: maxillary nerve (pharyngeal branch, V2), IX; **blood**: ascending pharyngeal, pharyngeal branch of the maxillary.
+# Clinical significance
+- **Enlarged adenoids** (children): mouth breathing, snoring, **sleep apnoea**, nasal voice, blocked auditory tube → **otitis media with effusion**; adenoidectomy.
+- **Nasopharyngeal carcinoma**: arises in the **fossa of Rosenmüller** (Epstein–Barr virus): unilateral otitis media in an adult, neck nodes, cranial nerve palsies.
+- Infection spreads to the middle ear through the auditory tube (shorter, more horizontal in children).
+? Where is the pharyngeal tonsil located? = On the roof and posterior wall of the nasopharynx.
+? Where does nasopharyngeal carcinoma usually arise? = In the pharyngeal recess (fossa of Rosenmüller).
+! Enlarged adenoids in a child often cause… = Middle ear effusion from blocked auditory tubes | Hoarseness | Dysphagia for solids | Facial palsy = They block the tubal openings.
+
+@ 29
+# Oropharynx
+- From the **soft palate** to the upper border of the **epiglottis** (C2–C3), behind the oral cavity (opening: **oropharyngeal isthmus/fauces**).
+- **Anterior wall**: **posterior third of the tongue** (lingual tonsil), **valleculae** (between tongue and epiglottis, separated by the median and lateral glossoepiglottic folds).
+- **Lateral walls**: **palatoglossal** (anterior) and **palatopharyngeal** (posterior) **arches** with the **palatine tonsil** in the **tonsillar fossa** between them.
+- **Posterior wall**: in front of C2–C3, over the retropharyngeal space.
+# Palatine tonsil
+- **Crypts**, capsule; bed formed by the **superior constrictor**; **tonsillar artery** (facial artery) main supply; **external palatine (paratonsillar) vein** (bleeding after tonsillectomy); lymph to the **jugulodigastric node**.
+- **Glossopharyngeal nerve** lies under the bed (referred **ear pain** after tonsillectomy); **internal carotid** about 2.5 cm behind and lateral.
+# Clinical significance
+- **Tonsillitis**; **peritonsillar abscess (quinsy)**: uvula pushed to the other side, trismus, "hot potato" voice; drained.
+- **Oropharyngeal cancer** (HPV-related) in tonsil and tongue base.
+- **Gag reflex** (IX in, X out); **foreign bodies** (fish bones) in the valleculae and tonsils.
+? Between which arches does the palatine tonsil lie? = Between the palatoglossal and palatopharyngeal arches.
+? Why is ear pain common after tonsillectomy? = The glossopharyngeal nerve (which also supplies the middle ear) lies in the tonsillar bed.
+! The lymph node draining the palatine tonsil is the… = Jugulodigastric node | Submental node | Occipital node | Supraclavicular node = Enlarged in tonsillitis.
+
+@ 30
+# Laryngopharynx (hypopharynx)
+- From the upper border of the **epiglottis** to the lower border of the **cricoid cartilage** (**C6**), where it continues as the **oesophagus**; behind the larynx (C4–C6).
+- **Anterior wall**: the **laryngeal inlet** (aditus), back of the arytenoids and cricoid.
+- **Piriform recesses (fossae)**: on each side of the laryngeal inlet, between the aryepiglottic fold medially and the thyroid cartilage/membrane laterally; the **internal laryngeal nerve** runs under the mucosa of the recess.
+- **Posterior wall**: middle and **inferior constrictors**; **cricopharyngeus** = the **upper oesophageal sphincter**.
+- **Killian's dehiscence**: weak area between the **thyropharyngeus** and **cricopharyngeus** parts of the inferior constrictor.
+- **Nerves**: pharyngeal plexus (IX, X), internal laryngeal nerve (sensory). **Blood**: superior and inferior thyroid arteries.
+# Clinical significance
+- **Foreign bodies** (fish bones) lodge in the **piriform recess**; removal can injure the internal laryngeal nerve (loss of cough reflex).
+- **Zenker's (pharyngeal pouch) diverticulum**: through Killian's dehiscence (elderly): dysphagia, regurgitation, halitosis.
+- **Hypopharyngeal cancer** (piriform fossa: silent, late, nodes); **Plummer–Vinson syndrome** (post-cricoid web, iron deficiency).
+- Narrowest part of the digestive tract (cricopharyngeus, 15 cm from the incisors).
+? Where does a Zenker diverticulum form? = Through Killian's dehiscence between thyropharyngeus and cricopharyngeus.
+? Which nerve lies under the mucosa of the piriform recess? = The internal laryngeal nerve.
+! The laryngopharynx ends at the level of… = C6 (lower border of cricoid) | C2 | T4 | C3 = It continues as the oesophagus.
+
+@ 31
+# Cartilages of the larynx
+- **Unpaired**: **thyroid** (two laminae meeting at the **laryngeal prominence**, Adam's apple; superior and inferior horns), **cricoid** (complete **signet ring**, narrow arch in front, broad lamina behind; level **C6**), **epiglottis** (elastic cartilage, leaf-shaped).
+- **Paired**: **arytenoids** (pyramids on the cricoid lamina: **vocal process** for the vocal ligament, **muscular process**), **corniculate**, **cuneiform**.
+- **Membranes and ligaments**: **thyrohyoid membrane** (pierced by the internal laryngeal nerve and superior laryngeal vessels), **cricothyroid membrane** (median cricothyroid ligament), **quadrangular membrane** (→ vestibular ligament), **conus elasticus** (→ **vocal ligament**).
+- **Joints**: **cricothyroid** (tilts the thyroid: tension of the cords) and **cricoarytenoid** (rotation and gliding of arytenoids).
+# Muscles
+- **Extrinsic**: suprahyoid and infrahyoid muscles (move the larynx up and down).
+- **Intrinsic**:
+- **Posterior cricoarytenoid**: the **only abductor** (opens the glottis).
+- **Lateral cricoarytenoid**, **transverse and oblique arytenoids**: adduct (close).
+- **Cricothyroid**: **tenses** the vocal cords (high pitch) (external laryngeal nerve).
+- **Thyroarytenoid / vocalis**: relaxes, fine tension.
+# Clinical significance
+- **Cricothyroidotomy**: emergency airway through the **cricothyroid membrane**.
+- Bilateral posterior cricoarytenoid paralysis → **stridor**, airway obstruction.
+- Calcification of cartilages with age (seen on X-ray).
+? Which is the only muscle that opens the glottis? = The posterior cricoarytenoid.
+? Which cartilage forms a complete ring? = The cricoid cartilage.
+! In an emergency airway (cricothyroidotomy) the incision goes through the… = Cricothyroid membrane | Thyrohyoid membrane | First tracheal ring | Thyroid cartilage = Between thyroid and cricoid cartilages.
+
+@ 32
+# Laryngeal cavity
+- From the **laryngeal inlet** (aditus: epiglottis, aryepiglottic folds, interarytenoid notch) to the lower border of the cricoid.
+- Three parts:
+- **Vestibule** (supraglottic): from the inlet to the **vestibular folds** (false cords).
+- **Ventricle (and saccule)**: recess between the vestibular and **vocal folds**; the saccule has mucous glands to lubricate the cords.
+- **Infraglottic cavity**: below the vocal folds to the trachea.
+- **Rima glottidis**: the space between the vocal folds (intermembranous) and arytenoids (intercartilaginous): the **narrowest part of the adult airway**.
+- **Vocal folds**: **stratified squamous epithelium**, no submucosal glands, little lymph drainage, **Reinke space**; pearly white on laryngoscopy.
+# Functions
+- Airway protection (sphincter: closes in swallowing), **phonation**, cough, fixing the chest (Valsalva).
+# Clinical significance
+- **Laryngitis**, **vocal nodules** (singers), **Reinke oedema** (smokers).
+- **Laryngeal cancer**: **glottic** (vocal cords: early **hoarseness**, few lymphatics: good prognosis), supraglottic (rich lymph, late), subglottic.
+- **Croup** (subglottic swelling in children: the cricoid is the narrowest part in infants), **epiglottitis**.
+- **Foreign body** aspiration; laryngeal mirror and laryngoscopy (intubation).
+? What is the narrowest part of the adult larynx? = The rima glottidis.
+? Why does glottic cancer have a good prognosis? = It causes early hoarseness and the vocal folds have few lymphatics.
+! The vocal folds are covered by… = Stratified squamous epithelium | Respiratory (ciliated) epithelium | Simple cuboidal epithelium | Transitional epithelium = They take mechanical stress.
+
+@ 33
+# Arteries of the larynx
+- **Superior laryngeal artery** (from the superior thyroid, external carotid): with the internal laryngeal nerve through the **thyrohyoid membrane**.
+- **Inferior laryngeal artery** (from the inferior thyroid, thyrocervical trunk): with the recurrent laryngeal nerve.
+- **Cricothyroid artery** (small, over the membrane).
+- Veins follow the arteries (to the internal jugular and brachiocephalic veins).
+# Lymph
+- **Above the vocal folds** → **upper deep cervical** nodes (along the superior laryngeal vessels).
+- **Below the folds** → **prelaryngeal, pretracheal, paratracheal** and **lower deep cervical** nodes.
+- The vocal folds themselves are a lymphatic watershed (few lymphatics).
+# Nerves (vagus)
+- **Superior laryngeal nerve** → **internal laryngeal** (**sensory above the vocal folds**: cough reflex) and **external laryngeal** (motor to **cricothyroid**; runs with the superior thyroid artery: at risk in thyroid surgery).
+- **Recurrent laryngeal nerve**: **all intrinsic muscles except cricothyroid**; **sensory below the folds**; runs in the **tracheo-oesophageal groove** near the **inferior thyroid artery**.
+# Clinical significance
+- **Unilateral recurrent nerve palsy**: **hoarse, weak voice** (cord in the paramedian position); causes: thyroid surgery, **lung cancer** (left), aortic aneurysm, mediastinal nodes.
+- **Bilateral palsy**: **stridor**, airway obstruction (tracheostomy).
+- **External laryngeal injury**: loss of high pitch (singers).
+? Which nerve gives sensation above the vocal folds? = The internal laryngeal nerve.
+? Which nerve is at risk when ligating the superior thyroid artery? = The external laryngeal nerve.
+! Bilateral recurrent laryngeal nerve palsy causes… = Stridor and breathing difficulty | Only loss of high pitch | Loss of taste | Facial weakness = Both cords lie near the midline.
+
+@ 34
+# Larynx development
+- Begins in **week 4** with the **laryngotracheal groove** in the floor of the foregut → **respiratory diverticulum**.
+- The opening into the pharynx becomes the **laryngeal orifice**; the internal lining comes from **endoderm**.
+- **Cartilages and muscles** come from the **4th and 6th pharyngeal arches** (mesenchyme): thyroid (4th), cricoid and arytenoids (6th); hence innervation by the **superior laryngeal** (4th) and **recurrent laryngeal** (6th) branches of the vagus.
+- The **arytenoid swellings** grow toward the tongue, making the inlet **T-shaped**.
+- The epithelium proliferates and **temporarily occludes** the lumen (week 7); **recanalisation** (week 10) forms the **ventricles** and the vestibular and vocal folds.
+- **Epiglottis** from the hypobranchial eminence (3rd–4th arches).
+- The larynx is **high** in newborns (C3–C4: they can breathe and swallow at the same time) and descends with growth.
+# Anomalies
+- **Laryngeal atresia** (failed recanalisation: CHAOS syndrome) and **laryngeal web** (partial: at the glottis; weak cry, stridor).
+- **Laryngomalacia**: soft supraglottic tissues collapse on inspiration: **the commonest cause of stridor in infants** (usually resolves).
+- **Laryngotracheo-oesophageal cleft**, subglottic stenosis.
+? Which pharyngeal arches form the laryngeal cartilages? = The 4th and 6th arches.
+? What is the commonest cause of stridor in infants? = Laryngomalacia.
+! A laryngeal web results from… = Incomplete recanalisation of the larynx | Failure of the 2nd arch | Thyroid descent | Neural crest failure = The lumen is temporarily closed in week 7.
+
+@ 35
+# Development of the respiratory system
+- **Week 4**: **respiratory (laryngotracheal) diverticulum** from the ventral foregut; **tracheo-oesophageal ridges** fuse into the **tracheo-oesophageal septum**, separating the trachea (front) from the oesophagus (back).
+- **Endoderm** → epithelium and glands; **splanchnic mesoderm** → cartilage, muscle, connective tissue, visceral pleura.
+- **Lung buds** → **bronchial buds** (week 5: 3 right, 2 left) → bronchopulmonary segments (week 7) → about **17 generations** of branches by month 6.
+# Phases of lung development
+|! Phase | Time | Events |
+| **Embryonic** | weeks 4–7 | Diverticulum, lung buds, main and segmental bronchi |
+| **Pseudoglandular** | weeks 5–17 | Branching to terminal bronchioles; no gas exchange possible |
+| **Canalicular** | weeks 16–26 | Respiratory bronchioles, vascularisation, **type II cells start surfactant** (~24 weeks): limit of viability |
+| **Saccular (terminal sac)** | week 26 to birth | Terminal sacs (primitive alveoli), thin blood–air barrier, more surfactant |
+| **Alveolar** | week 32 to about 8 years | Mature alveoli; most (~95%) form **after birth** |
+- At birth fluid is cleared from the lungs (squeezing in labour, absorption, lymphatics).
+# Clinical significance
+- Premature babies: **respiratory distress syndrome** (surfactant deficiency) → **antenatal corticosteroids** to the mother speed surfactant production; surfactant therapy.
+? In which phase does surfactant production begin? = The canalicular phase (about week 24).
+? Which phase lasts after birth? = The alveolar phase (up to about 8 years).
+! The tracheo-oesophageal septum separates the… = Trachea from the oesophagus | Two lung buds | Pleura from pericardium | Larynx from pharynx = Failure causes a tracheo-oesophageal fistula.
+
+@ 36
+# Anomalies of lung development
+- **Tracheo-oesophageal fistula (TOF)** with **oesophageal atresia** (about 1 in 3000): incomplete tracheo-oesophageal septum. Most common type (~85%): **upper oesophagus ends blindly, lower part joins the trachea**.
+- Signs: **polyhydramnios** (fetus cannot swallow), frothing, **choking and cyanosis with feeding**, aspiration pneumonia, gastric distension; nasogastric tube cannot pass. Part of **VACTERL** association.
+- **Pulmonary agenesis / aplasia** (absent lung or bronchus).
+- **Pulmonary hypoplasia**: small lungs from **oligohydramnios** (renal agenesis, Potter sequence), **congenital diaphragmatic hernia** (gut in the chest, mostly **left posterolateral**: **Bochdalek**).
+- **Congenital pulmonary airway malformation (CPAM)** and **bronchopulmonary sequestration** (lung tissue with no airway connection, supplied by a **systemic artery** from the aorta).
+- **Congenital lobar emphysema**, bronchogenic cysts, accessory lobes (**azygos lobe**).
+- **Respiratory distress syndrome** of prematurity (surfactant deficiency: hyaline membrane disease).
+# Clinical significance
+- Prenatal ultrasound detects many; surgery after birth (TOF repair, hernia repair).
+- Prevention of RDS with antenatal steroids.
+? What is the most common type of tracheo-oesophageal fistula? = Blind upper oesophagus with the lower oesophagus connected to the trachea.
+? What causes pulmonary hypoplasia in a congenital diaphragmatic hernia? = Abdominal organs in the chest compress the developing lung.
+! A bronchopulmonary sequestration is supplied by… = A systemic artery from the aorta | The pulmonary artery | The bronchial vein | The coronary artery = It has no normal airway connection.
+
+@ 37
+# Heart tube
+- **Cardiogenic field** (splanchnic mesoderm, **cranial to the oropharyngeal membrane**, about day 18) → two **endocardial tubes**; lateral folding brings them together → a **single heart tube** (day 21–22), which starts beating (day 22).
+- Layers: **endocardium**, **cardiac jelly**, **myocardium** (myoepicardial mantle); epicardium from the **proepicardium**.
+- **Segments** (caudal/inflow → cranial/outflow):
+- **Sinus venosus** (right and left horns: receives vitelline, umbilical, common cardinal veins).
+- **Primitive atrium**.
+- **Primitive ventricle** (left ventricle).
+- **Bulbus cordis**: proximal → **right ventricle** (trabeculated part); middle **conus cordis** → outflow tracts of both ventricles; distal **truncus arteriosus** → roots of the **aorta and pulmonary trunk**.
+- **Aortic sac** → aortic arches.
+# Looping (days 23–28)
+- The tube bends to the **right** (**D-loop**): the bulbus moves right, down and forward; the atrium and sinus move **up and back**; the ventricle goes left: the adult arrangement of chambers.
+# Evolution
+- **Sinus venosus**: right horn → **smooth part of the right atrium** (sinus venarum), left horn → **coronary sinus**. Primitive atrium → **auricles** (rough).
+- Then **septation** (weeks 4–7).
+# Clinical significance
+- Abnormal looping → **dextrocardia** (L-loop), **situs inversus** (Kartagener syndrome: primary ciliary dyskinesia).
+? Which segment of the heart tube forms the right ventricle? = The bulbus cordis (proximal part).
+? What does the left horn of the sinus venosus become? = The coronary sinus.
+! Normal cardiac looping is directed to the… = Right (D-loop) | Left (L-loop) | Back | Front = Abnormal looping gives dextrocardia.
+
+@ 38
+# Septation of the inflow tract (atria and AV canal)
+- **Atrioventricular canal**: **endocardial cushions** (dorsal and ventral) fuse → divide it into the **right (tricuspid)** and **left (mitral)** AV orifices; they also help close the septum primum and membranous ventricular septum.
+- **Atrial septation**:
+- **Septum primum** grows down toward the cushions; the gap below it = **ostium (foramen) primum**.
+- Before it closes, holes in its upper part form the **ostium (foramen) secundum**.
+- **Septum secundum** (thicker, muscular) grows on the right of the septum primum, leaving an oval opening: **foramen ovale**.
+- The lower part of the septum primum acts as a **flap valve**: blood flows **right → left** before birth.
+- **At birth**: left atrial pressure rises (lung circulation) → septum primum pressed against the septum secundum → **functional closure**; anatomical fusion in about 3 months → **fossa ovalis** and limbus.
+# Clinical significance
+- **Patent foramen ovale**: about **25%** of adults (probe-patent): risk of **paradoxical embolism** (stroke).
+- **Atrial septal defects (ASD)**: **ostium secundum** (most common: too much resorption of septum primum or short septum secundum), **ostium primum** (cushion defect: Down syndrome), sinus venosus defect.
+- **Atrioventricular septal defect** (common AV canal: endocardial cushion failure, **Down syndrome**).
+- Fixed splitting of S2 in ASD; left-to-right shunt.
+? What normally closes the foramen ovale at birth? = Higher left atrial pressure pushes the septum primum against the septum secundum.
+? Which atrial septal defect is most common? = The ostium secundum defect.
+! Atrioventricular septal defects are typical of… = Down syndrome | Turner syndrome | DiGeorge syndrome | Marfan syndrome = Endocardial cushion failure.
+
+@ 39
+# Septation of the outflow tract
+- **Truncal and bulbar (conotruncal) ridges** of **neural crest** origin grow in a **spiral** and fuse → the **aorticopulmonary septum**, dividing the truncus and conus into the **aorta** and **pulmonary trunk** (which twist around each other).
+- The **semilunar valves** form from tubercles at the junction of the truncus and conus.
+# Ventricular septation
+- **Muscular interventricular septum** grows up from the floor (with ventricle dilatation), leaving the **interventricular foramen**.
+- Closed (end of week 7) by the **membranous septum**: from the **right and left bulbar ridges** + the **endocardial cushion** tissue.
+# Clinical significance (conotruncal defects)
+- **Tetralogy of Fallot** (anterior–superior displacement of the septum): **pulmonary stenosis**, **VSD**, **overriding aorta**, **right ventricular hypertrophy**: cyanosis, "tet spells", boot-shaped heart.
+- **Transposition of the great arteries**: septum does **not spiral**: aorta from the RV, pulmonary trunk from the LV → severe cyanosis at birth; survival needs a shunt (PDA, ASD).
+- **Persistent truncus arteriosus**: no septum (single vessel over a VSD).
+- **Ventricular septal defect**: the **most common** congenital heart defect, usually **membranous**.
+- Neural crest defects (DiGeorge 22q11) → conotruncal anomalies.
+? What divides the truncus arteriosus into aorta and pulmonary trunk? = The spiral aorticopulmonary septum (neural crest).
+? What part of the ventricular septum is most often defective? = The membranous part.
+! Transposition of the great arteries results from… = Failure of the aorticopulmonary septum to spiral | Absent septum primum | Persistent ductus arteriosus | Abnormal looping to the left = The aorta arises from the right ventricle.
+
+@ 40
+# Congenital heart defects
+- About **8 per 1000** live births; causes: genetic (Down, Turner, DiGeorge, Williams), maternal diabetes, **rubella**, alcohol, drugs (lithium → Ebstein; retinoids).
+# Left-to-right shunts (acyanotic at first)
+- **VSD** (most common), **ASD**, **patent ductus arteriosus** (machinery murmur; premature babies, rubella; closed with indomethacin/ibuprofen), AV septal defect.
+- Over time pulmonary hypertension may reverse the shunt → **Eisenmenger syndrome** (late cyanosis, clubbing).
+# Right-to-left shunts (cyanotic: "5 Ts")
+- **Tetralogy of Fallot** (most common cyanotic after infancy), **Transposition** of the great arteries (most common at birth), **Truncus arteriosus**, **Tricuspid atresia**, **Total anomalous pulmonary venous return**.
+- Others: Ebstein anomaly (low tricuspid valve), hypoplastic left heart.
+# Obstructive lesions
+- **Coarctation of the aorta**: narrowing near the ductus: **radio-femoral delay**, high BP in the arms, **rib notching** (enlarged intercostal collaterals); **Turner syndrome**.
+- Aortic and pulmonary stenosis.
+# Clinical significance
+- Prostaglandin E1 keeps the ductus open in duct-dependent lesions; surgery or catheter closure.
+- Prophylaxis and follow-up for endocarditis.
+? What is the most common congenital heart defect? = Ventricular septal defect.
+? What is Eisenmenger syndrome? = Reversal of a left-to-right shunt due to pulmonary hypertension, with late cyanosis.
+! Rib notching on X-ray suggests… = Coarctation of the aorta | Tetralogy of Fallot | ASD | Transposition = Enlarged intercostal collateral arteries.
+
+@ 41
+# Aortic arches
+- Six pairs (1, 2, 3, 4, 6; 5th absent) arise from the **aortic sac** and run in the pharyngeal arches to the **dorsal aortae**; they do not exist at the same time.
+|! Arch | Derivative |
+| 1st | Part of the **maxillary artery** |
+| 2nd | **Stapedial** and hyoid arteries (mostly disappear) |
+| 3rd | **Common carotid** and first part of the **internal carotid** |
+| 4th | Left: **arch of the aorta** (part); right: proximal **right subclavian** |
+| 6th | **Pulmonary arteries** (proximal); left: **ductus arteriosus** |
+- **External carotid** sprouts from the 3rd arch; **brachiocephalic trunk** from the aortic sac (right horn); the **left subclavian** from the 7th intersegmental artery; distal right dorsal aorta disappears.
+# Relation to the recurrent laryngeal nerves
+- Right: hooks under the **right subclavian** (4th arch: distal 6th on the right disappears).
+- Left: hooks under the **ductus arteriosus / ligamentum arteriosum** (6th arch).
+# Anomalies
+- **Patent ductus arteriosus**; **coarctation** (pre- or post-ductal).
+- **Double aortic arch** (vascular ring: compresses trachea and oesophagus: stridor, dysphagia).
+- **Right aortic arch**; **aberrant right subclavian artery** (arteria lusoria: arises from the left of the arch, passes behind the oesophagus: **dysphagia lusoria**); **interrupted aortic arch** (DiGeorge).
+? What does the left 6th aortic arch form? = The ductus arteriosus (and proximal left pulmonary artery).
+? Which arch forms the common carotid artery? = The 3rd aortic arch.
+! An aberrant right subclavian artery passing behind the oesophagus causes… = Dysphagia lusoria | Hoarseness | Facial palsy | Coarctation = Swallowing difficulty.
+
+@ 42
+# Sinoatrial (SA) node
+- The **pacemaker** of the heart (about **60–100/min**).
+- **Location**: in the wall of the **right atrium** at the junction with the **superior vena cava**, at the upper end of the **crista terminalis**, under the epicardium.
+- Made of small **nodal (P) cells** with few myofibrils, in a dense connective tissue frame around the **SA nodal artery**.
+- **Blood**: **SA nodal artery**: from the **right coronary artery** in about **60%**, from the **circumflex** (left) in about 40%.
+- **Nerves**: **vagus** (right vagus mostly: slows) and **sympathetic** (speeds).
+# Internodal pathways
+- Impulses spread through the atrial myocardium to the AV node; preferential routes in the atrial muscle: **anterior** (with **Bachmann's bundle** to the left atrium), **middle** (Wenckebach), **posterior** (Thorel) internodal tracts.
+- Not insulated tracts like the bundle branches (debated); conduction in the atria is fast along well-aligned fibres (crista terminalis).
+# Clinical significance
+- **Sick sinus syndrome** (fibrosis with age): bradycardia, pauses, fainting → **pacemaker**.
+- SA nodal artery occlusion in right coronary infarction → sinus bradycardia.
+- **Sinus arrhythmia** (normal, with breathing); sinus tachycardia (fever, anaemia, thyrotoxicosis).
+- Atrial flutter re-entry circuits around the tricuspid valve and crista terminalis.
+? Where is the sinoatrial node? = In the right atrial wall at the junction with the SVC, at the top of the crista terminalis.
+? Which artery usually supplies the SA node? = The right coronary artery (about 60%).
+! Bachmann's bundle conducts the impulse to the… = Left atrium | AV node only | Right ventricle | Purkinje fibres = Part of the anterior internodal route.
+
+@ 43
+# Atrioventricular (AV) node
+- In the **floor of the right atrium**, in the **triangle of Koch**: bounded by the **tendon of Todaro**, the **septal cusp of the tricuspid valve** and the **opening of the coronary sinus**.
+- Slows conduction (about **0.1 s delay**: the PR interval) so the atria empty before the ventricles contract; protects the ventricles from fast atrial rhythms.
+- **Blood**: **AV nodal artery** from the **right coronary artery** in about **80–90%** (right dominance, at the crux).
+- Backup pacemaker about **40–60/min**.
+# AV bundle (of His)
+- Pierces the **central fibrous body** (the only normal electrical connection between atria and ventricles), runs along the lower border of the **membranous septum**.
+- Divides at the top of the muscular septum into the **right bundle branch** (down the right side of the septum, through the **septomarginal trabecula (moderator band)** to the anterior papillary muscle) and the **left bundle branch** (anterior and posterior fascicles).
+# Purkinje network
+- Large pale cells with fast conduction (2–4 m/s) under the endocardium: spread the impulse from **apex to base** so the ventricles contract upward and outflow is efficient.
+- Ventricular escape rhythm 20–40/min.
+# Clinical significance
+- **AV block** (1st, 2nd, 3rd degree), inferior infarction (RCA) → AV block; **bundle branch blocks** (wide QRS).
+- **Accessory pathway** (bundle of Kent) bypassing the AV node → **Wolff–Parkinson–White** syndrome (delta wave, short PR).
+- Surgery near the triangle of Koch (VSD repair, valve replacement) risks heart block.
+? What are the boundaries of the triangle of Koch? = Tendon of Todaro, septal cusp of the tricuspid valve and coronary sinus opening.
+? Through what does the bundle of His pass to reach the ventricles? = The central fibrous body.
+! Which artery usually supplies the AV node? = Right coronary artery | Left anterior descending | Circumflex in all people | Marginal artery = In right-dominant hearts (80–90%).
+
+@ 44
+# Left coronary artery
+- Arises from the **left aortic (posterior) sinus**, runs between the **pulmonary trunk** and the **left auricle**; short **left main stem** (1–2 cm); divides into:
+- **Anterior interventricular artery (LAD, left anterior descending)**: in the anterior interventricular groove to the apex; branches: **diagonal** arteries (anterior LV wall) and **septal perforators** (anterior two-thirds of the **septum**, bundle branches).
+- **Circumflex artery**: in the left **coronary (AV) groove** to the back; **left marginal** (obtuse marginal) artery; in left-dominant hearts gives the **posterior interventricular** artery.
+- Sometimes a **ramus intermedius** (trifurcation).
+# Territory
+- **Left atrium**, most of the **left ventricle** (anterior, lateral, apex), **anterior 2/3 of the septum**, the **bundle branches** (mostly), part of the right ventricle (anterior), the SA node in about 40%.
+# Clinical significance
+- **LAD** is the **most commonly blocked** coronary artery ("widow maker"): **anterior infarction** (ECG: **V1–V4**); **circumflex**: lateral infarction (**I, aVL, V5–V6**).
+- **Left main stenosis**: large territory → CABG.
+- Angina pain referred to the left arm, jaw (T1–T4 segments).
+- **CABG**: **left internal thoracic artery** grafted to the LAD (best long-term patency).
+? What are the two main branches of the left coronary artery? = The anterior interventricular (LAD) and the circumflex arteries.
+? Which ECG leads show an anterior infarction? = V1–V4.
+! The anterior two-thirds of the interventricular septum is supplied by the… = Septal branches of the LAD | Right coronary artery | Circumflex artery | Posterior interventricular artery = Including the bundle branches.
+
+@ 45
+# Right coronary artery
+- Arises from the **right aortic (anterior) sinus**, runs between the **pulmonary trunk** and the **right auricle**, then in the **right coronary (AV) groove** around the right border to the back.
+- **Branches**:
+- **SA nodal artery** (about 60%), **conus artery** (right ventricular outflow).
+- **Right marginal artery** (acute border of the RV).
+- **AV nodal artery** (at the **crux**, about 80–90%).
+- **Posterior interventricular (posterior descending) artery** in the posterior groove (in **right dominance**, about 70–80% of people), with septal branches to the **posterior third of the septum**.
+- Ends by anastomosing with the circumflex.
+# Territory
+- **Right atrium**, most of the **right ventricle**, **inferior (diaphragmatic) wall of the left ventricle** (in right dominance), **posterior third of the septum**, the **SA node** (60%) and **AV node** (80–90%).
+# Dominance
+- **Dominance** = which artery gives the **posterior interventricular artery**: right (~70%), left (~10%), co-dominant (~20%).
+# Clinical significance
+- **Inferior myocardial infarction** (ECG **II, III, aVF**): **bradycardia** and **AV block** (nodal arteries), **right ventricular infarction** (hypotension: avoid nitrates; give fluids).
+- Pain may be felt in the epigastrium (inferior infarct mimics indigestion).
+? Which artery usually gives the posterior interventricular artery? = The right coronary artery (right dominance).
+? Which ECG leads show an inferior infarction? = II, III and aVF.
+! Inferior infarction often causes bradycardia because the right coronary artery supplies the… = SA and AV nodes | Left bundle branch only | Anterior septum | Left atrium = Nodal arteries.
+
+@ 46
+# Cardiac veins
+- **Coronary sinus**: the main vein, in the **posterior part of the coronary (AV) groove**; opens into the **right atrium** between the IVC opening and the tricuspid orifice, guarded by the **Thebesian valve**; continuation of the **great cardiac vein** (begins at the **Vieussens valve** / oblique vein of the left atrium).
+- **Tributaries**:
+- **Great cardiac vein**: with the **LAD** in the anterior groove, then the circumflex.
+- **Middle cardiac vein**: with the **posterior interventricular artery**.
+- **Small cardiac vein**: with the **right marginal artery**, in the right AV groove.
+- **Posterior vein of the left ventricle**, **left marginal vein**.
+- **Oblique vein of the left atrium (of Marshall)**: remnant of the left SVC (left common cardinal vein).
+- **Anterior cardiac veins**: from the front of the right ventricle, **directly into the right atrium**.
+- **Smallest cardiac veins (Thebesian veins, venae cordis minimae)**: open directly into **all chambers** (mainly the right atrium).
+# Clinical significance
+- **Coronary sinus catheterisation**: **cardiac resynchronisation therapy** (biventricular pacing: left ventricular lead via a lateral vein), electrophysiology mapping, retrograde cardioplegia in surgery.
+- **Persistent left SVC** draining into the coronary sinus (dilated sinus).
+- Thebesian veins into the left heart: small physiological right-to-left shunt.
+? Where does the coronary sinus open? = Into the right atrium, between the IVC opening and the tricuspid orifice.
+? Which vein runs with the posterior interventricular artery? = The middle cardiac vein.
+! Which veins open directly into the heart chambers? = Smallest cardiac (Thebesian) veins | Great cardiac vein | Middle cardiac vein | Oblique vein of Marshall = Mostly into the right atrium.
+
+@ 47
+# Cardiac innervation
+- **Cardiac plexus** (superficial below the aortic arch, deep in front of the tracheal bifurcation): mixed sympathetic, parasympathetic and visceral afferent fibres.
+- **Sympathetic**: preganglionic from **T1–T4(5)** lateral horn → **cervical (superior, middle, inferior/stellate) and upper thoracic ganglia** → **cardiac nerves**; effects: ↑ heart rate (SA node), ↑ conduction, ↑ contractility; coronary dilatation (metabolic).
+- **Parasympathetic**: **vagus nerves** (cardiac branches, from the dorsal motor nucleus and **nucleus ambiguus**) → ganglia in the atrial wall; effects: ↓ heart rate (right vagus → SA node), ↓ AV conduction (left vagus → AV node); little effect on the ventricles.
+- **Afferents**:
+- **Pain** travels with **sympathetic** fibres to **T1–T4** → **referred pain** to the chest, **left arm (medial side: T1–T2)**, neck, jaw.
+- **Reflex afferents** (baroreceptor, stretch) travel with the **vagus**.
+# Clinical significance
+- **Angina and infarction pain**: central chest, radiating to the left arm and jaw; **silent ischaemia** in diabetics (neuropathy).
+- **Vagal manoeuvres** (carotid massage, Valsalva) slow supraventricular tachycardia; **atropine** blocks vagal slowing.
+- **Heart transplant**: denervated heart: high resting rate (~100), slow response to exercise (circulating catecholamines), no angina pain.
+- **Stellate ganglion block**: refractory arrhythmias.
+? Where is cardiac pain referred and why? = To the chest, left arm, neck and jaw, because pain fibres enter T1–T4 with sympathetic nerves.
+? Why does a transplanted heart beat at about 100/min at rest? = It has lost vagal tone (intrinsic SA rate).
+! Pain fibres from the heart travel with the… = Sympathetic nerves to T1–T4 | Vagus nerve | Phrenic nerve | Intercostal nerves only = Reflex afferents travel with the vagus.
+
+@ 48
+# Pulmonary vascular supply
+- **Functional (gas exchange) circulation**: low pressure, high flow.
+- **Pulmonary trunk**: from the **right ventricle** (conus), about 5 cm long, in front of then to the left of the ascending aorta; divides at **T4–T5** (below the aortic arch, in the concavity) into:
+- **Right pulmonary artery**: longer, passes **behind the ascending aorta and SVC**, in front of the right main bronchus.
+- **Left pulmonary artery**: shorter, joined to the arch by the **ligamentum arteriosum**; passes in front of the descending aorta, above the left main bronchus.
+- Arteries follow the **bronchi** (bronchovascular units) down to the segments and the capillaries around the alveoli.
+- **Pulmonary veins**: **4** (two from each lung) → **left atrium**; run **between** the segments (**intersegmental**), not with the bronchi.
+- **Nutritive (bronchial) circulation**: separate (see next topic).
+# Pressures
+- Pulmonary artery pressure about **25/10 mmHg** (mean ~15); hypoxic **vasoconstriction** diverts blood to ventilated areas.
+# Clinical significance
+- **Pulmonary embolism**: clot (from leg DVT) lodges in the pulmonary arteries (saddle embolus at the bifurcation).
+- **Pulmonary hypertension** (mean above 20–25 mmHg) → right heart failure (**cor pulmonale**).
+- **Segmentectomy** uses the intersegmental veins as boundaries.
+% Pulmonary artery pressure | about 25/10 mmHg
+? Which pulmonary artery passes behind the ascending aorta? = The right pulmonary artery.
+? Where do the pulmonary veins run in relation to the segments? = Between segments (intersegmental).
+! How many pulmonary veins usually enter the left atrium? = Four | Two | One | Six = Two from each lung.
+
+@ 49
+# Retropharyngeal space
+- A **potential space** behind the pharynx and oesophagus, between the **buccopharyngeal fascia** (in front) and the **alar fascia** (behind), from the **skull base** to the **superior mediastinum** (about T2, where the fasciae fuse).
+- Contains loose tissue and **retropharyngeal lymph nodes** (prominent in children; regress by about 5 years).
+- Behind it the **danger space** (between alar and prevertebral fasciae) runs down to the **diaphragm**.
+# Parapharyngeal (lateropharyngeal) space
+- An inverted **pyramid** on each side of the pharynx: base at the **skull base**, apex at the **greater horn of the hyoid**.
+- Walls: medial: pharynx (superior constrictor); lateral: medial pterygoid, ramus of the mandible, deep lobe of the **parotid**; posterior: prevertebral fascia.
+- Divided by the **styloid process and its muscles** (stylopharyngeal aponeurosis) into **prestyloid** and **retrostyloid** compartments.
+# Prestyloid compartment
+- **Contents**: fat, **deep lobe of the parotid**, minor salivary glands, branches of **V3** (lingual, inferior alveolar, auriculotemporal), **maxillary artery**, ascending pharyngeal branches, lymph nodes.
+- Neighbours: the **tonsil** (medial) and the medial pterygoid (lateral).
+# Clinical significance
+- **Retropharyngeal abscess** (children: node infection after URTI; adults: trauma, foreign body): neck stiffness, drooling, airway obstruction; spreads to the **mediastinum** (mediastinitis).
+- **Parapharyngeal abscess** (from tonsillitis, dental infection): **trismus** (medial pterygoid), medial bulging of the tonsil.
+- **Prestyloid tumours**: mostly **pleomorphic adenoma** of the deep parotid lobe ("dumbbell" tumour).
+? What is the lower limit of the retropharyngeal space? = The superior mediastinum (about T2), where the fasciae fuse.
+? Which tumour is most common in the prestyloid parapharyngeal space? = Pleomorphic adenoma of the deep parotid lobe.
+! A parapharyngeal abscess causes trismus because it irritates the… = Medial pterygoid | Masseter | Temporalis | Buccinator = Which forms its lateral wall.
+
+@ 50
+# Retrostyloid compartment of the parapharyngeal space
+- Behind the styloid diaphragm; the upper continuation of the **carotid sheath**.
+- **Contents**:
+- **Internal carotid artery**.
+- **Internal jugular vein**.
+- **Cranial nerves IX, X, XI, XII** (leaving the jugular foramen and hypoglossal canal).
+- **Cervical sympathetic trunk** (superior cervical ganglion).
+- Deep cervical (upper) lymph nodes.
+- The **"syndrome of the posterior retroparotid space"** or **Villaret syndrome**: palsies of **IX, X, XI, XII + Horner syndrome**.
+# Clinical significance
+- **Tumours**: **paragangliomas** (carotid body tumour, glomus vagale), **schwannomas** (vagus, sympathetic chain), metastatic nodes: displace the internal carotid.
+- **Infection** spreading here: **internal jugular vein thrombophlebitis** (**Lemierre syndrome**: Fusobacterium after tonsillitis → septic lung emboli), **carotid artery erosion** (rare, severe bleeding).
+- **Jugular foramen syndromes**: Vernet (IX, X, XI), Collet–Sicard (IX–XII).
+- Surgical approach (transcervical, through the submandibular triangle).
+? What does the retrostyloid compartment contain? = Internal carotid, internal jugular vein, CN IX–XII, sympathetic trunk, nodes.
+? What is Villaret syndrome? = Palsies of CN IX–XII with Horner syndrome from a retrostyloid lesion.
+! Thrombophlebitis of the internal jugular vein after tonsillitis is… = Lemierre syndrome | Ludwig angina | Quinsy | Horner syndrome = Septic emboli travel to the lungs.
+
+@ 51
+# Parotid region
+- A deep hollow below the ear, behind the ramus of the mandible.
+- **Boundaries**: front: **ramus of the mandible** with masseter and medial pterygoid; back: **mastoid process** and **sternocleidomastoid**, posterior belly of digastric; above: **external acoustic meatus** and zygomatic arch; below: angle of the mandible and the stylomandibular ligament (separates it from the submandibular gland); medial: **styloid process** and its muscles, parapharyngeal space; lateral: skin and the **parotid fascia** (from the investing layer of deep cervical fascia: tight, hence pain).
+- **Contents** in the **parotid gland**, from **superficial to deep**:
+- **Facial nerve** (and its 5 branches: temporal, zygomatic, buccal, marginal mandibular, cervical), with the plane between superficial and deep lobes.
+- **Retromandibular vein** (superficial temporal + maxillary veins).
+- **External carotid artery** (divides into superficial temporal and maxillary in the gland).
+- **Auriculotemporal nerve** (secretomotor fibres from IX via the otic ganglion), parotid lymph nodes.
+# Clinical significance
+- **Parotid tumours** (most **benign: pleomorphic adenoma**; Warthin tumour); facial nerve palsy suggests **malignancy**.
+- **Parotidectomy**: risk to the **facial nerve** (identified at the stylomastoid foramen); **Frey syndrome** (gustatory sweating: auriculotemporal fibres regrow to sweat glands).
+- **Mumps** parotitis: painful (tight fascia), pain on chewing; **parotid abscess**.
+? What is the most superficial major structure in the parotid gland? = The facial nerve.
+? What is Frey syndrome? = Gustatory sweating after parotid surgery from misdirected auriculotemporal nerve fibres.
+! A parotid swelling with facial nerve palsy suggests… = A malignant tumour | A pleomorphic adenoma | Mumps | A salivary stone = Benign tumours rarely affect the nerve.
+
+@ 52
+# Carotid triangle
+- Part of the **anterior triangle** of the neck.
+- **Boundaries**: **superior belly of omohyoid** (anteroinferior), **posterior belly of digastric** and stylohyoid (superior), **anterior border of sternocleidomastoid** (posterior).
+- **Floor**: thyrohyoid, hyoglossus, middle and inferior constrictors. **Roof**: investing fascia, platysma, skin.
+# Contents
+- **Common carotid artery** dividing at the **upper border of the thyroid cartilage (C3–C4)** into the **internal** (posterolateral, no neck branches) and **external carotid** (anteromedial, with branches: superior thyroid, lingual, facial, ascending pharyngeal, occipital).
+- **Carotid sinus** (baroreceptor, IX) and **carotid body** (chemoreceptor, IX) at the bifurcation.
+- **Internal jugular vein** (lateral) with its tributaries (facial, lingual, superior thyroid veins).
+- **Vagus nerve** (behind, between artery and vein, in the carotid sheath), **superior laryngeal** nerve (internal and external), **hypoglossal nerve** (crosses both carotids above), **ansa cervicalis** (superior root on the sheath), **accessory nerve** (upper part), **sympathetic trunk** (behind the sheath), **deep cervical nodes** (jugulodigastric).
+# Clinical significance
+- **Carotid pulse** (anterior to SCM at the thyroid cartilage level).
+- **Carotid endarterectomy** (atheroma at the bifurcation: stroke prevention): protect the **hypoglossal**, vagus, superior laryngeal nerves.
+- **Carotid sinus massage** (vagal manoeuvre; hypersensitivity → syncope); **carotid body tumours**.
+- Central venous catheters in the internal jugular vein.
+? At what level does the common carotid artery divide? = At the upper border of the thyroid cartilage (C3–C4).
+? Which nerve crosses both carotid arteries in the carotid triangle? = The hypoglossal nerve.
+! The carotid sinus is a… = Baroreceptor supplied by the glossopharyngeal nerve | Chemoreceptor supplied by the vagus | Lymph node | Venous sinus = The carotid body is the chemoreceptor.
+
+@ 53
+# Digastric (submandibular) triangle
+- **Boundaries**: **lower border of the mandible** (above), **anterior** and **posterior bellies of the digastric** (below); apex at the hyoid.
+- **Floor**: **mylohyoid** (front) and **hyoglossus** (back), middle constrictor. **Roof**: skin, platysma, investing fascia (with the **cervical** and **marginal mandibular branches of VII**).
+# Contents
+- **Submandibular gland** (superficial part, wraps around the back of mylohyoid; its duct and deep part go forward above mylohyoid).
+- **Submandibular lymph nodes** (on and in the gland).
+- **Facial artery** (grooves the deep surface of the gland, then curves over the mandible at the front of the masseter: facial pulse) and **facial vein** (superficial to the gland).
+- **Hypoglossal nerve** (on hyoglossus, below the duct), **nerve to mylohyoid**, **lingual nerve** (above, with the submandibular ganglion), **stylomandibular ligament** (separates it from the parotid), part of the **external carotid** in the posterior part.
+- **Submental triangle** (between both anterior bellies and the hyoid) is separate: submental nodes.
+# Clinical significance
+- **Submandibular gland excision** (stones, tumours): protect the **marginal mandibular nerve** (incision **2 fingers below the mandible**: weakness of the lower lip), **lingual** and **hypoglossal** nerves.
+- **Enlarged submandibular nodes**: infections and cancers of the mouth, tongue, face.
+- **Submandibular abscess** / **Ludwig's angina**.
+? What forms the boundaries of the digastric triangle? = The lower border of the mandible and both bellies of the digastric.
+? Why is the incision for submandibular gland excision made 2 fingers below the mandible? = To avoid the marginal mandibular branch of the facial nerve.
+! Which nerve lies on hyoglossus below the submandibular duct? = Hypoglossal nerve | Lingual nerve | Facial nerve | Glossopharyngeal nerve = The lingual nerve lies above.

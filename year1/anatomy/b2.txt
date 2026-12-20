@@ -1,0 +1,963 @@
+@ 1
+# Hard palate (anterior part of the inferior surface of the skull)
+- Formed by the **palatine processes of the maxillae** (anterior 2/3) and the **horizontal plates of the palatine bones** (posterior 1/3); **median palatine suture** and transverse palatine suture.
+- **Incisive fossa/foramen** (behind the central incisors): **nasopalatine nerve** and sphenopalatine artery branches.
+- **Greater palatine foramen** (near the third molar): **greater palatine nerve and vessels**; **lesser palatine foramina**: lesser palatine nerves (to the soft palate).
+- **Posterior nasal spine**; surrounded by the **alveolar arch** (upper teeth).
+- Covered by thick mucoperiosteum with **palatine rugae** and glands.
+# Soft palate
+- Fibromuscular fold hanging from the back of the hard palate; ends in the **uvula**; separates nasopharynx from oropharynx in swallowing.
+- **Palatine aponeurosis** (expanded tendon of tensor veli palatini).
+- **Muscles**: **tensor veli palatini** (**V3**: tenses, opens the auditory tube), **levator veli palatini** (raises), **palatoglossus**, **palatopharyngeus**, **musculus uvulae**: all except tensor supplied by the **vagus** (pharyngeal plexus).
+- **Blood**: greater and lesser palatine (maxillary), ascending palatine (facial). **Sensory**: greater/lesser palatine and nasopalatine nerves (V2), IX.
+# Clinical significance
+- **Cleft palate**: feeding problems, nasal speech, middle ear effusion (tensor veli palatini cannot open the tube).
+- **Vagus lesion**: the **uvula deviates away from the side of the lesion** (toward the healthy side); nasal regurgitation.
+- **Greater palatine nerve block**; **palatal tori**; nasopalatine cyst.
+? Which bones form the hard palate? = The palatine processes of the maxillae and the horizontal plates of the palatine bones.
+? Which soft palate muscle is supplied by V3? = Tensor veli palatini.
+! In a right vagus nerve lesion, the uvula deviates to the… = Left (healthy side) | Right | Downward | It does not move at all = Pulled by the intact levator.
+
+@ 2
+# Middle part of the inferior surface of the skull
+- From the posterior border of the hard palate to the front of the **foramen magnum**; formed by the **sphenoid**, **temporal** bones and the **basilar part of the occipital**.
+- **Features and foramina**:
+- **Pterygoid processes** (medial and lateral plates, **pterygoid hamulus**), **pterygoid fossa**, **scaphoid fossa**; **choanae** between them (vomer in the middle).
+- **Foramen ovale**: **mandibular nerve (V3)**, accessory meningeal artery, lesser petrosal nerve, emissary veins.
+- **Foramen spinosum**: **middle meningeal artery**, meningeal branch of V3.
+- **Foramen lacerum**: closed by cartilage in life; the **internal carotid** passes over its upper part; greater petrosal nerve (nerve of the pterygoid canal).
+- **Carotid canal** (in the petrous temporal): **internal carotid artery** with the sympathetic plexus.
+- **Mandibular fossa** and **articular tubercle** (TMJ), **spine of the sphenoid**, **groove for the auditory tube** (between petrous temporal and greater wing).
+- **Pharyngeal tubercle** on the basilar occipital (attachment of the pharyngeal raphe).
+# Clinical significance
+- **Mandibular nerve block** at the foramen ovale; **trigeminal rhizotomy** via the foramen ovale for neuralgia.
+- **Nasopharyngeal carcinoma** spreads through the foramen lacerum/ovale → cranial nerve palsies (V, VI).
+- Skull base fractures, juvenile nasopharyngeal angiofibroma.
+? What passes through the foramen ovale? = The mandibular nerve (V3), lesser petrosal nerve, accessory meningeal artery and emissary veins.
+? What passes through the foramen spinosum? = The middle meningeal artery.
+! The internal carotid artery enters the skull through the… = Carotid canal | Foramen ovale | Jugular foramen | Foramen spinosum = It runs over the foramen lacerum.
+
+@ 3
+# Posterior part of the inferior surface of the skull
+- From the foramen magnum to the **superior nuchal lines**; mainly the **occipital bone** and the **petrous and mastoid parts of the temporal**.
+- **Foramen magnum**: **medulla oblongata** (with meninges), **vertebral arteries**, **spinal roots of CN XI**, anterior and posterior spinal arteries, tectorial membrane, apical and alar ligaments.
+- **Occipital condyles** (articulate with the atlas); **hypoglossal canal** (above each condyle): **CN XII**; **condylar canal** (emissary vein).
+- **Jugular foramen** (between petrous temporal and occipital): **CN IX, X, XI**, **internal jugular vein** (sigmoid sinus), inferior petrosal sinus.
+- **Stylomastoid foramen** (between styloid and mastoid): **facial nerve (VII)**, stylomastoid artery.
+- **Styloid process**, **mastoid process** (SCM, splenius, longissimus), **mastoid notch** (posterior digastric), **mastoid foramen** (emissary vein).
+- **External occipital protuberance** and crest, **superior** and **inferior nuchal lines** (neck muscle attachments).
+# Clinical significance
+- **Jugular foramen syndrome** (Vernet: IX, X, XI) from glomus jugulare tumours, fractures.
+- **Facial nerve injury** at the stylomastoid foramen in **infants** (mastoid not yet developed: forceps delivery).
+- **Foramen magnum herniation** (coning) of the cerebellar tonsils (raised ICP; lumbar puncture risk); Chiari malformation.
+- Mastoiditis (air cells) spreading to the sigmoid sinus.
+? What passes through the jugular foramen? = CN IX, X, XI and the internal jugular vein (sigmoid sinus), inferior petrosal sinus.
+? Through which foramen does the facial nerve leave the skull? = The stylomastoid foramen.
+! Why is the facial nerve vulnerable in newborns at the stylomastoid foramen? = The mastoid process is not yet developed | The foramen is larger | The nerve is outside the skull earlier | The parotid is absent = It lies superficially.
+
+@ 4
+# Anterior cranial fossa
+- **Floor**: **orbital plates of the frontal bone** (over the orbits), **cribriform plate of the ethmoid** (middle), **lesser wings** and the front of the **body of the sphenoid** (jugum).
+- **Boundary with the middle fossa**: posterior borders of the lesser wings, **anterior clinoid processes**, **limbus of the sphenoid** (front of the chiasmatic sulcus).
+- **Features**: **crista galli** (attachment of the falx cerebri), **foramen caecum** (emissary vein, in children), **cribriform foramina** (**olfactory nerve fibres**, CN I), **anterior and posterior ethmoidal foramina** (ethmoidal nerves and vessels), frontal crest.
+- **Contents**: **frontal lobes**, **olfactory bulbs and tracts**.
+# Clinical significance
+- **Fracture of the cribriform plate**: **CSF rhinorrhoea** (clear nasal fluid with glucose/β2-transferrin), **anosmia** (torn olfactory fibres), risk of **meningitis**, **periorbital ecchymosis** ("raccoon eyes").
+- **Olfactory groove meningioma**: anosmia, frontal personality changes (Foster Kennedy syndrome).
+- **Frontal sinus** infection spreading to the meninges or frontal lobe (abscess).
+- Nasal surgery near the thin cribriform plate (iatrogenic CSF leak).
+? What forms the floor of the anterior cranial fossa? = Orbital plates of the frontal bone, cribriform plate of the ethmoid and lesser wings of the sphenoid.
+? What passes through the cribriform plate? = Olfactory nerve fibres (CN I).
+! A cribriform plate fracture typically causes… = CSF rhinorrhoea and anosmia | Battle sign | Facial palsy | Deafness = Middle fossa fractures cause otorrhoea.
+
+@ 5
+# Middle cranial fossa
+- Butterfly-shaped: central **body of the sphenoid** (sella turcica) and lateral parts (greater wings, squamous and **petrous temporal**).
+- **Boundaries**: front: lesser wings, anterior clinoids; back: **superior border of the petrous temporal**, **dorsum sellae**.
+- **Central part**: **sella turcica** (hypophyseal fossa with the pituitary), tuberculum sellae, **chiasmatic sulcus**, **optic canals** (**CN II**, **ophthalmic artery**).
+- **Lateral part foramina**:
+- **Superior orbital fissure**: **III, IV, V1** (lacrimal, frontal, nasociliary), **VI**, ophthalmic veins, sympathetic fibres.
+- **Foramen rotundum**: **V2**.
+- **Foramen ovale**: **V3**. **Foramen spinosum**: middle meningeal artery.
+- **Foramen lacerum**, **carotid canal**, **trigeminal impression** (trigeminal ganglion), **hiatus for the greater and lesser petrosal nerves**, **arcuate eminence** (superior canal), **tegmen tympani** (roof of the middle ear).
+- **Cavernous sinuses** on each side of the sella.
+- **Contents**: **temporal lobes**, pituitary, cavernous sinuses.
+# Clinical significance
+- **Pituitary adenoma**: compresses the chiasm → **bitemporal hemianopia**; transsphenoidal surgery.
+- **Middle fossa fracture** (petrous): **CSF otorrhoea**, haemotympanum, **Battle sign**, facial nerve palsy, deafness.
+- **Superior orbital fissure syndrome** (III, IV, V1, VI); **extradural haematoma** (middle meningeal artery under the pterion).
+? What passes through the superior orbital fissure? = CN III, IV, V1 branches, VI, ophthalmic veins.
+? What visual defect does a pituitary tumour cause? = Bitemporal hemianopia (compression of the optic chiasm).
+! The maxillary nerve leaves the middle cranial fossa through the… = Foramen rotundum | Foramen ovale | Superior orbital fissure | Foramen spinosum = To the pterygopalatine fossa.
+
+@ 6
+# Posterior cranial fossa
+- The largest and deepest; formed by the **occipital bone**, petrous and mastoid **temporal**, dorsum sellae, parts of the parietals.
+- **Features**:
+- **Clivus** (basilar occipital + dorsum sellae): the brainstem rests on it.
+- **Foramen magnum**; **hypoglossal canal** (XII); **jugular foramen** (IX, X, XI, IJV).
+- **Internal acoustic meatus**: **facial (VII)**, **vestibulocochlear (VIII)** nerves, intermediate nerve, **labyrinthine artery**.
+- **Grooves** for the **transverse**, **sigmoid**, superior and inferior **petrosal sinuses**; **internal occipital protuberance** (confluence of sinuses), internal occipital crest (falx cerebelli).
+- Roof: **tentorium cerebelli** (separates it from the cerebrum; **tentorial notch** for the midbrain).
+- **Contents**: **cerebellum**, **pons**, **medulla**, CN V–XII.
+# Clinical significance
+- **Vestibular schwannoma (acoustic neuroma)** at the **cerebellopontine angle**: unilateral deafness, tinnitus, imbalance, later V and VII.
+- **Tentorial herniation** (uncus → **III palsy**: dilated pupil) and **tonsillar herniation** (foramen magnum: respiratory arrest).
+- Posterior fossa tumours in children (medulloblastoma) → hydrocephalus.
+- **Chiari malformation**, basilar skull fractures, sigmoid sinus thrombosis (mastoiditis).
+? What passes through the internal acoustic meatus? = The facial and vestibulocochlear nerves and the labyrinthine artery.
+? What lies in the cerebellopontine angle? = CN VII and VIII (site of vestibular schwannoma).
+! The tentorium cerebelli separates the… = Cerebellum from the occipital lobes | Two cerebral hemispheres | Frontal from temporal lobes | Medulla from the spinal cord = It forms the roof of the posterior fossa.
+
+@ 7
+# Dural venous sinuses
+- Venous channels between the **periosteal and meningeal layers of the dura**; **no valves**, no muscle; drain the brain, meninges, skull and CSF (**arachnoid granulations**) to the **internal jugular vein**.
+- **Superior sagittal** (upper border of the falx; receives arachnoid granulations) → **confluence of sinuses**.
+- **Inferior sagittal** (lower free border of the falx) + **great cerebral vein (Galen)** → **straight sinus** → confluence.
+- **Transverse sinuses** → **sigmoid sinuses** (S-shaped groove in the mastoid) → **internal jugular vein** at the jugular foramen.
+- **Occipital** sinus.
+- **Cavernous sinuses** (beside the sella): receive the **ophthalmic veins** and sphenoparietal sinus; drain to the **superior** (→ transverse) and **inferior petrosal** sinuses (→ IJV); linked across by intercavernous sinuses; **basilar plexus**.
+- **Cavernous sinus contents**: **internal carotid artery** and **CN VI** pass **through**; **III, IV, V1, V2** in its **lateral wall**.
+# Clinical significance
+- **Cavernous sinus thrombosis**: infection from the "**danger triangle**" of the face (facial vein ↔ ophthalmic veins ↔ sinus, valveless): proptosis, ophthalmoplegia (**VI first**), sensory loss V1/V2.
+- **Carotid–cavernous fistula**: pulsating exophthalmos.
+- **Venous sinus thrombosis** (pregnancy, contraceptives, dehydration): headache, seizures, raised ICP.
+- **Emissary veins** link scalp infections to the sinuses; sigmoid sinus thrombosis from mastoiditis.
+? Which structures run through (not in the wall of) the cavernous sinus? = The internal carotid artery and the abducent nerve (VI).
+? How can a facial infection reach the cavernous sinus? = Through valveless connections from the facial vein to the ophthalmic veins.
+! The sigmoid sinus drains into the… = Internal jugular vein | External jugular vein | Superior petrosal sinus | Straight sinus = At the jugular foramen.
+
+@ 8
+# Petrous part of the temporal bone
+- Pyramid between the sphenoid and occipital, apex pointing **anteromedially** (to the foramen lacerum).
+- Contains the **inner ear** (cochlea, vestibule, semicircular canals: bony labyrinth), the **middle ear** (tympanic cavity), the **internal acoustic meatus**, the **facial canal**, the **carotid canal**.
+- **Surfaces**: **anterior** (middle cranial fossa: **arcuate eminence**, **tegmen tympani**, trigeminal impression, hiatuses of the petrosal nerves), **posterior** (posterior fossa: internal acoustic meatus), **inferior** (carotid canal, jugular fossa, styloid, stylomastoid foramen).
+- **Borders**: superior (superior petrosal sinus, tentorium), posterior (inferior petrosal sinus).
+- One of the **densest bones** of the body.
+# Mastoid part
+- Behind the external acoustic meatus; **mastoid process** (develops after birth, by about 2 years: pull of SCM); **mastoid air cells** and the **mastoid antrum** (connected to the middle ear by the **aditus**); **suprameatal (MacEwen) triangle**: surface landmark of the antrum.
+- Attachments: SCM, splenius capitis, longissimus capitis, posterior digastric (mastoid notch).
+# Clinical significance
+- **Mastoiditis** (from otitis media): spreads to the **sigmoid sinus** (thrombosis), meninges, **temporal lobe abscess** (through the thin tegmen), cerebellar abscess; **mastoidectomy** through MacEwen's triangle.
+- **Petrous fractures**: longitudinal (conductive deafness, ossicular damage) or transverse (sensorineural deafness, **facial palsy**).
+- **Petrous apicitis** (**Gradenigo syndrome**: otitis, VI palsy, V pain).
+? What is the surface landmark of the mastoid antrum? = The suprameatal (MacEwen) triangle.
+? Name the triad of Gradenigo syndrome. = Otitis media, abducent nerve palsy and trigeminal (retro-orbital) pain.
+! Infection spreading through the tegmen tympani reaches the… = Middle cranial fossa (temporal lobe) | Posterior fossa (cerebellum) | Orbit | Nasopharynx = The tegmen is the thin roof of the middle ear.
+
+@ 9
+# Mandible
+- The largest and strongest bone of the face; the only movable skull bone.
+- **Body**: horseshoe; **alveolar part** (lower teeth), **base**; **mental protuberance** and **mental tubercles**; **mental foramen** (below the **2nd premolar**): **mental nerve and vessels**; inner surface: **mylohyoid line**, **submandibular fossa** (below) and **sublingual fossa** (above), **mental spines (genial tubercles)**: genioglossus and geniohyoid, **digastric fossa**.
+- **Ramus**: **coronoid process** (temporalis), **condylar process** (head and neck; **pterygoid fovea**: lateral pterygoid), **mandibular notch**, **angle** (masseter outside, medial pterygoid inside).
+- **Mandibular foramen** (inner ramus): **inferior alveolar nerve and vessels** → mandibular canal; guarded by the **lingula** (sphenomandibular ligament); **mylohyoid groove**.
+- Development: **membrane bone** around Meckel's cartilage (1st arch); two halves fuse at the **symphysis** in the 1st year. With age: alveolar resorption after tooth loss, angle becomes more obtuse.
+# Clinical significance
+- **Fractures**: often **two places** (ring-like: e.g. one side at the angle and the other at the condylar neck or body); weak points: **condylar neck**, **angle** (third molar), canine region (long root), mental foramen.
+- **Inferior alveolar nerve injury** (fracture, third molar removal): numb lower lip and chin.
+- **Dislocation** of the TMJ; **inferior alveolar nerve block** at the mandibular foramen.
+? What passes through the mental foramen? = The mental nerve and vessels.
+? Where is the mandibular foramen? = On the inner surface of the ramus, guarded by the lingula.
+! Why does the mandible often fracture in two places? = It forms a ring with the skull base | It is a weak bone | It has two separate halves in adults | The condyles are fused = A blow to one side transfers force.
+
+@ 10
+# Temporal fossa
+- On the side of the skull above the zygomatic arch.
+- **Boundaries**: **superior temporal line** (above and behind), **frontal process of the zygomatic** and zygomatic process of the frontal (front), **zygomatic arch** (lateral, below; communicates with the infratemporal fossa deep to it).
+- **Floor**: parts of the frontal, parietal, **greater wing of the sphenoid**, squamous temporal: they meet at the **pterion** (H-shaped).
+- **Contents**: **temporalis** muscle and fascia, **deep temporal nerves and vessels**, **superficial temporal artery** and **auriculotemporal nerve** (superficial), zygomaticotemporal nerve.
+# Infratemporal fossa
+- Below the temporal fossa, **behind the maxilla**, deep to the ramus.
+- **Boundaries**: lateral: **ramus** of the mandible; medial: **lateral pterygoid plate**; front: **posterior surface of the maxilla**; roof: infratemporal surface of the **greater wing of the sphenoid** (foramen ovale, spinosum).
+- **Contents**: **lateral and medial pterygoid** muscles, lower temporalis; **maxillary artery** (1st and 2nd parts); **pterygoid venous plexus**; **mandibular nerve (V3)** and branches (**inferior alveolar**, **lingual**, buccal, auriculotemporal), **chorda tympani** (joins the lingual), **otic ganglion**.
+# Clinical significance
+- **Pterion**: **middle meningeal artery** → **extradural haematoma**.
+- **Pterygoid venous plexus**: route of infection to the cavernous sinus; puncture during **posterior superior alveolar nerve block** (haematoma).
+- **Inferior alveolar nerve block**; infections spread from molars into the fossa (trismus).
+? What forms the medial wall of the infratemporal fossa? = The lateral pterygoid plate.
+? Which bones meet at the pterion? = Frontal, parietal, greater wing of the sphenoid and squamous temporal.
+! The chorda tympani joins which nerve in the infratemporal fossa? = Lingual nerve | Inferior alveolar nerve | Buccal nerve | Auriculotemporal nerve = Carrying taste and submandibular secretomotor fibres.
+
+@ 11
+# Pterygopalatine fossa
+- A small pyramidal space **behind the maxilla**, below the apex of the orbit; a crossroads of the head.
+- **Boundaries**: front: **maxillary tuberosity** (posterior maxilla); back: **pterygoid process** of the sphenoid; medial: **perpendicular plate of the palatine bone**; roof: body of the sphenoid; lateral: opens via the **pterygomaxillary fissure** into the infratemporal fossa.
+- **Communications** (7):
+- **Middle cranial fossa**: **foramen rotundum** (V2).
+- **Foramen lacerum** region: **pterygoid canal** (nerve of the pterygoid canal = greater petrosal + deep petrosal).
+- **Orbit**: **inferior orbital fissure** (infraorbital, zygomatic nerves).
+- **Nasal cavity**: **sphenopalatine foramen** (sphenopalatine artery, nasopalatine and posterior nasal nerves).
+- **Oral cavity**: **greater palatine canal** (greater and lesser palatine nerves and vessels).
+- **Infratemporal fossa**: pterygomaxillary fissure (maxillary artery enters).
+- **Nasopharynx**: palatovaginal (pharyngeal) canal.
+# Contents
+- **Maxillary nerve (V2)** and its branches, **pterygopalatine ganglion** (parasympathetic: secretomotor to the **lacrimal gland** and nasal/palatal glands, from VII via the greater petrosal nerve), **third part of the maxillary artery** (sphenopalatine, descending palatine, infraorbital, posterior superior alveolar arteries).
+# Clinical significance
+- **Posterior epistaxis** from the sphenopalatine artery: endoscopic ligation.
+- **Juvenile nasopharyngeal angiofibroma** spreads here; tumour spread along nerves.
+- **Maxillary nerve block** through the greater palatine canal; **sphenopalatine ganglion block** for cluster headaches.
+? Which ganglion lies in the pterygopalatine fossa? = The pterygopalatine ganglion.
+? What connects the pterygopalatine fossa with the nasal cavity? = The sphenopalatine foramen.
+! Which gland receives secretomotor fibres from the pterygopalatine ganglion? = Lacrimal gland | Parotid gland | Submandibular gland | Sublingual gland = Via the zygomatic and lacrimal nerves.
+
+@ 12
+# Nasal cavity
+- From the **nostrils (nares)** to the **choanae**; divided by the **nasal septum** (perpendicular plate of the ethmoid, **vomer**, **septal cartilage**).
+- **Lateral wall**: **superior**, **middle** and **inferior conchae** (turbinates) with the **meatuses** below them:
+- **Sphenoethmoidal recess**: **sphenoid sinus**.
+- **Superior meatus**: **posterior ethmoidal** cells.
+- **Middle meatus**: **frontal** (via the frontonasal duct), **maxillary** and **anterior ethmoidal** sinuses: **semilunar hiatus**, **ethmoidal bulla** (middle cells), uncinate process (**ostiomeatal complex**).
+- **Inferior meatus**: **nasolacrimal duct**.
+- **Roof**: cribriform plate (olfactory area, upper part); **floor**: hard palate.
+- **Mucosa**: **olfactory** (roof) and **respiratory** (warms, humidifies, filters air; erectile venous plexuses on the conchae).
+- **Blood**: **sphenopalatine**, anterior and posterior **ethmoidal**, greater palatine, **superior labial** (septal branch), facial: they meet at **Kiesselbach's plexus** (**Little's area**) on the anterior septum. **Nerves**: CN I (smell), V1 (anterior ethmoidal), V2.
+# Clinical significance
+- **Epistaxis**: about **90% from Little's area** (anterior, controlled by pressure); posterior bleeds from the sphenopalatine artery.
+- **Deviated septum**, nasal polyps, **septal haematoma** (drain: risk of cartilage necrosis, saddle nose).
+- **Ostiomeatal complex** blockage → sinusitis (functional endoscopic sinus surgery).
+- Nasal fractures; danger area of the face.
+? Where do most nosebleeds come from? = Kiesselbach's plexus (Little's area) on the anterior nasal septum.
+? What opens into the inferior meatus? = The nasolacrimal duct.
+! Which sinuses drain into the middle meatus? = Frontal, maxillary and anterior ethmoidal | Sphenoid | Posterior ethmoidal only | Mastoid air cells = Through the semilunar hiatus.
+
+@ 13
+# Paranasal sinuses
+- Air-filled spaces in the **frontal, ethmoid, sphenoid** bones and the **maxillae**, lined with respiratory mucosa; lighten the skull, resonate the voice, humidify air.
+- **Maxillary sinus**: the largest (about 15 mL); pyramid in the body of the maxilla; **roof = orbital floor** (infraorbital nerve), **floor = alveolar process** (roots of the **upper molars and premolars**); ostium **high on the medial wall** (poor drainage) → middle meatus. Present at birth.
+- **Frontal sinus**: in the frontal bone behind the brow ridges; drains via the **frontonasal duct** into the middle meatus; develops after about 7 years.
+- **Ethmoidal cells** (anterior, middle, posterior): **labyrinth** between the orbit and nasal cavity; **lamina papyracea** (thin orbital wall); present at birth.
+- **Sphenoid sinus**: in the sphenoid body below the **sella turcica**; near the **optic nerve**, **cavernous sinuses**, **internal carotid**; drains into the sphenoethmoidal recess.
+- **Nerves**: V1 (frontal, ethmoidal, sphenoid) and V2 (maxillary).
+# Clinical significance
+- **Sinusitis**: maxillary most common (ostium high up; **dental infection**); facial pain worse bending forward.
+- **Ethmoiditis** in children → **orbital cellulitis** (through the lamina papyracea).
+- **Frontal sinusitis** → osteomyelitis (Pott puffy tumour), meningitis, brain abscess.
+- **Oroantral fistula** after upper molar extraction; **transsphenoidal approach** to the pituitary.
+- **Blow-out fracture** into the maxillary sinus.
+? Why does the maxillary sinus drain poorly? = Its ostium is high on the medial wall.
+? Which sinus infection in children spreads easily to the orbit? = Ethmoidal (through the thin lamina papyracea).
+! Which sinus is used for surgical access to the pituitary gland? = Sphenoid sinus | Frontal sinus | Maxillary sinus | Ethmoidal cells = The transsphenoidal approach.
+
+@ 14
+# Orbit
+- A four-sided **pyramid**: base = orbital opening (front), apex = **optic canal** (back).
+- **Walls**:
+- **Roof**: orbital plate of the frontal + lesser wing of the sphenoid (anterior fossa above).
+- **Floor**: **maxilla** (with zygomatic and palatine): above the maxillary sinus; **infraorbital groove/canal**.
+- **Medial wall**: **frontal process of maxilla, lacrimal bone (lacrimal fossa), lamina papyracea of the ethmoid** (thinnest), body of the sphenoid.
+- **Lateral wall**: **zygomatic** + **greater wing of the sphenoid** (strongest).
+- **Openings**: **optic canal** (CN II, ophthalmic artery), **superior orbital fissure** (III, IV, V1 branches, VI, superior ophthalmic vein), **inferior orbital fissure** (infraorbital nerve and vessels, zygomatic nerve, inferior ophthalmic vein branch), **nasolacrimal canal**, ethmoidal foramina, supraorbital notch.
+- **Contents**: **eyeball**, **extraocular muscles** (four recti from the **common tendinous ring**, superior and inferior oblique, levator palpebrae superioris), **fat**, **ophthalmic artery** (from the internal carotid), ophthalmic veins, nerves, **lacrimal gland** (upper lateral), ciliary ganglion.
+# Clinical significance
+- **Blow-out fracture** of the floor or medial wall: **diplopia on upward gaze** (inferior rectus entrapment), enophthalmos, **numb cheek** (infraorbital nerve).
+- **Orbital cellulitis** (ethmoiditis), **thyroid eye disease** (proptosis), retrobulbar haemorrhage (emergency).
+- **Orbital apex syndrome** (II, III, IV, V1, VI).
+? Which is the thinnest wall of the orbit? = The medial wall (lamina papyracea of the ethmoid).
+? What passes through the optic canal? = The optic nerve and the ophthalmic artery.
+! In an orbital floor blow-out fracture, numbness of the cheek is due to injury of the… = Infraorbital nerve | Supraorbital nerve | Zygomatic branch of VII | Lacrimal nerve = It runs in the floor.
+
+@ 15
+# External ear
+- **Auricle (pinna)**: elastic cartilage (except the **lobule**); **external acoustic meatus**: about **2.5 cm**, S-shaped: outer **1/3 cartilaginous** (hair, **ceruminous glands**), inner **2/3 bony**; pull the auricle **up and back** in adults (**down and back** in children) to straighten it for otoscopy.
+- **Tympanic membrane**: oblique, pearly grey; **pars tensa** and **pars flaccida** (above the lateral process of malleus); **umbo** (tip of the handle of malleus), **cone of light** (anteroinferior).
+- **Sensation**: **auriculotemporal (V3)**, **great auricular** (C2–C3), **vagus (Arnold's nerve)**: cough reflex when cleaning the ear; facial nerve branch.
+# Middle ear (tympanic cavity)
+- Air space in the petrous temporal: **roof**: **tegmen tympani**; **floor**: jugular bulb; **lateral**: tympanic membrane; **medial**: **promontory** (basal turn of the cochlea), **oval** and **round windows**, prominence of the **facial canal**; **anterior**: **auditory tube** and carotid canal; **posterior**: **aditus** to the mastoid antrum, pyramid (stapedius).
+- **Ossicles**: **malleus**, **incus**, **stapes** (footplate in the oval window); muscles: **tensor tympani** (V3) and **stapedius** (VII): dampen loud sounds.
+- **Chorda tympani** crosses the membrane's inner surface; **tympanic plexus** (IX).
+- **Auditory tube**: about 3.5 cm, equalises pressure; **shorter, wider, more horizontal in children**.
+# Clinical significance
+- **Otitis media** (children), effusion; **perforation**; spread to mastoid, meninges, facial nerve.
+- **Otitis externa**, wax impaction; **otosclerosis** (stapes fixation: conductive deafness).
+- **Referred ear pain** (V3, IX, X, C2–C3): teeth, tonsils, larynx.
+? Which nerve causes coughing when the ear canal is touched? = The auricular branch of the vagus (Arnold's nerve).
+? What lies on the medial wall of the middle ear? = The promontory, oval and round windows, and the facial canal.
+! Children get more middle ear infections because their auditory tube is… = Shorter, wider and more horizontal | Longer and narrower | Closed at birth | Lined by squamous epithelium = Infection rises easily from the nasopharynx.
+
+@ 16
+# Superficial musculoaponeurotic system (SMAS)
+- A fibromuscular layer in the face, continuous with the **platysma** below, the **temporoparietal fascia** and **galea aponeurotica** above; it encloses and links the **muscles of facial expression**.
+- Lies between the subcutaneous fat and the deep fascia (parotid-masseteric fascia); the **facial nerve branches run deep to it** (they enter muscles from their deep surface, except buccinator, levator anguli oris and mentalis).
+- **Muscles of facial expression** (2nd arch, **facial nerve**): around the **orbit** (orbicularis oculi: closes the eye; corrugator supercilii), **nose** (nasalis, procerus), **mouth** (**orbicularis oris**, **buccinator**, zygomaticus major and minor, levator labii superioris, levator and depressor anguli oris, risorius, mentalis, depressor labii inferioris), **scalp** (occipitofrontalis), **ear**, **platysma**.
+- They attach to the **skin**: produce expression; the **modiolus** at the angle of the mouth.
+# Clinical significance
+- **Facial nerve palsy**:
+- **Lower motor neuron** (Bell's palsy, parotid tumour, temporal bone fracture): **whole half of the face** paralysed (forehead included), cannot close the eye (**Bell's phenomenon**), drooping mouth, ± hyperacusis, taste loss.
+- **Upper motor neuron** (stroke): **lower face only** (forehead spared: bilateral cortical supply).
+- **Facelift (SMAS lift)**: tightening the SMAS; danger to the **facial nerve branches** deep to it (especially temporal and marginal mandibular).
+- **Botulinum toxin** for wrinkles; facial lacerations (repair muscles).
+? Why is the forehead spared in an upper motor neuron facial palsy? = The forehead receives bilateral cortical innervation.
+? Where do the facial nerve branches run in relation to the SMAS? = Deep to it.
+! Inability to close the eye in Bell's palsy is due to paralysis of… = Orbicularis oculi | Levator palpebrae superioris | Superior rectus | Corrugator supercilii = Supplied by the facial nerve.
+
+@ 17
+# Sternocleidomastoid (SCM)
+- **Origin**: **sternal head** (manubrium, front) and **clavicular head** (medial third of the clavicle); the **lesser supraclavicular fossa** lies between the heads (over the internal jugular vein).
+- **Insertion**: **mastoid process** and lateral half of the **superior nuchal line**.
+- **Innervation**: **accessory nerve (CN XI)** (motor) + **C2–C3** (proprioception). **Blood**: occipital, superior thyroid, posterior auricular arteries.
+- **Enclosed** in the **investing layer** of deep cervical fascia; divides the neck into the **anterior** and **posterior triangles**.
+# Actions
+- One side: **tilts the head to the same side** and **rotates the face to the opposite side** (looks up).
+- Both: **flex the neck** (head forward), extend the head at the atlanto-occipital joint; accessory muscle of **inspiration** (lifts the sternum).
+# Relations
+- Covers the **carotid sheath**; the **external jugular vein** crosses it; **great auricular** and transverse cervical nerves curve around its posterior border (**Erb's point**: nerve block).
+# Torticollis (wry neck)
+- **Congenital muscular torticollis**: fibrosis/shortening of SCM (birth injury, intrauterine position; "SCM tumour" of infancy): head **tilted to the affected side**, **chin turned to the opposite side**; physiotherapy, surgery if needed (risk of facial asymmetry, plagiocephaly).
+- **Spasmodic torticollis** (cervical dystonia): botulinum toxin.
+- Acquired: Grisel syndrome (atlanto-axial subluxation after infection), trauma, ocular (IV palsy: head tilt).
+? Which nerve supplies sternocleidomastoid? = The accessory nerve (CN XI).
+? In right congenital torticollis, where does the chin point? = To the left (opposite side), with the head tilted right.
+! When the right SCM contracts alone, the face turns to the… = Left and upward | Right and downward | Straight down | Right and upward = And the head tilts to the right.
+
+@ 18
+# Scalene muscles
+- **Scalenus anterior**: from the **anterior tubercles of C3–C6** transverse processes → **scalene tubercle of the 1st rib**.
+- **Scalenus medius**: from the posterior tubercles of **C2–C7** → **1st rib** behind the subclavian groove.
+- **Scalenus posterior**: from C4–C6 → **2nd rib**.
+- **Innervation**: ventral rami of the cervical nerves (C3–C8). **Actions**: **raise the 1st and 2nd ribs** (accessory **inspiration**), flex the neck to the same side.
+# Key relations of scalenus anterior
+- **In front**: **phrenic nerve** (descends on it under the prevertebral fascia), **subclavian vein**, transverse cervical and suprascapular arteries, internal jugular vein (above).
+- **Behind**: **subclavian artery** (2nd part) and the **roots/trunks of the brachial plexus**, between scalenus anterior and medius (**interscalene triangle**: with the 1st rib as the base).
+# Thoracic outlet syndrome
+- Compression of the **lower trunk of the brachial plexus (C8–T1)** ± **subclavian artery** (rarely vein) in the interscalene triangle, costoclavicular space or under pectoralis minor.
+- Causes: **cervical rib** (or fibrous band from C7), hypertrophied scalenes, clavicle fracture callus, poor posture.
+- **Signs**: pain and tingling along the **medial forearm and hand** (C8–T1), wasting of small hand muscles; arterial: cold, pale hand, weak radial pulse with the arm raised (**Adson test**); venous: swelling (Paget–Schroetter).
+- Treatment: physiotherapy; removal of the cervical rib / first rib, scalenotomy.
+? Which nerve lies on the front of scalenus anterior? = The phrenic nerve.
+? What passes between scalenus anterior and medius? = The subclavian artery and the brachial plexus.
+! A cervical rib typically compresses the… = Lower trunk of the brachial plexus (C8–T1) | Upper trunk (C5–C6) | Phrenic nerve | Vagus nerve = Symptoms in the medial forearm and hand.
+
+@ 19
+# Suprahyoid muscles
+- **Digastric**: **posterior belly** (mastoid notch; **facial nerve**) and **anterior belly** (digastric fossa of the mandible; **nerve to mylohyoid, V3**), joined by an **intermediate tendon** held to the hyoid by a fibrous loop. Raises the hyoid; opens the mouth.
+- **Stylohyoid**: from the styloid → hyoid (split around the digastric tendon); **facial nerve**; pulls the hyoid up and back.
+- **Mylohyoid**: from the **mylohyoid line** → midline raphe and hyoid: **floor of the mouth**; **nerve to mylohyoid (V3)**; raises the floor and tongue in swallowing.
+- **Geniohyoid**: from the **inferior mental spine** → hyoid body, above mylohyoid; **C1 fibres via the hypoglossal nerve**; pulls the hyoid forward (widens the pharynx).
+# Actions
+- **Raise the hyoid and larynx** during **swallowing** and speech.
+- When the hyoid is fixed by the infrahyoids: **depress the mandible** (open the mouth against resistance).
+# Clinical significance
+- Swallowing disorders (dysphagia) after nerve injury, stroke.
+- The digastric is a key **surgical landmark**: the **posterior belly** lies over the **carotid arteries, IJV, XI, XII** (the "resident's friend").
+- Two triangles bounded by the digastric: **submandibular** and **submental**.
+? Which nerve supplies the posterior belly of the digastric? = The facial nerve.
+? Which suprahyoid muscle is supplied by C1 via the hypoglossal nerve? = Geniohyoid.
+! The mylohyoid muscle is supplied by the… = Nerve to mylohyoid (V3) | Facial nerve | Hypoglossal nerve | Ansa cervicalis = A branch of the inferior alveolar nerve.
+
+@ 20
+# Infrahyoid (strap) muscles
+- **Superficial layer**:
+- **Sternohyoid**: manubrium and clavicle → body of the hyoid.
+- **Omohyoid**: **inferior belly** from the upper border of the scapula (near the suprascapular notch) → **intermediate tendon** (held to the clavicle by a fascial sling, over the IJV) → **superior belly** to the hyoid. Divides the triangles of the neck.
+- **Deep layer**:
+- **Sternothyroid**: manubrium → oblique line of the thyroid cartilage (limits upward thyroid enlargement).
+- **Thyrohyoid**: oblique line of the thyroid cartilage → hyoid; **C1 via the hypoglossal nerve**.
+- **Innervation**: **ansa cervicalis** (C1–C3), except thyrohyoid (C1 via XII). The ansa: **superior root** (C1, runs with XII, descends on the carotid sheath) and **inferior root** (C2–C3); lies on the carotid sheath.
+# Actions
+- **Depress the hyoid and larynx** after swallowing and in speech; fix the hyoid for the suprahyoids (opening the mouth); omohyoid tenses the fascia over the IJV (keeps it open).
+# Clinical significance
+- **Thyroidectomy**: strap muscles are separated in the midline (or divided high to protect their nerves, which enter **low**).
+- A goitre grows **downward** (retrosternal) because sternothyroid limits upward growth.
+- **Ansa cervicalis** used for nerve repair (reinnervation of a paralysed vocal fold).
+? What nerve loop supplies most infrahyoid muscles? = The ansa cervicalis (C1–C3).
+? Where does the inferior belly of omohyoid arise? = The upper border of the scapula near the suprascapular notch.
+! Strap muscles should be divided high during thyroid surgery because… = Their nerves enter in the lower part | The ansa runs above them | They have no nerve supply | The thyroid is above the hyoid = This preserves innervation.
+
+@ 21
+# Cervical fasciae
+- **Superficial cervical fascia**: subcutaneous tissue with the **platysma**, superficial veins (external and anterior jugular), cutaneous nerves, superficial nodes.
+- **Deep cervical fascia** (3 layers + carotid sheath):
+- **Investing layer**: surrounds the whole neck; splits to enclose **SCM** and **trapezius**, the **parotid** and **submandibular** glands; forms the roof of the triangles; attached above to the mandible, mastoid, nuchal line; below to the clavicle, manubrium (**suprasternal space** of Burns), scapular spine.
+- **Pretracheal layer**: **muscular part** (around the infrahyoid muscles) and **visceral part** (around the **thyroid** gland, trachea, oesophagus; **buccopharyngeal fascia** behind the pharynx); extends into the superior mediastinum (fibrous pericardium).
+- **Prevertebral layer**: in front of the vertebral column and muscles (longus colli, scalenes, deep neck muscles); covers the **phrenic nerve**, **brachial plexus roots** (extends into the axilla as the **axillary sheath**), **sympathetic trunk** (on its front); **alar fascia** in front of it.
+- **Carotid sheath**: **common/internal carotid artery** (medial), **internal jugular vein** (lateral), **vagus nerve** (behind, between); ansa cervicalis on it, sympathetic trunk behind; deep cervical nodes along it.
+# Clinical significance
+- **The thyroid moves with swallowing** (pretracheal fascia attached to the larynx).
+- **Spaces** between the layers guide infections: **retropharyngeal → danger space → posterior mediastinum** (to the diaphragm); pretracheal space → anterior mediastinum; carotid sheath → mediastinum.
+- **Superficial infections** limited by the investing layer; **neck dissection** follows the fascial planes.
+? What does the carotid sheath contain? = The common/internal carotid artery, internal jugular vein and vagus nerve.
+? Why does the thyroid move with swallowing? = It is enclosed in the pretracheal fascia attached to the larynx.
+! The "danger space" lies between the… = Alar and prevertebral fasciae | Investing and pretracheal fasciae | Platysma and skin | Carotid sheath and SCM = It extends down to the diaphragm.
+
+@ 22
+# Common carotid artery
+- **Right**: from the **brachiocephalic trunk** behind the right sternoclavicular joint.
+- **Left**: directly from the **arch of the aorta** (has a **thoracic part** in the superior mediastinum).
+- **Course in the neck**: in the **carotid sheath**, with the IJV lateral and the vagus behind; under SCM, then in the **carotid triangle**; divides at the **upper border of the thyroid cartilage (C3–C4)** into **internal** and **external carotid** arteries.
+- **No branches** in the neck (except the terminal ones).
+- **Carotid sinus** (dilatation at the bifurcation/origin of ICA: **baroreceptor**, IX) and **carotid body** (chemoreceptor for O₂, CO₂, pH: IX, X).
+# Relations
+- **Behind**: transverse processes of C4–C6 (**carotid tubercle of C6**, Chassaignac: compress the artery here), sympathetic trunk, prevertebral muscles, inferior thyroid artery.
+- **Medial**: larynx, trachea, pharynx, oesophagus, thyroid lobe, recurrent laryngeal nerve.
+- **In front**: SCM, omohyoid, sternohyoid/sternothyroid, ansa cervicalis.
+# Clinical significance
+- **Carotid pulse** (in shock, felt longest); auscultation for **bruits**.
+- **Atherosclerosis at the bifurcation**: **TIA, stroke, amaurosis fugax** → Doppler, **carotid endarterectomy** or stenting.
+- **Carotid sinus massage** (SVT; caution in the elderly); **carotid sinus hypersensitivity** (syncope).
+- Compression against the C6 tubercle to control bleeding.
+? Where does the left common carotid artery arise? = Directly from the arch of the aorta.
+? Against which structure can the common carotid be compressed? = The carotid (Chassaignac) tubercle of C6.
+! Atherosclerosis most often affects the carotid at the… = Bifurcation | Origin from the aorta | Carotid canal | Ophthalmic branch = Causing TIA and stroke.
+
+@ 23
+# External carotid artery
+- From the bifurcation (C3–C4) to the **neck of the mandible**, where it ends in the **parotid gland** as the **superficial temporal** and **maxillary** arteries.
+- At first **anteromedial** to the internal carotid, then lateral; crossed by the **hypoglossal nerve**, digastric posterior belly and stylohyoid; separated from the ICA by the **styloid process**, styloglossus, stylopharyngeus, IX, pharyngeal branch of X.
+# Branches (8: "Some Anatomists Like Freaking Out Poor Medical Students")
+- **Anterior**: **superior thyroid**, **lingual**, **facial**.
+- **Medial**: **ascending pharyngeal**.
+- **Posterior**: **occipital**, **posterior auricular**.
+- **Terminal**: **maxillary**, **superficial temporal**.
+# Anastomoses
+- **Across the midline** (left and right branches: thyroid, lingual, facial, occipital): ligation on one side does not stop bleeding.
+- **With the internal carotid**: **facial (angular) ↔ dorsal nasal/ophthalmic**; supraorbital/supratrochlear ↔ superficial temporal; ethmoidal ↔ sphenopalatine in the nose (Kiesselbach).
+- **With the subclavian**: superior thyroid ↔ **inferior thyroid** (thyrocervical trunk); occipital ↔ deep cervical/vertebral.
+# Clinical significance
+- **Ligation** of the external carotid (severe bleeding from the face, tongue, nose) is possible: collaterals.
+- The anastomoses provide **collateral flow to the brain** when the ICA is blocked (via the ophthalmic artery: reversed flow).
+- **Superficial temporal pulse** (in front of the tragus); temporal arteritis (biopsy).
+? Where does the external carotid artery end? = Behind the neck of the mandible in the parotid gland (superficial temporal and maxillary arteries).
+? How can the external carotid supply the brain when the internal carotid is blocked? = Through facial/angular anastomoses with the ophthalmic artery.
+! Which branch of the external carotid arises from its medial side? = Ascending pharyngeal | Superior thyroid | Occipital | Facial = The only medial branch.
+
+@ 24
+# Superior thyroid artery
+- The **first anterior branch** of the external carotid (just below the greater horn of the hyoid), sometimes from the common carotid bifurcation.
+- **Course**: down and forward, deep to the infrahyoid muscles, to the **upper pole of the thyroid lobe**; runs with the **external laryngeal nerve** (the nerve is close behind it near the upper pole).
+- **Branches**:
+- **Infrahyoid** branch.
+- **Sternocleidomastoid** branch.
+- **Superior laryngeal artery** (with the internal laryngeal nerve through the thyrohyoid membrane).
+- **Cricothyroid** branch (across the cricothyroid membrane: may bleed in cricothyroidotomy).
+- **Glandular branches**: anterior (along the upper border of the isthmus) and posterior.
+# Anastomoses
+- With the opposite superior thyroid (across the isthmus).
+- With the **inferior thyroid artery** (thyrocervical trunk, subclavian): **external carotid ↔ subclavian** link.
+- With the **thyroidea ima** (when present: from the brachiocephalic trunk or arch, about 10%).
+# Clinical significance
+- **Thyroidectomy**: the superior thyroid artery is **ligated close to the gland** (at the upper pole) to protect the **external laryngeal nerve** (loss of high pitch, voice fatigue: important for singers).
+- **Superior pedicle** bleeding after surgery → neck haematoma (airway compression: open the wound).
+- Thyroid artery embolisation in hyperthyroidism (rare).
+? From which artery does the superior thyroid artery arise? = The external carotid (its first anterior branch).
+? Which nerve is at risk when ligating the superior thyroid artery? = The external laryngeal nerve.
+! The superior thyroid artery anastomoses with the inferior thyroid artery, which comes from the… = Thyrocervical trunk (subclavian) | Internal carotid | Facial artery | Vertebral artery = Linking carotid and subclavian systems.
+
+@ 25
+# Lingual artery
+- From the **external carotid** at the level of the **greater horn of the hyoid** (often a common linguofacial trunk).
+- **Course**: forms an upward loop (crossed by the **hypoglossal nerve**), then passes **deep to hyoglossus** (the hypoglossal nerve and lingual vein lie **superficial** to hyoglossus: a key landmark), then forward along the underside of the tongue as the **deep lingual artery** to the tip.
+- **Branches**: **suprahyoid**, **dorsal lingual** (posterior tongue, tonsil), **sublingual** (sublingual gland, floor of mouth), **deep lingual** (profunda linguae).
+# Lingual veins
+- **Deep lingual vein** (visible under the tongue beside the frenulum), **dorsal lingual veins**, **vena comitans of the hypoglossal nerve** → **lingual vein** → **internal jugular vein** (often via the common facial vein).
+# Anastomoses
+- Across the midline only slightly (median septum): the tongue can be divided in the midline with little bleeding.
+- With the **facial artery** (submental, sublingual branches).
+# Clinical significance
+- **Bleeding from the tongue** (bites, trauma, cancer surgery): **ligation of the lingual artery** in the **Pirogov triangle** (bounded by the intermediate tendon of digastric, the posterior border of mylohyoid and the hypoglossal nerve; floor: hyoglossus).
+- **Sublingual drug absorption** via the deep lingual veins.
+- Haematoma of the floor of the mouth (dental implants damaging sublingual branches) → airway obstruction.
+? What muscle separates the lingual artery from the hypoglossal nerve? = Hyoglossus (artery deep, nerve superficial).
+? Where can the lingual artery be ligated? = In the Pirogov triangle.
+! The lingual artery arises from the external carotid at the level of the… = Greater horn of the hyoid | Angle of the mandible | Cricoid cartilage | Mastoid process = Sometimes from a linguofacial trunk.
+
+@ 26
+# Facial artery
+- From the **external carotid** just above the lingual (or a linguofacial trunk).
+- **Neck part**: deep to the posterior digastric and stylohyoid, **grooves the submandibular gland**; branches: **ascending palatine** (soft palate, **tonsil**), **tonsillar** (main supply of the palatine tonsil), glandular, **submental**.
+- **Face part**: curves over the **lower border of the mandible at the anterior border of masseter** (pulse here), runs tortuously upward toward the medial angle of the eye: **inferior labial**, **superior labial** (septal branch: Little's area), **lateral nasal**, **angular artery** (ends by anastomosing with the **dorsal nasal branch of the ophthalmic**).
+# Facial vein
+- Begins as the **angular vein** at the medial eye, runs **behind the artery**, straighter; joins the anterior division of the retromandibular vein → **common facial vein** → **internal jugular vein**.
+- **No valves**; connects to the **cavernous sinus** through the **superior ophthalmic vein** and via the **deep facial vein** → **pterygoid plexus**.
+# Anastomoses
+- Facial ↔ ophthalmic (ICA); left ↔ right labial arteries (coronary arterial ring of the lips); facial ↔ transverse facial, infraorbital, mental.
+# Clinical significance
+- **Danger triangle** of the face (nose bridge to corners of the mouth): infections (squeezed pimples, boils) → **cavernous sinus thrombosis**.
+- Facial pulse at the mandible; **lip wounds** bleed from both sides (compress both).
+- **Tonsillectomy** bleeding (tonsillar branch).
+? Where can the facial pulse be felt? = Where the artery crosses the lower border of the mandible at the front of masseter.
+? Why are infections in the "danger triangle" of the face dangerous? = The facial vein connects without valves to the cavernous sinus.
+! The facial artery ends as the… = Angular artery | Superficial temporal artery | Infraorbital artery | Submental artery = Anastomosing with the ophthalmic artery.
+
+@ 27
+# Internal carotid artery (ICA)
+- From the common carotid bifurcation (C3–C4); the main supply of the **brain** and **eye**.
+- **Cervical part**: **no branches**; in the carotid sheath, first posterolateral then medial to the external carotid; behind: sympathetic trunk; crossed by XII.
+- **Petrous part**: through the **carotid canal** (horizontal then medial), over the **foramen lacerum**: caroticotympanic branches.
+- **Cavernous part**: inside the **cavernous sinus** (with VI), the **carotid siphon** (S-shape): hypophyseal branches.
+- **Cerebral part**: pierces the dura, gives the **ophthalmic artery**, **posterior communicating**, **anterior choroidal**; ends as the **anterior and middle cerebral arteries**.
+- Part of the **circle of Willis** (with the vertebrobasilar system).
+# Anastomoses
+- **Circle of Willis**: anterior communicating (left ↔ right ICA), posterior communicating (ICA ↔ posterior cerebral).
+- **Ophthalmic** ↔ external carotid branches (angular, superficial temporal, maxillary): collateral route.
+# Clinical significance
+- **Stenosis at the origin** → TIA, **amaurosis fugax** (ophthalmic artery emboli: transient monocular blindness), stroke (MCA territory: contralateral weakness, aphasia).
+- **Carotid dissection** (neck trauma, pain + **Horner syndrome**).
+- **Carotid–cavernous fistula** (pulsating exophthalmos, VI palsy).
+- **Berry aneurysms** at junctions of the circle (posterior communicating aneurysm → **CN III palsy** with a dilated pupil); subarachnoid haemorrhage.
+? Does the internal carotid artery give branches in the neck? = No.
+? What is the first intracranial branch of the internal carotid? = The ophthalmic artery.
+! A posterior communicating artery aneurysm typically compresses the… = Oculomotor nerve (III) | Abducent nerve | Optic chiasm | Trochlear nerve = Causing a dilated pupil.
+
+@ 28
+# Maxillary artery
+- The larger terminal branch of the external carotid, from behind the **neck of the mandible** (in the parotid); runs forward through the **infratemporal fossa** (superficial or deep to the **lateral pterygoid**) into the **pterygopalatine fossa** via the pterygomaxillary fissure.
+- **Three parts** (by the lateral pterygoid):
+- **1st (mandibular) part** (behind the neck of the mandible): **deep auricular**, **anterior tympanic**, **middle meningeal** (through the **foramen spinosum**), accessory meningeal, **inferior alveolar** (mandibular canal → teeth, mental artery).
+- **2nd (pterygoid) part**: muscular branches: **deep temporal**, **pterygoid**, **masseteric**, **buccal**.
+- **3rd (pterygopalatine) part**: **posterior superior alveolar**, **infraorbital** (→ anterior and middle superior alveolar, face), **descending palatine** (greater and lesser palatine), artery of the pterygoid canal, pharyngeal, **sphenopalatine** (main artery of the nasal cavity).
+# Clinical significance
+- **Middle meningeal artery**: under the **pterion** → **extradural haematoma** after a blow to the temple (lucid interval, biconvex on CT): emergency burr hole.
+- **Sphenopalatine artery**: **posterior epistaxis**: endoscopic ligation or embolisation; maxillary artery ligation for severe nosebleeds.
+- **Inferior alveolar artery** bleeding in third molar extraction; dental anaesthesia near these vessels.
+? Which branch of the maxillary artery causes an extradural haematoma? = The middle meningeal artery.
+? Which branch is the main artery of the nasal cavity? = The sphenopalatine artery.
+! The middle meningeal artery enters the skull through the… = Foramen spinosum | Foramen ovale | Foramen rotundum | Foramen lacerum = Behind the foramen ovale.
+
+@ 29
+# Superficial temporal artery
+- The smaller terminal branch of the external carotid, from the **parotid gland** behind the neck of the mandible.
+- Crosses the **zygomatic arch** **in front of the tragus** (pulse) with the **auriculotemporal nerve** (behind it) and the superficial temporal vein; divides into **frontal** and **parietal** branches in the scalp.
+- **Branches**: **transverse facial** (below the zygomatic arch, parallel to the parotid duct), middle temporal, zygomatico-orbital, anterior auricular.
+# Posterior auricular artery
+- Posterior branch of the ECA above the digastric; runs behind the ear between the auricle and mastoid: scalp behind the ear, auricle, **stylomastoid artery** (facial nerve, middle ear).
+# Occipital artery
+- Posterior branch of the ECA (opposite the facial artery); runs along the lower border of the **posterior belly of digastric**, in the **occipital groove** of the mastoid, under SCM, splenius; pierces the trapezius attachment to the **scalp of the back of the head** (with the **greater occipital nerve**); sternocleidomastoid branches, descending branch (anastomoses with deep cervical and vertebral: **ECA ↔ subclavian**).
+# Ascending pharyngeal artery
+- The smallest branch, from the **medial side** near the bifurcation; runs up on the pharynx to the skull base: **pharynx, tonsil, soft palate, middle ear, meninges** (through the jugular foramen, hypoglossal canal).
+# Clinical significance
+- **Giant cell (temporal) arteritis**: tender, thick, pulseless superficial temporal artery, headache, jaw claudication, risk of **blindness** → steroids, **temporal artery biopsy**.
+- Superficial temporal pulse (anaesthetists); flaps for scalp reconstruction; scalp wounds bleed a lot (vessels held open by dense tissue).
+? Where is the superficial temporal pulse felt? = In front of the tragus over the zygomatic arch.
+? Which nerve accompanies the occipital artery to the scalp? = The greater occipital nerve.
+! Biopsy of the superficial temporal artery is done to diagnose… = Giant cell (temporal) arteritis | Migraine | Carotid dissection | Trigeminal neuralgia = Risk of blindness if untreated.
+
+@ 30
+# Subclavian artery
+- **Right**: from the **brachiocephalic trunk** behind the right sternoclavicular joint. **Left**: from the **arch of the aorta** (has a thoracic part).
+- Arches over the **cervical pleura** and the **1st rib**; divided by **scalenus anterior** into **three parts**; becomes the **axillary artery** at the **lateral border of the 1st rib**.
+# Branches ("VIT C, D")
+- **1st part** (medial to scalenus anterior): **Vertebral**, **Internal thoracic**, **Thyrocervical trunk**.
+- **2nd part** (behind): **Costocervical trunk**.
+- **3rd part** (lateral): **Dorsal scapular** artery (inconstant).
+# Relations
+- In front: **scalenus anterior**, **phrenic nerve** (on the muscle), **subclavian vein** (in front of scalenus anterior), IJV, vagus (right: with the **right recurrent laryngeal nerve** hooking under the artery), sympathetic ansa subclavia.
+- Behind: **cervical pleura** and lung apex, brachial plexus lower trunk.
+# Anastomoses
+- **Scapular anastomosis** (with the axillary), **internal thoracic ↔ intercostals / inferior epigastric**, **inferior ↔ superior thyroid** (ECA), **vertebrals** (basilar), deep cervical ↔ occipital.
+# Clinical significance
+- **Subclavian steal syndrome**: stenosis of the 1st part **before the vertebral origin** → blood flows **backward down the vertebral artery** to the arm when it exercises → dizziness, syncope; BP difference between arms.
+- **Thoracic outlet syndrome** (cervical rib); **central lines** (subclavian vein: risk of arterial puncture, **pneumothorax**).
+- Pressure point above the clavicle (against the 1st rib).
+? Which muscle divides the subclavian artery into three parts? = Scalenus anterior.
+? What is subclavian steal syndrome? = Reversed vertebral artery flow because of a proximal subclavian stenosis.
+! Which branch arises from the second part of the subclavian artery? = Costocervical trunk | Vertebral artery | Internal thoracic artery | Thyrocervical trunk = The first part gives the other three.
+
+@ 31
+# Vertebral artery
+- The **first branch** of the subclavian artery (1st part); four parts:
+- **V1 (pre-foraminal)**: from the subclavian to the **transverse foramen of C6** (between longus colli and scalenus anterior).
+- **V2 (foraminal)**: up through the **transverse foramina of C6–C1** (with the vertebral veins and sympathetic plexus).
+- **V3 (atlantic/suboccipital)**: winds behind the **lateral mass of the atlas** in the groove on the posterior arch, in the **suboccipital triangle**; pierces the **posterior atlanto-occipital membrane** and dura.
+- **V4 (intracranial)**: through the **foramen magnum**, around the medulla; the two arteries join at the **lower border of the pons** → **basilar artery**.
+- **Branches**: spinal (radicular) branches, muscular, meningeal; **anterior spinal** and **posterior spinal** arteries; **posterior inferior cerebellar artery (PICA)**.
+# Anastomoses
+- **Basilar → posterior cerebral arteries** → **circle of Willis** (posterior communicating ↔ ICA); with the **occipital artery** (ECA) and deep cervical (costocervical) in the neck.
+# Clinical significance
+- **Vertebrobasilar insufficiency**: dizziness, vertigo, double vision, ataxia, drop attacks (worse with head rotation: cervical osteophytes).
+- **Vertebral artery dissection** (neck manipulation, trauma): neck pain + posterior circulation stroke.
+- **PICA occlusion** → **lateral medullary (Wallenberg) syndrome**: dysphagia, hoarseness, ipsilateral face and contralateral body pain/temperature loss, Horner, ataxia.
+- **Subclavian steal**; injury in C-spine fractures through transverse foramina.
+? Through which transverse foramina does the vertebral artery usually pass? = C6 to C1.
+? Where do the two vertebral arteries join? = At the lower border of the pons, forming the basilar artery.
+! Occlusion of PICA causes… = Lateral medullary (Wallenberg) syndrome | Bitemporal hemianopia | Pure motor stroke | Broca's aphasia = A posterior circulation stroke.
+
+@ 32
+# Thyrocervical trunk
+- Short trunk from the **first part of the subclavian artery**, at the medial border of scalenus anterior.
+- **Branches**:
+- **Inferior thyroid artery**: up along the medial border of scalenus anterior, then medially **behind the carotid sheath** (and in front of the vertebral artery) to the back of the thyroid; crosses the **recurrent laryngeal nerve** (variable relation: in front, behind or between branches). Branches: **ascending cervical** (along the phrenic nerve), **inferior laryngeal** (with the recurrent nerve), pharyngeal, tracheal, oesophageal, glandular (also **parathyroids**).
+- **Suprascapular artery**: across scalenus anterior and the phrenic nerve, behind the clavicle, **over the superior transverse scapular ligament** (nerve passes below) → supraspinous and infraspinous fossae (scapular anastomosis).
+- **Transverse cervical artery** (superficial cervical): across the posterior triangle → trapezius (**superficial branch**), and **deep branch** (= dorsal scapular when not separate) along the medial border of the scapula.
+# Costocervical trunk
+- From the **second part** of the subclavian (behind scalenus anterior); arches back over the cervical pleura to the neck of the 1st rib:
+- **Deep cervical artery**: back of the neck (anastomoses with the occipital artery).
+- **Supreme (superior) intercostal artery**: **1st and 2nd posterior intercostal** arteries.
+# Clinical significance
+- **Thyroidectomy**: ligate the inferior thyroid artery **away from the gland** (or ligate its branches close to the gland, preserving the parathyroid supply) to avoid the **recurrent laryngeal nerve**.
+- Collateral pathways in coarctation and subclavian occlusion.
+? Which branch of the thyrocervical trunk is closely related to the recurrent laryngeal nerve? = The inferior thyroid artery.
+? What does the supreme intercostal artery supply? = The first two posterior intercostal spaces.
+! The suprascapular artery passes the scapular notch… = Above the superior transverse scapular ligament | Below the ligament with the nerve | Through the spinoglenoid notch only | Through the quadrangular space = "Army goes over the bridge, Navy goes under".
+
+@ 33
+# Internal thoracic (mammary) artery
+- From the **inferior surface of the first part of the subclavian** artery, opposite the thyrocervical trunk.
+- Descends behind the **clavicle**, the **1st costal cartilage** and the upper 6 costal cartilages, about **1–2 cm lateral to the sternum**, in front of the pleura (later transversus thoracis); crossed near its origin by the **phrenic nerve**.
+- Ends in the **6th intercostal space** as the **superior epigastric** (into the rectus sheath) and **musculophrenic** arteries.
+- **Branches**: **pericardiacophrenic** (with the phrenic nerve), mediastinal, thymic, **anterior intercostal arteries** (spaces 1–6), **perforating branches** (2nd–4th: **breast**).
+# Anastomoses
+- **Anterior ↔ posterior intercostal** arteries (aorta).
+- **Superior epigastric ↔ inferior epigastric** (external iliac): subclavian–iliac link.
+- Musculophrenic ↔ lower intercostals and phrenic arteries.
+# Clinical significance
+- **Coronary artery bypass grafting**: the **left internal thoracic artery (LIMA) to LAD**: best long-term patency (resists atherosclerosis).
+- **Coarctation of the aorta**: enlarged internal thoracic and intercostal arteries carry blood around the block → **rib notching**, collaterals over the back.
+- Injury in **sternotomy**, sternal fractures, chest drains placed too medially; perforators in **breast reconstruction** (DIEP flap uses the internal thoracic as the recipient).
+? Where does the internal thoracic artery end? = In the 6th intercostal space as the superior epigastric and musculophrenic arteries.
+? Why is the left internal thoracic artery used in CABG? = It has excellent long-term patency and lies close to the LAD.
+! The internal thoracic artery arises from the… = First part of the subclavian artery | Arch of the aorta | Thyrocervical trunk | Axillary artery = From its inferior surface.
+
+@ 34
+# Internal jugular vein (IJV)
+- Begins at the **jugular foramen** as the continuation of the **sigmoid sinus** (with the **superior bulb**); descends in the **carotid sheath**, **lateral** to the internal and common carotids, with the vagus behind between them; under SCM; ends behind the **sternoclavicular joint** by joining the **subclavian vein** → **brachiocephalic vein** (with the **inferior bulb** and a valve above it).
+- **Tributaries**: **inferior petrosal sinus**, **pharyngeal veins**, **common facial vein**, **lingual veins**, **superior and middle thyroid veins**; on the left the **thoracic duct**, on the right the **right lymphatic duct** enters at the **venous angle** (jugulo-subclavian junction).
+- **Deep cervical lymph nodes** lie along it (**jugulodigastric**, **jugulo-omohyoid**).
+# Relations
+- In the upper neck: **CN IX, X, XI, XII** close by; behind: transverse processes, sympathetic trunk; in front: SCM, omohyoid; at its lower end it lies under the **lesser supraclavicular fossa** (between the two heads of SCM).
+# Clinical significance
+- **Central venous catheterisation**: **right IJV** preferred (straight path to the SVC and right atrium); landmarks: **apex of the triangle between the two heads of SCM**, lateral to the carotid pulse, aiming to the ipsilateral nipple; now **ultrasound-guided**. Risks: carotid puncture, **pneumothorax**, air embolism (head down position).
+- **Jugular venous pressure (JVP)**: seen in the IJV (right heart pressure).
+- **IJV thrombosis** (lines, Lemierre syndrome); **radical neck dissection** removes it (preserve at least one side).
+? Where does the internal jugular vein begin? = At the jugular foramen, continuing the sigmoid sinus.
+? Why is the right IJV preferred for central lines? = It runs in a straight line to the SVC and right atrium.
+! The internal jugular vein lies in relation to the common carotid artery… = Lateral | Medial | Directly in front | Behind the vertebral column = Both in the carotid sheath.
+
+@ 35
+# External jugular vein (EJV)
+- Formed **behind the angle of the mandible** (in or below the parotid) by the **posterior division of the retromandibular vein** + the **posterior auricular vein**.
+- Runs **superficially across SCM** (obliquely, under the platysma), toward the middle of the clavicle; pierces the deep fascia in the posterior triangle about 2–3 cm above the clavicle; ends in the **subclavian vein**.
+- **Tributaries**: posterior external jugular, **transverse cervical**, **suprascapular**, **anterior jugular** veins.
+- Has valves (not always competent) near its end; the deep fascia keeps it open where it pierces it.
+# Anterior jugular vein
+- Begins near the **hyoid** from submandibular veins; descends close to the midline; above the sternum the two veins are joined by the **jugular venous arch** in the **suprasternal space (of Burns)**; turns laterally deep to SCM into the **external jugular** (or subclavian) vein.
+# Clinical significance
+- **Visible EJV distension** when the patient is lying flat at 45°: raised right heart pressure (**heart failure**, tamponade, SVC obstruction); but the **JVP** is better judged on the internal jugular.
+- **Peripheral venous access** in emergencies (EJV cannulation).
+- **Air embolism** if the EJV is cut where it pierces the deep fascia (held open, negative pressure in inspiration).
+- **Tracheostomy**: the jugular venous arch lies in the suprasternal region (bleeding).
+? How is the external jugular vein formed? = By the posterior division of the retromandibular vein and the posterior auricular vein.
+? Where do the two anterior jugular veins join? = In the jugular venous arch, in the suprasternal space.
+! Cutting the external jugular vein where it pierces the deep fascia risks… = Air embolism | Facial palsy | Horner syndrome | Hoarseness = The fascia holds the wall open.
+
+@ 36
+# Lymph nodes of the head and neck
+- **Superficial ring** at the junction of head and neck ("pericervical collar"): **occipital**, **mastoid (retroauricular)**, **parotid (preauricular)**, **submandibular**, **submental**, **buccal**.
+- **Superficial cervical**: along the external and anterior jugular veins.
+- **Deep cervical nodes**: along the **internal jugular vein**, receive **all lymph** of the head and neck directly or via the ring:
+- **Jugulodigastric** node (below the posterior digastric): **tonsil**, tongue: "tonsillar node".
+- **Jugulo-omohyoid** node (above the omohyoid tendon): **tongue**.
+- **Deep visceral groups**: prelaryngeal (Delphian), pretracheal, paratracheal, **retropharyngeal**.
+- Efferents → **jugular lymph trunk** → **thoracic duct** (left) or **right lymphatic duct**.
+# Clinical levels (neck dissection)
+- **I** submental/submandibular; **II** upper jugular; **III** middle jugular; **IV** lower jugular; **V** posterior triangle; **VI** central (anterior) compartment; VII superior mediastinum.
+# Clinical significance
+- **Lymphadenopathy**: infection (tonsillitis, dental), **lymphoma**, **metastasis** (head and neck squamous carcinoma, thyroid cancer, nasopharyngeal).
+- **Virchow's node** (**left supraclavicular**, Troisier sign): **gastric** or abdominal cancer spreading via the thoracic duct.
+- **Tuberculous lymphadenitis** (scrofula, cold abscess); posterior triangle nodes (rubella, nasopharyngeal cancer).
+- **Neck dissection** (radical, modified) for cancer.
+? Which node drains the palatine tonsil? = The jugulodigastric node.
+? What is Virchow's node? = An enlarged left supraclavicular node from abdominal (often gastric) cancer.
+! All lymph from the head and neck finally drains through the… = Deep cervical nodes along the IJV | Submental nodes | Occipital nodes | Axillary nodes = Then the jugular trunk.
+
+@ 37
+# Oculomotor nerve (CN III)
+- **Nuclei** in the **midbrain** (superior colliculus level): **somatic motor** + **Edinger–Westphal** (parasympathetic).
+- Emerges in the **interpeduncular fossa**, passes **between the posterior cerebral and superior cerebellar arteries**, near the **posterior communicating artery**; runs in the **lateral wall of the cavernous sinus**; enters the orbit through the **superior orbital fissure** (within the common tendinous ring) as **superior** and **inferior divisions**.
+- **Supplies**: **levator palpebrae superioris**, **superior, medial, inferior recti**, **inferior oblique**; **parasympathetic** via the **ciliary ganglion** → **sphincter pupillae** (constriction) and **ciliary muscle** (accommodation).
+- Parasympathetic fibres lie **on the surface** of the nerve.
+# Trochlear nerve (CN IV)
+- Nucleus in the midbrain (inferior colliculus level); the **only nerve to emerge from the back** of the brainstem and the only one to **cross completely**; the **longest intracranial course** (thinnest); lateral wall of the cavernous sinus; superior orbital fissure **outside** the tendinous ring.
+- **Supplies**: **superior oblique** (eye **down and in**; intorsion).
+# Abducent nerve (CN VI)
+- Nucleus in the **pons** (under the facial colliculus); emerges at the pontomedullary junction; long course over the **petrous apex** (Dorello canal); runs **through the cavernous sinus** beside the ICA; superior orbital fissure (within the ring).
+- **Supplies**: **lateral rectus** (abduction).
+# Clinical significance
+- **III palsy**: eye **"down and out"**, **ptosis**, **dilated pupil** (compressive: **PComm aneurysm**, uncal herniation); **pupil-sparing** in diabetes (ischaemia of the core).
+- **IV palsy**: vertical diplopia worse **going down stairs**/reading; **head tilt** away from the lesion.
+- **VI palsy**: eye turned in, cannot abduct, horizontal diplopia: a **false localising sign** of **raised ICP**; cavernous sinus lesions.
+? What is the position of the eye in a complete oculomotor palsy? = Down and out, with ptosis and a dilated pupil.
+? Which cranial nerve emerges from the back of the brainstem? = The trochlear nerve (CN IV).
+! Raised intracranial pressure often first affects the… = Abducent nerve | Trochlear nerve | Oculomotor nerve | Optic nerve = Long intracranial course: a false localising sign.
+
+@ 38
+# Trigeminal nerve (CN V): fibres and nuclei
+- **Fibre types**: **general somatic afferent** (sensation of the face, scalp, eye, nose, mouth, teeth, meninges) and **special visceral (branchial) efferent** (muscles of the **1st pharyngeal arch**).
+- **Sensory nuclei**: **mesencephalic** (proprioception: muscles of mastication; jaw jerk), **principal (chief) sensory** in the pons (touch), **spinal nucleus** (medulla to C2: **pain and temperature**).
+- **Motor nucleus** in the **pons** (medial to the principal sensory nucleus).
+- Cell bodies of sensory fibres in the **trigeminal (semilunar, Gasserian) ganglion** (except proprioception: mesencephalic nucleus).
+# Two roots: origin, course, relations
+- Both roots emerge from the **lateral (anterolateral) surface of the pons** (middle cerebellar peduncle junction): large **sensory root** and small **motor root** (medial, above).
+- Run forward over the **apex of the petrous temporal** (under the superior petrosal sinus, past the attachment of the tentorium) into the middle cranial fossa.
+- The sensory root expands into the **trigeminal ganglion** in **Meckel's cave** (a dural pouch, **trigeminal cave**) on the **trigeminal impression** of the petrous apex, **lateral to the cavernous sinus** and internal carotid; it gives **V1, V2, V3**.
+- The **motor root** passes **under (deep to) the ganglion** and joins **V3** only, leaving through the **foramen ovale**.
+# Clinical significance
+- **Trigeminal neuralgia** (tic douloureux): brief electric pain in V2/V3 territory, triggered by touch/chewing; often a **vascular loop** (superior cerebellar artery) on the root → carbamazepine, **microvascular decompression**, ganglion procedures through the foramen ovale.
+- **Herpes zoster** in the ganglion; **cerebellopontine angle** tumours; petrous apicitis (Gradenigo).
+- Testing: facial sensation, **corneal reflex** (V1 in, VII out), **jaw jerk** (V3 both ways), jaw deviation **toward the weak side** on opening.
+? Where is the trigeminal ganglion? = In Meckel's cave on the trigeminal impression of the petrous apex.
+? Which division carries the motor root? = The mandibular division (V3).
+! On opening the mouth, the jaw deviates toward the side of a… = Trigeminal motor lesion (weak lateral pterygoid) | Facial nerve lesion on that side | Hypoglossal lesion | Opposite side always = The healthy lateral pterygoid pushes it over.
+
+@ 39
+# Ophthalmic nerve (V1)
+- **Sensory only**; the smallest division; runs forward in the **lateral wall of the cavernous sinus** (below III and IV); just before the **superior orbital fissure** divides into three branches:
+- **Lacrimal nerve** (outside the tendinous ring): lacrimal gland area, lateral upper eyelid, conjunctiva; carries **secretomotor fibres to the lacrimal gland** (from VII via the zygomatic branch of V2).
+- **Frontal nerve** (outside the ring, on levator): **supraorbital** (forehead, scalp to the vertex, frontal sinus) and **supratrochlear** nerves.
+- **Nasociliary nerve** (inside the ring): **long ciliary nerves** (cornea, **sympathetic** to dilator pupillae), sensory root to the **ciliary ganglion** (short ciliary nerves), **posterior** and **anterior ethmoidal** nerves (sinuses, nasal cavity, **external nasal**: skin of the **tip of the nose**), **infratrochlear** nerve.
+- Also a **tentorial (meningeal) branch** (supratentorial dura).
+# Territory
+- Forehead and scalp to the vertex, upper eyelid, **cornea**, conjunctiva, dorsum and **tip of the nose**, frontal, ethmoid and sphenoid sinuses.
+# Clinical significance
+- **Corneal reflex**: touching the cornea (nasociliary, **V1**: afferent) → blinking of both eyes (**VII**: efferent).
+- **Herpes zoster ophthalmicus**: rash on the forehead; **Hutchinson sign** (vesicles on the **tip of the nose**: nasociliary involvement) → high risk of **eye involvement** (keratitis): urgent ophthalmology.
+- **Supraorbital and supratrochlear nerve blocks** (forehead surgery); referred pain from the meninges (headache) via tentorial branches.
+? Which branch of V1 carries the afferent limb of the corneal reflex? = The nasociliary nerve (long ciliary nerves).
+? What does a zoster rash on the tip of the nose suggest? = Nasociliary involvement with risk of eye disease (Hutchinson sign).
+! Which branch of V1 passes inside the common tendinous ring? = Nasociliary nerve | Frontal nerve | Lacrimal nerve | Supraorbital nerve = Lacrimal and frontal pass outside.
+
+@ 40
+# Maxillary nerve (V2)
+- **Sensory only**; runs in the **lateral wall of the cavernous sinus** (lowest), leaves the skull through the **foramen rotundum** into the **pterygopalatine fossa**, continues through the **inferior orbital fissure** as the **infraorbital nerve** (floor of the orbit: infraorbital groove → canal → **infraorbital foramen**).
+# Branches
+- **Meningeal** (middle cranial fossa).
+- **Ganglionic branches** to the **pterygopalatine ganglion**, distributing **orbital**, **nasal** (posterior superior nasal, **nasopalatine**: through the incisive canal), **palatine** (**greater** and **lesser palatine**: hard and soft palate) and **pharyngeal** branches.
+- **Zygomatic nerve** (zygomaticotemporal, zygomaticofacial; carries secretomotor fibres to the **lacrimal nerve**).
+- **Posterior superior alveolar** nerve (upper molars, maxillary sinus).
+- **Infraorbital nerve**: **middle** and **anterior superior alveolar** nerves (premolars, canine, incisors), then on the face: lower eyelid, side of the nose, **upper lip**, cheek.
+# Territory
+- Middle face: lower eyelid, cheek, side of the nose, **upper lip**, **upper teeth and gums**, palate, nasal cavity, maxillary sinus, nasopharynx.
+# Clinical significance
+- **Infraorbital nerve injury** in **zygomatic / orbital floor fractures**: numb cheek and upper lip.
+- **Maxillary sinusitis** → **toothache** in the upper teeth (shared nerves); dental anaesthesia (infiltration; infraorbital block).
+- Trigeminal neuralgia (often V2/V3).
+? Through which foramen does the maxillary nerve leave the skull? = The foramen rotundum.
+? Which nerves supply the upper teeth? = The posterior, middle and anterior superior alveolar nerves (V2).
+! Numbness of the cheek after an orbital floor fracture is due to injury of the… = Infraorbital nerve | Mental nerve | Zygomatic branch of VII | Buccal nerve of V3 = A branch of V2.
+
+@ 41
+# Mandibular nerve (V3)
+- **Mixed** (sensory + all motor fibres of V); formed by the sensory root and the **motor root** just below the **foramen ovale**, in the **infratemporal fossa** (between tensor veli palatini medially and lateral pterygoid laterally); the **otic ganglion** lies on its medial side.
+- **Main trunk branches**: **meningeal (nervus spinosus)** back through the foramen spinosum; **nerve to medial pterygoid** (also tensor tympani, tensor veli palatini).
+- **Anterior division** (mainly motor): **masseteric**, **deep temporal**, **nerve to lateral pterygoid**; **buccal nerve** (sensory: cheek skin and mucosa).
+- **Posterior division** (mainly sensory):
+- **Auriculotemporal nerve** (two roots around the **middle meningeal artery**): TMJ, ear, temple; carries **parotid secretomotor** fibres (IX → otic ganglion).
+- **Lingual nerve**: anterior 2/3 of the tongue (general sensation), floor of the mouth, lingual gums; joined by the **chorda tympani (VII)**: taste and **submandibular/sublingual** secretomotor fibres (submandibular ganglion).
+- **Inferior alveolar nerve**: through the mandibular foramen → lower teeth; **nerve to mylohyoid** (mylohyoid, anterior digastric); ends as the **mental nerve** (chin, lower lip).
+# Clinical significance
+- **Inferior alveolar nerve block** (lower teeth): numb lower lip and tongue (lingual too).
+- **Lingual nerve injury** in **third molar extraction** (lies against the lingual cortical bone): numb tongue, taste loss.
+- Mental nerve injury in mandibular fractures/implants; ear pain referred from lower teeth or TMJ (auriculotemporal).
+? Which two roots of V3 surround the middle meningeal artery? = The two roots of the auriculotemporal nerve.
+? Which nerve joins the lingual nerve to carry taste? = The chorda tympani.
+! Lingual nerve injury is a risk of… = Lower third molar extraction | Parotidectomy | Thyroidectomy | Tonsillectomy only = It lies close to the lingual side of the third molar.
+
+@ 42
+# Facial nerve (CN VII) and intermediate nerve
+- **Motor root** (branchial efferent: muscles of the **2nd arch**) + **nervus intermedius** (taste, parasympathetic, some general sensation).
+- **Nuclei**: **facial motor nucleus** (pons), **superior salivatory nucleus** (parasympathetic), **nucleus of the solitary tract** (taste), spinal nucleus of V (skin of the ear).
+- **Course**: from the **cerebellopontine angle** → **internal acoustic meatus** (with VIII) → **facial canal** in the petrous temporal: **labyrinthine segment** → **geniculate ganglion** (bend: **genu**; taste cell bodies) → tympanic segment (medial wall of the middle ear) → mastoid segment → **stylomastoid foramen** → **parotid gland** (between superficial and deep lobes) → 5 branches.
+# Branches
+- **In the canal**: **greater petrosal nerve** (from the geniculate ganglion: **lacrimal**, nasal, palatal glands via the pterygopalatine ganglion), **nerve to stapedius**, **chorda tympani** (taste of the **anterior 2/3 of the tongue**; **submandibular and sublingual glands** via the submandibular ganglion; crosses the tympanic membrane, joins the lingual nerve).
+- **After the foramen**: posterior auricular (occipitalis), posterior digastric, stylohyoid.
+- **In the parotid**: **temporal**, **zygomatic**, **buccal**, **marginal mandibular**, **cervical** ("To Zanzibar By Motor Car").
+# Clinical significance
+- **Lesion site** decides the signs: **internal meatus** (VII + VIII: deafness), **above the geniculate** (dry eye, hyperacusis, taste loss + palsy), **between stapedius and chorda** (hyperacusis + taste loss), **stylomastoid foramen / parotid** (face only).
+- **Bell's palsy** (LMN, whole half face), **Ramsay Hunt** (zoster of the geniculate: ear vesicles), parotid tumours/surgery, temporal bone fractures; **UMN** lesions spare the forehead.
+? Which branch of the facial nerve carries fibres to the lacrimal gland? = The greater petrosal nerve.
+? What does the chorda tympani carry? = Taste from the anterior 2/3 of the tongue and secretomotor fibres to the submandibular and sublingual glands.
+! A facial nerve lesion at the stylomastoid foramen causes… = Facial muscle paralysis only, with normal taste and tears | Loss of taste and tears | Deafness | Forehead sparing = Branches in the canal are spared.
+
+@ 43
+# Glossopharyngeal nerve (CN IX)
+- **Mixed**: motor (**stylopharyngeus**: 3rd arch), parasympathetic (**parotid**), visceral sensory (**carotid sinus and body**), general sensation and **taste of the posterior third of the tongue**, pharynx, tonsil, middle ear.
+- **Nuclei**: **nucleus ambiguus** (motor), **inferior salivatory** (parasympathetic), **solitary tract** (taste, visceral), spinal nucleus of V.
+- **Course**: emerges from the **medulla** (posterolateral sulcus, above X) → **jugular foramen** (superior and inferior ganglia) → descends between the **internal carotid and IJV** → curves forward around **stylopharyngeus** → between the superior and middle constrictors → tonsil and tongue.
+# Branches
+- **Tympanic nerve** (Jacobson) → **tympanic plexus** (middle ear) → **lesser petrosal nerve** → **otic ganglion** → **auriculotemporal** → **parotid gland**.
+- **Carotid sinus nerve** (Hering): baroreceptor and chemoreceptor reflexes.
+- **Pharyngeal branches** (sensory part of the **pharyngeal plexus**), **nerve to stylopharyngeus**, **tonsillar branches**, **lingual branches** (posterior third: taste and touch).
+# Clinical significance
+- **Gag reflex**: afferent **IX**, efferent **X**.
+- **Lesion** (jugular foramen syndrome, rarely alone): loss of gag reflex on that side, loss of taste/sensation on the posterior third, mild dysphagia.
+- **Glossopharyngeal neuralgia**: stabbing pain in the throat, tonsil, ear (swallowing triggers), sometimes with bradycardia/syncope.
+- **Ear pain after tonsillectomy** (tympanic branch, nerve in the tonsil bed).
+? Which nerve supplies the parotid gland with secretomotor fibres? = The glossopharyngeal nerve (via the lesser petrosal nerve and otic ganglion).
+? What is the only muscle supplied by CN IX? = Stylopharyngeus.
+! The afferent limb of the gag reflex is carried by the… = Glossopharyngeal nerve | Vagus nerve | Facial nerve | Hypoglossal nerve = The efferent limb is the vagus.
+
+@ 44
+# Vagus nerve (CN X)
+- The longest cranial nerve, with the widest distribution ("wanderer").
+- **Nuclei**: **nucleus ambiguus** (motor: pharynx, larynx, palate), **dorsal motor nucleus** (parasympathetic: thoracic and abdominal viscera), **solitary tract** (visceral sensation, taste of the epiglottis), spinal nucleus of V (ear).
+- **Course**: from the **medulla** (posterolateral sulcus) → **jugular foramen** (**superior** and **inferior (nodose) ganglia**) → down the neck **in the carotid sheath** (behind, between IJV and carotid) → thorax: **right** in front of the right subclavian, behind the root of the lung, on the oesophagus; **left** between the left common carotid and subclavian, **over the aortic arch**, behind the lung root → **oesophageal plexus** → **anterior (mainly left) and posterior (mainly right) vagal trunks** through the oesophageal hiatus → abdomen (to the **left colic flexure**).
+# Branches in the head and neck
+- **Meningeal**, **auricular** (Arnold: ear canal), **pharyngeal** (motor part of the **pharyngeal plexus**: constrictors, palate muscles except tensor, palatoglossus), **superior laryngeal** (**internal**: sensory above the cords; **external**: **cricothyroid**), cardiac branches, **recurrent laryngeal** (right: around the **subclavian**; left: around the **arch of the aorta**; ascend in the **tracheo-oesophageal groove**: intrinsic laryngeal muscles, sensation below the cords).
+# Clinical significance
+- **Lesion**: **uvula deviates to the healthy side**, nasal voice, dysphagia, **hoarseness**, absent gag (efferent), loss of cough reflex (aspiration).
+- **Recurrent laryngeal nerve injury** (thyroid surgery, **lung cancer**, **aortic aneurysm**, mitral stenosis (left atrium)): hoarseness.
+- **Vasovagal syncope**; vagal manoeuvres; **vagotomy** (old ulcer surgery); vagus nerve stimulation for epilepsy.
+? Around which vessel does the left recurrent laryngeal nerve loop? = The arch of the aorta.
+? To which side does the uvula deviate in a left vagus lesion? = To the right (the healthy side).
+! The vagal supply to the gut extends as far as the… = Left colic flexure (distal two-thirds of the transverse colon) | Rectum | Duodenum only | Sigmoid colon = Beyond, pelvic splanchnic nerves take over.
+
+@ 45
+# Accessory nerve (CN XI)
+- Classically two roots:
+- **Cranial root** (from the **nucleus ambiguus**): joins the **vagus** at the jugular foramen and is distributed with it (pharynx, larynx, palate): today considered part of the vagus.
+- **Spinal root** (the "true" XI): from the **spinal accessory nucleus** in the anterior horn of **C1–C5**; rootlets emerge between the anterior and posterior roots, unite and ascend **through the foramen magnum**, then leave the skull through the **jugular foramen**.
+- **Course in the neck**: behind the **posterior belly of digastric**, crosses (in front of or behind) the **IJV**, pierces and supplies **sternocleidomastoid**, then crosses the **posterior triangle** **superficially** (on levator scapulae, under the investing fascia), about **1/3 of the way down the posterior border of SCM** (above Erb's point) to **trapezius** (entering 3–5 cm above the clavicle).
+- Receives **proprioceptive** fibres from **C2–C4** (cervical plexus).
+# Clinical significance
+- **Most often injured during lymph node biopsy** or surgery in the **posterior triangle** (very superficial): **trapezius paralysis**: **drooping shoulder**, **cannot shrug**, difficulty raising the arm above the head (scapula does not rotate up), mild **winging**, pain. SCM usually spared (branch given higher).
+- **Jugular foramen** lesions (IX, X, XI), **neck dissection** (try to preserve it).
+- Testing: **shrug** the shoulders (trapezius) and **turn the head against resistance** (SCM: turning to the left tests the **right** SCM).
+? Where does the spinal accessory nerve arise? = From the spinal accessory nucleus in the anterior horn of C1–C5.
+? Why is CN XI at risk in posterior triangle surgery? = It runs very superficially across the triangle.
+! Turning the head to the left against resistance tests the… = Right sternocleidomastoid | Left sternocleidomastoid | Left trapezius | Right trapezius = The SCM turns the face to the opposite side.
+
+@ 46
+# Hypoglossal nerve (CN XII)
+- **Somatic motor**; **hypoglossal nucleus** in the **medulla** (floor of the 4th ventricle: hypoglossal trigone).
+- **Course**: rootlets emerge between the **pyramid and olive** (preolivary sulcus) → **hypoglossal canal** → descends between the **IJV** and **ICA** (with the vagus) → hooks around the **occipital artery** (sternocleidomastoid branch) → crosses **both carotids** (and the loop of the lingual artery) superficially, below the posterior digastric → forward on **hyoglossus** (superficial to it; lingual artery deep), **below the submandibular duct and lingual nerve** → genioglossus → tongue.
+- **Carries C1 fibres** (joined just below the skull): they leave as the **superior root of the ansa cervicalis**, and the **nerves to thyrohyoid** and **geniohyoid**.
+- **Supplies**: all **intrinsic** and **extrinsic tongue muscles** (**genioglossus, hyoglossus, styloglossus**) **except palatoglossus** (vagus).
+# Clinical significance
+- **LMN lesion** (skull base tumours, carotid surgery, neck dissection): **tongue deviates toward the side of the lesion** on protrusion, **wasting**, **fasciculations** of that half.
+- **UMN lesion** (stroke): tongue deviates **away** from the side of the cortical lesion (toward the weak side), no wasting.
+- **Bulbar palsy** (motor neuron disease: fasciculating, wasted tongue) vs **pseudobulbar palsy** (spastic small tongue).
+- Injured in **carotid endarterectomy**, submandibular gland excision.
+? To which side does the tongue deviate in a right hypoglossal nerve lesion? = To the right (side of the lesion).
+? Where does the hypoglossal nerve leave the skull? = Through the hypoglossal canal.
+! Fasciculations and wasting of one half of the tongue indicate… = A lower motor neuron hypoglossal lesion | An upper motor neuron lesion | A facial nerve lesion | A glossopharyngeal lesion = The nucleus or nerve is damaged.
+
+@ 47
+# Cervical plexus
+- Formed by the **ventral rami of C1–C4** in front of the levator scapulae and scalenus medius, deep to SCM, covered by the prevertebral fascia.
+- **Cutaneous (sensory) branches**: emerge around the **middle of the posterior border of SCM** at **Erb's (nerve) point**:
+- **Lesser occipital** (C2): skin behind the ear, scalp.
+- **Great auricular** (C2–C3): skin over the **parotid**, angle of the jaw, auricle (lower part).
+- **Transverse cervical** (C2–C3): front of the neck.
+- **Supraclavicular nerves** (C3–C4): medial, intermediate, lateral: over the clavicle and **shoulder** (tip of the shoulder: referred pain).
+- **Motor branches**:
+- **Ansa cervicalis** (superior root C1 with XII; inferior root C2–C3): **infrahyoid muscles** (thyrohyoid and geniohyoid: C1 via XII).
+- **Phrenic nerve** (C3–C5).
+- Branches to prevertebral muscles (longus capitis and colli, rectus capitis anterior and lateralis), levator scapulae, scalenus medius; **communications** with XI (C2–C4 proprioception to SCM, trapezius), X, XII, sympathetic trunk.
+# Clinical significance
+- **Superficial cervical plexus block** at **Erb's point** (mid-posterior border of SCM): neck surgery (thyroid, carotid endarterectomy, clavicle).
+- **Great auricular nerve** injury in parotid surgery (numb earlobe); used as a nerve graft.
+- **Referred shoulder tip pain** (C3–C4) from **diaphragm** irritation (phrenic): gallbladder, spleen, ectopic pregnancy bleeding.
+? Where do the cutaneous branches of the cervical plexus emerge? = At Erb's point, the middle of the posterior border of SCM.
+? Which segments supply the skin over the shoulder tip? = C3–C4 (supraclavicular nerves).
+! The great auricular nerve supplies skin over the… = Parotid region and angle of the jaw | Shoulder tip | Back of the scalp | Front of the neck = C2–C3.
+
+@ 48
+# Phrenic nerve in the neck
+- **Roots**: **C3, C4, C5** (mainly **C4**) ("C3, 4, 5 keeps the diaphragm alive").
+- Forms at the **lateral border of scalenus anterior** (upper part), descends **vertically on the front of scalenus anterior** (from lateral to medial) **under the prevertebral fascia**, behind the IJV and SCM, crossed by the **transverse cervical** and **suprascapular** arteries (and the omohyoid).
+- Enters the thorax **between the subclavian artery and subclavian vein**, crossing in front of the **internal thoracic artery**.
+- **Accessory phrenic nerve** (C5, often from the nerve to subclavius) joins it in the thorax.
+- **Fibres**: **motor** to the **diaphragm** (its only motor supply); **sensory** to the **central diaphragm** (both pleural and peritoneal surfaces), **mediastinal pleura**, **pericardium**; peripheral diaphragm sensation: lower intercostal nerves.
+# Clinical significance
+- **Referred pain to the shoulder tip** (C4 dermatome: supraclavicular nerves) from irritation of the diaphragm (**subphrenic abscess, gallbladder, liver, spleen rupture**: Kehr sign), pericarditis.
+- **Injury** (neck surgery, **interscalene block** (almost always blocks it temporarily), tumours, cardiac surgery): **paralysed hemidiaphragm** rises on X-ray and moves **paradoxically** (sniff test); breathlessness lying down.
+- **High cervical cord injury above C3**: respiratory arrest (ventilation needed); injury below C5 keeps the diaphragm.
+- **Hiccups** (diaphragm spasm via phrenic irritation); phrenic nerve pacing.
+? Which roots form the phrenic nerve? = C3, C4 and C5.
+? On which muscle does the phrenic nerve descend in the neck? = Scalenus anterior (on its front, under the prevertebral fascia).
+! Pain at the shoulder tip from a ruptured spleen is due to irritation of the… = Diaphragm supplied by the phrenic nerve (C3–C5) | Intercostal nerves | Vagus nerve | Brachial plexus = Referred to the C4 dermatome.
+
+@ 49
+# Cervical sympathetic trunk
+- The upward continuation of the thoracic sympathetic chain; lies **behind the carotid sheath**, **in front of the prevertebral fascia** and the transverse processes/longus muscles.
+- **No white rami** in the neck: preganglionic fibres come from **T1–T4 (T1–T2 for the head)** and ascend; postganglionic fibres leave as **grey rami** to C1–C8 and as vascular, visceral and cardiac branches.
+- **Ganglia**:
+- **Superior cervical ganglion** (largest, C1–C2 level, behind the ICA): **internal carotid nerve** (plexus on the ICA → **dilator pupillae**, **superior tarsal muscle**, sweat glands and vessels of the face, lacrimal/salivary vessels), external carotid branches, pharyngeal, **superior cardiac** nerve, grey rami C1–C4.
+- **Middle cervical ganglion** (C6, near the inferior thyroid artery): grey rami C5–C6, middle cardiac nerve, thyroid branches.
+- **Inferior cervical ganglion** (C7), usually fused with T1 → **cervicothoracic (stellate) ganglion** (in front of the neck of the 1st rib, behind the vertebral artery): grey rami C7–T1, inferior cardiac nerve, upper limb vessels.
+- **Ansa subclavia**: loop around the subclavian artery joining the middle and inferior ganglia.
+# Horner syndrome
+- Interruption anywhere on the pathway (hypothalamus → cord → T1 → chain → ICA plexus): **ptosis** (partial: superior tarsal), **miosis**, **anhidrosis** (face), **enophthalmos** (apparent).
+- Causes: **Pancoast tumour** (lung apex), **carotid dissection**, neck surgery/trauma, **stellate ganglion block**, brainstem stroke (Wallenberg), cervical rib.
+# Clinical significance
+- **Stellate ganglion block**: complex regional pain syndrome, Raynaud, refractory arrhythmias (produces Horner as a sign of success).
+- **Cervical sympathectomy** for hyperhidrosis of the hand (T2–T3).
+? What are the signs of Horner syndrome? = Ptosis, miosis, anhidrosis and apparent enophthalmos.
+? What forms the stellate ganglion? = Fusion of the inferior cervical and first thoracic ganglia.
+! A lung apex (Pancoast) tumour may cause Horner syndrome by involving the… = Stellate ganglion/sympathetic trunk | Phrenic nerve | Vagus nerve | Hypoglossal nerve = Plus lower brachial plexus pain.
+
+@ 50
+# Thyroid gland
+- **Two lobes** joined by an **isthmus** over **tracheal rings 2–4**; pyramidal lobe in about 50%; weight about **20–25 g**; lobes extend from the **oblique line of the thyroid cartilage** to the **6th tracheal ring**.
+- **Capsule**: true (fibrous) capsule + **false capsule** from the **pretracheal fascia**; attached to the cricoid by the **suspensory ligament (Berry)**: the thyroid **moves up with swallowing**.
+- **Relations**: front: strap muscles, SCM; medial: larynx, trachea, pharynx, oesophagus, **recurrent laryngeal nerve** (tracheo-oesophageal groove, close to Berry's ligament), external laryngeal nerve; posterolateral: **carotid sheath**; back: **parathyroids**.
+- **Arteries**: **superior thyroid** (ECA: upper pole, external laryngeal nerve nearby), **inferior thyroid** (thyrocervical trunk: lower pole/back, **recurrent nerve** crosses it), **thyroidea ima** (10%).
+- **Veins**: superior and middle (→ IJV), **inferior** (→ brachiocephalic veins).
+- **Lymph**: prelaryngeal, pretracheal, paratracheal, deep cervical.
+# Parathyroid glands
+- Usually **4** (2 superior, 2 inferior), about 6 × 4 mm, yellow-brown, on the **back of the thyroid lobes** (inside the false capsule).
+- **Superior** (4th pouch): constant position, near the cricothyroid junction, **above the inferior thyroid artery**, dorsal to the recurrent nerve.
+- **Inferior** (3rd pouch, with the thymus): variable (lower pole, thyrothymic ligament, **mediastinum**), ventral to the nerve.
+- Supplied by the **inferior thyroid artery** (mostly); **PTH** raises blood calcium.
+# Clinical significance
+- **Thyroidectomy** complications: **recurrent laryngeal nerve** injury (hoarseness; bilateral → stridor), **external laryngeal** (voice fatigue), **hypocalcaemia** (parathyroid damage/removal: tingling, tetany: **Chvostek**, **Trousseau** signs), **haematoma** (airway compression).
+- **Goitre** (retrosternal extension), nodules, thyroid cancer; ectopic parathyroid adenoma in the mediastinum.
+? What tracheal rings does the thyroid isthmus overlie? = Rings 2–4.
+? Which complication follows removal of the parathyroids? = Hypocalcaemia (tetany).
+! Where are the inferior parathyroid glands found if ectopic? = Often in the anterior mediastinum (with the thymus) | Behind the oesophagus always | In the parotid | In the tongue = They migrate with the thymus from the 3rd pouch.
+
+@ 51
+# Parotid gland
+- The **largest salivary gland** (about 25 g); **serous** (watery saliva with amylase).
+- Wedge-shaped, below the ear: between the **ramus of the mandible** (front), **mastoid and SCM** (back), external acoustic meatus (above); extends deep to the **parapharyngeal space** (deep lobe) behind the styloid.
+- Enclosed in a tight **parotid capsule** (investing fascia); **stylomandibular ligament** separates it from the submandibular gland.
+- **Parotid duct (Stensen)**: about **5 cm**; crosses the **masseter** a finger's breadth below the zygomatic arch, turns at its anterior border, pierces the **buccal fat** and **buccinator**, opens opposite the **upper second molar**.
+- **Structures inside** (superficial → deep): **facial nerve** (divides into 5 branches in the gland: plane between superficial and deep "lobes"), **retromandibular vein**, **external carotid artery** (→ superficial temporal + maxillary), **auriculotemporal nerve**, parotid nodes.
+- **Secretomotor (parasympathetic)**: **inferior salivatory nucleus → IX → tympanic nerve → lesser petrosal → otic ganglion → auriculotemporal nerve**. Sympathetic: from the external carotid plexus (thick saliva, vasoconstriction).
+- **Sensation**: auriculotemporal (gland), **great auricular** (capsule and skin).
+# Clinical significance
+- **Mumps**: bilateral painful swelling (tight capsule), pain on chewing; complications: orchitis, pancreatitis.
+- **Tumours**: 80% of salivary tumours, 80% benign (**pleomorphic adenoma**: recurrence if the capsule is breached; **Warthin** tumour: smokers); malignant: facial palsy, rapid growth.
+- **Parotidectomy**: **facial nerve** identified at the stylomastoid foramen; **Frey syndrome**; numb earlobe (great auricular).
+- Sialadenitis (dehydration, elderly), stones (rarer than submandibular), Sjögren syndrome.
+? Where does the parotid duct open? = In the cheek opposite the upper second molar.
+? What is the parasympathetic pathway to the parotid? = Glossopharyngeal → tympanic → lesser petrosal → otic ganglion → auriculotemporal.
+! The most common parotid tumour is… = Pleomorphic adenoma | Mucoepidermoid carcinoma | Warthin tumour | Lymphoma = Benign, but recurs if incompletely removed.
+
+@ 52
+# Submandibular gland
+- **Mixed** (serous and mucous; more serous); about the size of a walnut (10–15 g).
+- **Superficial part**: in the **digastric (submandibular) triangle**, below the mandible (submandibular fossa), covered by skin, platysma, investing fascia (**facial vein**, **marginal mandibular and cervical branches of VII**); the **facial artery** grooves its back/deep surface.
+- **Deep part**: wraps around the **posterior border of mylohyoid**, lies above it on **hyoglossus**.
+- **Submandibular duct (Wharton)**: about **5 cm**; runs forward above mylohyoid, between the sublingual gland and genioglossus; the **lingual nerve** loops **under** it (lateral → below → medial: "double crossing"); opens on the **sublingual caruncle** beside the **frenulum**.
+- **Secretomotor**: **superior salivatory nucleus → VII → chorda tympani → lingual nerve → submandibular ganglion** (hangs from the lingual nerve on hyoglossus).
+# Sublingual gland
+- The smallest major gland; **mostly mucous**; almond-shaped, under the mucosa of the **floor of the mouth** (sublingual fold), above mylohyoid, in the sublingual fossa of the mandible.
+- **8–20 small ducts (Rivinus)** open on the sublingual fold; some join the submandibular duct (Bartholin duct).
+- Same secretomotor supply (chorda tympani, submandibular ganglion).
+# Clinical significance
+- **Stones (sialolithiasis)**: **80% in the submandibular gland** (alkaline, mucous-rich saliva, duct runs **uphill**, long): painful swelling **at meals**; palpable stone in the floor of the mouth (bimanual examination).
+- **Excision** of the submandibular gland: risk to the **marginal mandibular** (lip drooping), **lingual** (numb tongue) and **hypoglossal** nerves.
+- **Ranula** (mucous retention cyst of the sublingual gland: "frog belly"; plunging ranula through mylohyoid).
+- Submandibular node enlargement vs gland swelling (bimanual palpation).
+? Why are salivary stones most common in the submandibular gland? = Its saliva is more alkaline and mucous, and its long duct runs upward.
+? What is a ranula? = A mucous retention cyst of the sublingual gland in the floor of the mouth.
+! The lingual nerve and the submandibular duct… = Cross twice (nerve loops under the duct) | Never meet | Run together in the gland | Join to form one structure = Important in floor of mouth surgery.
+
+@ 53
+# Trachea
+- From the lower border of the **cricoid (C6)** to the **bifurcation (carina)** at the **sternal angle (T4–T5)** (lower in deep inspiration, about T6); about **10–12 cm** long, 2–2.5 cm wide.
+- **16–20 C-shaped hyaline cartilage rings**, open **behind**, closed by the **trachealis** muscle (smooth) and fibroelastic membrane: the oesophagus can expand.
+- **Mucosa**: **respiratory (pseudostratified ciliated columnar) epithelium** with goblet cells; seromucous glands.
+- **Relations in the neck**: front: skin, investing fascia, **isthmus of the thyroid (rings 2–4)**, strap muscles, **inferior thyroid veins**, jugular venous arch, **thyroidea ima** (if present), thymus remnant (children), brachiocephalic trunk (low, in children higher); sides: thyroid lobes, common carotids; back: **oesophagus**, **recurrent laryngeal nerves** in the tracheo-oesophageal grooves.
+- **Blood**: inferior thyroid arteries (neck), bronchial arteries (thorax). **Nerves**: vagus, recurrent laryngeal, sympathetic.
+# Tracheotomy and tracheostomy
+- **Tracheotomy**: opening the trachea; **tracheostomy**: creating a stoma with a tube (prolonged ventilation, upper airway obstruction, secretions).
+- Usually through the **2nd–4th rings** (below the 1st to avoid **subglottic stenosis**): midline incision, separate strap muscles, divide or retract the **thyroid isthmus**, open the trachea.
+- **Dangers**: **inferior thyroid veins**, **thyroidea ima**, isthmus bleeding, **brachiocephalic trunk/vein** (low incision, children), **recurrent laryngeal nerves** and **oesophagus** (if off the midline or too deep), pneumothorax (pleura high in children).
+- **Emergency**: **cricothyroidotomy** is faster and safer than tracheostomy.
+- **Percutaneous dilatational tracheostomy** in intensive care.
+# Clinical significance
+- Tracheal deviation (tension pneumothorax: away; collapse: toward), **tracheomalacia**, stenosis after intubation, compression by goitre.
+? At what level does the trachea bifurcate? = At the sternal angle (T4–T5).
+? Through which rings is a tracheostomy usually performed? = The 2nd to 4th tracheal rings.
+! In an emergency airway, the fastest route is… = Cricothyroidotomy | Tracheostomy through ring 6 | Opening the thyroid cartilage | Through the thyrohyoid membrane = Through the cricothyroid membrane.
