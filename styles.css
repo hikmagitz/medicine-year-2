@@ -1,7 +1,7 @@
 /* Each group of lessons has its own colour. */
 :root{
   --bg:#f5f7f8; --panel:#fff; --ink:#16242c; --soft:#526570; --line:#d5dee2; --grid:#dfe7ea;
-  --heart:#b8283a; --lungs:#17649a; --circulation:#96400f; --rest:#4a459e; --senses:#1a6a57; --basics:#5b3a94; --epi:#b02c62; --ct:#1f6784; --special:#9a4312; --walls:#7a5410; --upper:#a3352b; --lower:#8a2f6b; --urinary:#1d6478; --genital:#4a4fa3; --embryo:#2d6a3e;  --ok:#1d7047; --okbg:#e3f3ea; --bad:#a32a1c; --badbg:#fbe9e6; --warnbg:#fff3d6; --warnink:#664500;
+  --heart:#b8283a; --lungs:#17649a; --circulation:#96400f; --rest:#4a459e; --senses:#1a6a57; --basics:#5b3a94; --epi:#b02c62; --ct:#1f6784; --special:#9a4312; --walls:#7a5410; --upper:#a3352b; --lower:#8a2f6b; --urinary:#1d6478; --genital:#4a4fa3; --embryo:#2d6a3e; --bsbase:#7a3e8f; --bsbrain:#8c3b5a; --bssocial:#a0412d; --research:#2f5f8a; --life:#6b4a2b; --rights:#2d6b5c; --charter:#3c6e1f; --models:#1f6a6a; --phcsys:#1e5f8c; --phccom:#8a5a12; --phcmethods:#5a4fa0;  --ok:#1d7047; --okbg:#e3f3ea; --bad:#a32a1c; --badbg:#fbe9e6; --warnbg:#fff3d6; --warnink:#664500;
   --dr:#f3b9b5; --drs:#a93a3a; --db:#bfd9ee; --dbs:#2f6a9e; --dy:#f6dfa3; --dys:#9a7414; --dg:#c4e2c6; --dgs:#37743f; --dv:#d8c9ee; --dvs:#6a479f; --dsk:#f2d3bd; --dss:#9b6242;
   --accent:var(--lungs);
   --head:Bahnschrift,"DIN Alternate","Roboto Condensed","Segoe UI",sans-serif;
@@ -10,11 +10,11 @@
 }
 [data-theme=dark]{
   --bg:#0f1a20; --panel:#17252d; --ink:#e6eef1; --soft:#9fb2bb; --line:#2c3f49; --grid:#1c2c35;
-  --heart:#ff8590; --lungs:#74bdee; --circulation:#f2a273; --rest:#b3adf4; --senses:#7fcfb7; --basics:#b9a0ea; --epi:#f58fb6; --ct:#7cc3de; --special:#f0a273; --walls:#e0b661; --upper:#f79a8e; --lower:#e996cb; --urinary:#78c5da; --genital:#abb0f5; --embryo:#86cf9b;  --ok:#7ad3a2; --okbg:#173527; --bad:#ff9f91; --badbg:#402320; --warnbg:#3a2f14; --warnink:#f4d48a;
+  --heart:#ff8590; --lungs:#74bdee; --circulation:#f2a273; --rest:#b3adf4; --senses:#7fcfb7; --basics:#b9a0ea; --epi:#f58fb6; --ct:#7cc3de; --special:#f0a273; --walls:#e0b661; --upper:#f79a8e; --lower:#e996cb; --urinary:#78c5da; --genital:#abb0f5; --embryo:#86cf9b; --bsbase:#d3a3e6; --bsbrain:#ef9fbe; --bssocial:#f5a58f; --research:#8fbde6; --life:#e0b98e; --rights:#86d2bd; --charter:#a6d98a; --models:#82d0d0; --phcsys:#8cc2ea; --phccom:#ecc27a; --phcmethods:#bdb4f5;  --ok:#7ad3a2; --okbg:#173527; --bad:#ff9f91; --badbg:#402320; --warnbg:#3a2f14; --warnink:#f4d48a;
   --dr:#6b2f33; --drs:#f08f8c; --db:#23465f; --dbs:#85bde6; --dy:#5c4a1c; --dys:#e5c266; --dg:#25502f; --dgs:#8bd09a; --dv:#463561; --dvs:#c0a4ee; --dsk:#5c4336; --dss:#e0ab8b;
   color-scheme:dark;
 }
-[data-system=heart]{--accent:var(--heart)} [data-system=lungs]{--accent:var(--lungs)} [data-system=circulation]{--accent:var(--circulation)} [data-system=rest]{--accent:var(--rest)} [data-system=senses]{--accent:var(--senses)} [data-system=basics]{--accent:var(--basics)} [data-system=epi]{--accent:var(--epi)} [data-system=ct]{--accent:var(--ct)} [data-system=special]{--accent:var(--special)} [data-system=walls]{--accent:var(--walls)} [data-system=upper]{--accent:var(--upper)} [data-system=lower]{--accent:var(--lower)} [data-system=urinary]{--accent:var(--urinary)} [data-system=genital]{--accent:var(--genital)} [data-system=embryo]{--accent:var(--embryo)}
+[data-system=heart]{--accent:var(--heart)} [data-system=lungs]{--accent:var(--lungs)} [data-system=circulation]{--accent:var(--circulation)} [data-system=rest]{--accent:var(--rest)} [data-system=senses]{--accent:var(--senses)} [data-system=basics]{--accent:var(--basics)} [data-system=epi]{--accent:var(--epi)} [data-system=ct]{--accent:var(--ct)} [data-system=special]{--accent:var(--special)} [data-system=walls]{--accent:var(--walls)} [data-system=upper]{--accent:var(--upper)} [data-system=lower]{--accent:var(--lower)} [data-system=urinary]{--accent:var(--urinary)} [data-system=genital]{--accent:var(--genital)} [data-system=embryo]{--accent:var(--embryo)} [data-system=bsbase]{--accent:var(--bsbase)} [data-system=bsbrain]{--accent:var(--bsbrain)} [data-system=bssocial]{--accent:var(--bssocial)} [data-system=research]{--accent:var(--research)} [data-system=life]{--accent:var(--life)} [data-system=rights]{--accent:var(--rights)} [data-system=charter]{--accent:var(--charter)} [data-system=models]{--accent:var(--models)} [data-system=phcsys]{--accent:var(--phcsys)} [data-system=phccom]{--accent:var(--phccom)} [data-system=phcmethods]{--accent:var(--phcmethods)}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-padding-top:76px}
@@ -167,4 +167,17 @@ nav summary{padding:10px;min-height:44px;font:600 18px/1.35 var(--head);cursor:p
 @media(max-width:860px){#menu{display:none}
   #tabs{position:fixed;inset:auto 0 0;z-index:12;display:grid;grid-template-columns:repeat(5,1fr);background:var(--panel);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
   #tabs a,#tabs button{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:56px;padding:7px 2px;border:0;background:none;color:var(--soft);font-size:13px;text-decoration:none}#tabs svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}#tabs [aria-current]{color:var(--accent);font-weight:600}#tabs .count{position:absolute;top:3px;left:54%;font-size:11.5px;min-width:18px;padding:0 5px}}
-@media print{.top,nav,#tabs,.toc,.pager,.draw .row,.widget,.row{display:none}.shell{display:block}body{background:#fff;font-size:12pt}figure,table{break-inside:avoid}}
+/* Search, key words, revision sheets */
+mark{background:#ffe27a;color:#1b1b1b;border-radius:2px;padding:0 1px}[data-theme=dark] mark{background:#8a6d00;color:#fff}
+.kind{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:4px}
+.filters{max-width:none}.filters .btn,.filters button{min-height:38px;padding:5px 12px;font-size:15px}.filters b{font-weight:600;color:var(--soft);margin-left:2px}.filters [aria-pressed=true] b{color:inherit}.filters [aria-current]{background:var(--accent);border-color:var(--accent);color:var(--panel)}
+.wf input{width:100%;max-width:520px;height:46px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.az{position:sticky;top:63px;z-index:2;display:flex;flex-wrap:wrap;gap:2px;margin:14px 0;padding:6px 0;background:var(--bg)}.az button{min-height:36px;min-width:36px;padding:2px 6px;font-weight:600}
+.words section{margin-bottom:18px}.words h2{font-size:22px;margin:18px 0 6px;color:var(--accent)}.words details{border-top:1px solid var(--line);padding:9px 2px}.words summary{cursor:pointer;font-weight:600}.words summary .note{font-weight:400;font-size:14px;margin-left:6px}.words details p{margin:8px 0 4px 18px}
+.qa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line);margin:16px 0 0}.qa dt,.qa dd{margin:0;padding:9px 10px;border-bottom:1px solid var(--line)}.qa dt{font-weight:600}
+.noanswers .qa dd{cursor:pointer;color:transparent;background:var(--grid);border-radius:4px;user-select:none}.noanswers .qa dd *{visibility:hidden}.noanswers .qa dd.show{color:inherit;background:none}.noanswers .qa dd.show *{visibility:visible}
+.sheet .group{margin-top:34px}.sheet .group h2 a{color:var(--accent);text-decoration:none}.sheet .key{margin:10px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:520px}.cell{display:flex;flex-direction:column;font-size:15px;gap:4px}.cell input{height:44px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+.widget .numbers{margin-top:14px}.eyes figure{margin:0;text-align:center}.eyes svg{max-width:240px;margin:auto;color:var(--soft)}.eyes figcaption{font-size:15.5px;margin-top:6px}
+@media(max-width:860px){.qa{grid-template-columns:1fr}.qa dd{border-bottom-width:2px}.az{top:0}}
+@media print{.sheet .row,.az,.filters{display:none}.noanswers .qa dd{color:inherit;background:none}.noanswers .qa dd *{visibility:visible}.top,nav,#tabs,.toc,.pager,.draw .row,.widget,.row{display:none}.shell{display:block}body{background:#fff;font-size:12pt}figure,table{break-inside:avoid}}

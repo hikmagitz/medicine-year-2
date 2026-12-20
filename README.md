@@ -1,11 +1,13 @@
 # Medicine, year 2
 
-One study site for physiology, histology and anatomy: lessons, interactive tools, quizzes and spaced flashcards.
+One study site for anatomy, behavioural science, deontology, health promotion, histology, primary health care, physiology and sleep physiology: lessons, interactive tools, quizzes, spaced flashcards, a key-word glossary and printable revision sheets. Bacteriology holds only the reader's own cards.
 
 Open `index.html` in a browser. No installation is needed.
 
 - Each subject has its own folder with `content.js` (lessons, quizzes, flashcards) and `widgets.js` (interactive tools). In quizzes, the first option is the correct one; the site shuffles them.
 - `subjects.js` holds the subject names and lesson groups.
+- `widgets-2.js` holds the tools of the primary health care and behavioural science lessons.
+- Search covers lessons, sections, flashcards and key words. Key words are the terms in bold in each lesson.
 - `drawings.js` holds the labelled drawings and `tools.js` the interactive tools shared by the newer lessons (`content-2.js`).
 - "My own cards" keeps the cards a reader writes in their own browser only; they can be moved with a backup file.
 - Progress is saved in each visitor's own browser.
