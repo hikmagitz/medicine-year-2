@@ -1,0 +1,260 @@
+// Year 1, semester 1: Cellular and Molecular Biology. Lectures and practical labs.
+
+@ cbintro | cbcell | The cell and cell biology
+> Define the cell, compare prokaryotes and eukaryotes, and list the organelles with their roles.
+= Course 1: Introduction
+# The cell
+- The **fundamental unit of life**: the smallest unit able to live on its own and reproduce (**cell theory**: all organisms are made of cells; all cells come from cells).
+- **Cell biology** studies the structure and function of cells; **molecular biology** studies the molecules (DNA, RNA, proteins) and how genetic information is expressed (**central dogma**: DNA → RNA → protein).
+- Milestones: Hooke (1665, "cells" in cork), Leeuwenhoek (living cells), Schleiden and Schwann (cell theory, 1838–39), Virchow ("omnis cellula e cellula"), electron microscope (1930s), DNA double helix (1953), the **"omics" era** (genomics, transcriptomics, proteomics).
+# Prokaryotes and eukaryotes
+|! Feature | Prokaryote | Eukaryote |
+| Nucleus | None (nucleoid) | Nuclear envelope |
+| Size | 1–10 µm | 10–100 µm |
+| Organelles | None with membranes | Membrane-bound organelles |
+| DNA | Circular, no histones | Linear chromosomes with histones |
+| Ribosomes | 70S | 80S (70S in mitochondria) |
+# Organelles of the eukaryotic cell
+|! Organelle | Role |
+| **Nucleus** | DNA storage, replication, transcription |
+| **Rough ER** | Synthesis of secreted and membrane proteins |
+| **Smooth ER** | Lipids, steroids, detoxification, Ca²⁺ store |
+| **Golgi apparatus** | Modifies, sorts and packages proteins |
+| **Lysosomes** | Digestion (acid hydrolases, pH about 5) |
+| **Peroxisomes** | Oxidation of fatty acids, H₂O₂ breakdown (catalase) |
+| **Mitochondria** | ATP (oxidative phosphorylation), own DNA |
+| **Ribosomes** | Protein synthesis |
+| **Cytoskeleton** | Shape, movement, transport |
+? What does the cell theory state? = All organisms are made of cells, the cell is the basic unit of life, and all cells come from pre-existing cells.
+? Which ribosomes do eukaryotic cells have? = 80S in the cytosol (70S in mitochondria).
+? Which organelle makes secreted proteins? = The rough endoplasmic reticulum.
+! Which feature is found in prokaryotes? = Circular DNA without a nucleus | Mitochondria | 80S ribosomes | Golgi apparatus = Prokaryotes have no membrane-bound organelles.
+
+@ cbmem1 | cbmem | Cell membrane: lipids and the fluid mosaic model
+> Describe the fluid mosaic model, the membrane lipids and why the bilayer is fluid and asymmetric.
+= Course 2: Cell membrane I
+# Roles of membranes
+- Boundary of the cell and organelles; selective **barrier**; **transport**; **receptors** and signalling; **cell–cell adhesion** and recognition; anchoring the cytoskeleton; site of enzymes and energy production (mitochondria).
+# Fluid mosaic model (Singer and Nicolson, 1972)
+- A **lipid bilayer** (5–10 nm) with **proteins** floating in it like a mosaic; both can move sideways.
+# Membrane lipids (all amphipathic: polar head, non-polar tails)
+- **Phospholipids** (most abundant): glycerophospholipids (phosphatidylcholine, -ethanolamine, -serine, -inositol) and **sphingomyelin**.
+- **Cholesterol**: between phospholipids; makes the membrane less fluid at body temperature and stops it freezing at low temperature (**fluidity buffer**).
+- **Glycolipids**: only on the outer leaflet; cell recognition (blood group antigens).
+- In water the lipids form a bilayer spontaneously (hydrophobic effect): tails inside, heads outside.
+# Fluidity
+- Lipids move **laterally** quickly, rotate, but rarely **flip-flop** between leaflets (needs **flippases**).
+- Fluidity rises with **shorter** and **unsaturated** (cis double bonds make kinks) fatty acid chains and with temperature.
+- Natural fatty acids have an **even number of carbons**; **trans** fatty acids pack straight like saturated ones.
+# Asymmetry
+- The two leaflets differ: **phosphatidylcholine** and **sphingomyelin** mostly outside; **phosphatidylserine** and phosphatidylethanolamine inside; glycolipids and glycoproteins (glycocalyx) only outside.
+- **Phosphatidylserine** appearing outside marks a cell for removal (**apoptosis**) and activates clotting on platelets.
+% Membrane thickness | 5–10 nm
+? Who proposed the fluid mosaic model? = Singer and Nicolson (1972).
+? How does cholesterol affect membrane fluidity? = It buffers fluidity: reduces it at body temperature and prevents freezing at low temperature.
+? Which phospholipid moving to the outer leaflet signals apoptosis? = Phosphatidylserine.
+! Which change makes a membrane MORE fluid? = More unsaturated fatty acid chains | Longer fatty acid chains | Lower temperature | More saturated fatty acids = Cis double bonds prevent tight packing.
+
+@ cbmem2 | cbmem | Cell membrane: proteins and carbohydrates
+> Classify membrane proteins, describe their mobility and the role of the membrane skeleton and glycocalyx.
+= Course 3: Cell membrane II
+# Membrane proteins
+- **Integral (intrinsic)**: cross the bilayer (**transmembrane**: single-pass or multi-pass α-helices, β-barrels) or are anchored by lipids; removed only with detergents.
+- **Peripheral (extrinsic)**: attached to the surface by weak bonds to lipids or other proteins; removed by salt or pH changes.
+- About **50%** of membrane mass in a typical cell (75% in the inner mitochondrial membrane, about 25% in myelin).
+# Roles
+- **Transporters** and channels, **receptors**, **enzymes**, **adhesion** molecules, links to the cytoskeleton, **cell identity** markers (MHC).
+# Mobility
+- **Frye and Edidin** experiment: a mouse and a human cell fused into a **heterokaryon**; their labelled membrane proteins mixed within 40 minutes: proteins diffuse laterally.
+- Mobility is limited by the cytoskeleton, tight junctions (apical vs basolateral domains) and lipid rafts (cholesterol- and sphingolipid-rich microdomains).
+# Membrane skeleton
+- A protein network under the membrane: in red blood cells **spectrin**, **actin**, **ankyrin**, band 4.1, band 3; gives the biconcave shape and flexibility.
+- Defects: **hereditary spherocytosis** (spectrin, ankyrin), elliptocytosis.
+# Glycocalyx
+- Carbohydrate chains of glycoproteins and glycolipids on the **outer surface**: protection, cell recognition, adhesion, blood group antigens (ABO).
+? What distinguishes integral from peripheral membrane proteins? = Integral proteins are embedded in or cross the bilayer and need detergents to remove; peripheral ones are attached by weak bonds.
+? What did the heterokaryon experiment show? = Membrane proteins move laterally in the bilayer.
+? Which protein network supports the red cell membrane? = Spectrin with actin and ankyrin.
+! Where is the glycocalyx? = On the outer surface of the plasma membrane | On the inner leaflet | In the nucleus | In the mitochondrial matrix = Carbohydrates face outward.
+
+@ cbtrans | cbmem | Membrane transport
+> Compare passive and active transport, explain the Na⁺/K⁺ pump and secondary transport, and the types of endocytosis.
+= Course 4: Membrane transport
+# Passive transport (down the gradient, no ATP)
+- **Simple diffusion** through the lipid bilayer: small non-polar molecules (O₂, CO₂, steroids, urea, ethanol); rate follows **Fick's law** (gradient, area, permeability).
+- **Osmosis**: water moves to the side with more solute, partly through **aquaporins**.
+- **Facilitated diffusion**: through **channels** (fast, gated by voltage, ligand or stretch) or **carriers** (saturable, specific, e.g. **GLUT** glucose transporters).
+# Active transport (against the gradient)
+- **Primary active**: uses ATP directly: **Na⁺/K⁺-ATPase** pumps **3 Na⁺ out and 2 K⁺ in** per ATP: keeps gradients, cell volume and the resting potential (electrogenic); blocked by **ouabain/digoxin**. Also Ca²⁺-ATPase, H⁺/K⁺-ATPase (stomach).
+- **Secondary active**: uses the Na⁺ gradient made by the pump: **symport** (Na⁺–glucose SGLT in the gut and kidney) and **antiport** (Na⁺/Ca²⁺, Na⁺/H⁺ exchangers).
+# Transport in vesicles
+- **Endocytosis**:
+- **Phagocytosis** ("cell eating"): large particles, bacteria, dead cells; by macrophages and **neutrophils**; pseudopods → phagosome → phagolysosome.
+- **Pinocytosis** ("cell drinking"): fluid and solutes.
+- **Receptor-mediated endocytosis**: specific ligands bind receptors in **clathrin-coated pits** (LDL, transferrin); defective LDL receptor → **familial hypercholesterolaemia**.
+- **Caveolae**: small pits with **caveolin**, cholesterol-rich.
+- **Exocytosis**: vesicles fuse with the membrane (secretion of hormones, neurotransmitters).
+- **Transcytosis**: across a cell (IgA through epithelium, IgG across the placenta).
+- **Recycling endosomes** store membrane proteins: insulin moves **GLUT4** to the membrane of muscle and fat cells.
+% Na⁺/K⁺ pump | 3 Na⁺ out, 2 K⁺ in per ATP
+? What does the Na⁺/K⁺-ATPase do? = Pumps 3 Na⁺ out and 2 K⁺ in using one ATP.
+? What drives secondary active transport? = The Na⁺ gradient made by the Na⁺/K⁺ pump.
+? Which disease is caused by defective receptor-mediated endocytosis of LDL? = Familial hypercholesterolaemia.
+! Glucose uptake in the intestine against its gradient uses… = Na⁺–glucose symport | Simple diffusion | Phagocytosis | Ca²⁺-ATPase = SGLT1 is secondary active transport.
+
+@ cbjunc | cbmem | Cell junctions
+> Classify the cell junctions and name their proteins and functions.
+= Course 5: Cell junctions
+# Functions
+- Seal epithelia, hold cells together mechanically, attach cells to the extracellular matrix, and allow communication.
+# Types
+|! Junction | Proteins | Linked to | Role |
+| **Tight junction (zonula occludens)** | **Claudins, occludin**, ZO proteins | Actin | Seals the space between cells; separates apical and basolateral membranes |
+| **Adherens junction (zonula adherens)** | **Cadherins** (E-cadherin, Ca²⁺-dependent) | **Actin** | Adhesion belt below the tight junction |
+| **Desmosome (macula adherens)** | **Desmogleins, desmocollins**; plakoglobin, desmoplakin plaque | **Intermediate filaments** (keratin) | Spot-like strong adhesion |
+| **Hemidesmosome** | **Integrins**, plectin | Intermediate filaments | Attaches cells to the **basal lamina** |
+| **Focal contact (adhesion)** | **Integrins**, talin, vinculin | Actin | Attaches to the extracellular matrix; signalling, migration |
+| **Gap junction (nexus)** | **Connexins** (6 form a connexon) | — | Channels between cells (ions, small molecules below 1 kDa) |
+# Junctional complex
+- In epithelia, from apical to basal: **tight junction → adherens junction → desmosome**.
+# Clinical significance
+- **Pemphigus vulgaris**: antibodies against desmoglein (desmosomes): blisters within the epidermis.
+- **Bullous pemphigoid**: antibodies against hemidesmosome proteins: blisters below the epidermis.
+- Loss of **E-cadherin** helps cancer cells spread.
+- Gap junctions couple heart muscle cells electrically.
+? Which proteins seal tight junctions? = Claudins and occludin.
+? What do desmosomes link to inside the cell? = Intermediate filaments.
+? What is a connexon? = A half-channel of six connexins forming a gap junction.
+! Which junction attaches epithelial cells to the basal lamina? = Hemidesmosome | Desmosome | Tight junction | Gap junction = Through integrins.
+
+@ cbcyto | cbcell | Cytoskeleton
+> Compare actin filaments, microtubules and intermediate filaments, and their roles and motor proteins.
+= Course 6: Cytoskeleton
+# Three systems
+|! Feature | Actin filaments | Microtubules | Intermediate filaments |
+| Diameter | **7 nm** | **25 nm** | **10 nm** |
+| Subunit | G-actin (ATP) | **α/β-tubulin** dimers (GTP) | Tissue-specific proteins |
+| Polarity | Yes (+ and – ends) | Yes | No |
+| Motors | **Myosins** | **Kinesins** (to +), **dyneins** (to –) | None |
+| Roles | Shape, cortex, microvilli, cell crawling, contraction, cytokinesis | Transport, **mitotic spindle**, cilia, flagella, cell polarity | Mechanical strength |
+# Dynamics
+- Polymerisation at the **plus end**, loss at the minus end; **treadmilling** (actin), **dynamic instability** (microtubules, GTP cap).
+- **Microtubule-organising centre**: the **centrosome** with two **centrioles** (9 triplets).
+- Drugs: **colchicine**, vinblastine (block polymerisation), **taxol** (stabilises), cytochalasin and phalloidin (actin).
+# Actin-associated proteins
+- Nucleation (Arp2/3, formins), capping, severing (gelsolin, cofilin), cross-linking (filamin, fimbrin, α-actinin).
+- Functions: microvilli core, **lamellipodia** and **filopodia**, **contractile ring** in cytokinesis, **muscle contraction** with myosin II (sarcomere).
+# Cilia and flagella
+- **Axoneme**: **9 + 2** microtubule doublets; **dynein arms** make them bend; basal body (9 triplets).
+- **Primary (non-motile) cilia** (9 + 0): sensors (kidney tubules, photoreceptors).
+- **Primary ciliary dyskinesia (Kartagener)**: immotile cilia: bronchiectasis, sinusitis, infertility, situs inversus.
+# Intermediate filaments
+- **Keratins** (epithelia), **vimentin** (mesenchyme), **desmin** (muscle), **GFAP** (astrocytes), **neurofilaments** (neurons), **lamins** (nuclear lamina).
+- Used to identify the origin of tumours.
+% Actin filament | 7 nm
+% Intermediate filament | 10 nm
+% Microtubule | 25 nm
+? Which motor moves cargo toward the plus end of microtubules? = Kinesin.
+? What is the arrangement of microtubules in a motile cilium? = 9 + 2.
+? Name the intermediate filament of astrocytes. = GFAP (glial fibrillary acidic protein).
+! Colchicine works by… = Blocking microtubule polymerisation | Stabilising actin | Blocking gap junctions | Inhibiting the Na⁺/K⁺ pump = It stops neutrophil migration in gout.
+
+@ cbsignal | cbcell | Cell signalling
+> Classify cell signalling by distance and receptor, and explain how signals are switched off.
+= Course 7: Cell signalling
+# Types by distance
+|! Type | Example |
+| **Endocrine** | Hormones in blood (insulin) |
+| **Paracrine** | Local mediators to nearby cells (growth factors, histamine) |
+| **Autocrine** | The cell responds to its own signal (T-cell IL-2, cancer cells) |
+| **Synaptic** (neuronal) | Neurotransmitters across a synapse |
+| **Contact-dependent** (juxtacrine) | Membrane-bound signals (Notch–Delta) |
+| **Gap junctions** | Direct passage of ions and small molecules between neighbours |
+# Receptors
+- **Intracellular** receptors for **lipophilic** signals that cross the membrane: **steroid** and **thyroid hormones**, vitamin D, retinoids: act as **transcription factors** (slow, hours).
+- **Cell-surface** receptors for **hydrophilic** signals:
+- **Ion-channel-linked** (nicotinic acetylcholine receptor, GABA-A): milliseconds.
+- **G-protein-coupled receptors** (7 transmembrane segments): Gs ↑ cAMP, Gi ↓ cAMP, Gq → phospholipase C → IP₃ + DAG → Ca²⁺ and protein kinase C.
+- **Enzyme-linked** receptors: **receptor tyrosine kinases** (insulin, EGF) → Ras–MAPK, PI3K–Akt pathways.
+# Response and switching off
+- **Fast responses** change existing proteins (seconds to minutes); **slow responses** change gene expression (hours).
+- Each cell responds to a combination of signals; one signal can have different receptors and effects in different cells (acetylcholine slows the heart but contracts skeletal muscle).
+- Signals are turned off by **breakdown** (acetylcholinesterase, phosphodiesterase on cAMP), **reuptake**, **receptor desensitisation** and internalisation. Hydrophilic signals act briefly; lipophilic ones last longer (bound to carriers).
+- **Nitric oxide**: a gas that diffuses into nearby smooth muscle, activates **guanylyl cyclase** → cGMP → relaxation (vasodilation; nitroglycerin, sildenafil).
+? Where do steroid hormone receptors act? = Inside the cell, as transcription factors.
+? What second messengers does Gq produce? = IP₃ and DAG (then Ca²⁺ and protein kinase C).
+? How does nitric oxide relax smooth muscle? = It activates guanylyl cyclase, raising cGMP.
+! A signal acting on the same cell that released it is… = Autocrine | Paracrine | Endocrine | Synaptic = Common in immune and cancer cells.
+
+@ cbnuc | cbcell | The nucleus
+> Describe the nuclear envelope, pores, chromatin and nucleolus.
+= Course 10: The nucleus
+# General
+- **Command centre** of the cell: stores DNA; site of **replication**, **transcription** and RNA processing.
+- Number: usually one; none in mature **red blood cells**; two in about 20% of hepatocytes; 2–10 or more in **osteoclasts**; hundreds in **skeletal muscle fibres**.
+- Shape follows the cell (flat in squamous, round in cuboidal, oval in columnar cells; **lobed** in granulocytes).
+# Nuclear envelope
+- **Two membranes** with a perinuclear space; the outer membrane is continuous with the **rough ER** and has ribosomes.
+- **Nuclear lamina** (lamins, intermediate filaments) supports the inner membrane; lamin mutations cause **progeria** and some muscular dystrophies.
+- Breaks down into vesicles in mitosis.
+# Nuclear pores
+- Large **nuclear pore complexes** (nucleoporins): free passage of small molecules; **importins/exportins** with **Ran-GTP** carry proteins (with a nuclear localisation signal) in and RNAs out.
+# Chromatin
+- DNA + **histones** (H2A, H2B, H3, H4 octamer; H1 linker) → **nucleosomes** ("beads on a string", 11 nm) → 30 nm fibre → loops.
+- **Euchromatin**: loose, active, light. **Heterochromatin**: condensed, inactive, dark (constitutive: centromeres; facultative: the inactive X, Barr body).
+# Nucleolus
+- No membrane; makes **rRNA** and assembles **ribosomal subunits**; around the **nucleolar organiser regions** (acrocentric chromosomes 13, 14, 15, 21, 22); large in cells making much protein.
+? Which cells have no nucleus? = Mature red blood cells.
+? With which organelle is the outer nuclear membrane continuous? = The rough endoplasmic reticulum.
+? What does the nucleolus make? = Ribosomal RNA and ribosomal subunits.
+! Condensed, transcriptionally inactive chromatin is… = Heterochromatin | Euchromatin | The nucleolus | The nuclear lamina = It stains dark.
+
+@ cbmicro | cblab | Microscopy and cell structure (lab)
+> Compare light and electron microscopes and recognise cell structures on electron micrographs.
+= Labs 3–4: Cell structures, microscopic examination
+# Microscopes
+|! Type | Resolution | Use |
+| **Light (optical)** | about **0.2 µm** | Living or stained cells, tissues, blood smears |
+| **Transmission electron (TEM)** | about **0.2 nm** (1–2 nm for biological samples) | Inside of cells (ultrathin sections, heavy-metal stains) |
+| **Scanning electron (SEM)** | about 2–10 nm | 3D surfaces |
+- Also phase-contrast and dark-field (unstained living cells), **fluorescence** and **confocal** microscopy (labelled molecules).
+- Resolution: the smallest distance at which two points are seen separately; limited by the wavelength. Total magnification = objective × eyepiece; **immersion oil** for the ×100 objective.
+# On electron micrographs
+- **Membrane**: trilaminar ("unit membrane", dark–light–dark).
+- **Mitochondria**: double membrane, **cristae**.
+- **Rough ER**: flattened cisternae with ribosomes; **Golgi**: stacked curved cisternae with vesicles; **lysosomes**: dense bodies.
+- **Nucleus**: double envelope with pores, heterochromatin at the edge, nucleolus.
+# Blood smear (lab 4)
+- **Red cells**: biconcave, no nucleus, 7–8 µm.
+- **Neutrophils** (multilobed nucleus, 50–70%), **lymphocytes** (round nucleus, thin cytoplasm, 20–40%), **monocytes** (kidney-shaped nucleus, 2–8%), **eosinophils** (bilobed, red granules, 1–4%), **basophils** (dark granules, below 1%).
+- **Platelets**: small fragments without a nucleus.
+% Light microscope resolution | about 0.2 µm
+% Red blood cell diameter | 7–8 µm
+? What limits the resolution of a light microscope? = The wavelength of visible light (about 0.2 µm).
+? How does a neutrophil look on a smear? = Multilobed nucleus (3–5 lobes) with fine pale granules.
+? Which white cell is most common in blood? = The neutrophil (50–70%).
+! Which microscope shows the 3D surface of a cell? = Scanning electron microscope | Transmission electron microscope | Phase-contrast microscope | Light microscope with oil = SEM scans the surface with electrons.
+
+@ cbstain | cblab | Sample preparation, staining and cell culture (lab)
+> Describe the steps from tissue to stained slide, common stains, and the basics of cell culture.
+= Labs 5–6: Sample preparation and staining; cell culture
+# From sample to slide
+- Samples: **sections** (thin slices of tissue), **smears** (cells in fluid: blood, cytology), **cell cultures**.
+- Steps: **fixation** (formalin, alcohol: keeps structures as in life) → dehydration → clearing → **paraffin embedding** → **sectioning** (microtome, 3–7 µm) → staining → mounting.
+- **Frozen sections**: fast diagnosis during surgery.
+# Stains
+- **Haematoxylin and eosin (H&E)**: haematoxylin (basic) colours **nuclei blue** (basophilic: DNA, RNA); eosin (acidic) colours **cytoplasm pink** (acidophilic).
+- **Romanowsky stains** (Giemsa, May-Grünwald-Giemsa) for blood smears.
+- **PAS** (glycogen, mucins: magenta), **Gram stain** (bacteria), silver stains (reticular fibres), Sudan (lipids, on frozen sections), vital stains (living cells: trypan blue excluded by live cells).
+# Cell culture
+- **In vitro** (cells outside the body: controlled, but not like the whole organism), **in vivo** (in living organisms: animal models), **in situ** (in place).
+- **Primary culture**: directly from tissue, limited divisions (**Hayflick limit**, about 50). **Cell lines**: continuous, often from tumours (**HeLa**).
+- Needs: sterile conditions (laminar flow hood), **medium** (nutrients, serum, antibiotics), **37 °C**, **5% CO₂** (bicarbonate buffer), humidity.
+- **Adherent** cells grow as a monolayer and stop at **confluence** (contact inhibition; cancer cells do not); **suspension** cells (blood cells).
+- Uses: drug testing, vaccines, toxicology, cancer research, karyotyping (lymphocyte cultures), stem cells.
+% Paraffin section thickness | 3–7 µm
+% Incubator | 37 °C, 5% CO₂
+? What do haematoxylin and eosin stain? = Haematoxylin: nuclei blue; eosin: cytoplasm pink.
+? What is the Hayflick limit? = The limited number of divisions (about 50) of normal cells in culture.
+? Why is 5% CO₂ used in cell culture incubators? = To keep the pH of the bicarbonate-buffered medium.
+! Which stain is used for blood smears? = May-Grünwald-Giemsa | PAS | Sudan | Gram = A Romanowsky-type stain.

@@ -1,0 +1,119 @@
+// Year 1, semester 2: First aid.
+
+@ facpr | faall | Cardiopulmonary resuscitation (basic life support)
+> Recognise cardiac arrest and perform adult basic life support with an AED.
+= Course 1: Cardio-respiratory and cerebral resuscitation
+# Why it matters
+- "All for the brain": without circulation the **brain** is damaged after about **3–5 minutes**; resuscitation keeps a minimal flow of oxygenated blood to the brain and heart until the heart restarts.
+- **Chain of survival**: early recognition and call for help → early **CPR** → early **defibrillation** → advanced life support and post-resuscitation care.
+# Cardiac arrest
+- Sudden stop of effective heart pumping: **unresponsive**, **not breathing normally** (gasping = agonal breathing is a sign of arrest), no pulse.
+- Rhythms: **ventricular fibrillation / pulseless VT** (shockable), **asystole** and **pulseless electrical activity** (non-shockable).
+# Adult BLS sequence
+- **Safety**: make sure the scene is safe.
+- **Response**: shake the shoulders gently and ask loudly "Are you all right?".
+- **Airway**: head tilt–chin lift (jaw thrust if spinal injury is suspected).
+- **Breathing**: look, listen and feel for no more than **10 seconds**.
+- Not breathing normally → **call 112** (emergency number), ask for an **AED**.
+- **30 chest compressions : 2 rescue breaths**.
+# Good chest compressions
+- Centre of the chest (lower half of the **sternum**), heel of one hand on the other, arms straight.
+- Depth **5–6 cm**; rate **100–120/min**; full recoil; minimise interruptions; change rescuer every 2 minutes.
+- Each breath over about 1 second, enough to make the chest rise.
+- **Hands-only CPR** (compressions only) if unable or unwilling to give breaths.
+# AED (automated external defibrillator)
+- Switch on, attach pads (below the right clavicle; left side mid-axillary line), follow voice prompts; nobody touches the victim during analysis and shock; restart CPR at once after the shock.
+# Recovery position
+- For an **unresponsive person who is breathing normally**: on the side, airway open, check breathing regularly.
+% Compression : ventilation | 30 : 2
+% Compression depth (adult) | 5–6 cm
+% Compression rate | 100–120/min
+% Breathing check | no more than 10 s
+% Brain damage starts | after about 3–5 min
+? What is the compression to ventilation ratio in adult BLS? = 30 compressions to 2 breaths.
+? How deep should adult chest compressions be? = 5–6 cm.
+? Is gasping a sign of normal breathing? = No: agonal gasping is a sign of cardiac arrest; start CPR.
+! What do you do with an unresponsive adult who is breathing normally? = Put them in the recovery position and call for help | Start chest compressions | Give 5 rescue breaths | Apply a tourniquet = CPR is for those not breathing normally.
+
+@ faspecial | faall | Special situations in resuscitation
+> Adapt resuscitation to hypothermia, drowning, poisoning and other special circumstances, and know alternative techniques.
+= Course 2: Special situations in resuscitation
+# Alternative techniques
+- **Hands-only CPR** (compression-only) for untrained bystanders.
+- **Interposed abdominal compression** (in hospital, with extra rescuers): abdominal compression during the relaxation phase raises venous return and coronary perfusion.
+# Hypothermia (core temperature below 35 °C)
+- Mild 32–35 °C (shivering), moderate 28–32 °C, severe below 28 °C (arrest risk, VF).
+- Check for signs of life for up to **1 minute** (slow pulse, slow breathing).
+- Handle gently (VF can be triggered); remove wet clothes, insulate, **rewarm** (passive, then active: warm fluids, warm air; in arrest, extracorporeal rewarming).
+- "**Nobody is dead until warm and dead**": continue resuscitation; cold protects the brain. Drugs and shocks may not work below 30 °C.
+# Drowning (immersion and submersion)
+- Main problem is **hypoxia**: give **5 initial rescue breaths**, then 30:2.
+- Rescue from the water safely (reach or throw, do not go in unless trained); spinal injury is rare unless diving or trauma.
+- Do not try to drain water from the lungs.
+# Poisoning
+- **Protect yourself** (gases, chemicals); avoid mouth-to-mouth with toxic substances (use a mask).
+- Airway (vomiting, aspiration), breathing, circulation; identify the poison; antidotes (naloxone for opioids, oxygen for CO, atropine for organophosphates); call the poison centre.
+# Other special situations
+- **Pregnancy**: tilt to the left or push the uterus to the left (relieve aortocaval compression).
+- **Electrocution and lightning**: switch off the power first; long CPR may succeed.
+- **Trauma**: control bleeding, airway with spinal care; reversible causes (hypovolaemia, tension pneumothorax, tamponade).
+- **Asthma, anaphylaxis** (adrenaline intramuscularly), **choking**: 5 back blows, 5 abdominal thrusts (Heimlich), CPR if unresponsive.
+- Reversible causes: **4 Hs** (hypoxia, hypovolaemia, hypo/hyperkalaemia, hypothermia) and **4 Ts** (thrombosis, tamponade, toxins, tension pneumothorax).
+? How does BLS change in drowning? = Give 5 initial rescue breaths before starting 30:2.
+? What does "nobody is dead until warm and dead" mean? = Continue resuscitating hypothermic patients until rewarmed.
+? First aid for a choking adult who is conscious? = 5 back blows, then 5 abdominal thrusts, repeated.
+! In a pregnant woman in cardiac arrest you should… = Move the uterus to the left during CPR | Avoid chest compressions | Give only rescue breaths | Lay her on her right side = This relieves pressure on the vena cava.
+
+@ fableed | faall | Haemorrhage and haemorrhagic shock
+> Classify bleeding, assess its severity and give first aid, including direct pressure, arterial compression points and tourniquets.
+= Course 5: Haemorrhages
+# Definitions
+- **Haemorrhage**: blood escaping from vessels.
+- By vessel: **arterial** (bright red, spurting with the pulse), **venous** (dark red, steady flow), **capillary** (oozing).
+- By site: **external** (visible), **internal** (in tissues or cavities: abdomen, chest), **externalised** (internal bleeding coming out through natural openings: haematemesis, melaena, haemoptysis, epistaxis, haematuria).
+# Severity
+- Adult blood volume about 5 L. Loss above **15–20%** → signs of shock; above **30–40%** life-threatening.
+- **Haemorrhagic shock**: pale, cold, sweaty skin; fast weak pulse; low blood pressure; fast breathing; thirst; anxiety, confusion; little urine.
+# First aid for external bleeding
+- Protect yourself (gloves).
+- **Direct pressure** on the wound with a clean dressing, **compressive bandage**; raise the limb if no fracture.
+- **Arterial compression points** against bone: **humeral artery** (inner arm, one or several fingers), **femoral artery** (groin), carotid (never both sides), subclavian.
+- **Tourniquet** only for life-threatening limb bleeding not stopped by pressure: placed above the wound, tight enough to stop bleeding, **note the time**, never cover it, loosen only in hospital (about 2 hours maximum).
+- Do not remove embedded objects: pad around them.
+# Internal and digestive bleeding
+- Suspect after trauma or with shock signs without visible bleeding.
+- Lie the patient down, legs raised (shock position), keep warm, **nothing by mouth**, monitor, urgent transport.
+- **Digestive haemorrhage**: vomiting blood or black stools: lateral position if vomiting; abdominal wound or acute abdomen: on the back with knees bent.
+- **Epistaxis**: sit leaning **forward**, pinch the soft part of the nose 10 minutes.
+? How do you recognise arterial bleeding? = Bright red blood spurting in time with the pulse.
+? What is the first measure for external bleeding? = Direct pressure on the wound.
+? What must you record when applying a tourniquet? = The time it was applied.
+! In epistaxis the patient should… = Sit and lean forward, pinching the nose | Lie flat on the back | Tilt the head back | Blow the nose hard = Leaning forward prevents swallowing blood.
+
+@ fatrauma | faall | Fractures, dislocations and sprains
+> Recognise fractures, dislocations and sprains and immobilise them correctly.
+= Course 7: First aid in osteoarticular trauma
+# Fractures
+- **Definition**: a break in the continuity of a bone.
+- By mechanism: **direct** (at the point of impact), **indirect** (at a distance: twisting, bending), pathological (weak bone), stress.
+- By skin: **closed** or **open** (wound connects with the bone: infection risk).
+- By line: transverse, oblique, spiral, comminuted, greenstick (children), impacted.
+- **Signs**: pain, swelling, bruising, loss of function, **deformity**, abnormal mobility, **crepitus** (do not test for it).
+- **Complications**: haemorrhage and shock (femur up to 1–1.5 L, pelvis more), nerve and vessel injury, infection, **fat embolism**, compartment syndrome.
+# Principles of immobilisation
+- Immobilise **the joint above and below** the fracture; pad the splint; check **pulse, colour, sensation** below before and after.
+- Cover open fractures with a sterile dressing; do not push bone back.
+- **Cervical spine**: suspect in falls, road accidents, diving; manual in-line stabilisation, **cervical collar**, log-roll, spinal board.
+- **Upper limb**: sling (forearm, wrist), splint for the arm, body bandage for the humerus.
+- **Lower limb**: splints, tie the injured leg to the healthy one; **femur**: long splint from the armpit to the foot or traction splint.
+- **Rib fractures**: half-sitting position; do not bind the chest tightly; watch for pneumothorax.
+- **Polytrauma**: several injuries, at least one life-threatening: priorities **ABC** first.
+# Dislocations
+- Joint surfaces lose contact: deformity, severe pain, loss of movement (shoulder most common).
+- Immobilise in the position found; **do not try to reduce** it.
+# Sprains
+- Ligament injury without dislocation (ankle): **RICE**: rest, ice, compression, elevation.
+? What must be immobilised in a long-bone fracture? = The joint above and the joint below.
+? Why must a femur fracture be treated as serious? = Large blood loss (up to 1–1.5 L) can cause shock.
+? What do you check below an injury before and after splinting? = Pulse, skin colour and sensation.
+! First aid for a dislocated shoulder is to… = Immobilise it as found and transport | Pull it back into place | Massage the joint | Apply a tourniquet = Reduction is done in hospital.

@@ -1,0 +1,115 @@
+// Year 1, semester 2: Medical communication.
+
+@ mcbasics | mcall | Communication: process and types
+> Describe communication as a process, its axioms, the forms of communication and the skills a doctor needs.
+= Medical communication course
+# Communication as a process
+- The transfer of information between an **emitter** and a **receiver**; the basic unit is the **message** (written, spoken, images, colours, symbols, gestures, sounds).
+- The emitter **encodes** the message, the receiver **decodes** it; the **code** (verbal language or non-verbal signs) has rules both must accept.
+- **Feedback** from the receiver shows whether the message was understood; **noise** is anything that distorts it.
+# Axioms of communication
+- "One **cannot not communicate**": silence and behaviour are messages too.
+- It works on two levels: **content** (information) and **relationship** (which tells how to read the content).
+- It is continuous, can be **digital** (words) or **analogue** (tone, gestures), is **irreversible**, and transactions are **symmetrical** (equals) or **complementary** (one leads).
+# Forms of communication
+- By language: **verbal** (words: about 7% of the emotional impact in classic studies), **paraverbal** (tone, volume, rhythm, pauses), **non-verbal** (posture, facial expression, eye contact, gestures, distance, touch, clothing).
+- By participants: **intrapersonal**, **interpersonal**, **group**, **mass** communication.
+# Fundamental needs in relationships
+- To express oneself, to be **understood**, **recognised**, **valued**, to influence, and the need for intimacy.
+# Skills for the doctor
+- **Active listening**: attention, not interrupting, nodding, **summarising** and reflecting back what the patient said, open questions.
+- Clear plain language adapted to the patient's education; voice control; congruent non-verbal signals; positive feedback.
+- **Distance**: intimate (below 0.5 m), personal (0.5–1.2 m), social (1.2–3.5 m), public.
+? Name the two levels of every communication. = Content (information) and relationship.
+? What is paraverbal communication? = How words are said: tone, volume, rhythm, pauses.
+? Give two elements of active listening. = Not interrupting, summarising and reflecting back, open questions, attentive non-verbal signals.
+! "One cannot not communicate" means… = Even silence and behaviour send messages | Communication is always verbal | Patients must always speak first | Feedback is never needed = It is the first axiom of communication.
+
+@ mcintro | mcall | The doctor–patient relationship
+> Explain why communication skills matter, the four relationship models, barriers to communication, transference and burn-out.
+= Course 1: Introduction to medical communication
+# Why it matters
+- Patients prefer doctors who **introduce themselves**, are **warm and empathic**, easy to talk to, **listen without interrupting**, are self-confident, ask clear questions and pay attention.
+- Good communication gives a precise **diagnosis**, catches the patient's emotional discomfort, satisfied patients, better **adherence**, and fewer **complaints** (most complaints come from poor communication, not technical errors).
+- The doctor informs about investigations, diagnosis, treatment and **alternatives**, prognosis, and involves the patient in decisions: the **therapeutic alliance**.
+# Four relationship models
+|! Model | Description |
+| **Paternalist** | The doctor leads completely, gives little information, prescribes and expects compliance |
+| **Informative** | The doctor gives information without suggestions and lets the patient decide; may seem cold |
+| **Interpretative** | The doctor makes suggestions; decisions are taken **together** |
+| **Deliberative** | The doctor informs and recommends the best action |
+# Barriers to communication
+- **Physical**: speech problems (dyslalia, dysphonia), hearing loss, noise.
+- **Inner**: too much emotional involvement, **fear**, threat to status, subjective assessments (believing the other is hostile), **hidden agenda**, fantasies (distorted self-image).
+- **Semantic**: poor or overly **technical vocabulary**, complex speech, grammar mistakes, words with emotional connotations.
+# Transference and countertransference
+- **Transference**: the patient unconsciously redirects feelings and expectations from a past figure (often a parent) onto the doctor; positive, negative or sexualised; triggered by resemblance.
+- **Countertransference**: the doctor's own feelings directed at the patient, or reaction to the patient's transference; the doctor must notice and control it.
+# Doctors as patients
+- Underestimate symptoms, self-diagnose and self-treat (risk of misdiagnosis), fear criticism, feel they waste the colleague's time.
+# Burn-out
+- From **chronic, unmanaged workplace stress**: **exhaustion**, **negativism/cynicism** towards the job, **reduced professional efficacy**; often with headaches and digestive complaints. Main cause: excessive work without results or recognition.
+? Name the four doctor–patient relationship models. = Paternalist, informative, interpretative and deliberative.
+? What is transference? = The patient unconsciously redirects feelings from a past figure onto the doctor.
+? What are the three features of burn-out? = Exhaustion, negativism towards the job and reduced professional efficacy.
+! In which model are decisions taken together by doctor and patient? = Interpretative | Paternalist | Informative | Authoritarian = The doctor suggests, both decide.
+
+@ mcinterview | mcall | The medical interview, the inpatient and adherence
+> Conduct a structured medical interview, recognise the stresses of hospital patients and the factors of treatment adherence.
+= Course 2: The medical interview, the hospitalised patient, therapeutic adherence
+# The medical interview
+- The **cornerstone** of the relationship; leads to a syndrome diagnosis that guides investigations (saving costs); some diagnoses need a specific question.
+- Contents: **personal data**; **family history**; **personal history**; menstrual data (women); **social data** (home, education, work exposures, diet, **smoking, alcohol, drugs**); **current medication**; **history of the present illness** (onset, symptoms, course, what worsens or relieves).
+# Types of interview
+- **Technical (directive)**: short, closed questions: emergencies and acute disease; no emotional release.
+- **Non-directive**: the patient speaks freely: **emotional catharsis**, better adherence, but long.
+- **Mixed**: open questions first, then precise questions about symptoms (recommended).
+- **Summarise** what the patient said: they feel heard (rapport).
+# How it runs
+- **Setting**: a private, well-lit, quiet room; about **2 metres** distance.
+- **Doctor**: focused, personal problems aside, phone on silent, **hand hygiene**.
+- **Start**: introduce yourself (name, role), ask the patient's name and age and whether they are happy to talk.
+- **Observe**: general state, consciousness (conscious, obnubilation, stupor, coma), psychomotor activity, appearance, hygiene, eye contact, gait, skin (jaundice, pallor, bruises, scars); **orientation** in time and place.
+- Then the history, **physical examination** (inspection, palpation, percussion, auscultation), possibly ultrasound.
+- **End**: investigation plan explained, diagnosis, cause, course and prognosis in **plain language** (use comparisons), treatment with its effects, side effects and alternatives.
+# The hospitalised patient
+- Sources of anxiety: unfamiliar place, separation from family, **loss of intimacy**, noise, new schedule, hospital food, seeing others suffer or die, fear of invasive tests.
+- Most vulnerable: depressed and anxious patients, **children**, the **elderly**.
+- At the bedside others may overhear: offer to talk **privately**.
+# Treatment adherence
+- Following investigations, advice and treatment as prescribed; **complete** or **partial** (takes antihypertensives but keeps salting food).
+- Depends on the patient (conscientiousness, personality, beliefs, education, memory), the **disease** (chronic, symptomless diseases have poor adherence), the **treatment** (complex schedules, side effects, cost) and the **doctor–patient relationship**.
+- Improve it: explain clearly, simple regimens, written instructions, involve the family, follow-up.
+? Which type of interview suits an emergency? = The technical (directive) type with closed questions.
+? Why summarise what the patient said? = It shows they were listened to and builds rapport and adherence.
+? Which inpatients are most prone to hospital anxiety? = Depressed and anxious patients, children and the elderly.
+! A hypertensive patient takes the pills but keeps eating salty food. This is… = Partial adherence | Complete adherence | Non-directive interview | Countertransference = Only part of the advice is followed.
+
+@ mcend | mcall | The terminally ill patient and empathy
+> Describe palliative and hospice care, how to start end-of-life discussions, the Kübler-Ross stages and the role of empathy.
+= Course 4: The terminally ill patient, empathy in medicine
+# Terms
+- **Terminally ill**: short life expectancy; treatment has moved from cure to **supportive or palliative** care.
+- **Palliative care** (WHO): the active total care of patients whose disease does not respond to curative treatment.
+- **Hospice care**: the final stage of palliative care, at home or in a hospice.
+# Goals of palliative care
+- Best quality of life for patient and family; **neither hastens nor postpones death**; relief of physical and psychological suffering; support so the patient lives as actively as possible and the family copes with **bereavement**.
+# Prognosis
+- Honest, based on the best data: **cancer staging**; in chronic non-malignant disease: progression, repeated hospital visits in the past 6 months, functional decline, dependence in daily activities, poor nutrition.
+# End-of-life discussions
+- Start urgently when death is near, the patient speaks of wanting to die or asks about hospice, after a hospitalisation for severe progressive illness, or with severe suffering.
+- Topics: **advance directives**, **do-not-resuscitate (DNR)** orders, life-sustaining measures (ventilation, feeding tube, IV fluids, antibiotics, dialysis), symptom control, psychological and spiritual needs.
+- How: private place, **sit down**, plain language, no assumptions about what the patient knows, repeat as needed, allow time for emotions, show empathy, address each concern, offer options and a general estimate of survival.
+# Kübler-Ross stages (On Death and Dying, 1969)
+- **Denial** → **anger** → **bargaining** → **depression** → **acceptance**.
+- They are **not linear**: people move between them and may not live all of them.
+- Denial protects from an upsetting reality; anger may target doctors or family (recognise it as natural); bargaining seeks control; depression brings sadness and loss of interest; acceptance allows preparing practically and emotionally.
+- A "healthy" death: control over care, the right to hear the truth, time to review life, humour, loved ones present, room for spiritual issues.
+# Empathy
+- Understanding the patient's feelings and showing it (naming emotions, attentive silence, touch when appropriate), different from sympathy (feeling sorry) and from over-involvement.
+- The course also mentions research on **psilocybin-assisted psychotherapy** for cancer-related depression and anxiety: the benefit comes with psychotherapy, it is **never** for recreational use and can trigger psychosis in predisposed people.
+? What are the Kübler-Ross stages? = Denial, anger, bargaining, depression and acceptance (not necessarily in order).
+? Does palliative care hasten death? = No: it neither hastens nor postpones death.
+? Give three subjects of an end-of-life discussion. = Advance directives, DNR orders, life-sustaining measures, symptom control, spiritual needs.
+! How should difficult news be delivered? = In private, sitting down, in plain language | Quickly in the corridor | Only to the family | Using technical terms = Check understanding and allow time for emotions.
+

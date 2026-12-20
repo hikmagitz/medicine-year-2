@@ -1,0 +1,21 @@
+// Year 1, semester 2: History of medicine.
+
+@ histpen | hmall | History of medicine: the discovery of penicillin
+> Tell the story of penicillin from Fleming's observation to mass production.
+= History of medicine
+# Fleming's observation (1928)
+- On **3 September 1928**, back from holiday, **Alexander Fleming** sorted Petri dishes at St Mary's Hospital, London, and saw a **mould** (_Penicillium notatum_) with a clear zone around it where the bacterial colonies had died.
+- His "**mould juice**" acted against many disease-causing bacteria; he named the substance **penicillin** (1929) but could not purify it in useful amounts.
+# Oxford: from curiosity to drug (1939–1941)
+- **Howard Florey**, **Ernst Chain** and their team (including **Norman Heatley**) at the Sir William Dunn School of Pathology purified penicillin and showed it protected infected mice (1940), then treated the first patients (1941).
+- The laboratory became a small "penicillin factory" (bedpans and milk churns as vessels).
+# Mass production in the United States (Second World War)
+- Large amounts were needed for trials and treatment; in **1941** Florey and Heatley went to the **USA** to interest industry.
+- **Deep-tank fermentation**, corn steep liquor and a more productive mould strain allowed mass production by **D-Day (1944)**.
+# Recognition and legacy
+- **Nobel Prize in Physiology or Medicine, 1945**: Fleming, Florey and Chain.
+- Start of the **antibiotic era**; Fleming warned early that misuse would lead to **resistance**.
+? Who discovered penicillin and when? = Alexander Fleming, in 1928.
+? Who turned penicillin into a usable drug? = Howard Florey, Ernst Chain and their Oxford team.
+? Who shared the 1945 Nobel Prize for penicillin? = Fleming, Florey and Chain.
+! Why did Florey and Heatley travel to the USA in 1941? = To get industry to mass-produce penicillin | To discover a new mould | To receive the Nobel Prize | To study at Fleming's laboratory = Britain's wartime industry could not do it.

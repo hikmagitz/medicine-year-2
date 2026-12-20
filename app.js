@@ -3,8 +3,19 @@
   const byId = id => L.find(l => l.id === id);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const SUB = window.SUBJECTS, names = ['anatomy', 'behaviour', 'deontology', 'health', 'histology', 'phc', 'physiology', 'sleepcourse'], BACT = 'Bacteriology'; // Bacteriology has no lessons: it holds the reader's own cards
-  const ORDER = ['anatomy', 'bacteriology', 'behaviour', 'deontology', 'health', 'histology', 'phc', 'physiology', 'sleepcourse']; // menu and home page order
+  const SUB = window.SUBJECTS, BACT = 'Bacteriology'; // Bacteriology has no lessons: it holds the reader's own cards
+  // Years and semesters, newest first; each lists its subjects in menu and home page order.
+  const TERMS = { y2s1: 'Year 2 · Semester 1', y1s2: 'Year 1 · Semester 2', y1s1: 'Year 1 · Semester 1' };
+  const ORDER = {
+    y2s1: ['anatomy', 'bacteriology', 'behaviour', 'deontology', 'health', 'histology', 'phc', 'physiology', 'sleepcourse'],
+    y1s2: ['anat2', 'biochem2', 'biophys', 'firstaid', 'history', 'medcomm', 'physio1'],
+    y1s1: ['anat1', 'biochem1', 'cellbio', 'genetics', 'stats']
+  };
+  for (const t in ORDER) ORDER[t] = ORDER[t].filter(s => s === 'bacteriology' || SUB[s]); // a subject appears once its lessons are added
+  const names = Object.values(ORDER).flat().filter(s => s !== 'bacteriology');
+  const termOf = s => s === 'bacteriology' || s === BACT ? 'y2s1' : SUB[s] ? SUB[s].term : TERMS[s] ? s : null;
+  const tag = s => TERMS[termOf(s)].replace('Year ', 'Y').replace(' · Semester ', ' S');
+  for (const n of names) SUB[n].full = `${SUB[n].name} (${tag(n)})`; // the name with its year, where subjects of several years are mixed
   for (const n of names) SUB[n].list = Object.keys(SUB[n].groups).flatMap(g => L.filter(l => l.system === g).map(l => Object.assign(l, { subject: n })));
   const of = s => SUB[s].list;
 
@@ -29,6 +40,8 @@
   const save = () => { store(); changed(); };
   const set = (f, k, v) => { S[f][k] = v; S.t[`${f}:${k}`] = Date.now(); };
 
+  let term = 'y2s1'; try { term = TERMS[localStorage.getItem(KEY + '-term')] ? localStorage.getItem(KEY + '-term') : term; } catch { }
+  const setTerm = t => { if (!TERMS[t] || t === term) return; term = t; try { localStorage.setItem(KEY + '-term', t); } catch { } };
   const last = { get: () => { try { return byId(localStorage.getItem(KEY + '-last')); } catch { } }, set: id => { try { localStorage.setItem(KEY + '-last', id); } catch { } } };
 
   // Cards the reader writes. The text has its own storage entry, so "Reset all progress" never deletes it.
@@ -45,8 +58,8 @@
 
   // Flashcards move up a box when known; each box waits longer.
   const WAIT = [0, 1, 3, 7, 14, 30];
-  const within = id => L.filter(l => !id || l.id === id || l.subject === id);
-  const allCards = id => isOwn(id) ? ownCards(id) : [...within(id).flatMap(l => l.cards.map((c, i) => ({ key: `${l.id}:${i}`, l, q: c[0], a: c[1] }))), ...(id ? [] : ownCards())];
+  const within = id => L.filter(l => !id || l.id === id || l.subject === id || SUB[l.subject].term === id);
+  const allCards = id => isOwn(id) ? ownCards(id) : [...within(id).flatMap(l => l.cards.map((c, i) => ({ key: `${l.id}:${i}`, l, q: c[0], a: c[1] }))), ...(!id || id === 'y2s1' ? ownCards() : [])];
   const due = id => allCards(id).filter(c => !S.cards[c.key] || S.cards[c.key].due <= Date.now());
   const allQ = id => within(id).flatMap(l => l.quiz.map((q, i) => ({ key: `${l.id}:${i}`, l, ...q })));
   const mastered = l => !!S.read[l.id] && (S.best[l.id] || 0) >= 80;
@@ -67,7 +80,7 @@
     here = cur;
     const a = (h, t) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}</a>`;
     const top = (h, t, n) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}${n ? ` <b class="count">${n}</b>` : ''}</a>`, n = due().length;
-    $('#nav').innerHTML = top('', 'Home') + ORDER.map(n => n === 'bacteriology' ? `<div class="cat">${a('bacteriology', BACT)}</div>` : `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, `${SUB[n].name} overview`)}${Object.entries(SUB[n].groups).map(([s, t]) => { const ls = of(n).filter(l => l.system === s), links = ls.map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join(''); return ls.length > 12 ? `<div data-system="${s}"><details class="sub" ${ls.some(l => cur === `lesson-${l.id}`) ? 'open' : ''}><summary>${t} (${ls.length})</summary>${links}</details></div>` : `<div data-system="${s}"><h2>${t}</h2>${links}</div>`; }).join('')}</details>`).join('') + `<div class="tools">` +
+    $('#nav').innerHTML = top('', 'Home') + Object.entries(TERMS).map(([k, name]) => `<details class="term" ${k === term ? 'open' : ''}><summary>${name}</summary>${ORDER[k].map(n => n === 'bacteriology' ? `<div class="cat">${a('bacteriology', BACT)}</div>` : `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, `${SUB[n].name} overview`)}${Object.entries(SUB[n].groups).map(([s, t]) => { const ls = of(n).filter(l => l.system === s), links = ls.map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join(''); return ls.length > 12 ? `<div data-system="${s}"><details class="sub" ${ls.some(l => cur === `lesson-${l.id}`) ? 'open' : ''}><summary>${t} (${ls.length})</summary>${links}</details></div>` : `<div data-system="${s}"><h2>${t}</h2>${links}</div>`; }).join('')}</details>`).join('')}</details>`).join('') + `<div class="tools">` +
       top('cards', 'Flashcards', n) + top('words', 'Key words') + top('own', 'My own cards') + top('quiz', 'Mixed quiz') + top('atlas', 'Pictures') + top('checks', 'Ask your lecturer') + '</div>';
     document.querySelectorAll('#tabs a').forEach(x => x.toggleAttribute('aria-current', x.hash === `#${cur || 'home'}`));
     $('#tabs .count').textContent = n > 99 ? '99+' : n || '';
@@ -83,26 +96,28 @@
   const thumb = l => { const d = l.sections.flatMap(s => s.draw || [])[0], f = l.sections.flatMap(s => s.figs || [])[0], g = f && window.FIGS[f.f]; return `<span class="thumb" aria-hidden="true">${d ? DR[d].svg : g ? `<img loading="lazy" src="${g.src}" alt="">` : ''}</span>`; };
   function subjectPage(s) {
     const ls = of(s), n = due(s).length;
-    main.innerHTML = `<h1>${SUB[s].name}</h1><p class="lead">${SUB[s].about}</p>
+    main.innerHTML = `<p class="crumb">${TERMS[SUB[s].term]}</p><h1>${SUB[s].name}</h1><p class="lead">${SUB[s].about}</p>
       <div class="row"><a class="btn primary" href="#cards-${s}">Review flashcards (${n} due)</a><a class="btn" href="#quiz-${s}">${SUB[s].name} quiz</a><a class="btn" href="#sheet-${s}">Revision sheet</a><a class="btn" href="#words-${s}">Key words</a></div>
       ${bar(s)}<p class="note">${count(s)} lessons mastered. A lesson is mastered when you have marked it read and scored at least 80% on its quiz.</p>` +
       Object.entries(SUB[s].groups).map(([g, t]) => ls.find(l => l.system === g)?.topic ? `<section class="group" data-system="${g}"><h2>${t}</h2><p class="note">${ls.filter(l => l.system === g && mastered(l)).length} of ${ls.filter(l => l.system === g).length} mastered</p><ol class="topics">${ls.filter(l => l.system === g).map(l => `<li><i class="dot ${state(l)}"></i><a href="#lesson-${l.id}">${l.title}</a></li>`).join('')}</ol></section>` : `<section class="group" data-system="${g}"><h2>${t}</h2><ul class="tiles">${ls.map((l, i) => l.system !== g ? '' :
         `<li><a href="#lesson-${l.id}">${thumb(l)}<b>${i + 1}. ${l.title}</b><span>${l.goal}</span></a><p>${chip(l)}</p></li>`).join('')}</ul></section>`).join('');
   }
   function home() {
-    const l = last.get() || L[0], d = due().length, miss = allQ().filter(q => S.missed[q.key]).length, fresh = L.filter(x => x.new && state(x) === 'new'), next = of(l.subject)[of(l.subject).indexOf(l) + 1];
+    const l = last.get() || of(ORDER[term].find(s => SUB[s]))[0], d = due(term).length, miss = allQ(term).filter(q => S.missed[q.key]).length, fresh = within(term).filter(x => x.new && state(x) === 'new'), next = of(l.subject)[of(l.subject).indexOf(l) + 1];
     const go = mastered(l) && next ? next : l, bact = allCards(`own/${BACT}`).length;
-    main.innerHTML = `<div class="hero"><h1>${last.get() ? 'Welcome back' : 'Year 2, semester 1: your lectures, ready to revise'}</h1><img class="logo" src="logo/utms.png" alt="" width="800" height="477"></div>
-      <div class="today"><a class="go" data-system="${go.system}" href="#lesson-${go.id}"><span>${last.get() ? go === l ? 'Continue reading' : 'Next lesson' : 'Start here'}</span><b>${go.title}</b><em>${SUB[go.subject].name}</em></a>
-        <a href="#cards"><span>Flashcards</span><b>${d} due</b><em>${d ? 'About 20 cards per session' : 'Nothing to review now'}</em></a>
-        <a href="#quiz"><span>Quiz</span><b>${miss ? `${miss} missed` : 'Mixed quiz'}</b><em>${miss ? 'Retry the ones you missed' : 'Questions from every subject'}</em></a></div>` +
-      `<h2 class="sr">Subjects</h2><div class="subjects">${ORDER.map(s => s === 'bacteriology' ? `<section class="subject"><h2><a href="#bacteriology">${BACT}</a></h2><p class="note">${bact ? `${bact} of your own cards, ${due(`own/${BACT}`).length} due` : 'Your own cards only'}</p><p>No ready-made lessons. Add questions from your slides.</p><div class="row"><a class="btn" href="#bacteriology">Open</a>${bact ? `<a class="btn" href="${ownLink(BACT)}">Review</a>` : ''}</div></section>` :
+    main.innerHTML = `<div class="hero"><h1>${last.get() ? 'Welcome back' : 'Your lectures, ready to revise'}</h1><img class="logo" src="logo/utms.png" alt="" width="800" height="477"></div>
+      <div class="pick terms" role="group" aria-label="Year and semester">${Object.entries(TERMS).map(([k, n]) => `<button data-term="${k}" ${k === term ? 'aria-pressed="true"' : 'aria-pressed="false"'}>${n}</button>`).join('')}</div>
+      <div class="today"><a class="go" data-system="${go.system}" href="#lesson-${go.id}"><span>${last.get() ? go === l ? 'Continue reading' : 'Next lesson' : 'Start here'}</span><b>${go.title}</b><em>${SUB[go.subject].full}</em></a>
+        <a href="#cards-${term}"><span>Flashcards</span><b>${d} due</b><em>${d ? 'About 20 cards per session' : 'Nothing to review now'}</em></a>
+        <a href="#quiz-${term}"><span>Quiz</span><b>${miss ? `${miss} missed` : 'Mixed quiz'}</b><em>${miss ? 'Retry the ones you missed' : `Questions from ${TERMS[term]}`}</em></a></div>` +
+      `<h2 class="sr">Subjects of ${TERMS[term]}</h2><div class="subjects">${ORDER[term].map(s => s === 'bacteriology' ? `<section class="subject"><h2><a href="#bacteriology">${BACT}</a></h2><p class="note">${bact ? `${bact} of your own cards, ${due(`own/${BACT}`).length} due` : 'Your own cards only'}</p><p>No ready-made lessons. Add questions from your slides.</p><div class="row"><a class="btn" href="#bacteriology">Open</a>${bact ? `<a class="btn" href="${ownLink(BACT)}">Review</a>` : ''}</div></section>` :
         `<section class="subject" data-system="${of(s)[0].system}"><h2><a href="#${s}">${SUB[s].name}</a></h2>${bar(s)}<p class="note">${count(s)} lessons mastered · ${due(s).length} cards due</p><p>${Object.values(SUB[s].groups).join(', ')}</p><div class="row"><a class="btn" href="#${s}">Open</a><a class="btn" href="#quiz-${s}">Quiz</a><a class="btn" href="#sheet-${s}">Revision sheet</a></div></section>`).join('')}</div>` +
-      (fresh.length ? `<section class="group"><h2>New lessons</h2><ul class="new">${fresh.map(x => `<li data-system="${x.system}"><a href="#lesson-${x.id}">${x.title}</a> <span class="note">${SUB[x.subject].name}</span></li>`).join('')}</ul></section>` : '') +
+      (fresh.length ? `<section class="group"><h2>New lessons</h2><ul class="new">${fresh.map(x => `<li data-system="${x.system}"><a href="#lesson-${x.id}">${x.title}</a> <span class="note">${SUB[x.subject].full}</span></li>`).join('')}</ul></section>` : '') +
       `<section class="group"><h2>Pictures</h2><p class="note">Labelled drawings. Open one and hide its labels to test yourself.</p><div class="strip">${drawIds.filter((_, i) => i % 4 === 1).map(tile).join('')}</div><p><a href="#atlas">See all ${drawIds.length} drawings</a></p></section>
       <section class="group"><h2>My own cards</h2><p class="note">Write or paste questions from any course. They are reviewed together with the other flashcards.</p><a class="btn" href="#own">Open my cards</a></section>
       <div class="row" style="margin-top:40px"><button id="reset">Reset all progress</button></div><p class="note" id="sync"></p>`;
     syncNote();
+    main.querySelectorAll('[data-term]').forEach(b => b.onclick = () => { setTerm(b.dataset.term); nav(here); home(); });
     $('#reset').onclick = () => { 
       const b = $('#reset');
       if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Tap again to erase everything'; setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.textContent = 'Reset all progress'; } }, 5000); return; }
@@ -149,7 +164,7 @@
   function lesson(l, at) {
     last.set(l.id);
     const ls = of(l.subject), k = ls.indexOf(l), prev = ls[k - 1], next = ls[k + 1], heads = [...l.sections.map((s, i) => [`s${i}`, s.h]), ...(l.numbers.length ? [['num', l.numHead || 'Numbers to know']] : []), ...(l.checks.length ? [['ask', 'Ask your lecturer']] : [])];
-    main.innerHTML = `<div class="reader"><article class="lesson"><p class="crumb"><a href="#${l.subject}">${SUB[l.subject].name}</a> / ${SUB[l.subject].groups[l.system]}</p><h1>${l.title}</h1><p class="lead">${l.goal}</p>
+    main.innerHTML = `<div class="reader"><article class="lesson"><p class="crumb">${TERMS[SUB[l.subject].term]} / <a href="#${l.subject}">${SUB[l.subject].name}</a> / ${SUB[l.subject].groups[l.system]}</p><h1>${l.title}</h1><p class="lead">${l.goal}</p>
       <div class="row"><a class="btn primary" href="#quiz-${l.id}">Take the quiz</a><a class="btn" href="#cards-${l.id}">Flashcards</a></div>
       <p class="note">${SUB[l.subject].source}: ${esc(l.deck)}</p>
       ${l.sections.map((s, i) => `<section id="s${i}"><h2>${s.h}</h2><div class="prose">${s.html.replace(/<table>/g, '<div class="tw"><table>').replace(/<\/table>/g, '</table></div>')}</div> ${(s.draw || []).map(drawing).join('')}${s.widget ? `<div class="widget" data-widget="${s.widget}"></div>` : ''}${s.figs ? `<div class="figs">${s.figs.map(figure).join('')}</div>` : ''}</section>`).join('')}
@@ -183,7 +198,7 @@
     if (DR[id]) {
       const i = drawIds.indexOf(id), d = DR[id], to = k => drawIds[(i + k + drawIds.length) % drawIds.length];
       main.dataset.system = d.l.system;
-      main.innerHTML = `<p class="crumb"><a href="#atlas">Pictures</a> / ${SUB[d.l.subject].name}</p><h1>${d.t}</h1>${drawing(id)}<p>Explained in <a href="#lesson-${d.l.id}-s${d.i}">${d.l.title}</a>.</p>
+      main.innerHTML = `<p class="crumb"><a href="#atlas">Pictures</a> / ${SUB[d.l.subject].full}</p><h1>${d.t}</h1>${drawing(id)}<p>Explained in <a href="#lesson-${d.l.id}-s${d.i}">${d.l.title}</a>.</p>
         <div class="pager"><a href="#atlas-${to(-1)}"><span>Previous</span>${DR[to(-1)].t}</a><a class="nx" href="#atlas-${to(1)}"><span>Next</span>${DR[to(1)].t}</a></div>`;
       return wireDrawings(main);
     }
@@ -196,7 +211,7 @@
 
   /* ---------- Quiz ---------- */
   function quiz(id) {
-    const l = id && byId(id), s = SUB[id], missed = allQ(id).filter(q => S.missed[q.key]), title = s ? `${s.name} quiz` : 'Mixed quiz';
+    const l = id && byId(id), s = SUB[id], missed = allQ(id).filter(q => S.missed[q.key]), title = s ? `${s.full} quiz` : TERMS[id] ? `Mixed quiz: ${TERMS[id]}` : 'Mixed quiz';
     if (l) return runQuiz(shuffle(allQ(id)), l.title, id);
     main.innerHTML = `<div class="practice"><h1>${title}</h1><p class="lead">Questions from every ${s ? `${s.name.toLowerCase()} lesson` : 'subject'}, in random order. Mixing topics makes recall harder now and stronger later.</p>
       <div class="row"><button class="primary" data-n="10">10 questions</button><button data-n="20">20 questions</button><button data-n="999">All ${allQ(id).length}</button>${missed.length ? `<button data-m>Retry ${missed.length} missed</button>` : ''}</div></div>`;
@@ -240,7 +255,7 @@
   /* ---------- Flashcards ---------- */
   function cards(id, all) {
     const l = id && byId(id); let deck = shuffle(all ? allCards(id) : due(id)).slice(0, all || l ? undefined : 20), done = 0;
-    const total = deck.length, title = l ? l.title : SUB[id] ? `${SUB[id].name} flashcards` : isOwn(id) ? esc(id.slice(4)) || 'My own cards' : 'Today\'s flashcards';
+    const total = deck.length, title = l ? l.title : SUB[id] ? `${SUB[id].full} flashcards` : TERMS[id] ? `Flashcards: ${TERMS[id]}` : isOwn(id) ? esc(id.slice(4)) || 'My own cards' : 'Today\'s flashcards';
     const step = () => {
       nav(id ? null : 'cards');
       if (!deck.length) {
@@ -367,7 +382,7 @@
   const stem = w => w.length > 4 ? w.replace(/(ies|es|s)$/, '') : w; // "arteries" also finds "artery"
 
   // Key words: every term in bold in a lesson, with the sentence around it.
-  const TERMS = (() => {
+  const WORDS = (() => {
     const m = new Map();
     for (const l of L) l.sections.forEach((s, i) => {
       const sentences = strip_(s.html).split(/(?<=[.!?;])\s+/);
@@ -383,7 +398,7 @@
   })();
   const prep = x => ({ ...x, H: fold(x.h), T: fold(x.t), S: fold(x.l.title) });
   const index = [...L.flatMap(l => [{ k: 'Lesson', l, h: l.title, t: l.goal }, ...l.sections.map((s, i) => ({ k: 'Section', l, i, h: strip_(s.h), t: strip_(s.html) })), ...l.cards.map(c => ({ k: 'Flashcard', l, h: strip_(c[0]), t: strip_(c[1]) }))]),
-    ...TERMS.map(x => ({ k: 'Key word', term: 1, l: x.at[0].l, i: x.at[0].i, h: x.term, t: x.at[0].ctx }))].map(prep);
+    ...WORDS.map(x => ({ k: 'Key word', term: 1, l: x.at[0].l, i: x.at[0].i, h: x.term, t: x.at[0].ctx }))].map(prep);
   const href = x => x.own ? '#own' : `#lesson-${x.l.id}${x.i != null ? `-s${x.i}` : ''}`;
 
   let searchIn = '', glowWords = null;
@@ -400,13 +415,13 @@
     const hits = all.filter(x => !searchIn || where(x) === searchIn).slice(0, 80);
     const rx = new RegExp(`(&[#a-z0-9]+;)|(${words.map(reEsc).sort((a, b) => b.length - a.length).join('|')})`, 'gi');
     const hl = s => esc(s).replace(rx, (m, ent, w) => ent || `<mark>${w}</mark>`);
-    const chips = [['', 'All', all.length], ...ORDER.filter(s => per[s]).map(s => [s, SUB[s].name, per[s]]), ...(per.own ? [['own', 'My own cards', per.own]] : [])];
+    const chips = [['', 'All', all.length], ...names.filter(s => per[s]).map(s => [s, SUB[s].full, per[s]]), ...(per.own ? [['own', 'My own cards', per.own]] : [])];
     main.innerHTML = `<div class="prose search"><h1>Results for “${esc(v)}”</h1>
       ${all.length ? `<div class="pick filters" role="group" aria-label="Show results from">${chips.map(([k, t, n]) => `<button data-in="${k}" aria-pressed="${k === searchIn}">${t} <b>${n}</b></button>`).join('')}</div><p class="note">Press Enter to open the first result. Words are found in lessons, flashcards and key words.</p>`
         : `<p class="lead">Nothing found. Try a shorter word, such as “stress” or “kidney”, or browse the <a href="#words">key words</a>.</p>`}
       <ul class="hits">${hits.map(x => {
         const w = words.find(w => x.T.includes(w)), p = w ? Math.max(0, x.T.indexOf(w) - 70) : 0;
-        return `<li data-system="${x.l.system}"><span class="kind">${x.k}</span> <a href="${href(x)}">${hl(x.h)}</a><br><span class="note">${x.own ? 'My own cards' : `${SUB[x.l.subject].name}: ${x.l.title}`}</span>${x.t ? `<br>${p ? '…' : ''}${hl(x.t.slice(p, p + 200))}${x.t.length > p + 200 ? '…' : ''}` : ''}</li>`;
+        return `<li data-system="${x.l.system}"><span class="kind">${x.k}</span> <a href="${href(x)}">${hl(x.h)}</a><br><span class="note">${x.own ? 'My own cards' : `${SUB[x.l.subject].full}: ${x.l.title}`}</span>${x.t ? `<br>${p ? '…' : ''}${hl(x.t.slice(p, p + 200))}${x.t.length > p + 200 ? '…' : ''}` : ''}</li>`;
       }).join('')}</ul></div>`;
     main.querySelector('.filters')?.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { searchIn = b.dataset.in; search(v); } });
     main.querySelector('.hits').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; glowWords = words; if (a.hash === location.hash) { e.preventDefault(); $('#search').value = ''; route(); } });
@@ -427,15 +442,15 @@
   };
 
   function words(s) {
-    const list = TERMS.filter(x => !s || x.at.some(a => a.l.subject === s));
-    main.innerHTML = `<div class="prose words"><h1>Key words${s ? `: ${SUB[s].name}` : ''}</h1><p class="lead">Every term in bold in the lessons, from A to Z. Open one to read it in context and jump to its lesson.</p>
-      <div class="pick filters" role="group" aria-label="Subject"><a class="btn" href="#words" ${s ? '' : 'aria-current="page"'}>All</a>${names.map(n => `<a class="btn" href="#words-${n}" ${n === s ? 'aria-current="page"' : ''}>${SUB[n].name}</a>`).join('')}</div>
+    const list = WORDS.filter(x => !s || x.at.some(a => a.l.subject === s));
+    main.innerHTML = `<div class="prose words"><h1>Key words${s ? `: ${SUB[s].full}` : ''}</h1><p class="lead">Every term in bold in the lessons, from A to Z. Open one to read it in context and jump to its lesson.</p>
+      <div class="pick filters" role="group" aria-label="Subject"><a class="btn" href="#words" ${s ? '' : 'aria-current="page"'}>All</a>${ORDER[term].filter(n => SUB[n]).map(n => `<a class="btn" href="#words-${n}" ${n === s ? 'aria-current="page"' : ''}>${SUB[n].name}</a>`).join('')}</div>
       <label class="wf"><span class="sr">Filter key words</span><input type="search" placeholder="Filter ${list.length} key words" autocomplete="off"></label>
       <p class="az" aria-label="Jump to a letter"></p><div id="wl"></div></div>`;
     const draw = q => {
       const f = fold(q.trim()), by = {};
       for (const x of list) if (!f || fold(x.term).includes(f)) { const c = fold(x.term)[0].toUpperCase(); (by[/[A-Z]/.test(c) ? c : '#'] ||= []).push(x); }
-      const where = x => [...new Set(x.at.map(a => SUB[a.l.subject].name))].join(', ');
+      const where = x => [...new Set(x.at.map(a => SUB[a.l.subject].full))].join(', ');
       $('#wl').innerHTML = Object.keys(by).length ? Object.entries(by).map(([c, xs]) => `<section id="w-${c}"><h2>${c}</h2>${xs.map(x => `<details><summary>${esc(x.term)} <span class="note">${where(x)}</span></summary>${x.at.map(a => `<p>${esc(a.ctx)} <a href="#lesson-${a.l.id}-s${a.i}" data-w="${esc(fold(x.term))}">${a.l.title}</a></p>`).join('')}</details>`).join('')}</section>`).join('') : '<p>No key word matches.</p>';
       $('.az').innerHTML = Object.keys(by).map(c => `<button data-c="${c}">${c}</button>`).join('');
     };
@@ -448,7 +463,7 @@
 
   function sheet(s) {
     const keyPoints = l => l.sections.flatMap(x => [...x.html.matchAll(/<(p|div) class="key">([\s\S]*?)<\/\1>/g)].map(m => m[2]));
-    main.innerHTML = `<div class="prose sheet"><p class="crumb"><a href="#${s}">${SUB[s].name}</a></p><h1>Revision sheet: ${SUB[s].name}</h1>
+    main.innerHTML = `<div class="prose sheet"><p class="crumb">${TERMS[SUB[s].term]} / <a href="#${s}">${SUB[s].name}</a></p><h1>Revision sheet: ${SUB[s].full}</h1>
       <p class="lead">The key points, numbers and questions of every lesson on one page. Hide the answers to test yourself, then tap an answer to see it.</p>
       <div class="row"><button id="hide" aria-pressed="false">Hide answers</button><button id="print">Print</button><a class="btn" href="#cards-${s}">Flashcards</a></div>` +
       of(s).map(l => `<section class="group" data-system="${l.system}"><h2><a href="#lesson-${l.id}">${l.title}</a></h2>
@@ -467,9 +482,10 @@
     const l = byId(id);
     main.removeAttribute('data-system'); if (l) main.dataset.system = l.system;
     subject = l ? l.subject : SUB[id] ? id : SUB[p] ? p : null;
+    setTerm(termOf(subject || (TERMS[id] ? id : p === 'bacteriology' ? p : '')));
     nav(p === 'lesson' ? `lesson-${id}` : p === 'atlas' || p === 'words' ? p : id ? null : p || ''); scrollTo(0, 0);
-    document.title = `${p === 'words' ? 'Key words' : p === 'sheet' ? `Revision sheet: ${SUB[id] ? SUB[id].name : ''}` : p === 'atlas' ? 'Pictures' : p === 'bacteriology' ? BACT : p === 'own' || isOwn(id) ? 'My own cards' : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].name : 'Medicine, year 2, semester 1'}`;
-    if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id]) && id); else if (p === 'cards') cards((l || SUB[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own' || p === 'bacteriology') { const s = p === 'own' ? '' : BACT; if (s !== scope) topic = filter = ''; scope = s; ownPage(); } else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
+    document.title = `${p === 'words' ? 'Key words' : p === 'sheet' ? `Revision sheet: ${SUB[id] ? SUB[id].full : ''}` : p === 'atlas' ? 'Pictures' : p === 'bacteriology' ? BACT : p === 'own' || isOwn(id) ? 'My own cards' : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].full : TERMS[id] ? TERMS[id] : 'Medicine: years 1 and 2'}`;
+    if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id] || TERMS[id]) && id); else if (p === 'cards') cards((l || SUB[id] || TERMS[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own' || p === 'bacteriology') { const s = p === 'own' ? '' : BACT; if (s !== scope) topic = filter = ''; scope = s; ownPage(); } else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
   }
   addEventListener('hashchange', () => { $('#search').value = ''; route(); });
   $('.skip').onclick = e => { e.preventDefault(); main.focus(); };

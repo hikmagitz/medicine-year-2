@@ -7,32 +7,9 @@ here = os.path.dirname(os.path.abspath(__file__))
 TITLES = json.load(open(os.path.join(here, 'titles.json'), encoding='utf8'))
 ROMAN = {'1': 'I', '2': 'II', '3': 'III'}
 NAMES = {'1': 'Development, microstructure, vessels and nerves', '2': 'Walls, peritoneum and digestive organs', '3': 'Urinary and genital organs, pelvis and perineum'}
-LINK = {}
-def inline(s):
-    s = s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
-    return re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
-def section_html(lines):
-    out, ul, tb = [], [], []
-    def flush():
-        if ul: out.append('<ul>' + ''.join(f'<li>{inline(x)}</li>' for x in ul) + '</ul>'); ul.clear()
-        if tb:
-            head = tb[0]
-            hasHead = not any('**' in c for c in head) and len(tb) > 1 and head[0] in ('', 'Feature', 'Level', 'Part', 'Wall', 'Layer', 'Type', 'Source', 'Cell', 'Duct', 'Point', 'Fold', 'Organ', 'Diameter')
-            rows = tb[1:] if hasHead else tb
-            h = '<thead><tr>' + ''.join(f'<th>{inline(c)}</th>' for c in head) + '</tr></thead>' if hasHead else ''
-            out.append('<table>' + h + '<tbody>' + ''.join('<tr>' + ''.join(f'<td>{inline(c)}</td>' for c in r) + '</tr>' for r in rows) + '</tbody></table>'); tb.clear()
-    for x in lines:
-        if x.startswith('- '):
-            if tb: flush()
-            ul.append(x[2:])
-        elif x.startswith('|'):
-            if ul: flush()
-            tb.append([c.strip() for c in x.strip().strip('|').split('|')])
-        else:
-            flush()
-            out.append(f'<p class="key">{inline(x[2:])}</p>' if x.startswith('* ') else f'<p>{inline(x)}</p>')
-    flush()
-    return ''.join(out)
+sys.path.insert(0, os.path.join(here, '..', '..', 'tools'))
+from mini import inline, section_html as _sh
+section_html = lambda ls: _sh(ls, legacy=True)
 lessons = []
 for n in '123':
     src = open(os.path.join(here, f'ex{n}.txt'), encoding='utf8').read()

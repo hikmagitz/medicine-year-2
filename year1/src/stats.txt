@@ -1,0 +1,87 @@
+// Year 1, semester 1: Medical informatics and statistics.
+
+@ stvar | stbase | Variables, data and graphs
+> Tell qualitative from quantitative variables and choose the right table and graph in Excel.
+= Medical statistics 1
+# Population and sample
+- **Population**: all individuals or items under consideration in a study.
+- **Sample**: the part of the population from which information is collected.
+# Types of variables
+|! Type | Can be | Examples | Excel | Graph |
+| **Qualitative** (categorical) | Classified (categories, labels) | Eye colour, phone brand, blood group | **Pivot table** (Count) | **Pie chart** with category names and percentages |
+| **Quantitative, discrete** | Classified **and sorted** (numbers) | Exam grades 1–10, number of children | **Pivot table** | **Column (bar) chart** |
+| **Quantitative, continuous** | Any value in an interval | Weight at birth, height, temperature | **Histogram** with intervals (bin range) or **COUNTIF/COUNTIFS** | Histogram (columns without gaps) |
+# Good graphs
+- Title, named **x and y axes**, units, intervals; for a pie chart show **names and percentages**; for a histogram set the gap between columns to zero.
+- Bar chart: heights show frequencies. Pie chart: slices show proportions of the whole.
+# Excel steps
+- **Pivot table**: Insert → PivotTable; drag the variable to Rows and to Values (Count).
+- **Histogram**: File → Options → Add-ins → **Analysis ToolPak**; Data → Data Analysis → Histogram; give the input range and the **bin range** (upper limits of the intervals).
+? Which graph suits a qualitative variable? = A pie chart, showing category names and percentages.
+? Which Excel tool is used for a continuous quantitative variable? = Histogram from the Analysis ToolPak (or COUNTIF/COUNTIFS).
+? Can qualitative variables be sorted? = No: they can only be classified into categories.
+! Exam grades from 1 to 10 are a… = Quantitative (discrete) variable | Qualitative variable | Continuous variable | Nominal label = They are numbers that can be sorted and classified.
+
+@ stfreq | stbase | Frequency tables with COUNTIF
+> Build a frequency table for a continuous variable with bins and the COUNTIF and COUNTIFS functions.
+= Medical statistics 2–3
+# Intervals (bins)
+- Continuous data (weight at birth: 2.4–4.9 kg) are grouped into **intervals** chosen from the data range, e.g. up to 2.5, 2.5–3, 3–3.5, 3.5–4, above 4.
+- The **bin range** holds the upper limit of each interval.
+# Functions
+- **COUNTIF(range, criterion)**: counts cells meeting one condition, e.g. =COUNTIF(A2:A20,"<=2.5").
+- **COUNTIFS(range, criterion1, range, criterion2)**: two conditions for an interval, e.g. =COUNTIFS(A2:A20,">2.5",A2:A20,"<=3").
+- The last class: =COUNTIF(A2:A20,">4").
+- Check that the frequencies add up to the total number of values (**COUNT**).
+# Relative frequency
+- Frequency ÷ total × 100 = percentage of the sample in each class.
+? When do you use COUNTIFS instead of COUNTIF? = When two conditions are needed, such as the lower and upper limits of an interval.
+? What is a bin range? = The list of upper limits of the intervals used for a histogram.
+! The formula =COUNTIFS(A2:A20,">3",A2:A20,"<=3.5") counts values… = Above 3 and up to 3.5 | Below 3 | Exactly 3.5 | Above 3.5 = Two criteria on the same range.
+
+@ stdesc | stbase | Descriptive statistics
+> Define and calculate mean, median, mode, range, variance and standard deviation.
+= Medical statistics 3
+# Measures of centre
+- **Mean** (arithmetic average): sum ÷ number of values; the most used for quantitative data; pulled by extreme values.
+- **Median**: the middle value of the sorted data; divides the set in half; robust to outliers.
+- **Mode**: the most frequent value.
+# Measures of spread
+- **Range** = maximum – minimum.
+- **Variance**: average of the squared deviations from the mean.
+- **Standard deviation (SD)**: the square root of the variance; dispersion of data around the mean. For a **sample**, divide by **n – 1**: s = √[Σ(x – x̄)² / (n – 1)].
+- In a normal distribution about **68%** of values lie within ±1 SD, **95%** within ±1.96 SD.
+# In Excel
+- Data → Data Analysis → **Descriptive Statistics** gives mean, standard error, median, mode, SD, sample variance, range, minimum, maximum, sum, count.
+- Functions: AVERAGE, MEDIAN, MODE, STDEV.S, VAR.S, MIN, MAX.
+# Course example: weight at birth (19 newborns)
+% Mean | 3.43 kg
+% Median | 3.4 kg
+% Mode | 2.6 kg
+% Standard deviation | 0.74 kg
+% Range | 2.5 kg (2.4–4.9)
+? What is the median? = The middle value that splits the sorted data in half.
+? Why divide by n – 1 for a sample standard deviation? = It corrects the bias of estimating the population spread from a sample.
+? Define the range. = Maximum value minus minimum value.
+! Which measure is least affected by one extreme value? = Median | Mean | Range | Standard deviation = It depends only on the middle position.
+
+@ stci | stbase | Confidence interval
+> Calculate a 95% confidence interval for a mean and interpret it correctly.
+= Medical statistics 4
+# Formula
+- **CI = mean ± Z × SD / √n**.
+- Z values: 90% → **1.645**; **95% → 1.96**; 99% → **2.576**.
+- **SD/√n** is the **standard error of the mean**.
+# Course example
+- Height: mean **175 cm**, SD **20 cm**, n = **40**.
+- 1.96 × 20 / √40 = 1.96 × 3.16 = **6.2 cm** → 95% CI **168.8 to 181.2 cm**.
+# Interpretation
+- The estimate is made **with respect to the mean**.
+- A 95% CI is a range that, in repeated sampling, would contain the **true population mean** 95% of the time.
+- Larger samples give narrower intervals; higher confidence gives wider ones.
+% Z for 95% | 1.96
+% Z for 99% | 2.576
+? Write the formula for a 95% confidence interval of the mean. = Mean ± 1.96 × SD / √n.
+? What happens to the interval when the sample gets larger? = It gets narrower.
+! For a mean of 175, SD 20 and n of 40, the 95% CI is about… = 168.8 to 181.2 | 155 to 195 | 135.8 to 214.2 | 173 to 177 = 1.96 × 20/√40 ≈ 6.2.
+$ Meaning of the 95% interval | we can say with 95% confidence that the next person measured will fall inside the interval | Mean ± 1.96·SD/√n estimates the population mean; about 95% of individuals fall within mean ± 1.96 SD (135.8–214.2 cm here). Check which wording the exam expects.

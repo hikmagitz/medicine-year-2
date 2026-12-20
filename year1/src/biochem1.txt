@@ -1,0 +1,362 @@
+// Year 1, semester 1: Biochemistry (structural biochemistry). One lesson per course.
+
+@ b1intro | b1mol | Living matter and water
+> Name the elements of living matter, the roles of water and mineral salts, and the main classes of biomolecules.
+= Course 1: Introduction
+# Elements of living matter
+- **Macroelements** (C, H, O, N, P, S, Ca, Na, K, Cl, Mg) make up about **99.7%** of living matter; **C, H, O, N** alone about 96%.
+- **Trace elements** (below 0.01%): Fe, Zn, Cu, Mn, Co, I, Se, F, Mo, Cr: mostly enzyme cofactors or parts of hormones (iodine in thyroid hormones, cobalt in B12).
+- **Carbon** forms four covalent bonds, chains, rings and double bonds: the skeleton of all organic biomolecules.
+- **Calcium and phosphorus** build bones and teeth (hydroxyapatite).
+# Water
+- About **60%** of body weight in adult men (less in women and the elderly, more in newborns).
+- **Intracellular fluid** about two-thirds; **extracellular** one-third (interstitial fluid three-quarters, plasma one-quarter).
+- Polar (dipole) molecule forming **hydrogen bonds**: high specific heat (temperature buffer), high heat of vaporisation (sweating), high surface tension.
+- **Solvent** for polar molecules and salts; **hydrophobic effect** drives membrane and protein folding.
+- Takes part in **hydrolysis**, condensation, oxidation; transports nutrients, waste, heat.
+# Mineral salts
+- Dissolved as ions: maintain **osmotic pressure**, **acid–base balance** (bicarbonate and phosphate **buffers**), membrane potentials, nerve and muscle excitability, enzyme activation.
+- Insoluble salts form structures: calcium phosphate in bone.
+# Organic biomolecules
+|! Class | Monomer | Main role |
+| Proteins | Amino acids | Enzymes, structure, transport, defence, signalling |
+| Carbohydrates | Monosaccharides | Energy (glucose, glycogen), structure |
+| Lipids | Fatty acids, glycerol, sterols | Energy store, membranes, hormones |
+| Nucleic acids | Nucleotides | Storing and expressing genetic information |
+% Macroelements | 99.7% of living matter
+% Trace elements | below 0.01% each
+% Body water (adult man) | about 60% of body weight
+% Intracellular water | two-thirds of body water
+? Which four elements make up about 96% of living matter? = Carbon, hydrogen, oxygen and nitrogen.
+? Why does water form hydrogen bonds? = It is a polar molecule: partial negative oxygen, partial positive hydrogens.
+? Name the two main buffer systems formed by mineral salts. = Bicarbonate and phosphate buffers.
+! Which compartment holds most of the body water? = Intracellular fluid | Plasma | Interstitial fluid | Lymph = About two-thirds of body water is inside cells.
+
+@ b1aa | b1mol | Amino acids
+> Classify the amino acids, explain their ionisation and isoelectric point, and list their main reactions.
+= Courses 2–3: Amino acids
+# Structure
+- An **α-carbon** bound to an **amino group** (–NH₂), a **carboxyl group** (–COOH), a hydrogen and a side chain **R**.
+- **20 standard** amino acids are coded by DNA (plus selenocysteine and pyrrolysine).
+- All except **glycine** have an asymmetric α-carbon: **L** and **D** isomers; proteins contain only **L-amino acids**.
+# Classification by side chain
+|! Group | Amino acids |
+| Non-polar, aliphatic | Glycine, alanine, valine, leucine, isoleucine, proline, methionine |
+| Aromatic | Phenylalanine, tyrosine, tryptophan (absorb UV light at 280 nm) |
+| Polar, uncharged | Serine, threonine, cysteine, asparagine, glutamine |
+| Acidic (negative) | Aspartate, glutamate |
+| Basic (positive) | Lysine, arginine, histidine |
+- **Sulphur**: cysteine (disulphide bridges), methionine. **Hydroxyl**: serine, threonine, tyrosine (phosphorylation sites).
+# By nutrition
+- **Essential** (must be eaten): phenylalanine, valine, threonine, tryptophan, isoleucine, methionine, histidine, leucine, lysine ("PVT TIM HaLL"); arginine is semi-essential in growth.
+- **Non-proteinogenic**: ornithine, citrulline (urea cycle), GABA, homocysteine, β-alanine.
+# Ionisation
+- At **physiological pH 7.4** the amino group is protonated (–NH₃⁺) and the carboxyl ionised (–COO⁻): a **zwitterion**.
+- **pKa** = –log Ka; simple amino acids (alanine) have two dissociation steps (pK₁ about 2.3, pK₂ about 9.7).
+- **Isoelectric point (pI)**: pH at which the net charge is zero and the molecule does not move in an electric field; for a simple amino acid **pI = (pK₁ + pK₂)/2**.
+- Amino acids act as **buffers** near their pKa values; **histidine** (pK about 6) buffers at physiological pH.
+# Reactions
+- Of the amino group: acylation, reaction with **ninhydrin** (purple colour, detection), deamination, transamination.
+- Of the carboxyl group: **decarboxylation** → biogenic amines (histidine → **histamine**, tyrosine → **dopamine**, glutamate → **GABA**, tryptophan → **serotonin**).
+- **Peptide bond** formation: condensation of the carboxyl of one with the amino group of the next, releasing water.
+% Standard amino acids | 20
+% Physiological pH | 7.4
+% Alanine pI | about 6.0
+? Which amino acid has no chiral carbon? = Glycine.
+? What is the isoelectric point? = The pH at which the net charge of the molecule is zero.
+? Which amino acid buffers best at physiological pH? = Histidine (pK about 6).
+? Decarboxylation of histidine gives…? = Histamine.
+! Which amino acid is acidic? = Glutamate | Lysine | Arginine | Leucine = Aspartate and glutamate carry a negative charge.
+
+@ b1pep | b1mol | Peptides and protein structure
+> Describe the peptide bond, important natural peptides and the four levels of protein structure.
+= Courses 3–4: Peptides, proteins
+# Peptide bond
+- An amide bond (–CO–NH–), **planar** and **rigid** because of partial double-bond character, almost always **trans**.
+- Each amino acid in a chain is a **residue**; chains run from the **N-terminus** to the **C-terminus**.
+- By size: dipeptides, oligopeptides (up to about 10), polypeptides (up to about 50–100), proteins (above).
+# Important peptides
+- **Glutathione** (γ-glutamyl-cysteinyl-glycine, GSH): main cell **antioxidant**; reduces peroxides (glutathione peroxidase, selenium), keeps haemoglobin iron reduced, detoxifies drugs and carcinogens, transports amino acids (γ-glutamyl cycle).
+- Hormones: **oxytocin** and **vasopressin** (9 residues), **insulin** (51, two chains with disulphide bridges), glucagon, ACTH; **angiotensin II**; **carnosine**; **endorphins**; **aspartame** (synthetic dipeptide sweetener).
+# Levels of structure
+- **Primary**: the sequence of amino acids (peptide bonds); decides all other levels; a single change can cause disease (**sickle-cell**: glutamate → valine at position 6 of the β-chain).
+- **Secondary**: local folding held by **hydrogen bonds** of the backbone:
+- **α-helix**: right-handed, **3.6 residues per turn**, 1.5 Å rise per residue (5.4 Å pitch); proline breaks it.
+- **β-sheet**: extended chains side by side, parallel or antiparallel; also β-turns.
+- **Tertiary**: the 3D shape of one chain: hydrophobic interactions (core), **disulphide bridges** (cysteine), ionic bonds, hydrogen bonds.
+- **Quaternary**: several chains (subunits) together, e.g. **haemoglobin** (α₂β₂).
+# Denaturation
+- Loss of secondary, tertiary and quaternary structure (heat, acids, bases, urea, heavy metals, detergents) with loss of function; the primary structure stays.
+# Classification of proteins
+- By shape: **fibrous** (collagen, keratin, elastin) and **globular** (enzymes, albumin, haemoglobin).
+- By composition: simple and **conjugated** (glyco-, lipo-, nucleo-, metallo-, haemoproteins).
+? What makes the peptide bond rigid and planar? = Partial double-bond character (resonance).
+? How many residues are there per turn of an α-helix? = 3.6.
+? Which bonds stabilise secondary structure? = Hydrogen bonds between backbone groups.
+? Name the three amino acids of glutathione. = Glutamate, cysteine and glycine.
+! Which level of structure stays after denaturation? = Primary | Secondary | Tertiary | Quaternary = Peptide bonds are not broken.
+
+@ b1hb | b1prot | Myoglobin and haemoglobin
+> Compare myoglobin and haemoglobin and explain cooperativity, the Bohr effect and 2,3-BPG.
+= Course 5: Myoglobin, haemoglobin
+# Myoglobin
+- One chain of **153 residues** with one **haem**; in muscle; stores oxygen.
+- High affinity: **hyperbolic** O₂ binding curve; P₅₀ about 1 mmHg.
+- After **crush injury** (rhabdomyolysis) myoglobin passes into the urine and can block the tubules: acute kidney injury.
+# Haemoglobin
+- **Four subunits** (adult HbA **α₂β₂**), each with one haem: carries 4 O₂.
+- **Haem**: protoporphyrin IX with a central **Fe²⁺**, bound to the **proximal histidine** (F8); O₂ binds on the other side, near the distal histidine.
+- Oxidised iron (**Fe³⁺**, methaemoglobin) cannot carry O₂.
+- Other forms: **HbF** (α₂γ₂, higher affinity, takes O₂ from the mother), HbA₂ (α₂δ₂), **HbA1c** (glycated, follows blood glucose over 2–3 months).
+# Cooperativity
+- The O₂ curve is **sigmoidal**: binding of one O₂ raises the affinity of the other subunits (allosteric protein).
+- **T (taut)** state: deoxyhaemoglobin, low affinity. **R (relaxed)** state: oxyhaemoglobin, high affinity.
+- P₅₀ about **26–27 mmHg**.
+# What shifts the curve to the right (less affinity, more O₂ released in tissues)
+- **↑ CO₂**, **↑ H⁺ (↓ pH)**: the **Bohr effect**.
+- **↑ 2,3-bisphosphoglycerate** (binds the central cavity of deoxy-Hb; high altitude, anaemia).
+- **↑ temperature**.
+# Transport of CO₂ and CO
+- CO₂: mostly as **bicarbonate** (carbonic anhydrase in red cells), part as **carbamino-haemoglobin**, little dissolved.
+- **Carbon monoxide** binds haem about **200–250 times** more strongly than O₂ and shifts the curve to the left: tissue hypoxia.
+% Myoglobin residues | 153
+% Hb P₅₀ | about 26–27 mmHg
+% CO affinity vs O₂ | about 200–250 times higher
+? Why is the haemoglobin curve sigmoidal? = Cooperative binding: each O₂ bound raises the affinity of the other subunits.
+? What is the Bohr effect? = Lower pH and higher CO₂ decrease haemoglobin's O₂ affinity, releasing O₂ in tissues.
+? Why does fetal haemoglobin have higher O₂ affinity? = Its γ-chains bind 2,3-BPG poorly.
+! Which factor shifts the haemoglobin curve to the LEFT? = Carbon monoxide | Raised 2,3-BPG | Fever | Acidosis = Left shift means O₂ is held more tightly.
+
+@ b1plasma | b1prot | Plasma proteins, immunoglobulins and fibrinogen
+> Describe the plasma protein fractions, the structure and classes of immunoglobulins and the role of fibrinogen.
+= Courses 5–6: Albumin, immunoglobulins, fibrinogen
+# Plasma proteins
+- Total **60–80 g/L**; electrophoresis separates **albumin**, **α₁-**, **α₂-**, **β-** and **γ-globulins**.
+- **Albumin** (35–50 g/L, made in the **liver**): about **80% of plasma oncotic pressure**; carries fatty acids, bilirubin, calcium, hormones and drugs. Low albumin (liver disease, nephrotic syndrome, malnutrition) causes **oedema**.
+- **Globulins**: α₁ (α₁-antitrypsin), α₂ (haptoglobin, ceruloplasmin), β (transferrin, LDL, complement), γ (**immunoglobulins**, from plasma cells).
+# Immunoglobulins: structure
+- Basic unit: **two heavy (H)** and **two light (L)** chains joined by **disulphide bonds**, Y-shaped.
+- Light chains: **κ or λ**. Heavy chains decide the class: γ, α, μ, δ, ε.
+- **Variable regions** (V_H, V_L) at the tips form the **antigen-binding site**; **constant regions** carry out effector functions.
+- Papain cuts into two **Fab** fragments (antigen binding) and one **Fc** fragment (binds complement and Fc receptors).
+# Classes
+|! Class | Features |
+| **IgG** | About **75%** of serum Ig; monomer; secondary response; **crosses the placenta**; opsonisation, complement |
+| **IgA** | Secretions (milk, saliva, mucosa) as a **dimer** with secretory component |
+| **IgM** | **Pentamer**; first in the **primary response**; strong complement activation; ABO antibodies |
+| **IgE** | **Allergy** and parasites; binds mast cells and basophils |
+| **IgD** | B-cell receptor on naive B cells |
+# Fibrinogen
+- Soluble glycoprotein (2–4 g/L), made in the liver: **three pairs of chains (Aα, Bβ, γ)₂**.
+- **Thrombin** cuts fibrinopeptides A and B → **fibrin monomers** polymerise; **factor XIIIa** cross-links them → stable clot.
+- Also an **acute-phase protein** (rises with inflammation, raises ESR).
+% Total plasma protein | 60–80 g/L
+% Albumin | 35–50 g/L
+% IgG share of serum Ig | about 75%
+% Fibrinogen | 2–4 g/L
+? What gives most of the plasma oncotic pressure? = Albumin (about 80%).
+? Which immunoglobulin crosses the placenta? = IgG.
+? Which immunoglobulin is a pentamer and appears first? = IgM.
+? What enzyme converts fibrinogen to fibrin? = Thrombin.
+! The Fab fragment of an antibody… = Binds the antigen | Binds complement | Binds mast cells | Crosses the placenta = The Fc fragment does the effector work.
+
+@ b1coll | b1prot | Collagen
+> Explain the structure, synthesis and types of collagen and the diseases caused by faulty collagen.
+= Course 6: Collagen
+# Structure
+- The **most abundant protein** of the body, about **25–30%** of all protein; fibrous, in skin, bone, tendons, cartilage, vessels, cornea.
+- **Three α-chains** wound in a **triple helix** (left-handed chains, right-handed super-helix).
+- Repeating sequence **Gly–X–Y**: **glycine** every third residue (small enough for the centre of the helix); X often **proline**, Y often **hydroxyproline** or hydroxylysine.
+# Synthesis
+- Inside the cell: pre-pro-α chains in the rough ER → **hydroxylation** of proline and lysine by prolyl and lysyl hydroxylases (need **vitamin C**, Fe²⁺, O₂) → **glycosylation** of hydroxylysine → triple helix of **procollagen** → secreted.
+- Outside the cell: **procollagen peptidases** cut the ends → **tropocollagen** → fibrils; **lysyl oxidase** (copper) forms **cross-links**.
+# Main types
+|! Type | Where |
+| **I** | Bone, skin, tendons, ligaments, cornea (90% of body collagen) |
+| **II** | Cartilage, vitreous body |
+| **III** | Reticular fibres, vessels, granulation tissue, skin of the fetus |
+| **IV** | **Basement membranes** (network, not fibrils) |
+# Diseases
+- **Scurvy** (vitamin C deficiency): weak collagen: bleeding gums, poor wound healing, bruising.
+- **Osteogenesis imperfecta** (type I collagen mutation): brittle bones, **blue sclerae**.
+- **Ehlers–Danlos syndromes**: lax joints, stretchy skin.
+- **Alport syndrome** (type IV): kidney disease and deafness; Menkes disease (copper, lysyl oxidase).
+% Share of body protein | about 25–30%
+% Glycine | every third residue
+? Why is glycine every third residue in collagen? = It is the only amino acid small enough to fit in the centre of the triple helix.
+? Which vitamin is needed for hydroxylation of proline? = Vitamin C.
+? Which collagen type forms basement membranes? = Type IV.
+! Blue sclerae and brittle bones suggest a defect of… = Type I collagen | Type II collagen | Type IV collagen | Elastin = Osteogenesis imperfecta.
+
+@ b1enz1 | b1enz | Enzymes: properties and kinetics
+> Classify enzymes, describe the active site and cofactors, and use the Michaelis–Menten equation.
+= Course 7: Enzymes
+# What enzymes do
+- Biological catalysts (mostly proteins; **ribozymes** are RNA) that **lower the activation energy** without changing the equilibrium; they are not used up.
+- Three steps: **E + S ⇌ ES → E + P**.
+# Six classes (EC numbers)
+|! Class | Reaction |
+| 1 **Oxidoreductases** | Oxidation–reduction (dehydrogenases, oxidases) |
+| 2 **Transferases** | Move a group (kinases, transaminases) |
+| 3 **Hydrolases** | Cleave bonds by adding water (proteases, lipases) |
+| 4 **Lyases** | Break bonds without water or oxidation (aldolase, decarboxylases) |
+| 5 **Isomerases** | Rearrange within a molecule |
+| 6 **Ligases** | Join molecules using ATP (synthetases, carboxylases) |
+# Structure
+- **Apoenzyme** (protein) + **cofactor** = **holoenzyme**.
+- Cofactors: **metal ions** (Zn²⁺, Mg²⁺, Fe²⁺, Cu²⁺) or organic **coenzymes** (mostly from **vitamins**: NAD⁺, FAD, TPP, CoA); a tightly bound coenzyme is a **prosthetic group**.
+# Active site and specificity
+- A small cleft where the substrate binds by weak bonds; **lock and key** (Fischer) and **induced fit** (Koshland) models.
+- Specificity: absolute, group, linkage, **stereospecificity**.
+# Michaelis–Menten kinetics
+- **v = Vmax [S] / (Km + [S])**.
+- **Km**: substrate concentration at **half Vmax**; a low Km means **high affinity**.
+- **Vmax**: maximum rate when the enzyme is saturated; depends on the amount of enzyme.
+- At low [S], v rises almost linearly (first order); at high [S], v is constant (zero order).
+? What does an enzyme change in a reaction? = The activation energy (rate), not the equilibrium.
+? Define Km. = The substrate concentration at which the rate is half of Vmax.
+? What is a holoenzyme? = An apoenzyme with its cofactor.
+? Which class of enzymes uses ATP to join two molecules? = Ligases.
+! A low Km means… = High affinity for the substrate | Low affinity for the substrate | High Vmax | Irreversible binding = Half-saturation is reached at a low substrate concentration.
+
+@ b1enz2 | b1enz | Enzymes: inhibition, isoenzymes and regulation
+> Read a Lineweaver–Burk plot, distinguish types of inhibition, and explain isoenzymes and enzyme regulation.
+= Course 8: Enzymes
+# Lineweaver–Burk plot
+- **1/v = (Km/Vmax)·(1/[S]) + 1/Vmax**: a straight line; y-intercept **1/Vmax**, x-intercept **–1/Km**.
+# Factors affecting rate
+- Substrate and enzyme concentration, **temperature** (optimum about 37 °C; denaturation above), **pH** (optimum: pepsin about 2, trypsin about 8).
+# Inhibition
+|! Type | Binds | Km | Vmax |
+| **Competitive** | Active site, like the substrate | ↑ | Same |
+| **Non-competitive** | Another site, E or ES | Same | ↓ |
+| **Uncompetitive** | ES complex only | ↓ | ↓ |
+- Competitive inhibition is overcome by adding more substrate (examples: statins on HMG-CoA reductase, methotrexate on dihydrofolate reductase).
+- **Irreversible**: covalent binding (organophosphates on acetylcholinesterase, **aspirin** acetylates cyclooxygenase, cyanide on cytochrome oxidase).
+# Isoenzymes
+- Different forms of an enzyme catalysing the same reaction, with different structure, kinetics and tissue distribution.
+- **LDH**: tetramer of H and M subunits; **LDH1** (heart) and **LDH5** (liver, muscle).
+- **CK**: **CK-MB** (heart; myocardial infarction), **CK-MM** (skeletal muscle), **CK-BB** (brain, gut smooth muscle).
+# Regulation
+- **Amount of enzyme**: induction, repression, degradation.
+- **Allosteric** regulation: effectors bind a regulatory site (sigmoid kinetics); **feedback inhibition** by the end product (glucose-6-phosphate inhibits hexokinase).
+- **Zymogens** (proenzymes) activated by cleavage: trypsinogen → trypsin (enteropeptidase), pepsinogen → pepsin (HCl), clotting factors.
+- **Covalent modification**: **phosphorylation** by kinases and dephosphorylation by phosphatases (glycogen phosphorylase).
+? How does a competitive inhibitor change Km and Vmax? = Km rises, Vmax is unchanged.
+? Which isoenzyme of creatine kinase indicates heart damage? = CK-MB.
+? What is a zymogen? = An inactive precursor of an enzyme, activated by cleavage.
+? What is the y-intercept of a Lineweaver–Burk plot? = 1/Vmax.
+! Aspirin inhibits cyclooxygenase by… = Irreversible acetylation | Competitive binding | Allosteric activation | Feedback inhibition = The effect lasts for the life of the platelet.
+
+@ b1vitfat | b1vit | Fat-soluble vitamins and vitamin F
+> Give the sources, roles and deficiency of vitamins A, D, E, K and the essential fatty acids.
+= Course 9 (and 10): Vitamins
+# General
+- Vitamins: small organic molecules needed in tiny amounts (micrograms to milligrams a day) that the body cannot make in sufficient quantity.
+- **Fat-soluble** (A, D, E, K): absorbed with fat (need **bile**), stored in the liver and fat; excess can be toxic.
+- **Water-soluble** (B group, C): little storage (except B12), excess excreted in urine.
+- **Hypovitaminosis** and avitaminosis; **hypervitaminosis** (A, D).
+# Vitamin A (retinol)
+- Sources: liver, fish oil, eggs, milk; **β-carotene** (carrots, vegetables) is cleaved in the gut into two retinal molecules.
+- Carried from the liver by **retinol-binding protein**.
+- Roles: **vision** (11-cis-retinal + opsin = **rhodopsin**), growth, **epithelial differentiation** (retinoic acid), immunity; β-carotene is an antioxidant.
+- Deficiency: **night blindness**, xerophthalmia, keratomalacia, dry skin. Excess: teratogenic, liver damage.
+# Vitamin D (calciferol)
+- D₃ (cholecalciferol) made in the **skin** from 7-dehydrocholesterol by **UV light**; D₂ from plants.
+- Activated by **25-hydroxylation in the liver** and **1α-hydroxylation in the kidney** → **calcitriol**.
+- Roles: raises calcium and phosphate absorption in the gut, bone mineralisation.
+- Deficiency: **rickets** (children), **osteomalacia** (adults). Excess: hypercalcaemia.
+# Vitamin E (tocopherol)
+- The main **lipid-soluble antioxidant** in membranes; protects polyunsaturated fatty acids from peroxidation.
+- Deficiency (rare): haemolytic anaemia, neurological problems.
+# Vitamin K
+- **K₁** (phylloquinone, green plants), **K₂** (menaquinones, gut bacteria); needs bile salts for absorption.
+- Cofactor of **γ-glutamyl carboxylase**: carboxylates clotting **factors II, VII, IX, X** (and proteins C, S, osteocalcin).
+- Deficiency: bleeding (**newborns** get vitamin K at birth); **warfarin** blocks its recycling.
+# Vitamin F (essential fatty acids)
+- **Linoleic** (ω-6) and **α-linolenic** (ω-3) acids: grape-seed, grain and nut oils; precursors of arachidonic acid and eicosanoids.
+- Deficiency: dry scaly skin, poor growth.
+? Which vitamin forms rhodopsin? = Vitamin A (11-cis-retinal).
+? Where are the two hydroxylations of vitamin D? = 25-hydroxylation in the liver, 1α-hydroxylation in the kidney.
+? Which clotting factors need vitamin K? = II, VII, IX and X.
+? What is the main role of vitamin E? = Lipid-soluble antioxidant protecting membranes.
+! Night blindness is caused by deficiency of… = Vitamin A | Vitamin D | Vitamin K | Vitamin B12 = Rhodopsin cannot be regenerated.
+
+@ b1vitb1 | b1vit | Vitamins B1, B2, B3 and B6
+> Match each of these B vitamins with its coenzyme, the reactions it serves and its deficiency disease.
+= Course 10: Vitamins
+|! Vitamin | Coenzyme | Role | Deficiency |
+| **B1 thiamine** | **Thiamine pyrophosphate (TPP)** | Pyruvate dehydrogenase, α-ketoglutarate dehydrogenase, branched-chain keto-acid dehydrogenase; **transketolase** | **Beriberi** (dry: neuropathy; wet: heart failure); **Wernicke–Korsakoff** in alcoholics |
+| **B2 riboflavin** | **FMN, FAD** | Redox reactions (FAD + 2H → FADH₂): succinate dehydrogenase, respiratory chain | Angular cheilitis, glossitis, dermatitis |
+| **B3 niacin** | **NAD⁺, NADP⁺** | Dehydrogenases (catabolism: NAD⁺; synthesis: NADPH) | **Pellagra**: dermatitis, diarrhoea, dementia (death) |
+| **B6 pyridoxine** | **Pyridoxal phosphate (PLP)** | **Transamination**, decarboxylation, haem synthesis (ALA synthase), glycogen phosphorylase | Neuropathy, convulsions, sideroblastic anaemia; drug **isoniazid**, alcoholism |
+# Sources and details
+- B1: whole grains, pork, legumes; destroyed by heat; deficiency in polished-rice diets and **alcoholism** (give thiamine before glucose).
+- B2: milk, eggs, liver; light-sensitive.
+- B3: meat, fish, grains; also made from **tryptophan** (60 mg tryptophan ≈ 1 mg niacin); pellagra in maize diets, carcinoid syndrome, Hartnup disease.
+- B6: occurs as pyridoxine (plants), pyridoxal and pyridoxamine (animal foods); **alcoholism** is the leading cause of deficiency.
+? Which coenzyme comes from thiamine? = Thiamine pyrophosphate (TPP).
+? What are the three Ds of pellagra? = Dermatitis, diarrhoea, dementia.
+? Which vitamin is needed for transamination? = B6 (pyridoxal phosphate).
+? Which amino acid can be converted to niacin? = Tryptophan.
+! Wernicke encephalopathy in alcoholics is due to deficiency of… = Thiamine | Riboflavin | Niacin | Folate = Give thiamine before glucose.
+
+@ b1vitb2 | b1vit | Vitamins B5, B7, folate, B12 and C
+> Match each of these vitamins with its role and deficiency, and explain the folate–B12 link.
+= Courses 10–11: Vitamins
+# Pantothenic acid (B5)
+- Part of **coenzyme A** and the acyl carrier protein of fatty acid synthase; widespread in food; deficiency very rare ("burning feet").
+# Biotin (B7)
+- Coenzyme of **carboxylases** (CO₂ carrier): pyruvate carboxylase, acetyl-CoA carboxylase, propionyl-CoA carboxylase.
+- Made by gut bacteria; deficiency from eating many **raw egg whites** (avidin binds biotin): dermatitis, hair loss.
+# Folic acid (B9)
+- Active form **tetrahydrofolate (THF)**: carries **one-carbon units** for **purine and thymidine synthesis** and amino acid metabolism.
+- Sources: green leafy vegetables, liver; little stored (months).
+- Deficiency: **megaloblastic anaemia**; in pregnancy **neural tube defects** (supplement before conception).
+- Drugs: methotrexate, trimethoprim inhibit dihydrofolate reductase.
+# Vitamin B12 (cobalamin)
+- Contains **cobalt**; only in **animal foods**; large liver stores (years).
+- Absorption: freed from food by acid and pepsin → binds R-binder (haptocorrin) → in the duodenum binds **intrinsic factor** (from parietal cells) → absorbed in the **terminal ileum**; carried by transcobalamin.
+- Roles: **methylcobalamin** for methionine synthase (homocysteine → methionine, regenerates THF from methyl-THF); **adenosylcobalamin** for methylmalonyl-CoA mutase.
+- Deficiency: **megaloblastic anaemia** + **neurological damage** (subacute combined degeneration); causes: **pernicious anaemia** (autoimmune, no intrinsic factor), gastrectomy, ileal disease, vegan diet.
+- **Methyl-folate trap**: without B12, folate is stuck as methyl-THF → functional folate deficiency.
+# Vitamin C (ascorbic acid)
+- **Reducing agent** and **antioxidant**; cofactor of **prolyl and lysyl hydroxylases** (collagen), dopamine β-hydroxylase, carnitine synthesis; increases **iron absorption** (Fe³⁺ → Fe²⁺).
+- Sources: citrus fruit, vegetables; humans cannot make it.
+- Deficiency: **scurvy**: bleeding gums, perifollicular haemorrhages, poor wound healing.
+? Which vitamin is part of coenzyme A? = Pantothenic acid (B5).
+? Which enzymes need biotin? = Carboxylases (pyruvate carboxylase, acetyl-CoA carboxylase).
+? Where is vitamin B12 absorbed and what does it need? = Terminal ileum, bound to intrinsic factor.
+? What deficiency causes neural tube defects? = Folate.
+! Megaloblastic anaemia with neurological signs points to deficiency of… = Vitamin B12 | Folate | Iron | Vitamin C = Folate deficiency does not damage the nervous system.
+
+@ b1nuc | b1na | Nucleic acids
+> Describe nucleotides, the structure of DNA and the types of RNA.
+= Course 12: Nucleic acids
+# Building blocks
+- **Nucleotide** = phosphate + pentose + nitrogenous base; **nucleoside** = sugar + base (no phosphate).
+- Sugars: **ribose** (RNA) and **2′-deoxyribose** (DNA).
+- **Purines** (two rings): adenine (A), guanine (G). **Pyrimidines** (one ring): cytosine (C), **thymine** (T, DNA), **uracil** (U, RNA).
+- Nucleotides exist as mono-, di- and triphosphates (ATP, GTP: energy; cAMP, cGMP: second messengers; NAD, FAD, CoA contain nucleotides).
+# Polynucleotides
+- **3′,5′-phosphodiester bonds** join nucleotides; the chain has a direction: **5′ end** (phosphate) → **3′ end** (OH). Sequences are written 5′ → 3′.
+# DNA
+- **Double helix** (Watson and Crick, 1953): two **antiparallel** strands, sugar–phosphate backbone outside, bases inside.
+- **Complementary base pairs**: **A=T (2 hydrogen bonds)**, **G≡C (3 hydrogen bonds)**; **Chargaff rules**: A = T, G = C, purines = pyrimidines.
+- **B-DNA**: right-handed, about **10 base pairs per turn**, diameter 2 nm; major and minor grooves (proteins bind). Also A-DNA, Z-DNA (left-handed).
+- **Denaturation** (melting) by heat separates the strands; GC-rich DNA melts at a higher temperature; renaturation (annealing) is the basis of hybridisation and PCR.
+- In eukaryotes DNA wraps around **histones** (nucleosomes) to form chromatin.
+# RNA
+- Single-stranded, can fold on itself.
+|! Type | Role |
+| **mRNA** | Carries the code from DNA to ribosomes (5′ cap, poly-A tail) |
+| **tRNA** | Brings amino acids; anticodon; cloverleaf shape (CCA end) |
+| **rRNA** | Structure and catalysis of ribosomes (most abundant RNA) |
+| Small RNAs | snRNA (splicing), miRNA, siRNA (gene silencing) |
+% Base pairs per turn (B-DNA) | about 10
+% Hydrogen bonds A=T / G≡C | 2 / 3
+? What is the difference between a nucleoside and a nucleotide? = A nucleotide has a phosphate group; a nucleoside does not.
+? Which base replaces thymine in RNA? = Uracil.
+? Why does GC-rich DNA melt at a higher temperature? = G–C pairs have three hydrogen bonds, A–T only two.
+? Which RNA is the most abundant? = Ribosomal RNA.
+! Which bond links nucleotides in a strand? = 3′,5′-phosphodiester bond | Peptide bond | Glycosidic bond only | Hydrogen bond = Hydrogen bonds join the two strands.

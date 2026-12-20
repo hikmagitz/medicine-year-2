@@ -9,7 +9,8 @@ window.SUBJECTS = {
   },
   "source": "From the presentation",
   "said": "The slide",
-  "about": "Heart, circulation and lungs. Slide numbers are shown under each picture."
+  "about": "Heart, circulation and lungs. Slide numbers are shown under each picture.",
+  "term": "y2s1"
  },
  "histology": {
   "name": "Histology",
@@ -21,7 +22,8 @@ window.SUBJECTS = {
   },
   "source": "From",
   "said": "The slide",
-  "about": "Based on lectures 1–8 and practicals 1–7. Slide numbers are shown under each picture."
+  "about": "Based on lectures 1–8 and practicals 1–7. Slide numbers are shown under each picture.",
+  "term": "y2s1"
  },
  "anatomy": {
   "name": "Anatomy",
@@ -38,7 +40,8 @@ window.SUBJECTS = {
   },
   "source": "Covers",
   "said": "Class notes",
-  "about": "All 135 final exam topics of the first semester, one page each (lists I, II and III), followed by the overview lessons with labelled drawings. Most explanations come from standard anatomy, not from the lectures: check details with your own course."
+  "about": "All 135 final exam topics of the first semester, one page each (lists I, II and III), followed by the overview lessons with labelled drawings. Most explanations come from standard anatomy, not from the lectures: check details with your own course.",
+  "term": "y2s1"
  },
  "sleepcourse": {
   "name": "Sleep physiology",
@@ -48,7 +51,8 @@ window.SUBJECTS = {
   },
   "source": "From the presentation",
   "said": "The slide",
-  "about": "Sleep, its disorders and the senses, from the sleep physiology course."
+  "about": "Sleep, its disorders and the senses, from the sleep physiology course.",
+  "term": "y2s1"
  },
  "behaviour": {
   "name": "Behavioural science",
@@ -59,7 +63,8 @@ window.SUBJECTS = {
   },
   "source": "From",
   "said": "The course",
-  "about": "Courses 1 to 8: how genes, brain, hormones, stress and illness shape behaviour."
+  "about": "Courses 1 to 8: how genes, brain, hormones, stress and illness shape behaviour.",
+  "term": "y2s1"
  },
  "deontology": {
   "name": "Deontology",
@@ -70,7 +75,8 @@ window.SUBJECTS = {
   },
   "source": "From",
   "said": "The lecture",
-  "about": "Medical ethics and law. The exam is an essay on one topic: give your own reasoned position, with arguments for and against."
+  "about": "Medical ethics and law. The exam is an essay on one topic: give your own reasoned position, with arguments for and against.",
+  "term": "y2s1"
  },
  "health": {
   "name": "Health promotion",
@@ -80,7 +86,8 @@ window.SUBJECTS = {
   },
   "source": "From",
   "said": "The course",
-  "about": "Courses 1 to 3: history, definitions, the Ottawa Charter and the determinants of health."
+  "about": "Courses 1 to 3: history, definitions, the Ottawa Charter and the determinants of health.",
+  "term": "y2s1"
  },
  "phc": {
   "name": "Primary health care",
@@ -91,7 +98,125 @@ window.SUBJECTS = {
   },
   "source": "From",
   "said": "The lecture",
-  "about": "Lectures 1 to 8 and the practical case studies."
+  "about": "Lectures 1 to 8 and the practical case studies.",
+  "term": "y2s1"
+ },
+ "biochem1": {
+  "name": "Biochemistry",
+  "term": "y1s1",
+  "groups": {
+   "b1mol": "Biomolecules, water and amino acids",
+   "b1prot": "Proteins",
+   "b1enz": "Enzymes",
+   "b1vit": "Vitamins",
+   "b1na": "Nucleic acids"
+  },
+  "source": "From",
+  "said": "The course",
+  "about": "Structural biochemistry, courses 1 to 12: amino acids, proteins, enzymes, vitamins and nucleic acids."
+ },
+ "cellbio": {
+  "name": "Cell and molecular biology",
+  "term": "y1s1",
+  "groups": {
+   "cbcell": "The cell, cytoskeleton, signalling and nucleus",
+   "cbmem": "Membrane, transport and junctions",
+   "cblab": "Practical labs"
+  },
+  "source": "From",
+  "said": "The course",
+  "about": "Lectures on the cell, membrane, transport, junctions, cytoskeleton, signalling and nucleus, plus the microscopy, staining and cell culture labs."
+ },
+ "genetics": {
+  "name": "Genetics",
+  "term": "y1s1",
+  "groups": {
+   "gnmendel": "Pedigree and Mendel",
+   "gnchrom": "Chromosomes and syndromes",
+   "gnmol": "Molecular genetics"
+  },
+  "source": "From",
+  "said": "The course",
+  "about": "Pedigrees, Mendel's laws, cytogenetics, chromosomal abnormalities and syndromes, FISH, arrays and mutations."
+ },
+ "stats": {
+  "name": "Medical informatics and statistics",
+  "term": "y1s1",
+  "groups": {
+   "stbase": "Statistics with Excel"
+  },
+  "source": "From",
+  "said": "The course",
+  "about": "Variables and graphs, frequency tables, descriptive statistics and the confidence interval, as practised in Excel."
+ },
+ "physio1": {
+  "name": "Physiology",
+  "term": "y1s2",
+  "groups": {
+   "p1blood": "Body fluids and blood",
+   "p1resp": "Respiration",
+   "p1heart": "Heart"
+  },
+  "source": "From",
+  "said": "The lecture",
+  "about": "Lectures 1 to 11 and the ECG lecture: body fluids, blood cells, haemostasis, blood groups, respiration and the heart. The slides are scanned pages, so explanations follow standard physiology: check numbers with your course."
+ },
+ "biochem2": {
+  "name": "Biochemistry",
+  "term": "y1s2",
+  "groups": {
+   "b2horm": "Hormones",
+   "b2met": "Bioenergetics",
+   "b2carb": "Carbohydrate metabolism",
+   "b2lip": "Lipid metabolism",
+   "b2prot": "Protein and haem metabolism"
+  },
+  "source": "From",
+  "said": "The course",
+  "about": "Metabolic biochemistry, courses 1 to 13: hormones, energy, carbohydrates, lipids, proteins, urea and haem."
+ },
+ "biophys": {
+  "name": "Biophysics",
+  "term": "y1s2",
+  "groups": {
+   "bpmech": "Mechanics and blood flow",
+   "bpmol": "Water and membranes",
+   "bpelec": "Bioelectricity",
+   "bpsense": "Vision and hearing"
+  },
+  "source": "From",
+  "said": "The exam paper",
+  "about": "The lecture scans have no searchable text, so these pages follow the lecture titles and past exam questions, explained with standard biophysics."
+ },
+ "firstaid": {
+  "name": "First aid",
+  "term": "y1s2",
+  "groups": {
+   "faall": "First aid"
+  },
+  "source": "From",
+  "said": "The course",
+  "about": "Resuscitation, special situations, bleeding and fractures. Follow current resuscitation guidelines in practice."
+ },
+ "medcomm": {
+  "name": "Medical communication",
+  "term": "y1s2",
+  "groups": {
+   "mcall": "Medical communication"
+  },
+  "source": "From",
+  "said": "The course",
+  "about": "Communication, the doctor–patient relationship, the medical interview and end-of-life care."
+ },
+ "history": {
+  "name": "History of medicine",
+  "term": "y1s2",
+  "groups": {
+   "hmall": "History of medicine"
+  },
+  "source": "From",
+  "said": "The course",
+  "about": "The discovery of penicillin."
  }
 };
 window.LESSONS = []; window.FIGS = {}; window.WIDGETS = {};

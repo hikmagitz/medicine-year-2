@@ -1,0 +1,175 @@
+// Year 1, semester 1: Genetics.
+
+@ gnpedigree | gnmendel | The pedigree
+> Take a family history, draw a pedigree with the standard symbols and recognise the inheritance patterns.
+= Course 1: The pedigree
+# What it is
+- A diagram of the biological relationships in a family, used to follow a **genetic disorder** (from French "pied de grue", crane's foot).
+- Three steps: **family history** → **drawing** → **interpretation**.
+- The history starts from the **proband (propositus)**, the first person who brings the family to attention (marked with an arrow); collect medical history, examination, investigations (blood tests, imaging, karyotype), at least **three generations**, consanguinity, miscarriages, deaths.
+# Symbols
+- **Square** male, **circle** female, diamond sex unknown; **filled** = affected; half-filled = heterozygous carrier; dot in a circle = X-linked carrier; slash = deceased.
+- Horizontal line between partners (double line = **consanguineous**); vertical line to the children; **generations** in Roman numerals (I, II, III), individuals in Arabic numbers.
+- Twins: lines from one point (monozygotic joined by a bar).
+# Patterns
+|! Pattern | Clues | Examples |
+| **Autosomal dominant** | Every generation; both sexes; affected parent → 50% risk; male-to-male transmission | Huntington disease, Marfan, achondroplasia, familial hypercholesterolaemia |
+| **Autosomal recessive** | Skips generations; both sexes; parents healthy carriers → 25% risk; consanguinity | Cystic fibrosis, sickle-cell disease, phenylketonuria, thalassaemia |
+| **X-linked recessive** | Mostly males; transmitted by carrier mothers; **no male-to-male** transmission | Haemophilia A and B, Duchenne dystrophy, G6PD deficiency, colour blindness |
+| **X-linked dominant** | Affected father → all daughters, no sons | Vitamin D-resistant rickets, Rett syndrome |
+| **Mitochondrial** | From the **mother** to all children | MELAS, Leber optic neuropathy |
+| **Y-linked** | Father to all sons | Some male infertility |
+? Who is the proband? = The first affected person through whom the family is found.
+? What does a double line between partners mean? = A consanguineous union.
+? What is the risk for a child of two carrier parents in autosomal recessive disease? = 25% affected, 50% carriers.
+! No male-to-male transmission, affected males, carrier mothers: which pattern? = X-linked recessive | Autosomal dominant | Autosomal recessive | Mitochondrial = Fathers give their Y, not their X, to sons.
+
+@ gnmendel | gnmendel | Mendel's laws (lab)
+> Define genotype, phenotype and alleles, state Mendel's laws and solve simple crosses.
+= Practical activity 9: Mendelian laws
+# Terms
+- **Gene**: a segment of DNA that controls a hereditary character; **locus**: its place on a chromosome.
+- **Alleles**: alternative forms of a gene at the same locus; each person has two (one from each parent).
+- **Homozygous** (AA or aa) and **heterozygous** (Aa); **genotype** (the alleles) and **phenotype** (the observable trait).
+- **Dominant** allele shows in the heterozygote; **recessive** only in the homozygote.
+# Mendel's laws
+- **1. Uniformity**: crossing two pure lines gives a uniform F1 (all Aa).
+- **2. Segregation**: the two alleles separate in gamete formation; F1 × F1 gives **3:1** phenotypes and **1:2:1** genotypes.
+- **3. Independent assortment**: genes on different chromosomes segregate independently; a dihybrid cross gives **9:3:3:1**.
+- **Test cross**: unknown dominant × homozygous recessive shows whether it is AA or Aa.
+# Beyond Mendel
+- **Incomplete dominance** (heterozygote intermediate), **codominance** (both expressed: **AB blood group**), **multiple alleles** (ABO: Iᴬ, Iᴮ, i), **linkage** (genes close together are inherited together), **penetrance** and **expressivity**, polygenic traits.
+# ABO example
+- A × B parents (Iᴬi × Iᴮi) can have children of all four groups: A, B, AB, O.
+% Monohybrid F2 | 3:1 phenotypes, 1:2:1 genotypes
+% Dihybrid F2 | 9:3:3:1
+? State Mendel's law of segregation. = The two alleles of a gene separate so that each gamete gets one.
+? What is codominance? Give an example. = Both alleles are fully expressed in the heterozygote, e.g. blood group AB.
+? What is a test cross? = Crossing with a homozygous recessive to find the genotype of a dominant individual.
+! The ratio in the F2 of a dihybrid cross is… = 9:3:3:1 | 3:1 | 1:2:1 | 1:1 = For two genes on different chromosomes.
+
+@ gncyto | gnchrom | Chromosomes and cytogenetics
+> Describe chromosome structure and classification, the human karyotype and how chromosomes are studied.
+= Courses 2–3: Cytogenetics, cytogenetic studies
+# Chromosomes
+- Thread-like structures of **DNA and proteins** in the nucleus, visible during cell division (most condensed in **metaphase**).
+- Parts: two **sister chromatids** joined at the **centromere** (primary constriction); **short arm p** and **long arm q**; **telomeres** at the ends; secondary constrictions and **satellites** (on acrocentrics: nucleolar organisers).
+- By centromere position: **metacentric** (middle: 1, 3, 16, 19, 20), **submetacentric**, **acrocentric** (near the end: **13, 14, 15, 21, 22**, Y).
+- Humans: **46 chromosomes** (23 pairs): 22 pairs of **autosomes** + sex chromosomes (**XX** or **XY**). Gametes: 23 (haploid).
+# Karyotype
+- The chromosomes of a cell arranged by size and centromere into **groups A–G** (Denver classification): A (1–3), B (4–5), C (6–12, X), D (13–15), E (16–18), F (19–20), G (21–22, Y).
+- Written: number, sex chromosomes, anomaly: **46,XX**; **47,XY,+21**; **45,X**.
+# How chromosomes are studied
+- Sample: usually **peripheral blood lymphocytes** (stimulated with **phytohaemagglutinin**, cultured 72 h); also bone marrow, skin fibroblasts, **amniotic fluid**, **chorionic villi**.
+- **Colchicine** stops cells in metaphase → **hypotonic** solution swells them → fixation (methanol–acetic acid) → spreading → **staining**.
+- **Banding**: **G-banding** (trypsin + Giemsa; standard, 400–550 bands), R-banding (reverse), **C-banding** (constitutive heterochromatin, centromeres), Q-banding (fluorescent), NOR-banding (silver).
+- Resolution of classic karyotype about **5–10 Mb**: smaller changes need molecular methods (FISH, arrays).
+# Indications for a karyotype
+- Multiple malformations, intellectual disability, ambiguous genitalia, short stature in girls, infertility, recurrent miscarriages, prenatal screening results, leukaemias.
+% Human chromosomes | 46 (23 pairs)
+% Karyotype resolution | about 5–10 Mb
+? Which chromosomes are acrocentric? = 13, 14, 15, 21, 22 (and Y).
+? Why is colchicine added when preparing a karyotype? = It stops cells in metaphase by blocking the spindle.
+? Which cells are usually cultured for a karyotype? = Peripheral blood lymphocytes stimulated with phytohaemagglutinin.
+! The standard banding method for karyotyping is… = G-banding | C-banding | NOR-banding | Q-banding only = Trypsin then Giemsa stain.
+
+@ gnanom | gnchrom | Chromosomal abnormalities
+> Classify numerical and structural chromosomal abnormalities and explain how they arise.
+= Course 4: Chromosomal anomalies
+# Frequency
+- About **5–6 per 1000** births; about **50% of first-trimester miscarriages**, 5% of stillbirths, 0.5% of live births.
+# Classification
+- By time: **constitutional** (from conception, all cells) or **acquired** (in some cells: cancers).
+- By number of cell lines: **homogeneous** or **mosaic** (two or more cell lines, from an error after fertilisation).
+# Numerical
+- **Polyploidy**: whole extra sets (**triploidy 69**, tetraploidy 92): usually lethal.
+- **Aneuploidy**: one chromosome more or less: **trisomy** (47), **monosomy** (45; only 45,X survives).
+- Cause: **non-disjunction** in meiosis (mostly maternal meiosis I; risk rises with **maternal age**) or anaphase lag; in mitosis → mosaicism.
+# Structural
+- **Balanced** (no loss or gain; carrier usually healthy, but risk of unbalanced gametes, miscarriages): **reciprocal translocation**, **Robertsonian translocation** (two acrocentrics fuse at centromeres: 45 chromosomes, e.g. 14;21), **inversions** (paracentric, pericentric).
+- **Unbalanced**: **deletions** (terminal, interstitial; **cri-du-chat 5p–**), **duplications**, **ring chromosomes**, **isochromosomes** (two identical arms, e.g. i(Xq)), **marker** chromosomes.
+- **Microdeletions** (below 5 Mb, need FISH/arrays): **22q11.2 (DiGeorge)**, Williams (7q11.23), Prader–Willi/Angelman (15q11–q13).
+# Uniparental disomy
+- Both copies of a chromosome from **one parent**: matters for imprinted genes (Prader–Willi with maternal UPD 15).
+% Incidence at birth | 5–6 per 1000
+% First-trimester miscarriages with chromosomal anomaly | about 50%
+? What is non-disjunction? = Failure of chromosomes or chromatids to separate in cell division, giving gametes with an extra or missing chromosome.
+? What is a Robertsonian translocation? = Fusion of two acrocentric chromosomes at their centromeres.
+? Name a microdeletion syndrome. = DiGeorge (22q11.2), Williams (7q11.23), Prader–Willi or Angelman (15q11–q13).
+! Which is a balanced structural anomaly? = Reciprocal translocation | Deletion | Ring chromosome | Duplication = No genetic material is lost or gained.
+
+@ gnsynd | gnchrom | Chromosomal syndromes
+> Recognise the main autosomal and sex chromosome syndromes by karyotype and features.
+= Course 5: Chromosomal syndromes; Sex chromosomes
+# Autosomal syndromes
+|! Syndrome | Karyotype | Key features |
+| **Down** | **47,+21** (95% free trisomy; 4% Robertsonian translocation; 1% mosaic) | 1/800–1000 births; **hypotonia**, upslanting palpebral fissures, epicanthic folds, flat face, **single palmar crease**, sandal gap, intellectual disability; **heart defects (40%, AV canal)**, duodenal atresia, Hirschsprung, leukaemia, early Alzheimer |
+| **Edwards** | 47,+18 | Clenched fists with **overlapping fingers**, **rocker-bottom feet**, small jaw, heart defects; most die in the first year |
+| **Patau** | 47,+13 | **Cleft lip and palate**, **polydactyly**, holoprosencephaly, microphthalmia, scalp defects; very short survival |
+| **Cri-du-chat** | 46,5p– | **Cat-like cry**, microcephaly, intellectual disability |
+| **Triploidy** | 69,XXX / XXY / XYY | Usually lethal before birth |
+# Sex chromosome syndromes
+|! Syndrome | Karyotype | Key features |
+| **Turner** | **45,X** (or mosaic, i(Xq)) | Female, **short stature**, **webbed neck**, lymphoedema at birth, streak ovaries (no puberty, infertility), **coarctation of the aorta**, horseshoe kidney; normal intelligence |
+| **Klinefelter** | **47,XXY** | Tall male, small firm testes, **infertility** (azoospermia), gynaecomastia, low testosterone |
+| **Triple X** | 47,XXX | Often normal; tall |
+| **47,XYY** | — | Tall male, usually normal |
+# Sex chromatin (Barr body)
+- An **inactive X** in female somatic cells (lyonisation), seen as a dark spot at the edge of the nucleus (buccal smear).
+- **Number of Barr bodies = number of X chromosomes – 1**: 46,XX → 1; 45,X → 0; 47,XXY → 1; 47,XXX → 2.
+? Which syndrome has rocker-bottom feet and overlapping fingers? = Edwards syndrome (trisomy 18).
+? What is the karyotype of Turner syndrome? = 45,X (or mosaic forms).
+? How many Barr bodies does a 47,XXY man have? = One.
+! Cleft lip and palate with polydactyly suggests… = Patau syndrome | Down syndrome | Edwards syndrome | Turner syndrome = Trisomy 13.
+
+@ gnmolcyto | gnmol | FISH and microarrays
+> Explain how FISH and array CGH work and when they are used.
+= Courses 6–7: FISH, aCGH
+# Molecular cytogenetics
+- Combines chromosome study with DNA probes; finds changes too small for the karyotype.
+# FISH (fluorescent in situ hybridisation)
+- A **fluorescent DNA probe** binds (hybridises) to its complementary sequence on chromosomes or in **interphase nuclei** (no culture needed: fast).
+- Probes: **locus-specific** (microdeletions: 22q11.2, 7q11.23), **centromeric** (count chromosomes: rapid prenatal aneuploidy test for 13, 18, 21, X, Y), **whole-chromosome paint**, **subtelomeric**.
+- **M-FISH / SKY**: every chromosome a different colour (complex rearrangements).
+- Uses: microdeletions, aneuploidy, translocations in cancer (**BCR–ABL** in chronic myeloid leukaemia, HER2 in breast cancer).
+- Limit: only looks where the probe binds.
+# Array CGH (comparative genomic hybridisation)
+- Patient and control DNA labelled with **different colours** and hybridised to a chip with thousands of DNA probes; the colour ratio shows **gains and losses** across the whole genome.
+- Resolution about **100 kb** or better; first-line test for developmental delay, autism, multiple malformations.
+- Cannot detect **balanced** rearrangements (no change in amount) or low-level mosaicism.
+- Microarrays also study RNA (gene expression), SNPs, proteins and tissues.
+% FISH (interphase) | results in 1–2 days
+% aCGH resolution | about 100 kb or better
+? Why can FISH be done on interphase cells? = The probe binds DNA directly; no metaphase chromosomes are needed.
+? What can array CGH not detect? = Balanced rearrangements (translocations, inversions).
+? Which FISH probe is used for rapid prenatal aneuploidy testing? = Centromeric (or locus-specific) probes for 13, 18, 21, X and Y.
+! A child with heart defect, hypocalcaemia and thymic hypoplasia: which test confirms it fastest? = FISH for 22q11.2 | Standard karyotype | Buccal smear | Sweat test = DiGeorge is a microdeletion.
+
+@ gnmut | gnmol | Genes and mutations
+> Describe gene structure, splicing and the types and effects of mutations.
+= Course 10: Mutations
+# Genes
+- **Gene**: a DNA segment coding for a protein or RNA; humans have about **20 000** protein-coding genes; two copies of each autosomal gene.
+- **Exons** (coding) and **introns** (non-coding); average gene 28 kb with about 9 exons; promoter, enhancers, UTRs.
+- **Splicing** removes introns from **pre-mRNA** (spliceosome, GT…AG rule); **alternative splicing** makes several proteins from one gene.
+# Mutations
+- **Permanent** changes in the DNA sequence; **germline** (inherited) or **somatic** (cancer); spontaneous (replication errors) or induced (radiation, chemicals).
+- Polymorphism: a variant in more than 1% of people.
+# Point mutations
+|! Type | Effect |
+| **Silent** | Same amino acid (code redundancy) |
+| **Missense** | Different amino acid (sickle-cell: Glu → Val) |
+| **Nonsense** | **Stop codon** → short protein (often degraded) |
+| **Frameshift** | Insertion or deletion not a multiple of 3 → reading frame shifted (Duchenne) |
+| **Splice-site** | Exon skipping or intron retention (β-thalassaemia) |
+- **In-frame deletion**: loss of codons (**ΔF508** in cystic fibrosis: one phenylalanine lost).
+# Other mutations
+- **Trinucleotide repeat expansions**: Huntington (CAG), **fragile X** (CGG), myotonic dystrophy (CTG); **anticipation** (worse and earlier in later generations).
+- Large deletions, duplications, copy number variants.
+# Effects on function
+- **Loss of function** (usually recessive), **gain of function** (often dominant), **dominant negative**, haploinsufficiency.
+% Protein-coding genes | about 20 000
+? What is a nonsense mutation? = A change that creates a premature stop codon.
+? Why does a deletion of 3 nucleotides not cause a frameshift? = It removes a whole codon and keeps the reading frame.
+? What is anticipation? = Earlier onset and greater severity in successive generations, seen in repeat expansion disorders.
+! The sickle-cell mutation is a… = Missense mutation | Nonsense mutation | Frameshift | Repeat expansion = Glutamate is replaced by valine.

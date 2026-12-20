@@ -1,0 +1,391 @@
+// Year 1, semester 2: Biochemistry (hormones and metabolism). One lesson per course.
+
+@ b2horm1 | b2horm | Hormones: general and the hypothalamus–pituitary
+> Classify hormones, explain how they act and are controlled, and list the hypothalamic and pituitary hormones.
+= Course 1: Hormones
+# Classification
+- By structure: **peptides/proteins** (insulin, glucagon, pituitary hormones), **amino acid derivatives** (catecholamines, thyroid hormones from tyrosine; melatonin), **steroids** (from cholesterol: cortisol, aldosterone, sex hormones; vitamin D), eicosanoids.
+- By solubility: **water-soluble** (peptides, catecholamines: free in blood, short half-life, **membrane receptors**) and **lipid-soluble** (steroids, thyroid hormones: carried by proteins, **intracellular receptors**).
+- Most hormones are secreted into the general circulation (endocrine); also paracrine and autocrine action.
+# Control of secretion
+- **Neural stimuli** (sympathetic → adrenal medulla), **humoral stimuli** (blood glucose → insulin; Ca²⁺ → PTH), **hormonal stimuli** (tropic hormones).
+- **Negative feedback** (cortisol inhibits CRH and ACTH); rarely positive feedback (LH surge, oxytocin in labour).
+- Rhythms: circadian (cortisol highest in the morning), pulsatile (GnRH).
+# Mechanisms of action
+- **Lipid-soluble**: cross the membrane → bind cytoplasmic or nuclear receptors → hormone–receptor complex binds **hormone response elements** on DNA → transcription of new proteins (slow, long-lasting).
+- **Water-soluble**: bind membrane receptors → **second messengers**:
+- **cAMP** (adenylyl cyclase via Gs; protein kinase A): glucagon, adrenaline (β), ACTH, TSH, PTH, ADH (V2).
+- **IP₃ + DAG + Ca²⁺** (phospholipase C via Gq): adrenaline (α₁), ADH (V1), oxytocin, GnRH.
+- **cGMP**: ANP, nitric oxide.
+- **Tyrosine kinase** receptors: insulin, IGF-1; **JAK–STAT**: growth hormone, prolactin.
+# Hypothalamus
+- Releasing and inhibiting hormones reach the anterior pituitary through the **portal system**: **TRH**, **CRH**, **GnRH**, **GHRH**, **somatostatin** (inhibits GH, TSH), **dopamine** (inhibits prolactin).
+- Made in the hypothalamus and stored in the **posterior pituitary**: **ADH (vasopressin)** and **oxytocin**.
+# Anterior pituitary (adenohypophysis)
+|! Hormone | Target and effect |
+| **GH** | Growth (via IGF-1 from the liver), protein synthesis, lipolysis, raises glucose |
+| **TSH** | Thyroid hormone synthesis |
+| **ACTH** | Cortisol from the adrenal cortex |
+| **FSH, LH** | Gonads: gametes, sex hormones |
+| **Prolactin** | Milk production |
+- GH excess: **gigantism** (child), **acromegaly** (adult); deficit: pituitary dwarfism.
+- ADH deficit: **diabetes insipidus** (large volumes of dilute urine).
+? Why do steroid hormones act slowly? = They act on intracellular receptors that change gene transcription.
+? Name the second messenger used by glucagon. = cAMP.
+? Which hormones are stored in the posterior pituitary? = ADH (vasopressin) and oxytocin.
+! Which hormone uses a tyrosine kinase receptor? = Insulin | Glucagon | Cortisol | ADH = Its receptor autophosphorylates.
+
+@ b2horm2 | b2horm | Thyroid, adrenal medulla and pancreatic hormones
+> Describe the synthesis and actions of thyroid hormones, catecholamines, insulin and glucagon.
+= Course 2: Hormones
+# Thyroid hormones
+- Made from **tyrosine** and **iodine** on **thyroglobulin**: iodide uptake (Na⁺/I⁻ symporter) → oxidation and binding by **thyroid peroxidase** → MIT, DIT → coupling → **T₄** (DIT+DIT) and **T₃** (MIT+DIT).
+- T₄ is the main product; **T₃** is the active form (deiodination in tissues); carried by thyroxine-binding globulin.
+- Actions: raise **basal metabolic rate**, O₂ use and heat (Na⁺/K⁺-ATPase), growth and **brain development**, protein synthesis, sensitise to catecholamines.
+- Excess: **hyperthyroidism** (Graves: weight loss, tachycardia, exophthalmos). Deficit: **hypothyroidism** (myxoedema; **cretinism** in infants); iodine deficiency → **goitre**.
+# Adrenal medulla: catecholamines
+- **Synthesis**: tyrosine → **DOPA** (tyrosine hydroxylase, rate-limiting) → **dopamine** → **noradrenaline** (dopamine β-hydroxylase, vitamin C) → **adrenaline** (PNMT, stimulated by cortisol; mainly in the adrenal medulla).
+- **Breakdown** by **MAO** and **COMT** → metanephrines and **vanillylmandelic acid (VMA)** in urine (raised in **phaeochromocytoma**).
+- Effects ("fight or flight"): ↑ heart rate and force, ↑ blood pressure, bronchodilation, **↑ glycogenolysis and lipolysis**, ↑ metabolic rate and heat.
+# Pancreatic hormones
+- **Insulin** (β cells): from proinsulin (C-peptide released with it); released by **high glucose**.
+- Lowers blood glucose: **GLUT4** to the membrane in muscle and fat, ↑ glycogen synthesis, glycolysis, fatty acid and protein synthesis; ↓ gluconeogenesis, glycogenolysis, lipolysis, ketogenesis.
+- **Glucagon** (α cells): signal of **low blood glucose**; acts mainly on the **liver** (cAMP): ↑ glycogenolysis, gluconeogenesis, ketogenesis; activates hormone-sensitive lipase.
+- **Somatostatin** (δ cells): inhibits both.
+- **Diabetes mellitus**: type 1 (no insulin, autoimmune; ketoacidosis), type 2 (insulin resistance).
+? Which enzyme limits catecholamine synthesis? = Tyrosine hydroxylase.
+? Which thyroid hormone is the active form in tissues? = T₃.
+? Name two actions of insulin. = More glucose uptake (GLUT4) and glycogen synthesis; less gluconeogenesis and lipolysis.
+! Raised urinary vanillylmandelic acid suggests… = Phaeochromocytoma | Hypothyroidism | Diabetes insipidus | Addison disease = VMA is the end product of catecholamines.
+
+@ b2steroid | b2horm | Steroid hormones
+> Describe cortisol, aldosterone and the sex hormones: their synthesis, transport and effects.
+= Course 3: Steroid hormones
+# Synthesis
+- All from **cholesterol** → **pregnenolone** (side-chain cleavage in mitochondria, stimulated by ACTH or LH) → progesterone and the other steroids.
+- Adrenal cortex zones: **glomerulosa** → aldosterone; **fasciculata** → cortisol; **reticularis** → androgens ("salt, sugar, sex").
+# Glucocorticoids (cortisol)
+- Only about **10%** of circulating cortisol is **free**; most bound to **transcortin** (CBG) and albumin.
+- Effects: ↑ **gluconeogenesis** and blood glucose; protein breakdown in muscle; lipolysis (and fat redistribution); **anti-inflammatory and immunosuppressive**; helps the response to stress; needed for catecholamine action on vessels.
+- Excess: **Cushing syndrome** (central obesity, striae, hyperglycaemia, osteoporosis). Deficit: **Addison disease** (weakness, hypotension, pigmentation).
+# Mineralocorticoids (aldosterone)
+- Controlled mainly by **renin–angiotensin II** and plasma **K⁺** (ACTH less).
+- Three effects in the distal nephron: **Na⁺ reabsorption**, **K⁺ secretion**, **H⁺ secretion** → water retention, ↑ blood volume and pressure.
+- Excess (**Conn syndrome**): hypertension, hypokalaemia, alkalosis.
+# Male sex hormones
+- **Testosterone** (Leydig cells, LH): primary and secondary male characteristics, spermatogenesis (with FSH), anabolic on muscle and bone.
+- Converted to **dihydrotestosterone** (5α-reductase: external genitalia, prostate) and to oestradiol (aromatase).
+# Female sex hormones
+- **Oestrogens**: **oestradiol** (main, ovary), **oestriol** (pregnancy, placenta), **oestrone** (after menopause, fat tissue).
+- Effects: female characteristics, proliferative endometrium, **prevention of bone loss** (act on osteoblasts and osteoclasts), raise HDL.
+- **Progesterone** (corpus luteum, placenta): secretory endometrium, maintains pregnancy, raises body temperature after ovulation.
+? From which molecule are all steroid hormones made? = Cholesterol (via pregnenolone).
+? What fraction of cortisol is free in plasma? = About 10%.
+? Name the three main effects of aldosterone on the kidney. = Na⁺ reabsorption, K⁺ secretion and H⁺ secretion.
+! Which zone of the adrenal cortex makes aldosterone? = Zona glomerulosa | Zona fasciculata | Zona reticularis | Medulla = Mineralocorticoids come from the outer zone.
+
+@ b2energy | b2met | Metabolism and bioenergetics
+> Explain free energy, high-energy compounds, ATP production, the Krebs cycle and the respiratory chain.
+= Course 4: Metabolism
+# Metabolism
+- The sum of all chemical reactions of the body: **catabolism** (breakdown, releases energy, oxidative, converging) and **anabolism** (synthesis, uses energy, reductive, diverging).
+# Thermodynamics
+- **ΔG = ΔH – TΔS**. **ΔG < 0: exergonic** (spontaneous); **ΔG > 0: endergonic** (needs energy); ΔG = 0: equilibrium.
+- **ΔG°′**: standard free energy change at pH 7. Endergonic reactions are driven by **coupling** to exergonic ones (ATP hydrolysis).
+# High-energy compounds
+- **ATP**: two "macroergic" phosphoanhydride bonds; ATP → ADP + Pi releases about **–7.3 kcal/mol** (–30.5 kJ/mol); ATP → AMP + PPi (PPi then hydrolysed: drives reactions forward).
+- Others: **phosphoenolpyruvate** (–14.8 kcal/mol), **1,3-bisphosphoglycerate**, **creatine phosphate** (muscle energy store), **carbamoyl phosphate**, acetyl-CoA (thioester), GTP, UTP.
+# ATP production
+- **Substrate-level phosphorylation**: directly from a high-energy substrate: **phosphoglycerate kinase**, **pyruvate kinase** (glycolysis), succinyl-CoA synthetase (Krebs).
+- **Oxidative phosphorylation**: most ATP, in mitochondria.
+# Krebs (citric acid) cycle
+- In the **mitochondrial matrix**: acetyl-CoA + oxaloacetate → citrate → isocitrate → α-ketoglutarate → succinyl-CoA → succinate → fumarate → malate → oxaloacetate.
+- Per acetyl-CoA: **3 NADH, 1 FADH₂, 1 GTP, 2 CO₂**.
+- Pyruvate enters as acetyl-CoA via **pyruvate dehydrogenase** (needs B1, B2, B3, B5, lipoic acid).
+- **Amphibolic**: also supplies intermediates for synthesis.
+# Electron transport chain
+- Inner mitochondrial membrane: **complex I** (NADH dehydrogenase) → **coenzyme Q** → **complex III** → **cytochrome c** → **complex IV** (cytochrome oxidase) → **O₂ → H₂O**. FADH₂ enters at **complex II** (succinate dehydrogenase).
+- Pumped **protons** create a gradient; **ATP synthase** (complex V) makes ATP (**chemiosmotic theory**, Mitchell).
+- Yield about **2.5 ATP per NADH** and **1.5 per FADH₂**; about 30–32 ATP per glucose.
+- **Inhibitors**: rotenone (I), antimycin (III), **cyanide, CO** (IV), oligomycin (V); **uncouplers** (2,4-dinitrophenol, thermogenin in brown fat) give heat instead of ATP.
+% ATP → ADP + Pi | about –7.3 kcal/mol
+% ATP per NADH / FADH₂ | about 2.5 / 1.5
+% ATP per glucose (aerobic) | about 30–32
+? What does a negative ΔG mean? = The reaction is exergonic and can proceed spontaneously.
+? What does one turn of the Krebs cycle produce? = 3 NADH, 1 FADH₂, 1 GTP and 2 CO₂.
+? Which complex does cyanide block? = Complex IV (cytochrome c oxidase).
+! Which enzyme makes ATP by substrate-level phosphorylation? = Pyruvate kinase | ATP synthase | Cytochrome oxidase | NADH dehydrogenase = It transfers phosphate from phosphoenolpyruvate.
+
+@ b2carb | b2carb | Carbohydrates: structure and digestion
+> Describe monosaccharides and their isomers, the main di- and polysaccharides, and how carbohydrates are digested and absorbed.
+= Course 5: Carbohydrates
+# Monosaccharides
+- Cannot be hydrolysed further; **aldoses** (glucose, galactose, ribose) and **ketoses** (fructose); by number of carbons: trioses, pentoses, hexoses.
+- **Glucose** is the major metabolic fuel of mammals (brain, red cells depend on it).
+# Isomerism
+- **D and L** forms (by the asymmetric carbon furthest from the carbonyl); body sugars are D.
+- **Optical activity**: dextrorotatory (+) or levorotatory (–).
+- **Ring forms**: **pyranose** (6-membered: glucose) and **furanose** (5-membered: fructose, ribose); **α and β anomers** at C1; **mutarotation**.
+- **Epimers** differ at one carbon: glucose–galactose (C4), glucose–mannose (C2).
+- **Aldose–ketose isomers**: glucose and fructose (same formula C₆H₁₂O₆).
+- **Glycosides**: condensation of the anomeric OH with another molecule (**glycosidic bond**).
+# Disaccharides
+|! Disaccharide | Units | Bond |
+| **Maltose** | Glucose + glucose | α1→4 |
+| **Lactose** | Galactose + glucose | β1→4 |
+| **Sucrose** | Glucose + fructose | α1→β2 (non-reducing) |
+# Polysaccharides
+- **Starch**: amylose (α1→4 chains) and amylopectin (with α1→6 branches); plant store.
+- **Glycogen**: animal store, more branched (every 8–12 residues), in liver and muscle.
+- **Cellulose**: β1→4, not digested by humans (fibre).
+- **Glycosaminoglycans** (hyaluronic acid, heparin, chondroitin sulphate) and glycoproteins.
+# Digestion and absorption
+- **Salivary α-amylase** starts starch digestion; **pancreatic α-amylase** continues it in the duodenum → maltose, isomaltose, dextrins.
+- **Brush border enzymes**: maltase, isomaltase, **sucrase**, **lactase** → monosaccharides.
+- Absorption: glucose and galactose by **SGLT1** (Na⁺ symport, active); fructose by **GLUT5** (facilitated); all leave by **GLUT2** into portal blood.
+- **Lactose intolerance**: low lactase → bloating, diarrhoea.
+? What are epimers? = Sugars that differ in configuration at only one carbon (e.g. glucose and galactose at C4).
+? Which disaccharide is non-reducing? = Sucrose.
+? How is glucose absorbed in the intestine? = Na⁺-glucose symport (SGLT1), then GLUT2 into blood.
+! Which bond do humans lack an enzyme to digest? = β1→4 glucose bonds of cellulose | α1→4 bonds of starch | α1→6 bonds of amylopectin | The bond in sucrose = Cellulose passes as fibre.
+
+@ b2glyc | b2carb | Glycolysis and the fate of pyruvate
+> Describe the steps of glycolysis, its regulation and energy yield, and what happens to pyruvate.
+= Course 6: Glycolysis
+# Overview
+- In the **cytosol** of all cells: **glucose → 2 pyruvate**, with a net gain of **2 ATP** and **2 NADH**.
+- Two phases: **preparatory (investment)**: uses 2 ATP; **payoff**: makes 4 ATP and 2 NADH.
+# The ten steps
+- 1. **Hexokinase** (glucokinase in liver and β cells): glucose → glucose-6-phosphate (uses ATP; **irreversible**).
+- 2. Phosphoglucose isomerase: → fructose-6-phosphate.
+- 3. **Phosphofructokinase-1 (PFK-1)**: → fructose-1,6-bisphosphate (uses ATP; **irreversible, rate-limiting**).
+- 4. **Aldolase**: → dihydroxyacetone phosphate + glyceraldehyde-3-phosphate (G3P).
+- 5. Triose phosphate isomerase: DHAP → G3P (now 2 G3P).
+- 6. **G3P dehydrogenase**: → 1,3-bisphosphoglycerate (makes **NADH**, uses Pi).
+- 7. **Phosphoglycerate kinase**: → 3-phosphoglycerate + **ATP**.
+- 8. Phosphoglycerate mutase: → 2-phosphoglycerate.
+- 9. Enolase: → phosphoenolpyruvate (inhibited by **fluoride**).
+- 10. **Pyruvate kinase**: → pyruvate + **ATP** (**irreversible**).
+# Regulation
+- **PFK-1**: activated by **AMP** and **fructose-2,6-bisphosphate** (insulin); inhibited by **ATP** and **citrate**.
+- Hexokinase inhibited by glucose-6-phosphate; pyruvate kinase activated by fructose-1,6-bisphosphate, inhibited by ATP, alanine and glucagon (liver).
+# Fate of pyruvate (depends on the redox state)
+- **Aerobic**: into mitochondria → **acetyl-CoA** (pyruvate dehydrogenase) → Krebs cycle.
+- **Anaerobic**: **lactate** (lactate dehydrogenase) regenerates **NAD⁺** so glycolysis can go on: in **red blood cells** (no mitochondria), exercising muscle, hypoxia → lactic acidosis.
+- Also: alanine (transamination), oxaloacetate (gluconeogenesis).
+- In red cells the **Rapoport–Luebering shunt** makes **2,3-BPG**.
+- **Pyruvate kinase deficiency**: haemolytic anaemia.
+% Net ATP (glycolysis) | 2 per glucose
+% NADH | 2 per glucose
+? Which enzyme is the rate-limiting step of glycolysis? = Phosphofructokinase-1.
+? Why is lactate made in anaerobic conditions? = To regenerate NAD⁺ so glycolysis can continue.
+? Name the three irreversible enzymes of glycolysis. = Hexokinase, phosphofructokinase-1 and pyruvate kinase.
+! Which is a strong activator of PFK-1? = Fructose-2,6-bisphosphate | ATP | Citrate | Glucagon = Made when insulin is high.
+
+@ b2ppp | b2carb | Pentose phosphate pathway and gluconeogenesis
+> Explain the roles of the pentose phosphate pathway and how gluconeogenesis bypasses glycolysis, with its substrates and cycles.
+= Course 7: Pentose phosphate pathway, gluconeogenesis
+# Pentose phosphate pathway
+- In the **cytosol**; does not make ATP.
+- **Oxidative phase** (irreversible): **glucose-6-phosphate dehydrogenase (G6PD)** (rate-limiting) and 6-phosphogluconate dehydrogenase → **2 NADPH** + CO₂ + **ribulose-5-phosphate**.
+- **Non-oxidative phase** (reversible): **transketolase** (needs **thiamine**) and transaldolase interconvert sugars → ribose-5-phosphate or back to glycolytic intermediates.
+- Products: **NADPH** for fatty acid and cholesterol synthesis, **reduction of glutathione** (protects red cells), phagocyte respiratory burst; **ribose-5-phosphate** for nucleotides.
+- Active in liver, adipose tissue, adrenal cortex, mammary gland, red cells.
+- **G6PD deficiency** (X-linked): haemolysis after oxidant drugs (primaquine, sulphonamides) or **fava beans**; Heinz bodies.
+# Gluconeogenesis
+- Making glucose from **non-carbohydrate** sources: **lactate**, **glycerol**, **glucogenic amino acids** (alanine), propionate.
+- Mainly in the **liver** (90%) and kidney; during **fasting and starvation** (after glycogen is used, about 24 h).
+- Bypasses the three irreversible steps of glycolysis:
+- 1. **Pyruvate carboxylase** (mitochondria, **biotin**, activated by acetyl-CoA): pyruvate → oxaloacetate; then **PEP carboxykinase** → phosphoenolpyruvate.
+- 2. **Fructose-1,6-bisphosphatase**: → fructose-6-phosphate (inhibited by fructose-2,6-bisphosphate and AMP).
+- 3. **Glucose-6-phosphatase** (liver and kidney ER; **not in muscle**): → free glucose.
+- Costs **6 ATP equivalents** (4 ATP + 2 GTP) per glucose.
+- Stimulated by **glucagon** and **cortisol**; inhibited by insulin.
+# Cycles
+- **Cori cycle**: muscle and red cell **lactate** → liver → glucose → back to tissues.
+- **Glucose–alanine cycle**: muscle **alanine** (carries amino nitrogen) → liver → glucose (and urea).
+- Glycerol from fat breakdown → DHAP → glucose. Even-chain fatty acids cannot make glucose (acetyl-CoA cannot be converted back to pyruvate).
+? What are the two main products of the pentose phosphate pathway? = NADPH and ribose-5-phosphate.
+? Why can muscle not release glucose into blood? = It lacks glucose-6-phosphatase.
+? What is the Cori cycle? = Lactate from muscle and red cells goes to the liver, becomes glucose and returns.
+! Which enzyme of gluconeogenesis needs biotin? = Pyruvate carboxylase | PEP carboxykinase | Fructose-1,6-bisphosphatase | Glucose-6-phosphatase = Biotin carries CO₂.
+
+@ b2glycogen | b2carb | Glycogen metabolism
+> Describe glycogen structure, its synthesis and breakdown, their hormonal control and glycogen storage diseases.
+= Course 8: Glycogen metabolism
+# Structure and role
+- Branched glucose polymer: **α1→4** chains with **α1→6** branches every 8–12 residues; built on the protein **glycogenin**.
+- **Liver glycogen** (up to about 100 g): keeps **blood glucose** between meals; rises in the fed state, depleted after about 12–24 h of fasting.
+- **Muscle glycogen** (about 400 g in all): fuel for the **muscle itself** (no glucose-6-phosphatase).
+# Glycogenesis (synthesis)
+- 1. Glucose → glucose-6-phosphate (hexokinase/glucokinase).
+- 2. → glucose-1-phosphate (phosphoglucomutase).
+- 3. → **UDP-glucose** (UDP-glucose pyrophosphorylase; uses UTP).
+- 4. **Glycogen synthase** adds glucose in α1→4 bonds (**rate-limiting**).
+- 5. **Branching enzyme** (amylo-(1,4→1,6)-transglycosylase) moves 6–8 residues to make α1→6 branches.
+# Glycogenolysis (breakdown)
+- **Glycogen phosphorylase** (needs **pyridoxal phosphate**) removes glucose-1-phosphate from chain ends (**rate-limiting**), stops 4 residues before a branch.
+- **Debranching enzyme**: moves 3 residues and releases the branch glucose (free glucose).
+- Glucose-1-phosphate → glucose-6-phosphate → (liver) **glucose** by glucose-6-phosphatase; (muscle) glycolysis.
+# Regulation
+- **Glucagon** (liver) and **adrenaline** (liver and muscle) → cAMP → protein kinase A → **phosphorylation**: activates phosphorylase, **inactivates** glycogen synthase.
+- **Insulin** → protein phosphatase → dephosphorylation: synthase active, phosphorylase inactive.
+- In muscle **Ca²⁺** and **AMP** activate phosphorylase during contraction.
+# Glycogen storage diseases
+- **Von Gierke (I)**: glucose-6-phosphatase: severe fasting **hypoglycaemia**, big liver, lactic acidosis.
+- **Pompe (II)**: lysosomal acid maltase: heart failure.
+- **McArdle (V)**: muscle phosphorylase: exercise cramps, myoglobinuria.
+- **Cori (III)**: debranching enzyme.
+? Which enzyme is rate-limiting in glycogen synthesis? = Glycogen synthase.
+? Which vitamin coenzyme does glycogen phosphorylase need? = Pyridoxal phosphate (B6).
+? What does phosphorylation do to glycogen synthase and phosphorylase? = Inactivates synthase, activates phosphorylase.
+! Fasting hypoglycaemia with an enlarged liver suggests deficiency of… = Glucose-6-phosphatase | Muscle phosphorylase | Lysosomal acid maltase | Branching enzyme = Von Gierke disease.
+
+@ b2lipid | b2lip | Lipids: structure and digestion
+> Classify the lipids, name the important fatty acids and describe lipid digestion and absorption.
+= Course 9: Lipids
+# Roles
+- Energy store (**9 kcal/g**), membrane structure, hormones and vitamins (steroids, eicosanoids, vitamins A, D, E, K), insulation, signalling.
+# Fatty acids
+- **Saturated** (no double bonds): palmitic (16:0), stearic (18:0).
+- **Monounsaturated**: **oleic acid (18:1)**, the most abundant.
+- **Polyunsaturated (PUFA)**: **ω-6 linoleic** (18:2) and **ω-3 α-linolenic** (18:3) are **essential**; **arachidonic acid** (20:4) → eicosanoids; EPA and DHA (fish oil).
+- Natural double bonds are **cis**; **trans** fats (industrial) raise cardiovascular risk.
+# Classes
+- **Triacylglycerols** (triglycerides): glycerol + 3 fatty acids; store in adipose tissue.
+- **Phospholipids**: glycerophospholipids (phosphatidylcholine = lecithin, phosphatidylethanolamine, -serine, -inositol; **cardiolipin** in the inner mitochondrial membrane); **plasmalogens** (ether bond; heart, nerve); **sphingomyelin** (myelin).
+- **Sphingolipids**: backbone **sphingosine** → ceramide → sphingomyelin and **glycosphingolipids** (cerebrosides, gangliosides); lysosomal storage diseases (Gaucher, Tay–Sachs, Niemann–Pick).
+- **Steroids**: cholesterol, bile acids, steroid hormones.
+- **Eicosanoids**: prostaglandins, thromboxanes (COX: aspirin), leukotrienes (lipoxygenase).
+# Digestion and absorption
+- Stomach: **lingual and gastric lipase** (important in infants).
+- Small intestine: **bile salts emulsify** fats; **pancreatic lipase** (with **colipase**) → 2-monoacylglycerol + fatty acids; cholesterol esterase, phospholipase A₂.
+- Products form **mixed micelles** with bile salts → absorbed by enterocytes → re-made into triglycerides → packed into **chylomicrons** → **lymph** (lacteals) → thoracic duct → blood.
+- Short- and medium-chain fatty acids go directly to portal blood.
+- Fat malabsorption → **steatorrhoea** and deficiency of fat-soluble vitamins.
+% Energy from fat | 9 kcal/g
+? Which fatty acids are essential? = Linoleic (ω-6) and α-linolenic (ω-3) acids.
+? What does colipase do? = It anchors pancreatic lipase to the bile salt–covered fat droplet.
+? How do absorbed long-chain fats reach the blood? = As chylomicrons through the lymph.
+! What is the most abundant monounsaturated fatty acid? = Oleic acid | Palmitic acid | Linoleic acid | Arachidonic acid = 18 carbons with one double bond.
+
+@ b2fa | b2lip | Fatty acid synthesis, lipolysis and β-oxidation
+> Describe how fatty acids are made, how stored fat is broken down and how fatty acids are oxidised.
+= Course 10: Fatty acid biosynthesis, TAG metabolism
+# Fatty acid synthesis (lipogenesis)
+- In the **cytosol** of liver, adipose tissue and lactating breast, in the **fed state**.
+- Acetyl-CoA leaves the mitochondria as **citrate** (citrate shuttle).
+- **Acetyl-CoA carboxylase** (biotin, **rate-limiting**): acetyl-CoA → **malonyl-CoA**; activated by citrate and **insulin**, inhibited by palmitoyl-CoA, glucagon and adrenaline (AMP kinase).
+- **Fatty acid synthase** (multienzyme, acyl carrier protein with pantothenate): repeats condensation → reduction → dehydration → reduction, adding 2 carbons each time, **7 cycles** → **palmitate (16:0)**. The primer acetyl-CoA forms carbons 15 and 16.
+- Needs **NADPH** (pentose phosphate pathway, malic enzyme).
+- Elongation and desaturation in the **endoplasmic reticulum**; humans cannot add double bonds beyond carbon 9 (hence essential fatty acids).
+- Malonyl-CoA **inhibits carnitine acyltransferase I**, so new fatty acids are not oxidised at once.
+# Triglyceride synthesis
+- Glycerol-3-phosphate (from DHAP; glycerol kinase in liver) + 3 acyl-CoA → triacylglycerol; liver exports it as **VLDL**.
+# Lipolysis
+- In adipose tissue: **ATGL** → diacylglycerol → **hormone-sensitive lipase** → monoacylglycerol → monoacylglycerol lipase.
+- One triglyceride yields 3 fatty acids + glycerol; fatty acids travel bound to **albumin**; glycerol goes to the liver (gluconeogenesis).
+- Stimulated by **glucagon, adrenaline, noradrenaline**, cortisol, GH (cAMP, PKA); inhibited by **insulin**.
+# β-oxidation
+- Fatty acid activated to **acyl-CoA** in the cytosol → enters mitochondria by the **carnitine shuttle** (**carnitine palmitoyltransferase I**, rate-limiting).
+- Each cycle: oxidation (FADH₂) → hydration → oxidation (NADH) → thiolysis → **acetyl-CoA** + acyl-CoA 2 carbons shorter.
+- Palmitate: 7 cycles → **8 acetyl-CoA, 7 FADH₂, 7 NADH** → about **106 ATP** net.
+- Odd chains give **propionyl-CoA** → succinyl-CoA (biotin, B12). Very long chains start in **peroxisomes**.
+% Palmitate oxidation | about 106 ATP net
+% Fatty acid synthase cycles for palmitate | 7
+? Which enzyme limits fatty acid synthesis? = Acetyl-CoA carboxylase.
+? How do fatty acids enter the mitochondria? = As acylcarnitine by the carnitine shuttle (CPT I).
+? Why are fatty acids not oxidised while they are being made? = Malonyl-CoA inhibits carnitine palmitoyltransferase I.
+! Which hormone inhibits hormone-sensitive lipase? = Insulin | Glucagon | Adrenaline | Cortisol = Insulin stores fat.
+
+@ b2chol | b2lip | Cholesterol, bile acids, ketone bodies and lipoproteins
+> Describe cholesterol synthesis and its regulation, bile acids, ketone bodies and the lipoprotein classes.
+= Course 11: Cholesterol, bile acids, ketone bodies, lipoproteins
+# Cholesterol synthesis
+- In the cytosol and ER of nearly all cells, mainly the **liver** (and intestine); about 1 g a day.
+- **Acetyl-CoA** → acetoacetyl-CoA → **HMG-CoA** → **mevalonate** (**HMG-CoA reductase**, rate-limiting, NADPH) → isoprene units (IPP) → **squalene** → lanosterol → **cholesterol** (27 carbons).
+- Regulation: cholesterol and LDL inhibit (**SREBP**); insulin activates, glucagon inhibits; **statins** competitively inhibit HMG-CoA reductase.
+- Uses: membranes, **bile acids**, **steroid hormones**, **vitamin D**.
+# Bile acids
+- **Primary** (liver): **cholic** and **chenodeoxycholic acid** (7α-hydroxylase, rate-limiting); **conjugated** with **glycine or taurine** → bile salts (better detergents).
+- **Secondary** (gut bacteria): deoxycholic and lithocholic acid.
+- **Enterohepatic circulation**: about 95% reabsorbed in the **terminal ileum** and returned to the liver.
+- Roles: fat emulsification, micelles, cholesterol excretion; too much cholesterol relative to bile salts → **gallstones**.
+# Ketone bodies
+- **Acetoacetate**, **β-hydroxybutyrate**, **acetone** (exhaled).
+- Made in **liver mitochondria** from acetyl-CoA (HMG-CoA synthase) during **fasting, starvation, low-carbohydrate diets** and **uncontrolled type 1 diabetes**.
+- Used by heart, muscle, kidney and, in starvation, the **brain**; the **liver cannot use them** (no thiophorase).
+- Excess → **ketoacidosis** (fruity breath, Kussmaul breathing).
+# Lipoproteins
+|! Class | Made in | Carries | Apoproteins |
+| **Chylomicrons** | Intestine | Dietary triglycerides | B-48, C-II, E |
+| **VLDL** | Liver | Liver-made triglycerides | B-100, C-II, E |
+| **IDL** | From VLDL | — | B-100, E |
+| **LDL** | From IDL | **Cholesterol to tissues** ("bad") | B-100 |
+| **HDL** | Liver, intestine | **Reverse cholesterol transport** to the liver ("good") | A-I |
+- **Lipoprotein lipase** (capillaries, activated by apo C-II) frees triglycerides; **LCAT** (apo A-I) esterifies cholesterol in HDL.
+- **LDL receptor** (apo B-100) takes LDL into cells; defect → familial hypercholesterolaemia.
+? What is the rate-limiting enzyme of cholesterol synthesis? = HMG-CoA reductase.
+? Why can the liver not use ketone bodies? = It lacks thiophorase (succinyl-CoA:acetoacetate CoA transferase).
+? What does HDL do? = Carries cholesterol from tissues back to the liver (reverse transport).
+! Which lipoprotein carries dietary fat from the intestine? = Chylomicrons | VLDL | LDL | HDL = Made by enterocytes, enter lymph.
+
+@ b2prot | b2prot | Protein metabolism and ammonia
+> Describe protein digestion, transamination, deamination and how ammonia is carried and removed.
+= Course 12: Protein metabolism
+# Turnover
+- Body proteins are constantly broken down and remade (about 300–400 g/day); **nitrogen balance**: positive in growth and pregnancy, negative in starvation, illness, burns.
+- Intracellular breakdown by **lysosomes** and the **ubiquitin–proteasome** system.
+# Digestion
+- **Stomach**: HCl denatures proteins and activates **pepsinogen → pepsin**.
+- **Pancreas** releases enzymes as **zymogens** (stored in vesicles to protect the gland): **trypsinogen → trypsin** (by **enteropeptidase**), which activates chymotrypsinogen, proelastase, procarboxypeptidases.
+- **Brush border** aminopeptidases and dipeptidases → amino acids, di- and tripeptides.
+- Absorption: **Na⁺-dependent** amino acid transporters (symport) and PepT1 for small peptides; defects: **Hartnup disease** (neutral amino acids), cystinuria.
+# Transamination
+- **Aminotransferases** (transaminases, with **pyridoxal phosphate**) move the amino group to **α-ketoglutarate** → **glutamate** + the α-keto acid of the amino acid; reversible.
+- **ALT** (alanine + α-KG ⇌ pyruvate + glutamate): mostly **liver**; delivers amino nitrogen from muscle (glucose–alanine cycle).
+- **AST** (aspartate + α-KG ⇌ oxaloacetate + glutamate): liver, heart, muscle.
+- Raised **ALT and AST** in blood = **liver cell damage** (hepatitis).
+# Deamination
+- **Glutamate dehydrogenase** (liver mitochondria, NAD⁺/NADP⁺): glutamate → α-ketoglutarate + **NH₄⁺** (oxidative deamination).
+# Ammonia
+- Toxic to the brain (**hepatic encephalopathy**); normal blood level very low.
+- Carried from tissues as **glutamine** (glutamine synthetase) and from muscle as **alanine**.
+- In the **liver** most ammonia becomes **urea**; the kidney excretes some as NH₄⁺ (acid–base).
+- Amino acid carbon skeletons: **glucogenic** (→ pyruvate or Krebs intermediates) or **ketogenic** (→ acetyl-CoA; **leucine, lysine** only).
+? What coenzyme do transaminases use? = Pyridoxal phosphate (vitamin B6).
+? Which enzyme activates trypsinogen? = Enteropeptidase (enterokinase).
+? How is ammonia carried from most tissues to the liver? = As glutamine (from muscle also as alanine).
+! Which amino acids are purely ketogenic? = Leucine and lysine | Alanine and serine | Glutamate and aspartate | Glycine and proline = Their skeletons give only acetyl-CoA or acetoacetate.
+
+@ b2urea | b2prot | Urea cycle and haem metabolism
+> Describe the urea cycle, haem synthesis and the breakdown of haem to bilirubin, with related disorders.
+= Course 13: Urea cycle, haem metabolism
+# Urea cycle (liver)
+- Five enzymes, partly in **mitochondria**, partly in the **cytosol**:
+- 1. **Carbamoyl phosphate synthetase I** (mitochondria; NH₄⁺ + CO₂ + 2 ATP; **rate-limiting**, activated by **N-acetylglutamate**).
+- 2. **Ornithine transcarbamoylase**: carbamoyl phosphate + ornithine → **citrulline**.
+- 3. **Argininosuccinate synthetase** (cytosol): citrulline + **aspartate** (second N) → argininosuccinate (ATP → AMP).
+- 4. **Argininosuccinate lyase** → **arginine** + **fumarate** (links to the Krebs cycle).
+- 5. **Arginase** → **urea** + ornithine.
+- Costs **3 ATP (4 high-energy bonds)** per urea; urea diffuses into blood and is excreted by the kidney (blood urea about 15–40 mg/dL).
+- Defects (OTC deficiency most common) → **hyperammonaemia**, vomiting, encephalopathy.
+# Haem synthesis
+- Mainly in **bone marrow** (haemoglobin) and **liver** (cytochromes); partly mitochondrial, partly cytosolic.
+- **Succinyl-CoA + glycine → δ-aminolevulinic acid (ALA)** by **ALA synthase** (mitochondria, **pyridoxal phosphate**, **rate-limiting**, inhibited by haem).
+- 2 ALA → **porphobilinogen** (ALA dehydratase, **inhibited by lead**) → 4 PBG → uroporphyrinogen → coproporphyrinogen → protoporphyrin IX → **ferrochelatase** inserts **Fe²⁺** (also inhibited by lead) → haem.
+- **Porphyrias**: enzyme defects (acute intermittent porphyria: abdominal pain, neuropsychiatric signs; photosensitivity in cutaneous forms).
+# Haem breakdown and bilirubin
+- Old red cells destroyed in **spleen macrophages**: **haem oxygenase** opens the ring (releases **Fe** and **CO**) → **biliverdin** (green) → **biliverdin reductase** → **bilirubin** (yellow; unconjugated, insoluble).
+- Carried to the liver on **albumin** → taken up → **conjugated** with **glucuronic acid** (UDP-glucuronyltransferase) → excreted in **bile**.
+- In the gut bacteria make **urobilinogen** → part reabsorbed (urine **urobilin**), most → **stercobilin** (brown stool).
+# Jaundice (bilirubin above about 2–3 mg/dL)
+- **Pre-hepatic** (haemolysis): unconjugated bilirubin ↑.
+- **Hepatic** (hepatitis; **Gilbert**, Crigler–Najjar; neonatal jaundice): mixed.
+- **Post-hepatic** (obstruction: gallstones, tumour of the pancreatic head): **conjugated** ↑, dark urine, **pale stools**, itching.
+% Blood urea | about 15–40 mg/dL
+% Total bilirubin | below about 1–1.2 mg/dL
+? Which molecule activates carbamoyl phosphate synthetase I? = N-acetylglutamate.
+? What are the two starting substrates of haem synthesis? = Succinyl-CoA and glycine.
+? Why are stools pale in obstructive jaundice? = Bilirubin does not reach the gut, so no stercobilin is made.
+! Which enzymes of haem synthesis does lead inhibit? = ALA dehydratase and ferrochelatase | ALA synthase only | Haem oxygenase | Arginase = Lead poisoning causes anaemia.
