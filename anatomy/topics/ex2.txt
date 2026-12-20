@@ -1,0 +1,783 @@
+@ 1 | walls
+# Weak areas of the anterior wall
+- **Umbilicus**: umbilical hernia; in adults often paraumbilical, through the linea alba next to the umbilicus.
+- **Linea alba** above the umbilicus: epigastric hernia; widening of the gap between the recti is **diastasis recti** (pregnancy, obesity).
+- **Semilunar (Spigelian) line**, below the arcuate line: Spigelian hernia.
+- **Inguinal canal** and the **inguinal triangle** (Hesselbach): indirect and direct inguinal hernias.
+- **Femoral ring**: femoral hernia, below the inguinal ligament, more common in women, often strangulates.
+# Weak areas of the posterior and pelvic walls
+- **Lumbar triangles**: inferior (Petit: iliac crest, latissimus dorsi, external oblique) and superior (Grynfeltt: 12th rib, internal oblique, quadratus lumborum).
+- **Obturator canal**: obturator hernia, pain along the medial thigh (Howship–Romberg sign), elderly thin women.
+- **Diaphragm**: hiatal hernia (sliding or para-oesophageal), Bochdalek (posterolateral, congenital) and Morgagni (retrosternal) hernias.
+- Perineal and sciatic hernias are rare.
+* A hernia has a sac (peritoneum), a neck at the weak point, and contents; a narrow neck (femoral) means a higher risk of **strangulation**.
+? Borders of the inguinal (Hesselbach) triangle? = Inferior epigastric vessels laterally, lateral border of rectus abdominis medially, inguinal ligament below.
+? Which hernia lies below and lateral to the pubic tubercle? = Femoral hernia.
+? Borders of the inferior lumbar triangle (Petit)? = Iliac crest, latissimus dorsi, external oblique.
+! Which hernia has the highest risk of strangulation? = Femoral | Direct inguinal | Epigastric | Diastasis recti = The femoral ring is narrow and rigid.
+-> walls
+
+@ 2 | walls
+# Shape and parts
+- Dome-shaped musculotendinous sheet between thorax and abdomen; right dome higher (liver), reaching the **4th–5th intercostal space** in expiration.
+- Muscle parts: **sternal** (xiphoid), **costal** (ribs 7–12), **lumbar** (right and left crura, medial and lateral arcuate ligaments).
+- Insertion: the **central tendon** (trefoil shape), fused with the fibrous pericardium.
+# Openings
+| Level | Opening | Passes through |
+| T8 | Caval foramen (central tendon) | Inferior vena cava, right phrenic nerve branches |
+| T10 | Oesophageal hiatus (right crus) | Oesophagus, vagal trunks, left gastric branches |
+| T12 | Aortic hiatus (behind the median arcuate ligament) | Aorta, thoracic duct, azygos vein |
+- Also: splanchnic nerves through the crura, sympathetic trunk behind the medial arcuate ligament, superior epigastric vessels through the sternocostal triangle.
+# Nerves, vessels, function
+- Motor: **phrenic nerve (C3–C5)**, "C3, 4, 5 keeps the diaphragm alive". Sensory: phrenic centrally (pain referred to the **shoulder**), intercostal nerves at the periphery.
+- Arteries: pericardiacophrenic, musculophrenic, superior and inferior phrenic.
+- Main muscle of inspiration; helps raise abdominal pressure (defecation, labour) and venous return.
+# Clinical significance
+- Hiatal hernia, congenital hernias (Bochdalek, usually left), paralysis after phrenic nerve injury (paradoxical movement), referred shoulder pain from subphrenic abscess.
+? Vertebral levels of the three main openings? = IVC T8, oesophagus T10, aorta T12.
+? Motor nerve of the diaphragm? = Phrenic nerve, C3–C5.
+? Why does a subphrenic abscess cause shoulder pain? = The phrenic nerve (C3–C5) shares segments with the skin of the shoulder (supraclavicular nerves, C3–C4).
+! Which structure passes through the oesophageal hiatus? = Vagal trunks | Thoracic duct | Azygos vein | Inferior vena cava = The thoracic duct and azygos vein go through the aortic hiatus.
+-> walls
+
+@ 3 | walls
+# Four quadrants
+- One vertical line (median plane) and one horizontal line (**transumbilical plane**, L3/L4) give right and left upper and lower quadrants.
+- Used in daily clinical description of pain and masses.
+# Nine regions
+- Two vertical **midclavicular lines** and two horizontal planes: **subcostal** (lowest point of the 10th costal cartilage, L3) and **intertubercular** (tubercles of the iliac crests, L5). Some texts use the transpyloric plane above.
+| Upper row | Right hypochondrium | Epigastrium | Left hypochondrium |
+| Middle row | Right flank (lumbar) | Umbilical | Left flank |
+| Lower row | Right groin (inguinal) | Hypogastrium (pubic) | Left groin |
+# What lies where (main organs)
+- Right hypochondrium: liver, gallbladder. Epigastrium: stomach, left lobe of liver, pancreas. Left hypochondrium: spleen, stomach fundus, left colic flexure.
+- Umbilical: small intestine, transverse colon. Right groin: caecum, appendix. Left groin: sigmoid colon. Hypogastrium: bladder, uterus.
+- **Transpyloric plane** (L1, halfway between jugular notch and pubic symphysis): pylorus, pancreas neck, hila of the kidneys, origin of the SMA, fundus of the gallbladder.
+? Which two planes divide the abdomen into nine regions? = Subcostal and intertubercular planes, with the two midclavicular lines.
+? What lies at the transpyloric plane (L1)? = Pylorus, neck of pancreas, renal hila, SMA origin, gallbladder fundus.
+! The appendix normally lies in the… = Right groin (right iliac fossa) | Umbilical region | Hypogastrium | Right flank = Pain moves there from the umbilical region in appendicitis.
+-> walls
+
+@ 4 | walls
+# Definition
+- The part of the greater sac **above the transverse mesocolon**: the "glandular floor" (liver, stomach, spleen, gallbladder).
+# Spaces
+- **Right subphrenic space**: between the right lobe of the liver and the diaphragm, closed behind by the coronary ligament, divided from the left by the falciform ligament.
+- **Left subphrenic space**: around the left lobe, stomach fundus and spleen.
+- **Subhepatic space** (right): below the liver; its back part is the **hepatorenal recess (Morison's pouch)**, the lowest part of the supine abdomen above the pelvis.
+- **Left subhepatic space**: in front, the area before the lesser omentum; behind it is the omental bursa.
+# Clinical significance
+- Fluid collects in Morison's pouch when lying flat (FAST ultrasound looks there first).
+- **Subphrenic abscess** after peritonitis or surgery; on the right more often.
+- The right paracolic gutter links Morison's pouch with the right iliac fossa: pus can travel either way.
+? Where is Morison's pouch? = Between the right lobe of the liver and the right kidney: the hepatorenal recess.
+? What divides the supramesocolic from the inframesocolic compartment? = The transverse mesocolon.
+! Which space is the lowest point of the supramesocolic compartment in a supine patient? = Hepatorenal recess | Left subphrenic space | Omental bursa vestibule | Rectouterine pouch = Fluid collects in Morison's pouch.
+-> peritoneum
+
+@ 5 | walls
+# Definition
+- The part of the greater sac **below the transverse mesocolon** and above the pelvic inlet, the "intestinal floor".
+# Spaces
+- The **root of the mesentery** (from the duodenojejunal flexure, L2 left, to the right sacroiliac joint) divides it into a **right inframesocolic space** (closed, triangular) and a **left inframesocolic space** (opens into the pelvis).
+- **Paracolic gutters** lateral to the ascending and descending colon: the **right gutter** connects with Morison's pouch; the left one is blocked above by the **phrenicocolic ligament**.
+# Recesses (sites of internal hernia)
+- Around the duodenojejunal flexure: superior and inferior duodenal, paraduodenal recesses.
+- Around the caecum: superior and inferior ileocaecal and retrocaecal recesses.
+- **Intersigmoid recess** at the root of the sigmoid mesocolon (left ureter lies behind it).
+# Clinical significance
+- Fluid in the right space stays there; left-sided fluid flows into the pelvis.
+- Bowel trapped in a recess is an **internal hernia**.
+? What divides the inframesocolic compartment into right and left spaces? = The root of the mesentery.
+? Which paracolic gutter communicates freely with the subphrenic space? = The right paracolic gutter.
+! What lies behind the intersigmoid recess? = Left ureter | Right ureter | Inferior vena cava | Left kidney = It is a landmark for the left ureter.
+-> peritoneum
+
+@ 6 | walls
+# Shape
+- The peritoneum leaves the anterior wall, covers the top of the bladder, (the uterus in women) and the front of the upper rectum.
+# Pouches
+- Male: **rectovesical pouch**, the lowest point of the male peritoneal cavity.
+- Female: **vesicouterine pouch** (shallow) and **rectouterine pouch (Douglas)**, the lowest point of the female cavity, separated from the vagina by only the **posterior fornix**.
+- Lateral: paravesical and pararectal fossae; in women, the **broad ligament** divides the pelvis.
+# Rectum and peritoneum
+- Upper third: covered in front and on the sides. Middle third: only in front. Lower third: below the peritoneum.
+# Clinical significance
+- Pus or blood collects in the Douglas pouch: felt on rectal or vaginal examination; drained or aspirated through the posterior fornix (**culdocentesis**).
+- Ruptured ectopic pregnancy fills it with blood.
+? Lowest point of the female peritoneal cavity? = The rectouterine pouch (of Douglas).
+? Which part of the rectum has no peritoneum? = The lower third.
+! Fluid in the rectouterine pouch can be reached through the… = Posterior vaginal fornix | Anterior vaginal fornix | Inguinal canal | Obturator canal = Only a thin wall separates them.
+-> peritoneum
+
+@ 7 | walls
+# Omental bursa (lesser sac)
+- A flattened space **behind the stomach and lesser omentum**, in front of the pancreas; lets the stomach move.
+- Opens into the greater sac only through the **omental (epiploic) foramen of Winslow**.
+# Vestibule
+- The narrow first part just inside the foramen, behind the lesser omentum; contains the **caudate lobe** projection and the **left gastric artery** in a fold (gastropancreatic fold).
+- The **gastropancreatic fold** (left gastric artery) and the **hepatopancreatic fold** (common hepatic artery) form the **omental (bursal) orifice** that leads from the vestibule into the main cavity.
+# Walls of the main cavity
+- Front: lesser omentum, stomach, gastrocolic ligament. Back: pancreas, left kidney and adrenal, aorta. Up: superior recess behind the caudate lobe. Down: inferior recess between the layers of the greater omentum. Left: splenic recess (gastrosplenic and splenorenal ligaments).
+# Borders of the omental foramen
+| In front | Free edge of the hepatoduodenal ligament (portal vein, hepatic artery, bile duct) |
+| Behind | Inferior vena cava |
+| Above | Caudate process of the liver |
+| Below | First part of the duodenum |
+? Name the only natural communication of the lesser sac with the greater sac. = The omental foramen (of Winslow).
+? What lies behind the omental foramen? = The inferior vena cava.
+? Which artery raises the gastropancreatic fold? = The left gastric artery.
+! What forms the anterior boundary of the omental foramen? = Hepatoduodenal ligament | Inferior vena cava | Caudate lobe | Duodenum = It carries the portal triad (Pringle manoeuvre).
+-> peritoneum
+
+@ 8 | walls
+# Ways in
+- **Natural**: through the omental foramen of Winslow (a finger can pass; Pringle manoeuvre compresses the hepatoduodenal ligament to stop liver bleeding).
+- **Through the lesser omentum** (pars flaccida): above the lesser curvature.
+- **Through the gastrocolic ligament**: the commonest surgical route, between the gastroepiploic arcade and the colon.
+- **Through the transverse mesocolon** (avascular area left of the middle colic artery), from below.
+- Rarely, after mobilising the greater omentum from the colon (coloepiploic detachment), giving a wide view.
+# Clinical significance
+- Access to the back of the stomach, the pancreas (pancreatitis, pseudocysts) and the splenic artery.
+- **Pancreatic pseudocysts** and fluid from a perforated posterior gastric ulcer collect in the bursa.
+- Internal hernia through the omental foramen is rare.
+? Most common surgical route into the lesser sac? = Through the gastrocolic ligament.
+? What is the Pringle manoeuvre? = Compressing the hepatoduodenal ligament through the omental foramen to control bleeding from the liver.
+! A perforated ulcer of the posterior wall of the stomach first spills into the… = Omental bursa | Right subphrenic space | Rectovesical pouch | Left paracolic gutter = The posterior stomach wall forms the front of the bursa.
+-> peritoneum
+
+@ 9 | upper
+# Course
+- About **1.25–2 cm** long; enters the abdomen through the oesophageal hiatus at **T10**, passes left and ends at the **cardia (T11)**, left of the midline.
+- Lies in the **oesophageal groove** of the left lobe of the liver; covered by peritoneum in front.
+# Relations
+- In front: **anterior vagal trunk** (mostly left vagus), left lobe of liver. Behind: **posterior vagal trunk** (right vagus), left crus, aorta.
+- Phreno-oesophageal ligament fixes it to the hiatus.
+# Vessels
+- Arteries: **left gastric** (oesophageal branches), left inferior phrenic.
+- Veins: to the **left gastric vein** (portal) and to the oesophageal veins (azygos, systemic): a **portocaval anastomosis**.
+- Lymph: left gastric nodes.
+# Clinical significance
+- Lower oesophageal sphincter (physiological): gastro-oesophageal reflux disease if weak; achalasia if it fails to relax.
+- **Oesophageal varices** in portal hypertension; sliding hiatal hernia.
+? Where does the abdominal oesophagus end? = At the cardia, about T11, left of the midline.
+? Which vagal trunk lies in front of the abdominal oesophagus? = The anterior trunk, mostly from the left vagus (the stomach rotates).
+! The veins of the lower oesophagus join which two systems? = Left gastric (portal) and azygos (caval) | Splenic and renal | Superior and inferior rectal | Paraumbilical and epigastric = That is why varices form there in portal hypertension.
+-> stomach
+
+@ 10 | upper
+# Shape and parts
+- J-shaped; **cardia**, **fundus** (above the cardiac notch, holds air), **body**, **pyloric part** (antrum, canal, **pylorus** at L1 on the transpyloric plane).
+- Two walls (anterior, posterior), two curvatures: **lesser** (with the angular notch, incisura angularis) and **greater**; the **cardiac notch** between oesophagus and fundus.
+# Ligaments (peritoneal)
+- From the lesser curvature: **hepatogastric** (lesser omentum, with the left and right gastric arteries).
+- From the greater curvature: **gastrocolic** (greater omentum, gastroepiploic arteries), **gastrosplenic** (short gastric and left gastroepiploic arteries), **gastrophrenic**.
+- **Gastropancreatic folds** behind (left gastric artery).
+# Clinical significance
+- Air in the fundus forms the gastric air bubble on an upright X-ray (below the left dome).
+- Ulcers are common on the lesser curvature and in the pyloric part.
+? Which ligament carries the short gastric arteries? = The gastrosplenic ligament.
+? Name the four parts of the stomach. = Cardia, fundus, body, pyloric part.
+! At which vertebral level is the pylorus usually found? = L1 | T10 | L3 | T8 = The transpyloric plane.
+-> stomach
+
+@ 11 | upper
+# Layers of the wall
+- **Mucosa**: gastric folds (rugae), gastric areas and pits; glands with parietal (HCl, intrinsic factor), chief (pepsinogen), mucous and G cells (gastrin, in the antrum).
+- **Submucosa**: vessels and the submucosal plexus (Meissner).
+- **Muscularis externa**: **three layers** — inner oblique, middle circular, outer longitudinal; the circular layer thickens to form the **pyloric sphincter**. Myenteric plexus (Auerbach) between.
+- **Serosa**: visceral peritoneum.
+# Folds and canals
+- Along the lesser curvature, longitudinal folds form the **gastric canal (Magenstrasse)**, which leads liquids to the pylorus.
+# Clinical significance
+- Hypertrophic **pyloric stenosis** in infants: thickened circular muscle, projectile vomiting, an olive-shaped mass.
+- Loss of parietal cells (atrophic gastritis) causes vitamin B12 deficiency.
+? Name the three layers of the stomach's muscularis externa. = Inner oblique, middle circular, outer longitudinal.
+? Which cells make intrinsic factor? = Parietal cells.
+! The pyloric sphincter is a thickening of which layer? = Circular muscle | Longitudinal muscle | Oblique muscle | Muscularis mucosae = Its hypertrophy in infants causes pyloric stenosis.
+-> stomach
+
+@ 12 | upper
+# Anterior relations
+- Left lobe of the liver, diaphragm (left dome), the anterior abdominal wall in the **Labbé triangle** (left costal margin, liver edge, transverse line through the 9th costal cartilages): where the stomach touches the wall directly.
+- **Traube's space**: left lower chest, tympanic on percussion because of the fundus.
+# Posterior relations: the stomach bed
+- Through the omental bursa: **pancreas**, **left kidney** and **left adrenal**, **spleen**, **splenic artery**, transverse mesocolon, left crus of the diaphragm.
+# Other relations
+- Up: left dome of the diaphragm, oesophagus. Greater curvature: transverse colon (gastrocolic ligament). Lesser curvature: liver (lesser omentum).
+# Clinical significance
+- A posterior ulcer can erode the pancreas or the **splenic artery** (or the gastroduodenal artery in the duodenum) and bleed massively.
+- Gastric cancer spreads to the pancreas and transverse colon.
+? What forms the stomach bed? = Pancreas, left kidney and adrenal, spleen, splenic artery, transverse mesocolon, left crus of diaphragm.
+? What is Labbé's triangle? = The area where the stomach touches the anterior abdominal wall.
+! A posterior gastric ulcer most likely erodes the… = Splenic artery | Superior mesenteric artery | Right renal artery | Inferior vena cava = It runs along the top of the pancreas in the stomach bed.
+-> stomach
+
+@ 13 | upper
+# Arteries (all from the coeliac trunk)
+| Lesser curvature | Left gastric (coeliac) + right gastric (common or proper hepatic) |
+| Greater curvature | Right gastroepiploic (gastroduodenal) + left gastroepiploic (splenic) |
+| Fundus | Short gastric arteries (splenic) |
+| Posterior wall | Posterior gastric artery (splenic), when present |
+# Veins
+- Follow the arteries to the **portal system**: left and right gastric directly to the portal vein; right gastroepiploic to the SMV; left gastroepiploic and short gastrics to the splenic vein.
+- Left gastric (coronary) vein anastomoses with oesophageal veins.
+# Lymph
+- Four areas: left and right gastric nodes, right and left gastroepiploic nodes, splenic nodes, pyloric nodes; all end in the **coeliac nodes**.
+# Clinical significance
+- Gastric cancer: lymph spreads to the coeliac nodes and to the **left supraclavicular node (Virchow, Troisier sign)**.
+- Bleeding ulcer of the lesser curvature: left gastric artery.
+? Which arteries form the arcade on the greater curvature? = Right and left gastroepiploic arteries.
+? Origin of the right gastroepiploic artery? = Gastroduodenal artery.
+! The short gastric arteries arise from the… = Splenic artery | Left gastric artery | Common hepatic artery | Superior mesenteric artery = They supply the fundus through the gastrosplenic ligament.
+-> stomach
+
+@ 14 | upper
+# Features
+- About **5 cm**, at **L1**; starts at the pylorus and runs right, up and back.
+- The first 2 cm, the **duodenal cap (bulb)**, is mobile and covered by peritoneum (hepatoduodenal ligament above, greater omentum below); the rest is retroperitoneal.
+# Relations
+- In front: gallbladder neck, quadrate lobe of the liver.
+- Behind: **gastroduodenal artery**, common bile duct, portal vein, IVC.
+- Above: omental foramen (epiploic foramen). Below: head of the pancreas.
+# Clinical significance
+- Most **duodenal ulcers** are in the cap; a posterior ulcer erodes the **gastroduodenal artery** (major bleeding), an anterior one perforates into the peritoneal cavity.
+- Gallstones can erode from the gallbladder into the duodenum (gallstone ileus).
+? Which artery lies behind the first part of the duodenum? = Gastroduodenal artery.
+? Which part of the duodenum is intraperitoneal? = The first 2 cm (the duodenal cap).
+! Severe bleeding from a posterior duodenal ulcer comes from the… = Gastroduodenal artery | Left gastric artery | Splenic artery | Middle colic artery = It lies directly behind the cap.
+-> stomach
+
+@ 15 | upper
+# Features
+- **7–10 cm**, descends from L1 to L3 on the right of the vertebrae; retroperitoneal.
+- On its posteromedial wall: the **major duodenal papilla** (Vater), where the **bile duct and main pancreatic duct** open through the hepatopancreatic ampulla (sphincter of Oddi), about 8–10 cm from the pylorus; the **minor papilla** (accessory duct) 2 cm above.
+# Relations
+- In front: transverse colon and mesocolon root, gallbladder, liver.
+- Behind: **right kidney** (hilum), right renal vessels, right ureter, psoas.
+- Medial: **head of the pancreas**, bile duct. Lateral: right colic flexure.
+# Clinical significance
+- Stones impacted at the ampulla cause jaundice and pancreatitis.
+- ERCP passes through the major papilla.
+- Damaged during right nephrectomy or right colectomy.
+? What opens at the major duodenal papilla? = The bile duct and main pancreatic duct (through the hepatopancreatic ampulla).
+? What lies behind the second part of the duodenum? = Right kidney hilum, renal vessels, right ureter.
+! The major duodenal papilla lies in which part of the duodenum? = Descending (second) | Superior (first) | Horizontal (third) | Ascending (fourth) = About 8–10 cm from the pylorus.
+-> stomach
+
+@ 16 | upper
+# Features
+- **10–12 cm**, from the inferior duodenal flexure across the midline at **L3**, right to left; retroperitoneal.
+# Relations
+- In front: **superior mesenteric artery and vein** and the root of the mesentery.
+- Behind: right psoas, right ureter, **IVC**, **aorta**, inferior mesenteric vein.
+- Above: head of the pancreas. Below: jejunal loops.
+# Clinical significance
+- **Superior mesenteric artery syndrome**: the duodenum is squeezed in the aortomesenteric angle (rapid weight loss), giving vomiting.
+- Exposed to blunt trauma against the spine (seat-belt injury).
+? What crosses in front of the third part of the duodenum? = Superior mesenteric vessels.
+? What is the superior mesenteric artery syndrome? = Compression of the third part of the duodenum between the SMA and the aorta.
+! The third part of the duodenum lies at which level? = L3 | L1 | T12 | L5 = It crosses the aorta and IVC.
+-> stomach
+
+@ 17 | upper
+# Features
+- About **5 cm**; rises on the left of the aorta to **L2**, ends at the **duodenojejunal flexure**.
+# The flexure
+- Held by the **suspensory muscle of the duodenum (ligament of Treitz)**, from the right crus of the diaphragm: the landmark for the start of the jejunum and for upper versus lower GI bleeding.
+- Recesses nearby: superior and inferior duodenal, paraduodenal (inferior mesenteric vein in its fold).
+# Relations
+- Front: transverse mesocolon, jejunal loops. Behind: left psoas, left sympathetic trunk, left renal and gonadal vessels. Right: aorta, root of the mesentery. Left: left kidney, left ureter.
+# Clinical significance
+- Bleeding above the ligament of Treitz is **upper GI bleeding**.
+- Paraduodenal hernias (internal hernias).
+? Which structure suspends the duodenojejunal flexure? = The suspensory muscle (ligament of Treitz).
+? Why does the ligament of Treitz matter clinically? = It divides upper from lower gastrointestinal bleeding.
+! The vein in the left paraduodenal fold is the… = Inferior mesenteric vein | Superior mesenteric vein | Splenic vein | Left renal vein = It is at risk in paraduodenal hernias.
+-> stomach
+
+@ 18 | upper
+# Arteries
+- Above the papilla (foregut): **superior pancreaticoduodenal arteries**, anterior and posterior, from the **gastroduodenal** (coeliac trunk); also supraduodenal and retroduodenal branches.
+- Below the papilla (midgut): **inferior pancreaticoduodenal artery**, anterior and posterior branches, from the **superior mesenteric**.
+- The two systems form **anterior and posterior arcades** around the head of the pancreas: a coeliac–SMA anastomosis.
+# Veins and lymph
+- Veins follow the arteries to the portal vein and superior mesenteric vein.
+- Lymph: pancreaticoduodenal nodes, then coeliac and superior mesenteric nodes.
+# Clinical significance
+- The arcades let blood flow between coeliac and SMA territories when one is blocked.
+- Whipple's operation removes the duodenum and pancreatic head together because they share these vessels.
+? Which two arteries form the pancreaticoduodenal arcades? = Superior pancreaticoduodenal (gastroduodenal, coeliac) and inferior pancreaticoduodenal (SMA).
+? Why are the head of the pancreas and duodenum removed together? = They share the same blood supply.
+! Below the major papilla the duodenum is supplied mainly by the… = Superior mesenteric artery | Coeliac trunk | Inferior mesenteric artery | Right renal artery = The papilla marks the foregut–midgut junction.
+-> vessels
+
+@ 19 | lower
+# Jejunum and ileum
+- About **6 m** together: jejunum the proximal two-fifths (left upper), ileum the distal three-fifths (right lower, pelvis); ends at the ileocaecal junction.
+| Feature | Jejunum | Ileum |
+| Wall and calibre | Thick, wide | Thin, narrower |
+| Circular folds | Tall, many | Few, low |
+| Colour | Deep red | Paler |
+| Arterial arcades | 1–2, long vasa recta | 3–5, short vasa recta |
+| Mesenteric fat | Little, windows | A lot |
+| Lymphoid tissue | Few nodules | **Peyer's patches** |
+# Vessels and nerves
+- Jejunal and ileal branches of the **superior mesenteric artery**; veins to the SMV; lymph to superior mesenteric nodes.
+- Sympathetic (T8–T10) slows; vagus speeds peristalsis; pain is referred to the **umbilical** area.
+# Clinical significance
+- **Meckel's diverticulum**: ileum, rule of 2s (2% of people, 2 feet from the ileocaecal valve, 2 inches long), may hold gastric tissue and bleed.
+- Ischaemia from SMA occlusion; Crohn disease of the terminal ileum (B12 absorption).
+? Two features that distinguish jejunum from ileum? = Jejunum: long vasa recta, few arcades, thick wall; ileum: many arcades, short vasa recta, Peyer's patches, more fat.
+? What is the rule of 2s for Meckel's diverticulum? = 2% of people, 2 feet from the ileocaecal valve, 2 inches long.
+! Peyer's patches are typical of the… = Ileum | Jejunum | Duodenum | Caecum = Aggregated lymphoid nodules.
+-> intestine
+
+@ 20 | lower
+# Mesentery proper
+- Fan-shaped double layer of peritoneum that attaches the jejunum and ileum to the posterior wall.
+- **Root**: about **15 cm**, from the duodenojejunal flexure (left of L2) obliquely to the **right sacroiliac joint**; intestinal border about 6 m long, so it is pleated.
+# What the root crosses (left to right, top to bottom)
+- Third part of the duodenum, **aorta**, **IVC**, right **ureter**, right **psoas**, right gonadal vessels.
+# Contents
+- Superior mesenteric artery and vein branches, lymph nodes (100–200), lacteals, autonomic nerves, fat.
+# Clinical significance
+- Divides the inframesocolic compartment into right and left spaces.
+- Volvulus of the small intestine twists around the mesentery; mesenteric tears in trauma.
+? Where does the root of the mesentery run? = From the duodenojejunal flexure (L2, left) to the right sacroiliac joint.
+? Name three structures crossed by the root of the mesentery. = Third part of duodenum, aorta, IVC, right ureter, right psoas.
+! How long is the root of the mesentery? = About 15 cm | About 6 m | About 2 cm | About 50 cm = The intestinal border is about 6 m, so it folds like a fan.
+-> intestine
+
+@ 21 | lower
+# Caecum
+- Blind pouch below the ileocaecal junction, in the **right iliac fossa**; about 6 cm.
+- Usually covered all round by peritoneum but without a mesentery; **retrocaecal recess** behind it.
+- **Taeniae coli** begin here and meet at the base of the appendix.
+- Relations: front: abdominal wall, ileal loops; behind: iliacus, psoas, femoral and lateral cutaneous nerve of thigh.
+# Ileocaecal valve (ileocolic junction)
+- The ileum enters the medial wall; two lips (upper and lower) and frenula; on X-ray or colonoscopy a papilla (ileal papilla).
+- Slows passage into the colon and limits backflow.
+# Vessels
+- **Ileocolic artery** (SMA): anterior and posterior caecal arteries, appendicular artery.
+# Clinical significance
+- Caecum is the widest part of the colon: in distal obstruction with a competent valve it can perforate (closed-loop obstruction).
+- Caecal carcinoma presents with anaemia rather than obstruction.
+? Which artery supplies the caecum? = The ileocolic artery, a branch of the SMA.
+? Where do the three taeniae coli meet? = At the base of the appendix.
+! Why does the caecum perforate first in large bowel obstruction? = It has the widest diameter (Laplace law) | It has no taeniae | It is retroperitoneal | It has no blood supply = Wall tension rises with radius.
+-> intestine
+
+@ 22 | lower
+# Features
+- Narrow tube, **6–10 cm**, from the posteromedial caecum, about 2 cm below the ileocaecal junction.
+- Has its own mesentery (**mesoappendix**) carrying the **appendicular artery** (from the ileocolic).
+- Rich in lymphoid tissue in the young.
+# Positions
+- **Retrocaecal** (most common, about two-thirds), **pelvic** (about one-third), subcaecal, pre-ileal, post-ileal.
+# Surface
+- The base lies at **McBurney's point** (see topic II.23).
+# Clinical significance
+- **Appendicitis**: lumen blocked, then infection. Early pain around the umbilicus (visceral, T10), then sharp pain in the right iliac fossa when the parietal peritoneum is involved.
+- A retrocaecal appendix irritates the psoas (psoas sign); a pelvic one the obturator internus (obturator sign) and the bladder or rectum.
+- The appendicular artery is an end artery: gangrene and perforation.
+? Most common position of the appendix? = Retrocaecal.
+? Which artery supplies the appendix? = The appendicular artery, from the ileocolic artery.
+! Early periumbilical pain in appendicitis is due to… = Visceral afferents entering at T10 | Phrenic nerve irritation | Obturator nerve | Parietal peritoneum of the iliac fossa = It moves to the right iliac fossa when the parietal peritoneum is inflamed.
+-> intestine
+
+@ 23 | lower
+# Points
+- **McBurney's point**: at the junction of the lateral third and medial two-thirds of the line from the **right anterior superior iliac spine to the umbilicus**: base of the appendix, the classic tender point.
+- **Lanz point**: on the line joining both anterior superior iliac spines, at the junction of the right third and middle third (a pelvic appendix).
+- **Morris point**: on the umbilico-spinal line, about 4 cm from the umbilicus (a retrocaecal or medial appendix).
+- **Sonnenburg point**: where the umbilico-spinal line crosses the right lateral border of the rectus abdominis.
+# Signs
+- **Blumberg** (rebound tenderness): pain on releasing pressure, peritoneal irritation.
+- **Rovsing**: pressing the left iliac fossa causes pain on the right.
+- **Psoas** sign (retrocaecal) and **obturator** sign (pelvic).
+- Rectal or vaginal exam: tenderness on the right in a pelvic appendix.
+? Where is McBurney's point? = One-third of the way from the right anterior superior iliac spine to the umbilicus.
+? What is Rovsing's sign? = Pressure in the left iliac fossa causes pain in the right iliac fossa.
+! Pain on releasing pressure over the abdomen is… = Blumberg sign | Rovsing sign | Murphy sign | Psoas sign = Rebound tenderness shows peritoneal irritation.
+-> intestine
+
+@ 24 | lower
+# Features
+- About **15 cm**, from the caecum to the **right colic (hepatic) flexure** under the right lobe of the liver.
+- **Secondarily retroperitoneal**: covered in front and on the sides, fixed by the fused fascia (Toldt).
+# Relations
+- Behind: iliacus, quadratus lumborum, right kidney (lower pole), nerves of the lumbar plexus.
+- Front: ileal loops, abdominal wall. Lateral: **right paracolic gutter**.
+- The flexure touches the liver, gallbladder, right kidney and second part of the duodenum.
+# Vessels
+- **Ileocolic** and **right colic** arteries (SMA); veins to the SMV; lymph via epicolic, paracolic and intermediate nodes to superior mesenteric nodes.
+# Clinical significance
+- Surgeons mobilise it by cutting along the lateral peritoneum (white line of Toldt).
+? Is the ascending colon intraperitoneal? = No: secondarily retroperitoneal.
+? Which arteries supply the ascending colon? = Ileocolic and right colic arteries, from the SMA.
+! The right colic flexure is related to the… = Right lobe of liver and right kidney | Spleen | Tail of pancreas | Left kidney = The left flexure relates to the spleen.
+-> intestine
+
+@ 25 | lower
+# Features
+- About **45–50 cm**, the longest and most mobile part; hangs between the right and left colic flexures; intraperitoneal on the **transverse mesocolon**.
+- The **left (splenic) flexure** is higher and sharper, fixed to the diaphragm by the **phrenicocolic ligament**.
+# Relations
+- Up: liver, gallbladder, stomach (greater curvature, gastrocolic ligament), spleen.
+- Down: jejunum and ileum. Front: greater omentum, abdominal wall. Behind: duodenum, pancreas (through the mesocolon).
+# Vessels
+- **Middle colic** (SMA) supplies the proximal two-thirds; **left colic** (IMA) the distal third.
+- Watershed at the splenic flexure (**Griffiths point**), where the marginal artery may be weak.
+- Nerves: vagus to the proximal two-thirds, pelvic splanchnic (S2–S4) to the distal third: the midgut–hindgut border.
+# Clinical significance
+- Ischaemic colitis at the splenic flexure; can sag into the pelvis (visceroptosis).
+? Which artery supplies most of the transverse colon? = The middle colic artery (SMA).
+? What is Griffiths' point? = The watershed at the splenic flexure between SMA and IMA territories.
+! Which ligament fixes the left colic flexure? = Phrenicocolic | Gastrosplenic | Hepatocolic | Splenorenal = It also supports the lower pole of the spleen.
+-> intestine
+
+@ 26 | lower
+# Features
+- A fold of peritoneum that attaches the transverse colon to the posterior abdominal wall.
+- **Root**: runs across the front of the right kidney, **second part of the duodenum**, **head and body of the pancreas** and left kidney.
+- Its upper layer fuses with the posterior layers of the greater omentum.
+# Contents
+- **Middle colic artery** and vein, lymph nodes, nerves.
+# Role
+- Divides the peritoneal cavity into the **supramesocolic** and **inframesocolic** compartments.
+- Forms part of the floor of the omental bursa.
+# Clinical significance
+- Surgeons can enter the lesser sac through an avascular window left of the middle colic artery.
+- A gastrojejunostomy loop may be passed through it (retrocolic).
+? Which artery runs in the transverse mesocolon? = The middle colic artery.
+? What does the root of the transverse mesocolon cross? = Second part of the duodenum, pancreas head and body, kidneys.
+! The transverse mesocolon separates the… = Supramesocolic and inframesocolic compartments | Greater and lesser sac | Right and left inframesocolic spaces | Pelvic and abdominal cavities = It is the main horizontal divider.
+-> intestine
+
+@ 27 | lower
+# Features
+- About **25 cm**, from the left colic flexure to the left iliac fossa (pelvic brim), where it becomes the sigmoid.
+- Secondarily retroperitoneal; narrower than the ascending colon.
+# Relations
+- Behind: left kidney (lateral border), quadratus lumborum, iliacus, nerves of the lumbar plexus.
+- Lateral: **left paracolic gutter**. Front: jejunal loops.
+# Vessels
+- **Left colic artery** (IMA) and upper sigmoid arteries; inferior mesenteric vein; lymph to inferior mesenteric nodes.
+# Clinical significance
+- Diverticular disease and left-sided cancers (narrow lumen: obstruction, change in bowel habit).
+? Which artery supplies the descending colon? = The left colic artery (IMA).
+? Why do left colon cancers obstruct early? = The lumen is narrower and the stool is solid.
+! The descending colon is… = Secondarily retroperitoneal | Intraperitoneal with a mesentery | Entirely below the peritoneum | Covered only behind = Like the ascending colon.
+-> intestine
+
+@ 28 | lower
+# Features
+- S-shaped loop, about **40 cm** (variable), from the pelvic brim to the rectosigmoid junction at **S3**.
+- Intraperitoneal, on the **sigmoid mesocolon**: mobile.
+# Relations
+- Down: bladder (man), uterus and adnexa (woman). Behind: left external iliac vessels, left ureter, sacrum. Up: small intestine.
+# Vessels
+- **Sigmoid arteries** (2–4, IMA); veins to the inferior mesenteric vein; lymph to inferior mesenteric nodes.
+# Clinical significance
+- **Sigmoid volvulus** (a long loop with a narrow root): "coffee bean" on X-ray.
+- Diverticulitis (left iliac fossa pain), sigmoid cancer; reached by flexible sigmoidoscopy.
+? Where does the sigmoid colon end? = At the rectosigmoid junction, about S3.
+? Which arteries supply the sigmoid colon? = Sigmoid arteries from the IMA.
+! A long sigmoid on a narrow mesocolon is prone to… = Volvulus | Intussusception | Hiatal hernia | Achalasia = It twists around its root.
+-> intestine
+
+@ 29 | lower
+# Features
+- Fold of peritoneum that attaches the sigmoid colon to the pelvic wall; **inverted V-shaped root**.
+- Root: the lateral limb follows the left external iliac vessels; the medial limb runs down to S3; the apex lies over the left ureter at the bifurcation of the **left common iliac artery**.
+# Contents
+- Sigmoid and superior rectal vessels, lymph nodes, nerves.
+- The **intersigmoid recess** lies at the apex of the V.
+# Clinical significance
+- The **left ureter** lies directly behind the intersigmoid recess: a surgical landmark.
+- A narrow root with a long loop predisposes to volvulus.
+? What shape is the root of the sigmoid mesocolon? = An inverted V.
+? Which structure lies behind the apex of the sigmoid mesocolon? = The left ureter (at the bifurcation of the left common iliac artery).
+! The intersigmoid recess is a landmark for the… = Left ureter | Left gonadal artery | Inferior mesenteric vein | Left kidney = Surgeons find the ureter there.
+-> intestine
+
+@ 30 | lower
+# Shape
+- About **12–15 cm**, from S3 to the anorectal junction, which passes through the pelvic diaphragm 2–3 cm in front of the coccyx tip.
+- No taeniae, appendices or haustra: the taeniae spread into a continuous longitudinal muscle coat.
+- Curvatures: **sacral flexure** (follows the sacrum), **anorectal flexure** (80°, kept by the **puborectalis** sling); three lateral flexures that form the **transverse rectal folds** (Houston), the middle one on the right (Kohlrausch).
+- Lower part widens into the **rectal ampulla**.
+# Wall
+- Mucosa, submucosa, muscularis (inner circular, outer longitudinal), adventitia (serosa only on the upper part).
+- Peritoneum: upper third front and sides, middle third front, lower third none.
+# Anal canal (end of the tract)
+- About 4 cm, with anal columns, valves and the **pectinate line**: above it endoderm (visceral nerves, portal drainage), below it ectoderm (somatic nerves, painful).
+? How long is the rectum? = About 12–15 cm, from S3 to the anorectal junction.
+? Which muscle maintains the anorectal angle? = Puborectalis.
+! Which feature is present in the rectum? = Transverse rectal folds | Taeniae coli | Haustra | Epiploic appendices = The others disappear at the rectosigmoid junction.
+-> vessels
+
+@ 31 | lower
+# In men
+- Front: (above the peritoneum) **rectovesical pouch** and small intestine; (below) **bladder base**, **seminal vesicles**, **ductus deferens**, **prostate**, separated by the **rectoprostatic fascia (Denonvilliers)**.
+# In women
+- Front: **rectouterine pouch** (Douglas) with intestine, then the **posterior vaginal wall** (rectovaginal septum) and cervix.
+# In both
+- Behind: sacrum, coccyx, median sacral vessels, sacral plexus, sympathetic trunks, superior rectal vessels in the mesorectum.
+- Sides: pararectal fossae, pelvic plexus, ureter (higher), levator ani below.
+# Clinical significance
+- **Digital rectal examination** feels the prostate, seminal vesicles, cervix, the Douglas pouch (pus) and the coccyx.
+- Total mesorectal excision for rectal cancer.
+? What separates the rectum from the prostate? = The rectoprostatic fascia (Denonvilliers).
+? Name three structures felt on rectal examination in a man. = Prostate, seminal vesicles, rectovesical pouch, coccyx and sacrum.
+! In women the lower rectum lies directly behind the… = Vagina | Bladder | Uterine body | Ovaries = Separated by the rectovaginal septum.
+-> vessels
+
+@ 32 | lower
+# Arteries
+- **Superior rectal** (end of the IMA): main supply to the mucosa.
+- **Middle rectal** (internal iliac): muscle wall.
+- **Inferior rectal** (internal pudendal): anal canal and sphincters.
+- Median sacral artery (small).
+# Veins
+- Internal and external **rectal venous plexuses**.
+- Superior rectal vein to the **inferior mesenteric vein** (portal); middle and inferior rectal veins to the internal iliac vein (caval): a **portocaval anastomosis**.
+# Lymph
+- Above the pectinate line: to **inferior mesenteric** (via pararectal nodes) and **internal iliac** nodes.
+- Below the pectinate line: to **superficial inguinal** nodes.
+# Clinical significance
+- Rectal cancer spreads along the superior rectal vessels (mesorectum).
+- An anal cancer below the pectinate line enlarges the inguinal nodes.
+? Which artery is the main supply of the rectum? = Superior rectal artery (from the IMA).
+? Where does lymph from below the pectinate line drain? = Superficial inguinal nodes.
+! The middle rectal artery is a branch of the… = Internal iliac artery | Inferior mesenteric artery | Internal pudendal artery | External iliac artery = The inferior rectal comes from the internal pudendal.
+-> vessels
+
+@ 33 | upper
+# General
+- Largest gland, about **1.5 kg**; mostly in the right hypochondrium and epigastrium, protected by the ribs.
+# Surfaces
+- **Diaphragmatic surface**: smooth, covered by peritoneum except the **bare area**.
+- **Visceral surface**: H-shaped pattern of fissures and the **porta hepatis** (portal vein, hepatic artery, hepatic ducts, nerves, lymph).
+- The **inferior border** is sharp; normally not palpable below the right costal margin.
+# Lobes
+- Anatomical: **right** and **left** lobes divided by the falciform ligament (front) and the fissure for the ligamentum teres and venosum (back); **quadrate lobe** (between gallbladder and ligamentum teres) and **caudate lobe** (between IVC and ligamentum venosum).
+# Impressions on the visceral surface
+- Gastric, duodenal, colic, renal, suprarenal, oesophageal.
+? What passes through the porta hepatis? = Portal vein, hepatic artery proper, hepatic ducts, nerves and lymphatics.
+? Where is the caudate lobe? = Between the IVC and the fissure for the ligamentum venosum.
+! Which area of the liver has no peritoneum? = Bare area | Quadrate lobe | Gallbladder fossa | Inferior border = It touches the diaphragm directly.
+-> liver
+
+@ 34 | upper
+# Peritoneal ligaments
+- **Falciform ligament**: anterior wall to the liver; its free edge holds the **ligamentum teres** (obliterated umbilical vein) and paraumbilical veins.
+- **Coronary ligament**: upper and lower layers around the bare area; their ends meet as the **right and left triangular ligaments**.
+- **Lesser omentum**: **hepatogastric** and **hepatoduodenal** ligaments; the free edge of the hepatoduodenal holds the **portal triad**.
+- Hepatorenal and hepatocolic ligaments (variable).
+# Remnants of fetal vessels
+- **Ligamentum teres hepatis**: left umbilical vein.
+- **Ligamentum venosum**: ductus venosus.
+# What really holds the liver
+- The **hepatic veins and IVC**, intra-abdominal pressure and the bare area attached to the diaphragm; the ligaments add little.
+? What is the ligamentum teres hepatis? = The obliterated left umbilical vein.
+? What does the free edge of the hepatoduodenal ligament contain? = Portal vein, hepatic artery proper and bile duct.
+! The ligamentum venosum is the remnant of the… = Ductus venosus | Umbilical artery | Ductus arteriosus | Left umbilical vein = It bypassed the liver in the fetus.
+-> liver
+
+@ 35 | upper
+# Diaphragmatic surface
+- Diaphragm, and through it the pleura, lungs, pericardium and heart; the right costal margin; xiphoid region.
+# Visceral surface
+- **Stomach** (left lobe), **duodenum** (first part), **right colic flexure**, **right kidney** and **right adrenal**, **gallbladder**, oesophagus.
+- Back: **IVC** in its groove in the bare area.
+# Surface projection
+- Upper border: right 5th rib, xiphisternal joint, left 5th intercostal space.
+- Lower border: along the right costal margin, crossing to the left at the transpyloric plane.
+# Clinical significance
+- Liver biopsy in the right 8th–10th intercostal space in the midaxillary line in expiration (pleura in the way).
+- Hepatomegaly is felt below the right costal margin.
+? Name four organs in contact with the visceral surface of the liver. = Stomach, duodenum, right colic flexure, right kidney and adrenal, gallbladder.
+? What runs in the groove on the bare area? = The inferior vena cava.
+! Where is a percutaneous liver biopsy usually done? = Right midaxillary line, 8th–10th intercostal space | Left 5th intercostal space | Epigastrium below the xiphoid | Right iliac fossa = In expiration, through the costodiaphragmatic recess.
+-> liver
+
+@ 36 | upper
+# Blood supply
+- Dual: **portal vein** (about 75–80% of blood, rich in nutrients) and **hepatic artery proper** (20–25%, oxygen).
+- Hepatic artery: coeliac trunk → common hepatic → proper hepatic → right (cystic artery) and left hepatic arteries.
+- Drainage: **three hepatic veins** (right, middle, left) to the IVC, plus small veins from the caudate lobe.
+# Functional division
+- The **Cantlie line** (gallbladder fossa to IVC) divides **functional right and left livers**, each with its own portal vein, artery and bile duct branch. The **middle hepatic vein** runs in this plane.
+- The **right and left hepatic veins** divide sectors.
+# Couinaud segments (8)
+| I | Caudate lobe (drains straight to the IVC) |
+| II, III | Left lateral sector |
+| IV | Left medial (quadrate lobe in IVa/IVb) |
+| V, VI, VII, VIII | Right liver (V, VIII anterior; VI, VII posterior) |
+# Clinical significance
+- Each segment can be resected on its own (segmentectomy); living-donor transplantation uses the right or left liver.
+? Which line divides the functional right and left liver? = The Cantlie line, from the gallbladder fossa to the IVC.
+? Why is segment I special? = The caudate lobe gets branches from both sides and drains straight into the IVC.
+! What fraction of liver blood comes from the portal vein? = About 75–80% | About 25% | About 50% | All of it = The hepatic artery brings the rest, rich in oxygen.
+-> liver
+
+@ 37 | upper
+# Origin
+- Formed **behind the neck of the pancreas** at L1–L2 by the union of the **superior mesenteric vein** and the **splenic vein** (the inferior mesenteric usually joins the splenic vein).
+# Course and relations
+- Runs up behind the first part of the duodenum, then in the free edge of the **hepatoduodenal ligament**, behind the bile duct (right) and the hepatic artery (left); in front of the IVC across the omental foramen.
+- At the porta hepatis it divides into right and left branches.
+# Tributaries
+- Splenic, superior mesenteric, **left and right gastric**, **cystic**, **paraumbilical** veins, pancreaticoduodenal veins.
+# Clinical significance
+- Portal hypertension (cirrhosis, thrombosis): splenomegaly, ascites and varices at portocaval anastomoses.
+- Length about 8 cm; no valves.
+? Which two veins form the portal vein? = Superior mesenteric vein and splenic vein.
+? Where is the portal vein in the hepatoduodenal ligament? = Behind the bile duct and hepatic artery.
+! The portal vein forms behind the… = Neck of the pancreas | Head of the pancreas | Second part of duodenum | Left kidney = At L1–L2.
+-> liver
+
+@ 38 | upper
+# Intrahepatic tree
+- Bile canaliculi → interlobular ducts → segmental ducts → **right and left hepatic ducts** (exit at the porta hepatis).
+# Extrahepatic tree
+- **Common hepatic duct** (3–4 cm) + **cystic duct** (with the spiral valve of Heister) → **common bile duct (choledochus)**, about 7–8 cm.
+- The bile duct runs in the hepatoduodenal ligament, behind the first part of the duodenum, through or behind the head of the pancreas, and joins the pancreatic duct at the **hepatopancreatic ampulla** (sphincter of Oddi) on the major papilla.
+# Gallbladder
+- Pear-shaped, holds **30–50 ml**; fundus, body, neck (Hartmann pouch).
+- Fundus at the tip of the **right 9th costal cartilage** where the lateral border of the rectus meets the costal margin.
+- **Cystic artery** (right hepatic) within the **cystohepatic (Calot) triangle**: cystic duct, common hepatic duct, inferior surface of the liver.
+# Clinical significance
+- Gallstones: biliary colic referred to the right shoulder; **Murphy sign** (pain stops inspiration on pressing the fundus point).
+- Obstruction of the bile duct: jaundice; **Courvoisier law** (a palpable painless gallbladder suggests cancer, not stones).
+? What are the boundaries of Calot's triangle? = Cystic duct, common hepatic duct and the inferior surface of the liver.
+? What is Murphy's sign? = Pressure at the gallbladder point stops deep inspiration because of pain.
+! The cystic artery most often arises from the… = Right hepatic artery | Gastroduodenal artery | Left hepatic artery | Superior mesenteric artery = It lies in Calot's triangle.
+-> liver
+
+@ 39 | upper
+# Features
+- The widest part, in the C-loop of the duodenum, at L2; the **uncinate process** hooks behind the superior mesenteric vessels.
+- **Neck**: in front of the portal vein formation.
+# Relations
+- Front: transverse colon, transverse mesocolon, small intestine; gastroduodenal artery near the neck.
+- Behind: **IVC**, **left renal vein** ending, **right renal vessels**, **bile duct** (in a groove or tunnel), right crus.
+- Sides: duodenum all around (second part lateral, third part below).
+# Ducts
+- **Main duct (Wirsung)** joins the bile duct at the major papilla; **accessory duct (Santorini)** opens at the minor papilla.
+# Clinical significance
+- **Cancer of the head** blocks the bile duct: painless jaundice and a palpable gallbladder (Courvoisier); Whipple operation.
+- Pancreatitis from gallstones at the ampulla.
+? What lies in the groove behind the head of the pancreas? = The common bile duct.
+? What does the uncinate process hook behind? = The superior mesenteric vein and artery.
+! Painless jaundice with a palpable gallbladder suggests… = Cancer of the pancreatic head | Gallstone in the cystic duct | Hepatitis A | Gastric ulcer = Courvoisier's law.
+-> liver
+
+@ 40 | upper
+# Body
+- Crosses the aorta and left kidney at L1, behind the stomach (stomach bed); triangular in section.
+- Front: omental bursa, stomach. Behind: aorta, **SMA origin**, left adrenal, left kidney, left renal vessels, **splenic vein** (directly on the back).
+- The **splenic artery** runs along its upper border; the **transverse mesocolon** attaches to its anterior surface.
+# Tail
+- Narrow, mobile, ends at the **hilum of the spleen** in the **splenorenal ligament** with the splenic vessels.
+# Clinical significance
+- Splenectomy can injure the tail (pancreatic fistula).
+- Cancers of the body and tail are found late (pain to the back).
+- Pseudocysts form in the lesser sac.
+? Which ligament contains the tail of the pancreas? = The splenorenal ligament.
+? Which vein runs on the posterior surface of the body of the pancreas? = The splenic vein.
+! Which organ part can be injured during splenectomy? = Tail of pancreas | Head of pancreas | Left ureter | Duodenojejunal flexure = It reaches the splenic hilum.
+-> liver
+
+@ 41 | upper
+# Arteries
+- Head: **superior pancreaticoduodenal** (gastroduodenal, coeliac) and **inferior pancreaticoduodenal** (SMA) arcades.
+- Body and tail: **pancreatic branches of the splenic artery**: dorsal pancreatic, **great pancreatic (pancreatica magna)**, caudal pancreatic arteries; transverse pancreatic artery.
+# Veins
+- To the splenic vein (body, tail) and the superior mesenteric and portal veins (head).
+# Lymph
+- Pancreaticosplenic nodes along the splenic artery, pancreaticoduodenal nodes, then **coeliac** and **superior mesenteric** nodes.
+# Clinical significance
+- Cancer spreads early to these nodes and the liver (portal vein).
+- Splenic vein thrombosis in pancreatitis: gastric varices.
+? Name two pancreatic branches of the splenic artery. = Dorsal pancreatic, great pancreatic, caudal pancreatic arteries.
+? Which arteries supply the head of the pancreas? = Superior and inferior pancreaticoduodenal arteries.
+! Pancreatitis can cause thrombosis of the… = Splenic vein | Inferior vena cava | Left renal artery | Superior rectal vein = It runs on the back of the pancreas.
+-> liver
+
+@ 42 | upper
+# Features
+- Largest lymphoid organ, about **12 × 7 × 3 cm**, 150 g ("1, 3, 5, 7, 9, 11": 1 × 3 × 5 inches, 7 oz, ribs 9–11).
+- In the left hypochondrium, its long axis along the **10th rib**; not palpable unless enlarged ×2–3.
+- Diaphragmatic and visceral surfaces (gastric, renal, colic impressions), notched superior border, **hilum**.
+# Ligaments
+- **Gastrosplenic** (short gastric and left gastroepiploic vessels), **splenorenal** (splenic vessels, tail of pancreas), phrenicocolic (supports the lower pole).
+# Vessels
+- **Splenic artery** (coeliac; tortuous along the pancreas) with 5–6 terminal branches: **segmental**, end arteries.
+- **Splenic vein** to the portal vein.
+# Clinical significance
+- Most often injured organ in blunt abdominal trauma (left lower rib fractures); pain referred to the left shoulder (**Kehr sign**).
+- Splenomegaly grows towards the right iliac fossa; accessory spleens.
+- After splenectomy: risk of infection by encapsulated bacteria (vaccinate).
+? Along which rib does the long axis of the spleen lie? = The 10th rib.
+? Which ligament carries the splenic vessels? = The splenorenal ligament.
+! Pain in the left shoulder after splenic rupture is called… = Kehr sign | Murphy sign | Blumberg sign | Rovsing sign = Blood irritates the diaphragm (phrenic nerve, C3–C5).
+-> liver
+
+@ 43 | upper
+# Coeliac trunk
+- Artery of the **foregut**; arises from the front of the aorta at **T12**, just below the aortic hiatus; 1–2 cm long.
+- Surrounded by the coeliac plexus and nodes; lies above the pancreas, behind the lesser sac.
+# Branches (the "tripod" of Haller)
+| Left gastric | Smallest; lesser curvature, oesophageal branches |
+| Splenic | Largest; tortuous along the upper border of the pancreas; short gastrics, left gastroepiploic, pancreatic branches |
+| Common hepatic | Runs right; gives the gastroduodenal and the proper hepatic (right gastric, cystic via the right hepatic) |
+# Territory
+- Abdominal oesophagus to the middle of the second part of the duodenum, liver, gallbladder, pancreas (part), spleen.
+# Clinical significance
+- **Median arcuate ligament syndrome**: compression of the trunk.
+- Anastomoses with the SMA via the pancreaticoduodenal arcades.
+? At what level does the coeliac trunk arise? = T12.
+? Name its three branches. = Left gastric, splenic and common hepatic arteries.
+! The gastroduodenal artery comes from the… = Common hepatic artery | Splenic artery | Left gastric artery | Superior mesenteric artery = Then it gives the right gastroepiploic and superior pancreaticoduodenal.
+-> vessels
+
+@ 44 | lower
+# Origin and course
+- Artery of the **midgut**; arises from the aorta at **L1**, 1 cm below the coeliac trunk, behind the neck of the pancreas.
+- Passes in front of the **left renal vein**, the uncinate process and the **third part of the duodenum**, into the root of the mesentery.
+# Branches
+- **Inferior pancreaticoduodenal**.
+- **Jejunal and ileal** (12–18, from its left side, forming arcades).
+- From the right: **middle colic**, **right colic**, **ileocolic** (appendicular, caecal, ileal and colic branches).
+# Territory
+- From the major duodenal papilla to the junction of the middle and left thirds of the transverse colon.
+# Clinical significance
+- **Acute mesenteric ischaemia** (embolus): pain out of proportion to the signs.
+- **Nutcracker syndrome**: left renal vein compressed between SMA and aorta; SMA syndrome of the duodenum.
+? At which level does the SMA arise? = L1.
+? What passes between the SMA and the aorta? = Left renal vein, uncinate process, third part of duodenum.
+! The appendicular artery is a branch of the… = Ileocolic artery | Right colic artery | Middle colic artery | Left colic artery = The ileocolic comes from the SMA.
+-> vessels
+
+@ 45 | lower
+# Origin and course
+- Artery of the **hindgut**; arises from the aorta at **L3**, behind the third part of the duodenum; runs down to the left, crossing the left common iliac artery.
+# Branches
+- **Left colic**: ascending (to the splenic flexure) and descending branches.
+- **Sigmoid arteries** (2–4).
+- **Superior rectal artery**: its continuation, into the sigmoid mesocolon and the mesorectum.
+# Anastomoses
+- **Marginal artery (Drummond)** along the colon joins SMA and IMA; the inconstant **arc of Riolan** (middle colic to left colic) is more central.
+- With the middle and inferior rectal arteries (internal iliac).
+# Territory
+- Distal third of the transverse colon to the upper part of the anal canal.
+# Clinical significance
+- Often tied in aortic aneurysm repair: the colon survives through the marginal artery.
+- **Sudeck's point**: weak area between the last sigmoid artery and the superior rectal.
+? At what level does the IMA arise? = L3.
+? What is the marginal artery of Drummond? = An arterial arcade along the colon joining SMA and IMA branches.
+! The terminal branch of the IMA is the… = Superior rectal artery | Middle rectal artery | Left colic artery | Median sacral artery = It supplies the upper rectum.
+-> vessels

@@ -26,16 +26,19 @@ window.SUBJECTS = {
  "anatomy": {
   "name": "Anatomy",
   "groups": {
-   "walls": "Walls and peritoneum",
-   "upper": "Upper abdomen",
-   "lower": "Intestine and vessels",
-   "urinary": "Kidney and urinary tract",
-   "genital": "Pelvis and genital organs",
-   "embryo": "Development"
+   "ex1": "Exam topics I: development, microstructure, vessels and nerves",
+   "ex2": "Exam topics II: walls, peritoneum and digestive organs",
+   "ex3": "Exam topics III: urinary and genital organs, pelvis",
+   "walls": "Drawings: Walls and peritoneum",
+   "upper": "Drawings: Upper abdomen",
+   "lower": "Drawings: Intestine and vessels",
+   "urinary": "Drawings: Kidney and urinary tract",
+   "genital": "Drawings: Pelvis and genital organs",
+   "embryo": "Drawings: Development"
   },
   "source": "Covers",
   "said": "Class notes",
-  "about": "Organised by the official exam topics. The class notes were short, so most explanations here come from standard anatomy, not from the lectures. Check details with your own course."
+  "about": "All 135 final exam topics of the first semester, one page each (lists I, II and III), followed by the overview lessons with labelled drawings. Most explanations come from standard anatomy, not from the lectures: check details with your own course."
  },
  "sleepcourse": {
   "name": "Sleep physiology",

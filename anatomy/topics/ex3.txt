@@ -1,0 +1,777 @@
+@ 1
+# Position and shape
+- Paired, bean-shaped, retroperitoneal, from **T12 to L3**; the right is about 2 cm lower (liver).
+- About **10–12 × 5–6 × 3 cm**, 150 g; long axes converge upwards; the hilum faces forwards and medially.
+- Two poles, anterior and posterior surfaces, lateral (convex) and medial borders with the **hilum** at L1.
+# Coverings (inside out)
+- **Fibrous capsule** → perirenal fat → **renal fascia (Gerota)** → pararenal fat.
+# Internal macrostructure (cut in the frontal plane)
+- **Cortex** (outer, granular, with renal corpuscles) and **medulla** made of **8–18 renal pyramids** (striated).
+- **Renal columns (Bertin)**: cortex between the pyramids.
+- Each pyramid's apex is a **papilla** (area cribrosa) that opens into a **minor calyx**.
+- **Medullary rays** run from the pyramid bases into the cortex.
+- **Renal lobe**: a pyramid with its cap of cortex (the unit of the fetal lobulation).
+- The **renal sinus** holds calyces, pelvis, vessels, nerves and fat.
+? Between which vertebrae are the kidneys? = T12 to L3; the right one a little lower.
+? What is a renal column? = Cortex extending between two pyramids.
+! The apex of a renal pyramid is the… = Renal papilla | Renal column | Medullary ray | Hilum = It drains into a minor calyx.
+-> kidney
+
+@ 2
+# Posterior relations (both kidneys)
+- **Diaphragm** (upper third) with the **costodiaphragmatic recess** of the pleura behind it.
+- **Ribs**: the **12th** on the right; the **11th and 12th** on the left.
+- Muscles: **psoas major** (medial), **quadratus lumborum** (middle), **transversus abdominis** aponeurosis (lateral).
+- Medial and lateral arcuate ligaments.
+- Nerves: **subcostal**, **iliohypogastric**, **ilioinguinal** on the quadratus lumborum.
+# Clinical significance
+- The **lumbar approach** to the kidney goes through these layers; the pleura may be opened if the 12th rib is removed.
+- Renal pain is felt in the **costovertebral angle** (Giordano sign on percussion) and spreads along the subcostal and ilioinguinal nerves to the groin.
+- A perinephric abscess can make the psoas spasm (flexed hip).
+? Which ribs lie behind the left kidney? = The 11th and 12th ribs.
+? Which three nerves pass behind the kidney? = Subcostal, iliohypogastric and ilioinguinal.
+! Which muscle lies immediately behind the middle of the kidney? = Quadratus lumborum | Psoas major | Transversus abdominis | Latissimus dorsi = Psoas is medial, transversus lateral.
+-> kidney
+
+@ 3
+# Anterior relations of the right kidney
+- **Right adrenal gland** (upper pole, medial).
+- **Liver** (right lobe), separated by the **hepatorenal recess (Morison)**: covered by peritoneum.
+- **Second part of the duodenum** (medial border, hilum): no peritoneum between.
+- **Right colic flexure** (lower pole): no peritoneum.
+- Small intestine (lower pole, medially): covered by peritoneum.
+# Clinical significance
+- The duodenum can be injured in right nephrectomy; a right kidney tumour can invade the duodenum or IVC.
+- Hepatorenal recess collects fluid.
+? Which part of the duodenum is in front of the right kidney? = The second (descending) part.
+? Which areas of the right kidney are covered by peritoneum in front? = The areas facing the liver and the small intestine.
+! The upper pole of the right kidney touches the… = Right adrenal gland | Spleen | Stomach | Pancreatic tail = The adrenal caps the upper pole.
+-> kidney
+
+@ 4
+# Anterior relations of the left kidney
+- **Left adrenal gland** (upper pole, medial border).
+- **Stomach** (through the omental bursa), upper part.
+- **Spleen** (lateral border, through the splenorenal ligament).
+- **Tail and body of the pancreas** and **splenic vessels** (hilum): no peritoneum.
+- **Left colic flexure** and descending colon (lateral, lower).
+- **Jejunum** (lower pole, medial).
+# Clinical significance
+- Splenic or pancreatic injury with left kidney trauma; a large left kidney tumour pushes the colon forward (it is felt behind the colon).
+? Name five anterior relations of the left kidney. = Adrenal, stomach, spleen, pancreas tail with splenic vessels, left colic flexure, jejunum.
+? Which ligament links the spleen to the left kidney? = The splenorenal ligament.
+! Which structure lies directly in front of the left renal hilum? = Pancreas and splenic vessels | Duodenum | Liver | Right colic flexure = The duodenum is in front of the right hilum.
+-> kidney
+
+@ 5
+# Renal fascia (Gerota)
+- Condensed retroperitoneal connective tissue with an **anterior (prerenal, Toldt)** and **posterior (retrorenal, Zuckerkandl)** layer.
+- Above: they fuse over the adrenal and attach to the diaphragm. Laterally: they fuse and continue as the lateroconal fascia.
+- Medially: the anterior layer passes in front of the renal vessels, aorta and IVC; the posterior layer attaches to the psoas fascia and vertebrae.
+- Below: they stay **open** (or loosely fused) around the ureter.
+# Spaces
+- **Perirenal space**: kidney, adrenal (separated by a septum), renal vessels, proximal ureter, **perirenal fat** (adipose capsule).
+- **Anterior pararenal space**: pancreas, duodenum, ascending and descending colon.
+- **Posterior pararenal space**: only fat (paranephric body).
+# Clinical significance
+- Fat and fascia fix the kidney; weight loss can cause **nephroptosis** (the kidney drops inside its open-ended fascia).
+- Perinephric abscess or haematoma is contained by the fascia but can spread down along the ureter.
+? What are the three retroperitoneal compartments around the kidney? = Anterior pararenal, perirenal and posterior pararenal spaces.
+? Why can the kidney descend (nephroptosis)? = The renal fascia is open below and the fat may shrink.
+! Where are the anterior and posterior layers of the renal fascia not fused? = Below, around the ureter | Above the adrenal | Laterally | Behind the psoas = Fluid can track down towards the pelvis.
+-> kidney
+
+@ 6
+# Hilum and sinus
+- **Hilum**: vertical slit on the medial border, at L1 (transpyloric plane); the entrance to the **renal sinus**, the space inside the kidney with fat, calyces, pelvis, vessels and nerves.
+# Renal pedicle (front to back)
+- **Renal vein**, **renal artery**, **renal pelvis** (VAP); arterial branches also lie in front of and behind the pelvis.
+# Collecting system
+- **Minor calyces** (7–13): each cups one to three papillae.
+- **Major calyces** (2–3: upper, middle, lower), formed by the minor calyces.
+- **Renal pelvis**: funnel that narrows into the ureter at the **pelviureteric junction**; ampullary (large) or dendritic (branching) type.
+# Clinical significance
+- Stones in the calyces form staghorn calculi; obstruction at the pelviureteric junction causes hydronephrosis.
+- Seen on urography and CT.
+? Order of the pedicle structures from front to back? = Renal vein, renal artery, renal pelvis.
+? What is the renal sinus? = The space inside the kidney opening at the hilum, with calyces, pelvis, vessels, nerves and fat.
+! The first narrowing of the urinary tract below the kidney is the… = Pelviureteric junction | Pelvic brim | Ureterovesical junction | Internal urethral orifice = Common site of stone impaction.
+-> kidney
+
+@ 7
+# Arteries
+- **Renal arteries** from the aorta at **L1–L2**; the **right is longer**, passing **behind the IVC**.
+- Each gives an inferior suprarenal artery and the ureteric branch, then **anterior and posterior divisions** at the hilum.
+- **Five segmental arteries** (end arteries): superior (apical), anterosuperior, anteroinferior, inferior, posterior.
+- Then interlobar → arcuate → interlobular (cortical radiate) → afferent arterioles → glomeruli.
+- Accessory (polar) arteries in about 25–30%.
+- **Brödel line**: an avascular plane between anterior and posterior territories, just behind the lateral border: incised to open the kidney.
+# Veins
+- Follow the arteries but anastomose freely (no segments). The **left renal vein** is longer: it receives the **left gonadal** and **left suprarenal** veins and crosses in front of the aorta below the SMA.
+# Nerves and lymph
+- Renal plexus (sympathetic T10–L1, from the coeliac and aorticorenal ganglia); lymph to the lumbar (para-aortic) nodes.
+# Clinical significance
+- Segmental arteries are end arteries: a block causes an infarct of the segment; segmental resection is possible.
+- Left renal vein compression (nutcracker) gives a left varicocele.
+? Why is the right renal artery longer? = The aorta lies left of the midline; the artery passes behind the IVC.
+? How many vascular segments does a kidney have? = Five.
+! The left gonadal vein drains into the… = Left renal vein | Inferior vena cava | Left common iliac vein | Splenic vein = The right one drains into the IVC.
+-> kidney
+
+@ 8
+# Position and shape
+- Retroperitoneal, at the upper medial pole of each kidney, inside the renal fascia; about 5 g.
+- **Right**: pyramid-shaped, behind the IVC, touches the liver bare area. **Left**: crescent-shaped, on the medial border above the hilum, behind the stomach and pancreas.
+# Structure
+- **Cortex** (mesoderm): zona glomerulosa (aldosterone), fasciculata (cortisol), reticularis (androgens): "GFR, salt, sugar, sex".
+- **Medulla** (neural crest): chromaffin cells, adrenaline and noradrenaline; supplied by preganglionic sympathetic fibres (greater splanchnic).
+# Vessels
+- **Three arteries**: superior suprarenal (inferior phrenic), middle suprarenal (aorta), inferior suprarenal (renal artery).
+- **One vein**: right to the **IVC** (very short), left to the **left renal vein**.
+# Clinical significance
+- The short right vein is easily torn in adrenalectomy.
+- Phaeochromocytoma, Cushing, Conn syndromes; adrenal stays when a kidney is removed (separate fascial compartment).
+? What are the three arteries of the adrenal? = Superior (inferior phrenic), middle (aorta), inferior (renal).
+? Where does the left suprarenal vein drain? = Into the left renal vein.
+! The adrenal medulla is derived from the… = Neural crest | Intermediate mesoderm | Endoderm | Coelomic epithelium = Its cells are like postganglionic sympathetic neurons.
+-> kidney
+
+@ 9
+# General
+- Muscular tube **25–30 cm** long, 3–4 mm wide; half abdominal, half pelvic; retroperitoneal.
+# Abdominal part
+- Runs down on the **psoas major**, crossing in front of the genitofemoral nerve, near the tips of the lumbar transverse processes.
+- Crossed in front by the **gonadal vessels**.
+- **Right**: behind the second part of the duodenum, right colic and ileocolic vessels, root of the mesentery.
+- **Left**: behind the left colic vessels and the **sigmoid mesocolon** (intersigmoid recess).
+- Enters the pelvis by crossing the **bifurcation of the common iliac artery** (over the sacroiliac joint).
+# Vessels
+- Segmental: renal, gonadal, aorta, common iliac arteries; branches reach it from the medial side in the abdomen.
+? Which vessels cross in front of the abdominal ureter? = Gonadal vessels (and colic vessels).
+? Where does the ureter enter the pelvis? = Over the bifurcation of the common iliac artery.
+! The left ureter lies behind the… = Sigmoid mesocolon | Root of the mesentery | Second part of the duodenum | Caecum = At the intersigmoid recess.
+-> bladder
+
+@ 10
+# Pelvic part
+- Runs down along the lateral pelvic wall, in front of the internal iliac artery, crossing obturator nerve and vessels; then turns medially at the ischial spine.
+- **Man**: crossed above and in front by the **ductus deferens**; reaches the bladder above the seminal vesicle.
+- **Woman**: runs in the base of the **broad ligament** (cardinal ligament), passing **under the uterine artery** ("water under the bridge"), **1.5–2 cm lateral to the cervix**, near the lateral vaginal fornix.
+# Intramural part
+- Runs obliquely through the bladder wall for about 2 cm: a flap valve that prevents reflux.
+# Narrowings (stone sites)
+- **Pelviureteric junction**, **pelvic brim** (crossing the iliac vessels), **ureterovesical junction** (narrowest).
+# Vessels
+- Pelvic part from the **internal iliac** branches (superior and inferior vesical, uterine): reaching it from the lateral side.
+? What crosses above the ureter near the cervix? = The uterine artery.
+? Name the three narrow points of the ureter. = Pelviureteric junction, pelvic brim, ureterovesical junction.
+! The ureter can be injured in hysterectomy because it… = Passes under the uterine artery near the cervix | Runs in the round ligament | Lies in front of the bladder | Passes through the inguinal canal = Clamping the uterine artery can catch it.
+-> bladder
+
+@ 11
+# Why points
+- Ureteric (renal) colic follows the course of the ureter and the dermatomes of T11–L2; pain spreads "from loin to groin" (testis or labium).
+# Tender points (Romanian tradition)
+- **Superior ureteric point (Bazy)**: on the transumbilical line at the lateral border of the rectus abdominis: the pelviureteric junction.
+- **Middle ureteric point (Tourneux / Pasteau)**: on the bispinous line (between the anterior superior iliac spines), at the junction of its lateral and middle thirds: where the ureter crosses the iliac vessels.
+- **Inferior ureteric point**: the ureterovesical junction, felt by **rectal or vaginal examination**.
+- Posterior points: **costovertebral** (12th rib and erector spinae angle) and **costomuscular** (12th rib and lateral border of the erector).
+# Signs
+- **Giordano** sign: pain when the loin is struck lightly (pyelonephritis, stones).
+- Stones stop at the three narrowings of the ureter.
+? Where is the superior ureteric point? = On the transumbilical line at the lateral edge of the rectus abdominis.
+? How is the inferior ureteric point examined? = By rectal or vaginal examination.
+! Pain spreading from the loin to the groin suggests… = Ureteric colic | Appendicitis | Gallstones | Pancreatitis = It follows the T11–L2 dermatomes.
+-> bladder
+
+@ 12
+# Shape and parts
+- Hollow muscular reservoir behind the pubic symphysis; capacity about **300–500 ml**.
+- Empty: tetrahedral, in the true pelvis. Full: ovoid, rises above the pubis into the abdomen (extraperitoneal in front).
+- Parts: **apex** (median umbilical ligament, urachus), **body**, **fundus/base** (posterior), **neck** (internal urethral orifice), superior and inferolateral surfaces.
+# Inside
+- **Trigone**: smooth triangle between the two ureteric orifices and the internal urethral orifice; the **interureteric fold** joins the ureteric orifices.
+- The rest of the mucosa is folded when empty.
+# Wall
+- Transitional epithelium (urothelium), lamina propria, **detrusor muscle** (three interlacing layers), adventitia or serosa above.
+- At the neck in men, the **internal urethral sphincter** (preprostatic, smooth).
+# Clinical significance
+- A full bladder can be reached above the pubis without entering the peritoneum (**suprapubic catheter**).
+? What is the trigone? = The smooth triangular area between the two ureteric orifices and the internal urethral orifice.
+? Which muscle forms the bladder wall? = The detrusor.
+! The apex of the bladder continues as the… = Median umbilical ligament (urachus) | Medial umbilical ligament | Round ligament | Lateral umbilical fold = The urachus is the remnant of the allantois.
+-> bladder
+
+@ 13
+# Relations
+- Front: pubic symphysis, **retropubic space (Retzius)** with the venous plexus.
+- Up: peritoneum, small intestine, sigmoid colon; in women the **uterus** lies on it (vesicouterine pouch).
+- Back: men: seminal vesicles, ductus deferens, rectum (rectovesical pouch); women: cervix and vagina.
+- Below: men: **prostate**; women: pelvic diaphragm and urethra.
+- Sides: levator ani, obturator internus.
+# Vessels
+- **Superior vesical** (patent part of the umbilical artery) and **inferior vesical** arteries (men; **vaginal** artery in women): from the internal iliac.
+- Veins: **vesical venous plexus** to the internal iliac vein (and the prostatic plexus).
+- Lymph: external and internal iliac nodes.
+# Nerves
+- **Parasympathetic** (pelvic splanchnic, S2–S4): detrusor contracts → voiding.
+- **Sympathetic** (T11–L2, hypogastric): relaxes the detrusor, contracts the internal sphincter (storage, ejaculation).
+- **Somatic** (pudendal, S2–S4): **external urethral sphincter**.
+# Clinical significance
+- Spinal cord lesions: reflex or atonic bladder; bladder rupture: intraperitoneal (dome) or extraperitoneal.
+? Which nerves contract the detrusor? = Pelvic splanchnic nerves (parasympathetic S2–S4).
+? What fills the retropubic space? = Fat and the vesical venous plexus.
+! The external urethral sphincter is supplied by the… = Pudendal nerve | Pelvic splanchnic nerves | Hypogastric nerves | Obturator nerve = It is voluntary (somatic).
+-> bladder
+
+@ 14
+# Male urethra (about 18–20 cm)
+- **Preprostatic** (intramural, internal sphincter), **prostatic** (3 cm; urethral crest, **seminal colliculus** with the prostatic utricle and ejaculatory ducts, prostatic sinuses), **membranous** (1–2 cm, narrowest, through the deep perineal pouch with the **external sphincter**), **spongy** (15 cm, in the corpus spongiosum; bulbourethral gland ducts; **navicular fossa** in the glans).
+- Two curves: subpubic (fixed) and prepubic (straightens when the penis is lifted).
+- Narrowings: internal orifice, membranous part, external meatus (narrowest).
+# Female urethra (about 4 cm)
+- From the bladder neck, in front of the vagina, to the external orifice in the vestibule between clitoris and vaginal opening; external sphincter; para-urethral (Skene) glands.
+# Clinical significance
+- Catheterisation follows the curves; rupture of the membranous urethra in pelvic fractures, of the spongy part in straddle injuries.
+- The short female urethra explains frequent cystitis.
+? Name the four parts of the male urethra. = Preprostatic, prostatic, membranous, spongy.
+? Which part of the male urethra is the narrowest and least distensible? = The membranous part (and the external meatus).
+! The ejaculatory ducts open into the… = Prostatic urethra | Membranous urethra | Spongy urethra | Bladder = On the seminal colliculus.
+-> bladder
+
+@ 15
+# Testis
+- Ovoid, about **4–5 × 3 × 2.5 cm**, in the scrotum; the left usually lower.
+- Covered by the **tunica vaginalis** (parietal and visceral layers, from the processus vaginalis) and the tough **tunica albuginea**.
+- **Mediastinum testis** at the back; septa divide it into **250–300 lobules**, each with 1–4 **seminiferous tubules**, which drain via straight tubules to the **rete testis**, then 12–20 **efferent ductules** to the epididymis.
+- Interstitial (Leydig) cells make testosterone; Sertoli cells support spermatogenesis.
+# Epididymis
+- On the posterolateral side: **head** (efferent ductules), **body** and **tail** (a single coiled duct, about 6 m), continuing as the ductus deferens. Stores and matures sperm.
+- The **sinus of the epididymis** separates it from the testis laterally.
+# Clinical significance
+- Hydrocele (fluid in the tunica vaginalis), testicular torsion (bell-clapper deformity), epididymitis.
+? What covers the testis directly? = Tunica albuginea, inside the visceral layer of the tunica vaginalis.
+? Where are sperm stored and matured? = In the epididymis (tail).
+! Fluid in the tunica vaginalis is a… = Hydrocele | Varicocele | Spermatocele | Inguinal hernia = It transilluminates.
+-> male
+
+@ 16
+# Arteries
+- **Testicular artery**: from the aorta at L2, runs down on the psoas, through the deep ring into the spermatic cord.
+- Artery of the ductus deferens (inferior vesical or superior vesical) and **cremasteric artery** (inferior epigastric): anastomose with it.
+# Veins
+- The **pampiniform plexus** (8–12 veins) around the artery cools arterial blood (countercurrent heat exchange); it forms the **testicular vein**: right to the **IVC**, left to the **left renal vein** (at a right angle).
+# Lymph
+- To the **lumbar (para-aortic) nodes** at L1–L2, not to the inguinal nodes (the scrotum drains to the superficial inguinal nodes).
+# Nerves
+- Testicular plexus (T10): testicular pain is referred to the umbilical region.
+# Clinical significance
+- **Varicocele** is more common on the left (the vein enters the renal vein at a right angle, nutcracker); a sudden right varicocele may mean a renal tumour.
+- Testicular cancer spreads to para-aortic nodes.
+? Where does the left testicular vein drain? = Into the left renal vein.
+? To which nodes does the testis drain? = The lumbar (para-aortic) nodes.
+! Varicocele is commoner on the left because… = The left testicular vein enters the left renal vein at a right angle | The left testis is higher | The left artery is longer | The left cord has no cremaster = Higher pressure and possible compression.
+-> male
+
+@ 17
+# Course (about 45 cm)
+- **Scrotal part**: from the tail of the epididymis up the back of the testis.
+- **Funicular part**: in the spermatic cord, felt as a hard cord.
+- **Inguinal part**: through the inguinal canal.
+- **Pelvic part**: from the deep ring hooks around the **inferior epigastric artery**, crosses the external iliac vessels, runs along the lateral pelvic wall, crosses **above the ureter**, and widens into the **ampulla** behind the bladder.
+- Joins the duct of the seminal vesicle to form the **ejaculatory duct**.
+# Structure
+- Thick muscular wall (inner and outer longitudinal, middle circular), narrow lumen; pseudostratified epithelium with stereocilia.
+# Vessels
+- **Artery of the ductus deferens** (superior or inferior vesical).
+# Clinical significance
+- **Vasectomy**: it is easily felt and cut in the scrotum.
+? What does the ductus deferens hook around at the deep inguinal ring? = The inferior epigastric artery.
+? What does it join to form the ejaculatory duct? = The duct of the seminal vesicle.
+! In the pelvis the ductus deferens crosses… = Above (in front of) the ureter | Below the ureter | Behind the rectum | Through the obturator canal = "Water under the bridge" again.
+-> male
+
+@ 18
+# Course
+- From the deep inguinal ring through the canal to the posterior border of the testis; about 20 cm.
+# Coverings (from the abdominal wall layers)
+| External spermatic fascia | External oblique aponeurosis |
+| Cremaster muscle and fascia | Internal oblique |
+| Internal spermatic fascia | Transversalis fascia |
+# Contents ("3 arteries, 3 nerves, 3 other")
+- Arteries: **testicular**, **cremasteric**, artery of the **ductus deferens**.
+- Nerves: **genital branch of the genitofemoral** (cremaster), sympathetic fibres, ilioinguinal (on the cord, not inside).
+- Other: **ductus deferens**, **pampiniform plexus**, lymphatics; remnant of the processus vaginalis.
+# Clinical significance
+- **Cremasteric reflex**: stroking the inner thigh (femoral branch of the genitofemoral / ilioinguinal) raises the testis (L1–L2); absent in torsion.
+- An indirect hernia sac runs inside the cord coverings.
+? Name the three coverings of the spermatic cord. = External spermatic fascia, cremaster, internal spermatic fascia.
+? Which nerve supplies the cremaster? = Genital branch of the genitofemoral nerve.
+! The internal spermatic fascia comes from the… = Transversalis fascia | External oblique | Internal oblique | Transversus abdominis muscle = The external from the external oblique.
+-> male
+
+@ 19
+# Layers (outside in)
+| Layer | Comes from |
+| Skin (pigmented, rugose) | Skin |
+| **Dartos** (smooth muscle, no fat) | Superficial fascia |
+| External spermatic fascia | External oblique |
+| Cremaster | Internal oblique |
+| Internal spermatic fascia | Transversalis fascia |
+| Tunica vaginalis | Peritoneum (processus vaginalis) |
+- A median **raphe** and septum divide it into two compartments.
+# Vessels and nerves
+- Arteries: **external pudendal** (femoral), **posterior scrotal** (internal pudendal), cremasteric.
+- Lymph: **superficial inguinal** nodes.
+- Nerves: front: **ilioinguinal**, genital branch of genitofemoral (L1); back: **posterior scrotal** (pudendal, S3) and perineal branch of the posterior femoral cutaneous.
+# Clinical significance
+- The dartos wrinkles the skin and helps keep the testes about 2–3 °C below body temperature.
+- Scrotal cancer spreads to inguinal nodes, testicular cancer does not.
+? Which muscle lies in the superficial fascia of the scrotum? = The dartos.
+? To which nodes does scrotal skin drain? = The superficial inguinal nodes.
+! The tunica vaginalis is derived from the… = Peritoneum | Transversalis fascia | Internal oblique | Dartos = It is the remnant of the processus vaginalis.
+-> male
+
+@ 20
+# Shape and position
+- Walnut-sized (about 4 × 3 × 2 cm, 20 g), below the bladder, above the urogenital diaphragm, behind the pubic symphysis, in front of the rectum.
+- **Base** (up, against the bladder neck), **apex** (down), anterior, posterior and inferolateral surfaces.
+# Lobes and zones
+- Anatomical lobes: right and left lateral, middle (between the ejaculatory ducts and the urethra), anterior (isthmus), posterior.
+- Clinical zones (McNeal): **peripheral** (70%, cancer), **central** (25%, around the ejaculatory ducts), **transitional** (5%, around the urethra: benign hyperplasia), anterior fibromuscular stroma.
+# Structure and coverings
+- 30–50 tubuloalveolar glands in fibromuscular stroma; true capsule, and the **prostatic sheath** (visceral pelvic fascia) with the venous plexus between them.
+- **Puboprostatic ligaments** in front; **Denonvilliers fascia** behind.
+- Crossed by the **prostatic urethra** and the **ejaculatory ducts**.
+# Clinical significance
+- **Benign hyperplasia** (transitional zone) narrows the urethra; **cancer** (peripheral zone) is felt on rectal examination as a hard nodule; the **median sulcus** is felt between the lateral lobes.
+? Which zone gives rise to most prostate cancers? = The peripheral zone.
+? Which zone enlarges in benign prostatic hyperplasia? = The transitional zone.
+! What separates the prostate from the rectum? = Denonvilliers (rectoprostatic) fascia | Puboprostatic ligaments | Urogenital diaphragm | Retropubic space = Surgeons dissect in front of or behind it.
+-> male
+
+@ 21
+# Arteries
+- **Inferior vesical artery** (prostatic branches), **middle rectal** and **internal pudendal** arteries: all from the **internal iliac**.
+# Veins
+- The **prostatic venous plexus** (Santorini), between the capsule and the sheath, receives the **deep dorsal vein of the penis**; drains to the internal iliac veins and connects with the **internal vertebral venous plexus (Batson)**.
+# Lymph
+- **Internal iliac**, obturator, sacral and external iliac nodes.
+# Nerves
+- **Prostatic plexus** (from the inferior hypogastric plexus): sympathetic contracts the smooth muscle during emission; parasympathetic (pelvic splanchnic). The **cavernous nerves** for erection run posterolaterally (neurovascular bundles).
+# Clinical significance
+- Prostate cancer spreads to **vertebrae** via the valveless Batson plexus.
+- Radical prostatectomy can injure the cavernous nerves: erectile dysfunction (nerve-sparing surgery).
+? Where does the prostatic venous plexus connect to explain bone metastases? = With the internal vertebral venous plexus (Batson), which has no valves.
+? Which arteries supply the prostate? = Inferior vesical, middle rectal and internal pudendal (internal iliac).
+! Damage to the neurovascular bundles beside the prostate causes… = Erectile dysfunction | Urinary retention | Faecal incontinence | Loss of skin sensation of the scrotum = They carry the cavernous nerves.
+-> male
+
+@ 22
+# Seminal vesicle
+- Coiled sac about **5 cm** long, behind the bladder base, lateral to the ampulla of the ductus deferens, in front of the rectum (above the rectovesical pouch only by its tip).
+- Makes about **60–70% of semen**: alkaline, rich in **fructose** and prostaglandins.
+- Arteries: inferior vesical and middle rectal.
+# Ejaculatory duct
+- Formed by the **duct of the seminal vesicle + ampulla of the ductus deferens**, about 2 cm; runs through the prostate (central zone) and opens on the **seminal colliculus** beside the prostatic utricle.
+# Clinical significance
+- Felt (when enlarged or inflamed) on rectal examination above the prostate.
+- Obstruction of the ejaculatory ducts: low semen volume, infertility.
+? What forms the ejaculatory duct? = The duct of the seminal vesicle and the ampulla of the ductus deferens.
+? What sugar do the seminal vesicles provide? = Fructose.
+! Where do the ejaculatory ducts open? = On the seminal colliculus in the prostatic urethra | In the membranous urethra | In the bladder trigone | In the navicular fossa = Beside the prostatic utricle.
+-> male
+
+@ 23
+# Parts
+- **Root** (fixed, in the superficial perineal pouch): two **crura** (on the ischiopubic rami, covered by ischiocavernosus) and the **bulb** (covered by bulbospongiosus, traversed by the urethra).
+- **Body** (free): two **corpora cavernosa** (dorsal) and one **corpus spongiosum** (ventral, with the urethra), which widens into the **glans**; corona, neck, prepuce, frenulum.
+# Coverings and structure
+- Each corpus has a **tunica albuginea**; around all three the **deep fascia (Buck)**; then the superficial fascia (dartos) and thin skin.
+- **Suspensory** (from the symphysis) and **fundiform** (from the linea alba) ligaments.
+- Erectile tissue: vascular spaces (cavernous sinusoids) lined by endothelium and smooth muscle.
+# Clinical significance
+- Penile fracture: rupture of the tunica albuginea.
+- Hypospadias (urethral opening on the ventral side).
+? Which erectile body contains the urethra? = The corpus spongiosum.
+? Name the parts of the root of the penis. = Two crura and the bulb.
+! Buck's fascia is… = The deep fascia around all three erectile bodies | The tunica around each corpus | The superficial dartos layer | The fascia of the urogenital diaphragm = It limits spread of blood in injury.
+-> male
+
+@ 24
+# Arteries (all from the internal pudendal)
+- **Deep artery of the penis** (cavernous): in each corpus cavernosum; **helicine arteries** fill the sinusoids.
+- **Dorsal artery of the penis**: under Buck's fascia, to the glans and skin.
+- **Artery of the bulb**: corpus spongiosum and bulb.
+# Veins
+- **Deep dorsal vein** (under Buck's fascia, to the prostatic plexus), superficial dorsal vein (to the external pudendal), cavernous veins.
+# Nerves
+- **Dorsal nerve of the penis** (pudendal): sensation. **Cavernous nerves** (parasympathetic, S2–S4): erection.
+# Erection, emission, ejaculation
+- **Erection** ("Point"): **parasympathetic** → nitric oxide → cGMP → smooth muscle relaxes, helicine arteries open; sinusoids fill and compress the venous outflow against the tunica albuginea (veno-occlusion); ischiocavernosus and bulbospongiosus help.
+- **Emission** ("Shoot"): **sympathetic** (L1–L2): ductus deferens, seminal vesicles and prostate contract; internal sphincter closes.
+- **Ejaculation**: **pudendal nerve**: rhythmic contraction of bulbospongiosus.
+- Detumescence: sympathetic vasoconstriction.
+# Clinical significance
+- Erectile dysfunction from vascular disease, nerve injury (prostatectomy) or diabetes; PDE5 inhibitors keep cGMP high.
+? Which division of the autonomic nervous system produces erection? = Parasympathetic (pelvic splanchnic nerves, S2–S4).
+? What do helicine arteries do? = Open during erection to fill the cavernous sinusoids.
+! Emission of semen is controlled by… = Sympathetic nerves (L1–L2) | Parasympathetic nerves (S2–S4) | Pudendal nerve | Obturator nerve = "Point and shoot": parasympathetic erection, sympathetic emission.
+-> male
+
+@ 25
+# Position and shape
+- Almond-shaped, about **3 × 2 × 1 cm**, in the **ovarian fossa** on the lateral pelvic wall (between the external and internal iliac vessels, ureter behind, obturator nerve laterally).
+- Tubal and uterine poles, free and mesovarian borders; scarred after puberty.
+# Peritoneum and ligaments
+- Not covered by peritoneum but by **surface (germinal) epithelium**; attached to the broad ligament by the **mesovarium** (hilum).
+- **Suspensory ligament** (infundibulopelvic): carries the ovarian vessels from the pelvic brim.
+- **Ligament of the ovary** (utero-ovarian): to the uterus, below the tube.
+# Structure
+- **Cortex** with follicles at various stages; **medulla** with vessels.
+# Clinical significance
+- Pain from the ovary is referred to the medial thigh via the **obturator nerve**.
+- Ovarian torsion, cysts, cancer (spreads to the peritoneum and para-aortic nodes).
+? Which ligament carries the ovarian vessels? = The suspensory (infundibulopelvic) ligament.
+? Which nerve lies lateral to the ovarian fossa? = The obturator nerve.
+! The ovary is covered by… = Surface epithelium, not peritoneum | Visceral peritoneum | Tunica vaginalis | Tunica albuginea of the testis = That is why ovarian cancers spread into the peritoneal cavity.
+-> female
+
+@ 26
+# Parts (about 10 cm, in the upper free edge of the broad ligament, the mesosalpinx)
+| Part | Feature |
+| **Infundibulum** | Funnel with **fimbriae**, one (ovarian fimbria) attached to the ovary; opens into the peritoneal cavity |
+| **Ampulla** | Widest, longest; **site of fertilisation** |
+| **Isthmus** | Narrow, thick-walled |
+| **Uterine (intramural)** part | In the uterine wall, opens at the uterine ostium |
+# Structure
+- Mucosa with many folds (ampulla), ciliated and secretory (peg) cells; muscularis; serosa.
+# Clinical significance
+- **Ectopic pregnancy** mostly in the ampulla; rupture bleeds into the rectouterine pouch.
+- Salpingitis causes infertility; tubal ligation for sterilisation.
+- The open tube links the peritoneal cavity with the outside (infection route).
+? Where does fertilisation usually happen? = In the ampulla of the uterine tube.
+? Which fold of the broad ligament contains the tube? = The mesosalpinx.
+! The most common site of ectopic pregnancy is the… = Ampulla of the uterine tube | Ovary | Cervix | Abdominal cavity = Most are tubal, mainly ampullary.
+-> female
+
+@ 27
+# Ovarian artery
+- From the **aorta at L2**; runs down on the psoas, crosses the ureter and the external iliac vessels, enters the **suspensory ligament**, reaches the ovary through the mesovarium.
+- Gives **tubal branches**; **anastomoses** with the ovarian and tubal branches of the **uterine artery** in the broad ligament (an arcade below the tube).
+# Veins
+- **Pampiniform plexus** in the broad ligament → **ovarian vein**: right to the **IVC**, left to the **left renal vein**.
+# Lymph
+- Along the ovarian vessels to the **lumbar (para-aortic) nodes**.
+# Clinical significance
+- Ovarian vein thrombosis after delivery; pelvic congestion syndrome.
+- Ovarian cancer spreads to para-aortic nodes.
+? What is the origin of the ovarian artery? = The abdominal aorta at about L2.
+? With which artery does the ovarian artery anastomose? = The uterine artery (ovarian and tubal branches).
+! The left ovarian vein drains into the… = Left renal vein | Inferior vena cava | Left internal iliac vein | Splenic vein = Like the left testicular vein.
+-> female
+
+@ 28
+# Shape and parts (nulliparous: about 7.5 × 5 × 2.5 cm, 50–70 g)
+- **Fundus** (above the tubes), **body**, **isthmus** (1 cm, lower uterine segment in pregnancy), **cervix** (supravaginal and vaginal parts; external os round in nulliparae, a slit after birth).
+- Cavity triangular in the body; cervical canal with internal and external os.
+# Position
+- Normally **anteverted** (cervix forward on the vagina, about 90°) and **anteflexed** (body forward on the cervix, about 120–170°).
+# Wall
+- **Endometrium** (functional and basal layers, changes in the cycle); **myometrium** (thick smooth muscle, a middle vascular layer of interlacing fibres, "living ligatures" after delivery); **perimetrium** (serosa) or parametrium on the sides.
+? Name the parts of the uterus. = Fundus, body, isthmus and cervix.
+? What does "anteverted and anteflexed" mean? = The cervix tilts forward on the vagina and the body bends forward on the cervix.
+! Which layer of the uterus contracts to stop bleeding after delivery? = Myometrium | Endometrium | Perimetrium | Parametrium = Its middle layer compresses vessels.
+-> uterus
+
+@ 29
+# Relations
+- **Front**: bladder, with the **vesicouterine pouch** above; the supravaginal cervix lies directly on the bladder (no peritoneum).
+- **Back**: **rectouterine pouch (Douglas)** with ileum and sigmoid; rectum.
+- **Sides**: broad ligament, uterine vessels, **ureter** (2 cm lateral to the cervix), parametrium.
+- **Up**: intestinal loops, sigmoid colon.
+- **Down**: the cervix projects into the vagina, making the fornices (posterior deepest).
+# Clinical significance
+- The bladder is at risk in caesarean section and hysterectomy; the ureter near the cervix.
+- An enlarged uterus can press on the bladder (frequency) and rectum.
+- Fundal height in pregnancy is felt through the abdomen.
+? What lies directly in front of the supravaginal cervix? = The bladder.
+? What lies 2 cm lateral to the cervix? = The ureter, crossed by the uterine artery.
+! The deepest vaginal fornix, related to the Douglas pouch, is the… = Posterior fornix | Anterior fornix | Lateral fornix | External os = Used for culdocentesis.
+-> uterus
+
+@ 30
+# Peritoneal folds (little support)
+- **Broad ligament**: double peritoneal fold from the sides of the uterus to the pelvic wall: **mesometrium**, **mesosalpinx** (tube) and **mesovarium** (ovary); holds the uterine vessels, ureter at its base, round and ovarian ligaments.
+- Vesicouterine and rectouterine folds.
+# Ligaments from the gubernaculum
+- **Round ligament of the uterus**: from the uterine horn, through the **deep inguinal ring and inguinal canal**, to the labium majus; keeps anteversion.
+- **Ligament of the ovary**: uterine horn to the ovary.
+# True supports (visceral pelvic fascia, see topic III.36)
+- **Cardinal (transverse cervical, Mackenrodt) ligaments**: cervix to the lateral pelvic walls; the main support, with the uterine artery.
+- **Uterosacral ligaments**: cervix to the sacrum around the rectum.
+- **Pubocervical** ligaments; and the **pelvic diaphragm** below (perineal body).
+# Clinical significance
+- Weak supports after childbirth: **uterine prolapse**.
+? What forms the main support of the uterus? = The cardinal ligaments and uterosacral ligaments, with the pelvic floor.
+? Where does the round ligament of the uterus end? = In the labium majus, after passing through the inguinal canal.
+! The broad ligament is… = A double fold of peritoneum | The main fibrous support of the cervix | A remnant of the gubernaculum | Part of the levator ani = It gives little real support.
+-> uterus
+
+@ 31
+# Uterine artery
+- From the **internal iliac** (anterior division); runs medially in the base of the broad ligament, **crosses above the ureter** about 2 cm lateral to the cervix, then climbs tortuously along the side of the uterus.
+- Branches: **vaginal** (cervicovaginal), cervical, uterine body (arcuate → radial → spiral arteries of the endometrium), **tubal** and **ovarian** branches (anastomose with the ovarian artery).
+# Veins
+- **Uterine venous plexus** in the broad ligament → internal iliac veins; connects with the vaginal and ovarian plexuses.
+# Nerves
+- **Uterovaginal plexus** (from the inferior hypogastric plexus): sympathetic T10–L1 (contractions; body pain via T10–L1), parasympathetic S2–S4 (cervix pain).
+- The body of the uterus is above the **pelvic pain line** (pain along sympathetic fibres to T10–L1), the cervix below it (pain along pelvic splanchnics, S2–S4).
+# Clinical significance
+- Ligation of the uterine artery in hysterectomy can catch the ureter.
+- Uterine artery embolisation for fibroids.
+? From which artery does the uterine artery arise? = The internal iliac artery (anterior division).
+? Where is pain from the uterine body felt? = Lower abdomen and back (T10–L1), via sympathetic fibres.
+! In pregnancy the uterine artery forms spiral arteries in the… = Endometrium | Myometrium only | Perimetrium | Broad ligament = They are remodelled by the trophoblast.
+-> uterus
+
+@ 32
+# Lymph drainage
+| Part | Nodes |
+| **Fundus and upper body** | Along the ovarian vessels to the **lumbar (para-aortic)** nodes; some along the round ligament to the **superficial inguinal** nodes |
+| **Body** | **External iliac** nodes (through the broad ligament) |
+| **Cervix** | **External iliac**, **internal iliac**, **obturator** and **sacral** nodes |
+# Clinical significance
+- **Cervical cancer** spreads to the internal and external iliac and obturator nodes (radical hysterectomy with lymphadenectomy).
+- Endometrial cancer at the fundus can appear in **inguinal** nodes via the round ligament.
+? Where does lymph from the cervix drain? = Internal and external iliac, obturator and sacral nodes.
+? Why can uterine cancer reach the inguinal nodes? = Lymph from the horn travels along the round ligament.
+! The fundus of the uterus drains mainly to the… = Lumbar (para-aortic) nodes | Sacral nodes | Popliteal nodes | Coeliac nodes = Along the ovarian vessels.
+-> uterus
+
+@ 33
+# Features
+- Fibromuscular tube, **7–9 cm**, from the cervix to the vestibule; runs up and back, at about 90° to the uterus.
+- The anterior wall is shorter (about 7.5 cm) than the posterior (about 9 cm).
+- **Fornices** around the cervix: anterior, posterior (deepest), lateral.
+- The lower end is partly closed by the **hymen**.
+# Relations
+- Front: bladder base, urethra. Back: **rectouterine pouch** (upper part), **rectum** (middle), **perineal body** and anal canal (lower). Sides: ureters, uterine arteries (fornices), levator ani, urogenital diaphragm.
+# Wall
+- Non-keratinised stratified squamous epithelium, rugae, no glands; muscular layer; adventitia.
+# Vessels and nerves
+- **Vaginal artery** and the vaginal branch of the uterine artery; internal pudendal (lower part). Veins: vaginal plexus.
+- Lymph: upper part to the iliac nodes, middle to the internal iliac, **lower part to the superficial inguinal** nodes.
+- Upper three-quarters: autonomic (painless); lower quarter: **pudendal** nerve (sensitive).
+? Which vaginal fornix is the deepest? = The posterior fornix.
+? Where does the lower vagina drain? = To the superficial inguinal nodes.
+! Which part of the vagina is supplied by the pudendal nerve? = Lower quarter | Upper three-quarters | Posterior fornix | Anterior fornix = It is sensitive to pain.
+-> female
+
+@ 34
+# Vulva (pudendum)
+- **Mons pubis**: fat pad over the symphysis.
+- **Labia majora**: skin folds with fat, hair outside; the round ligament ends in them; meet in front (anterior commissure).
+- **Labia minora**: thin folds without fat or hair; in front they split to form the **prepuce and frenulum of the clitoris**; behind they join as the **frenulum of the labia (fourchette)**.
+- **Vestibule**: between the labia minora; holds the **external urethral orifice**, the **vaginal orifice**, the openings of the **greater vestibular (Bartholin) glands** and the para-urethral (Skene) glands.
+- **Clitoris**: erectile; **crura**, **body** (two corpora cavernosa) and **glans**; very rich in nerves.
+- **Bulbs of the vestibule**: erectile tissue on each side of the vaginal orifice, under bulbospongiosus.
+# Vessels and nerves
+- Internal and external pudendal arteries; lymph to the **superficial inguinal** nodes.
+- Nerves: front: ilioinguinal, genital branch of the genitofemoral; back: **pudendal** (labial branches, dorsal nerve of the clitoris).
+# Clinical significance
+- Bartholin cyst or abscess at the 4 or 8 o'clock position.
+- **Pudendal nerve block** for childbirth (at the ischial spine).
+? What opens in the vestibule? = Urethra, vagina, the greater vestibular glands and para-urethral glands.
+? Where do the bulbs of the vestibule lie? = On each side of the vaginal orifice, under the bulbospongiosus.
+! The structure homologous to the corpus spongiosum is the… = Bulbs of the vestibule | Clitoris body | Labia majora | Greater vestibular gland = The labia majora match the scrotum.
+-> female
+
+@ 35
+# External pelvimetry (with a pelvimeter)
+| Diameter | Normal |
+| **Interspinous** (between anterior superior iliac spines) | about 24–26 cm |
+| **Intercristal** (widest between iliac crests) | about 28–29 cm |
+| **Intertrochanteric** (between greater trochanters) | about 31–32 cm |
+| **External conjugate (Baudelocque)**: top of the symphysis to the L5 spinous process | about 20–21 cm |
+- **Michaelis rhombus** (sacral rhomboid): a symmetric diamond suggests a normal pelvis.
+# Internal pelvimetry (vaginal examination, imaging)
+- **Diagonal conjugate**: lower border of the symphysis to the sacral promontory: about **12.5–13 cm**.
+- **True (anatomical) conjugate**: top of the symphysis to the promontory, about 11 cm.
+- **Obstetric conjugate**: the shortest, from the back of the symphysis to the promontory: about **10.5–11 cm**; estimated as diagonal conjugate − 1.5 to 2 cm.
+- Mid-pelvis and outlet: **interischial (bituberous)** diameter about 11 cm; **interspinous** (ischial spines) about 10 cm, the narrowest of the pelvis; coccypubic diameter 9.5 cm (up to 11.5 cm when the coccyx moves back).
+- Inlet: transverse about 13 cm, oblique about 12 cm.
+# Clinical significance
+- A short obstetric conjugate or narrow interspinous diameter means **cephalopelvic disproportion**: caesarean section.
+? How is the obstetric conjugate estimated? = Diagonal conjugate minus 1.5–2 cm.
+? What is the narrowest diameter of the pelvis? = The interspinous diameter between the ischial spines (about 10 cm).
+! The external conjugate (Baudelocque) runs from the symphysis to the… = Spinous process of L5 | Sacral promontory | Tip of the coccyx | Ischial tuberosity = Normal about 20 cm.
+-> pelvis
+
+@ 36
+# Visceral pelvic fascia
+- Pelvic fascia has a **parietal** layer (over obturator internus, piriformis, levator ani) and a **visceral** layer around the organs; the **tendinous arch of the pelvic fascia** runs from the pubis to the ischial spine.
+- Between the organs it thickens into fibrous, vascular "ligaments" carrying vessels and nerves.
+# Ligaments (in a sagittal line, the "star" around the cervix)
+- **Pubovesical** (women) / **puboprostatic** (men): pubis to bladder neck or prostate.
+- **Cardinal (transverse cervical, Mackenrodt)**: cervix and vagina to the lateral pelvic wall; with the uterine vessels; the main support.
+- **Uterosacral** (women) / **sacrogenital** (men): cervix to sacrum, around the rectum.
+- **Lateral ligaments of the bladder** and **of the rectum** (middle rectal vessels).
+- **Rectovaginal** and **vesicovaginal septa**; **rectoprostatic fascia** in men.
+# Clinical significance
+- Weak supports after vaginal births or ageing: **cystocele**, **rectocele**, **uterine prolapse**; stress incontinence.
+? What is the main fascial support of the uterus? = The cardinal (transverse cervical) ligament.
+? Name two ligaments formed by the visceral pelvic fascia. = Cardinal, uterosacral, pubovesical or puboprostatic, lateral ligaments of the bladder and rectum.
+! Prolapse of the bladder into the vagina is a… = Cystocele | Rectocele | Enterocele | Procidentia = Weak pubocervical support.
+-> pelvis
+
+@ 37
+# Muscles
+- **Levator ani**: **pubococcygeus** (with puborectalis, pubovaginalis or levator prostatae), **iliococcygeus** (from the tendinous arch of the obturator fascia).
+- **Coccygeus (ischiococcygeus)**: from the ischial spine to the sacrum and coccyx, on the sacrospinous ligament.
+- Origin: body of the pubis, **tendinous arch of the levator ani** (obturator fascia), ischial spine. Insertion: perineal body, anococcygeal ligament, coccyx.
+# Shape
+- Funnel-shaped floor of the pelvis with a gap in front, the **urogenital hiatus** (urethra, vagina), closed below by the perineal membrane; and the anorectal hiatus.
+# Nerves and function
+- **Nerve to levator ani (S3–S4)** and the **pudendal nerve** (inferior rectal, perineal branches).
+- Supports the pelvic organs, raises the pelvic floor in coughing; **puborectalis** keeps the **anorectal angle** (faecal continence); helps urinary continence.
+# Clinical significance
+- Tears in childbirth (episiotomy protects the anal sphincter): prolapse and incontinence; pelvic floor exercises.
+? Which muscles form the pelvic diaphragm? = Levator ani (pubococcygeus, puborectalis, iliococcygeus) and coccygeus.
+? What does the puborectalis do? = It slings around the anorectal junction and keeps the anorectal angle for faecal continence.
+! The urogenital hiatus of the levator ani is closed below by the… = Perineal membrane (urogenital diaphragm) | Anococcygeal ligament | Sacrospinous ligament | Obturator fascia = It lets urethra and vagina pass.
+-> pelvis
+
+@ 38
+# Superficial perineal pouch (below the perineal membrane, above the Colles fascia)
+- **Ischiocavernosus** (on the crura): keeps erection.
+- **Bulbospongiosus** (on the bulb): empties the urethra, ejaculation; in women narrows the vaginal orifice.
+- **Superficial transverse perineal** muscle: fixes the perineal body.
+- Contains the root of the penis or clitoris, the bulbs of the vestibule and Bartholin glands, perineal vessels and nerves.
+# Deep perineal pouch and urogenital diaphragm
+- Classic description: **deep transverse perineal** muscle and **external urethral sphincter** between the superior and inferior fasciae (the **perineal membrane**).
+- Men: membranous urethra, **bulbourethral (Cowper) glands**; women: urethra, vagina (urethrovaginal sphincter, compressor urethrae).
+- Internal pudendal vessels and the dorsal nerve of the penis/clitoris.
+# Perineal body (central tendon)
+- Fibromuscular knot between the anal canal and the urogenital structures; many muscles attach to it; torn in childbirth.
+# Nerve
+- All perineal muscles: **perineal branch of the pudendal nerve** (S2–S4).
+? Which muscle covers the bulb of the penis? = Bulbospongiosus.
+? Name the muscles of the deep perineal pouch. = Deep transverse perineal and external urethral sphincter.
+! The bulbourethral (Cowper) glands lie in the… = Deep perineal pouch | Superficial perineal pouch | Ischioanal fossa | Retropubic space = Their ducts open into the spongy urethra.
+-> pelvis
+
+@ 39
+# Anal triangle
+- Between the coccyx and the line joining the ischial tuberosities; contains the **anal canal** with the **external anal sphincter** (subcutaneous, superficial, deep parts), the **anococcygeal ligament** and the two **ischioanal fossae**.
+# Ischioanal (ischiorectal) fossa
+- Wedge-shaped, fat-filled space on each side of the anal canal.
+| Lateral | Obturator internus with its fascia (pudendal canal) |
+| Medial | Levator ani and external anal sphincter |
+| Up (apex) | Where the levator meets the obturator fascia |
+| Down (base) | Skin of the perineum |
+| Front | Perineal membrane (anterior recess above the urogenital diaphragm) |
+| Back | Sacrotuberous ligament, gluteus maximus |
+- Contents: **fat**, **inferior rectal** vessels and nerve crossing it, **pudendal canal (Alcock)** in its lateral wall with the internal pudendal vessels and pudendal nerve.
+- The two fossae communicate **behind the anal canal** (horseshoe).
+# Clinical significance
+- **Ischioanal abscess**, spreading to the other side (horseshoe abscess); anal fistulas.
+- Pudendal nerve block.
+? What lies in the lateral wall of the ischioanal fossa? = The pudendal canal (Alcock) with the internal pudendal vessels and pudendal nerve.
+? How can an ischioanal abscess reach the other side? = Through the communication behind the anal canal (horseshoe).
+! The main content of the ischioanal fossa is… = Fat | The prostate | The bulb of the penis | The sigmoid colon = It lets the anal canal expand during defecation.
+-> pelvis
+
+@ 40
+# Male urogenital triangle
+- In front of the line between the ischial tuberosities, bounded by the ischiopubic rami.
+- **Layers**: skin → superficial fat → **membranous layer (Colles fascia)** → **superficial perineal pouch** (crura, bulb, ischiocavernosus, bulbospongiosus, superficial transverse perineal muscles, perineal vessels and nerves) → **perineal membrane** → **deep perineal pouch** (membranous urethra, external urethral sphincter, deep transverse perineal muscle, bulbourethral glands, dorsal vessels and nerve of the penis).
+# Clinical significance
+- **Rupture of the spongy urethra** (straddle injury): urine spreads into the superficial pouch: scrotum, penis and up the anterior abdominal wall under the Scarpa fascia, but **not into the thighs** (Colles fascia attaches to the fascia lata).
+? What limits the spread of urine into the thighs after urethral rupture? = The attachment of the Colles fascia to the fascia lata and the perineal membrane.
+? What lies in the deep perineal pouch in men? = Membranous urethra, external urethral sphincter, deep transverse perineal muscle, bulbourethral glands.
+! The superficial perineal pouch lies between the… = Colles fascia and the perineal membrane | Perineal membrane and the levator ani | Skin and the Colles fascia | Levator ani and the peritoneum = It contains the root of the penis.
+-> pelvis
+
+@ 41
+# Female urogenital triangle
+- Same layers as in men; the urogenital hiatus is wider because of the **vagina**.
+- **Superficial pouch**: crura of the clitoris (ischiocavernosus), **bulbs of the vestibule** (bulbospongiosus), **greater vestibular (Bartholin) glands**, superficial transverse perineal muscle.
+- **Deep pouch**: urethra, the lower vagina, external urethral sphincter, compressor urethrae and urethrovaginal sphincter, deep transverse perineal muscle.
+- **Perineal body** between the vagina and the anus.
+# Clinical significance
+- **Perineal tears** in childbirth (degrees I–IV, the fourth reaching the rectal mucosa); **episiotomy** (mediolateral) protects the anal sphincter.
+- Damage to the perineal body: prolapse.
+? What lies between the vagina and the anus? = The perineal body.
+? Where are the greater vestibular glands? = In the superficial perineal pouch, behind the bulbs of the vestibule.
+! A mediolateral episiotomy aims to protect the… = External anal sphincter | Urethra | Clitoris | Ischioanal fossa = A midline cut can extend into the sphincter.
+-> pelvis
+
+@ 42
+# Course
+- Terminal branch of the **anterior division of the internal iliac artery**.
+- Leaves the pelvis through the **greater sciatic foramen** below the piriformis, hooks around the **ischial spine** (sacrospinous ligament), and re-enters through the **lesser sciatic foramen** into the **pudendal canal (Alcock)** with the pudendal nerve.
+# Branches
+- **Inferior rectal artery** (anal canal, external sphincter).
+- **Perineal artery** (superficial pouch, posterior scrotal or labial branches).
+- **Artery of the bulb** of the penis or vestibule; urethral artery.
+- **Deep artery** and **dorsal artery of the penis/clitoris**.
+# Clinical significance
+- Main artery of the erectile tissue: atherosclerosis here causes vasculogenic erectile dysfunction.
+- The pudendal nerve beside it is blocked at the ischial spine for vaginal delivery.
+? Through which openings does the internal pudendal artery pass? = Out through the greater sciatic foramen, back in through the lesser sciatic foramen.
+? Name three branches of the internal pudendal artery. = Inferior rectal, perineal, artery of the bulb, deep and dorsal arteries of the penis or clitoris.
+! The internal pudendal artery runs in the… = Pudendal canal (Alcock) | Obturator canal | Inguinal canal | Femoral canal = In the lateral wall of the ischioanal fossa.
+-> pelvis
+
+@ 43
+# Inguinal canal
+- Oblique passage, about **4 cm**, above the medial half of the inguinal ligament, from the deep to the superficial ring.
+# Walls ("MALT": 2 Muscles, 2 Aponeuroses, 2 Ligaments, 2 Tendons)
+| Wall | Formed by |
+| Front | **Aponeurosis of the external oblique** (+ internal oblique laterally) |
+| Roof | Arching fibres of the **internal oblique** and **transversus abdominis** |
+| Floor | **Inguinal ligament** (+ lacunar ligament medially) |
+| Back | **Transversalis fascia** (+ **conjoint tendon** medially) |
+# Clinical significance
+- The canal is a weak point, protected by its obliquity, the conjoint tendon behind the superficial ring, the internal oblique in front of the deep ring, and the shutter action of the arching fibres when straining.
+- Weakness of the posterior wall (transversalis fascia) gives a **direct hernia**.
+? What forms the posterior wall of the inguinal canal? = Transversalis fascia, with the conjoint tendon medially.
+? What forms the floor of the inguinal canal? = Inguinal ligament (and lacunar ligament medially).
+! The anterior wall of the inguinal canal is mainly the… = External oblique aponeurosis | Transversalis fascia | Conjoint tendon | Inguinal ligament = Reinforced laterally by internal oblique.
+-> walls
+
+@ 44
+# Rings
+- **Deep ring**: an opening in the **transversalis fascia**, 1.25 cm above the **midpoint of the inguinal ligament**, lateral to the **inferior epigastric vessels**.
+- **Superficial ring**: a triangular gap in the **external oblique aponeurosis**, above and lateral to the **pubic tubercle**; medial and lateral crura, intercrural fibres.
+# Contents
+- **Men**: **spermatic cord** (ductus deferens, testicular, cremasteric and deferential arteries, pampiniform plexus, genital branch of the genitofemoral nerve, lymphatics).
+- **Women**: **round ligament of the uterus**.
+- **Both**: **ilioinguinal nerve** (enters the canal from the side, not through the deep ring, and leaves through the superficial ring).
+# Clinical significance
+- An **indirect hernia** enters through the deep ring, follows the cord, and can reach the scrotum; it is controlled by pressing over the deep ring.
+- The ilioinguinal nerve can be caught during hernia repair (groin pain).
+? Where is the deep inguinal ring? = 1.25 cm above the midpoint of the inguinal ligament, lateral to the inferior epigastric vessels.
+? Which nerve passes through the canal without entering the deep ring? = The ilioinguinal nerve.
+! The content of the inguinal canal in women is the… = Round ligament of the uterus | Ovarian ligament | Ovarian artery | Uterine tube = Plus the ilioinguinal nerve.
+-> walls
+
+@ 45
+# Inguinal region
+- Area of the anterior wall above the inguinal ligament; on the inside, three **fossae** separated by the **umbilical folds**:
+| Fold | Contains | Fossa beside it |
+| **Lateral umbilical fold** | Inferior epigastric vessels | **Lateral inguinal fossa** (lateral): deep ring, indirect hernia |
+| **Medial umbilical fold** | Obliterated umbilical artery | **Medial inguinal fossa** (between lateral and medial folds): inguinal triangle, direct hernia |
+| **Median umbilical fold** | Urachus | **Supravesical fossa** (between medial and median folds): rare supravesical hernia |
+# Inguinal hernias
+| | Indirect | Direct |
+| Exit | Deep ring, lateral to the inferior epigastric vessels | Through the inguinal triangle, medial to them |
+| Cause | Patent processus vaginalis, congenital | Weak posterior wall, acquired (older men) |
+| Course | Inside the spermatic cord, can reach the scrotum | Behind the cord, rarely to the scrotum |
+| Neck | Narrow: risk of strangulation | Wide |
+- Both emerge above and medial to the **pubic tubercle**; a **femoral hernia** emerges below and lateral to it.
+? Which vessel separates direct from indirect inguinal hernias? = The inferior epigastric vessels.
+? Which fold contains the obliterated umbilical artery? = The medial umbilical fold.
+! An indirect inguinal hernia is due to… = A patent processus vaginalis | Weak transversalis fascia only | An enlarged femoral ring | Diastasis recti = It is congenital and common in young men.
+-> walls

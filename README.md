@@ -5,6 +5,7 @@ One study site for anatomy, behavioural science, deontology, health promotion, h
 Open `index.html` in a browser. No installation is needed.
 
 - Each subject has its own folder with `content.js` (lessons, quizzes, flashcards) and `widgets.js` (interactive tools). In quizzes, the first option is the correct one; the site shuffles them.
+- Anatomy has one page for each of the 135 final exam topics (lists I–III). Edit `anatomy/topics/ex1.txt`–`ex3.txt`, then run `python anatomy/topics/build.py` to rebuild `anatomy/topics.js`.
 - `subjects.js` holds the subject names and lesson groups.
 - `widgets-2.js` holds the tools of the primary health care and behavioural science lessons.
 - Search covers lessons, sections, flashcards and key words. Key words are the terms in bold in each lesson.

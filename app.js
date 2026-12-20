@@ -67,7 +67,7 @@
     here = cur;
     const a = (h, t) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}</a>`;
     const top = (h, t, n) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}${n ? ` <b class="count">${n}</b>` : ''}</a>`, n = due().length;
-    $('#nav').innerHTML = top('', 'Home') + ORDER.map(n => n === 'bacteriology' ? `<div class="cat">${a('bacteriology', BACT)}</div>` : `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, `${SUB[n].name} overview`)}${Object.entries(SUB[n].groups).map(([s, t]) => `<div data-system="${s}"><h2>${t}</h2>${of(n).filter(l => l.system === s).map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join('')}</div>`).join('')}</details>`).join('') + `<div class="tools">` +
+    $('#nav').innerHTML = top('', 'Home') + ORDER.map(n => n === 'bacteriology' ? `<div class="cat">${a('bacteriology', BACT)}</div>` : `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, `${SUB[n].name} overview`)}${Object.entries(SUB[n].groups).map(([s, t]) => { const ls = of(n).filter(l => l.system === s), links = ls.map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join(''); return ls.length > 12 ? `<div data-system="${s}"><details class="sub" ${ls.some(l => cur === `lesson-${l.id}`) ? 'open' : ''}><summary>${t} (${ls.length})</summary>${links}</details></div>` : `<div data-system="${s}"><h2>${t}</h2>${links}</div>`; }).join('')}</details>`).join('') + `<div class="tools">` +
       top('cards', 'Flashcards', n) + top('words', 'Key words') + top('own', 'My own cards') + top('quiz', 'Mixed quiz') + top('atlas', 'Pictures') + top('checks', 'Ask your lecturer') + '</div>';
     document.querySelectorAll('#tabs a').forEach(x => x.toggleAttribute('aria-current', x.hash === `#${cur || 'home'}`));
     $('#tabs .count').textContent = n > 99 ? '99+' : n || '';
@@ -86,13 +86,13 @@
     main.innerHTML = `<h1>${SUB[s].name}</h1><p class="lead">${SUB[s].about}</p>
       <div class="row"><a class="btn primary" href="#cards-${s}">Review flashcards (${n} due)</a><a class="btn" href="#quiz-${s}">${SUB[s].name} quiz</a><a class="btn" href="#sheet-${s}">Revision sheet</a><a class="btn" href="#words-${s}">Key words</a></div>
       ${bar(s)}<p class="note">${count(s)} lessons mastered. A lesson is mastered when you have marked it read and scored at least 80% on its quiz.</p>` +
-      Object.entries(SUB[s].groups).map(([g, t]) => `<section class="group" data-system="${g}"><h2>${t}</h2><ul class="tiles">${ls.map((l, i) => l.system !== g ? '' :
+      Object.entries(SUB[s].groups).map(([g, t]) => ls.find(l => l.system === g)?.topic ? `<section class="group" data-system="${g}"><h2>${t}</h2><p class="note">${ls.filter(l => l.system === g && mastered(l)).length} of ${ls.filter(l => l.system === g).length} mastered</p><ol class="topics">${ls.filter(l => l.system === g).map(l => `<li><i class="dot ${state(l)}"></i><a href="#lesson-${l.id}">${l.title}</a></li>`).join('')}</ol></section>` : `<section class="group" data-system="${g}"><h2>${t}</h2><ul class="tiles">${ls.map((l, i) => l.system !== g ? '' :
         `<li><a href="#lesson-${l.id}">${thumb(l)}<b>${i + 1}. ${l.title}</b><span>${l.goal}</span></a><p>${chip(l)}</p></li>`).join('')}</ul></section>`).join('');
   }
   function home() {
     const l = last.get() || L[0], d = due().length, miss = allQ().filter(q => S.missed[q.key]).length, fresh = L.filter(x => x.new && state(x) === 'new'), next = of(l.subject)[of(l.subject).indexOf(l) + 1];
     const go = mastered(l) && next ? next : l, bact = allCards(`own/${BACT}`).length;
-    main.innerHTML = `<div class="hero"><h1>${last.get() ? 'Welcome back' : 'Your second-year lectures, ready to revise'}</h1><img class="logo" src="logo/utms.png" alt="" width="800" height="477"></div>
+    main.innerHTML = `<div class="hero"><h1>${last.get() ? 'Welcome back' : 'Year 2, semester 1: your lectures, ready to revise'}</h1><img class="logo" src="logo/utms.png" alt="" width="800" height="477"></div>
       <div class="today"><a class="go" data-system="${go.system}" href="#lesson-${go.id}"><span>${last.get() ? go === l ? 'Continue reading' : 'Next lesson' : 'Start here'}</span><b>${go.title}</b><em>${SUB[go.subject].name}</em></a>
         <a href="#cards"><span>Flashcards</span><b>${d} due</b><em>${d ? 'About 20 cards per session' : 'Nothing to review now'}</em></a>
         <a href="#quiz"><span>Quiz</span><b>${miss ? `${miss} missed` : 'Mixed quiz'}</b><em>${miss ? 'Retry the ones you missed' : 'Questions from every subject'}</em></a></div>` +
@@ -153,7 +153,7 @@
       <div class="row"><a class="btn primary" href="#quiz-${l.id}">Take the quiz</a><a class="btn" href="#cards-${l.id}">Flashcards</a></div>
       <p class="note">${SUB[l.subject].source}: ${esc(l.deck)}</p>
       ${l.sections.map((s, i) => `<section id="s${i}"><h2>${s.h}</h2><div class="prose">${s.html.replace(/<table>/g, '<div class="tw"><table>').replace(/<\/table>/g, '</table></div>')}</div> ${(s.draw || []).map(drawing).join('')}${s.widget ? `<div class="widget" data-widget="${s.widget}"></div>` : ''}${s.figs ? `<div class="figs">${s.figs.map(figure).join('')}</div>` : ''}</section>`).join('')}
-      ${l.numbers.length ? `<section id="num"><h2>${l.numHead || 'Numbers to know'}</h2><dl class="numbers">${l.numbers.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></section>` : ''}
+      ${l.rel && byId(l.rel) ? `<p class="related">Labelled drawings and more detail: <a href="#lesson-${l.rel}">${byId(l.rel).title}</a></p>` : ''}${l.numbers.length ? `<section id="num"><h2>${l.numHead || 'Numbers to know'}</h2><dl class="numbers">${l.numbers.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></section>` : ''}
       ${l.checks.length ? `<section class="prose" id="ask"><h2>Ask your lecturer</h2><p>These points differ from standard textbooks. Find out which version the exam expects.</p>${l.checks.map(checkBox(l)).join('')}</section>` : ''}
       <div class="row" style="margin-top:40px"><button id="read"></button><a class="btn primary" href="#quiz-${l.id}">Take the quiz</a></div>
       <div class="pager">${prev ? `<a data-system="${prev.system}" href="#lesson-${prev.id}"><span>Previous</span>${prev.title}</a>` : '<i></i>'}${next ? `<a class="nx" data-system="${next.system}" href="#lesson-${next.id}"><span>Next</span>${next.title}</a>` : ''}</div></article>
@@ -468,7 +468,7 @@
     main.removeAttribute('data-system'); if (l) main.dataset.system = l.system;
     subject = l ? l.subject : SUB[id] ? id : SUB[p] ? p : null;
     nav(p === 'lesson' ? `lesson-${id}` : p === 'atlas' || p === 'words' ? p : id ? null : p || ''); scrollTo(0, 0);
-    document.title = `${p === 'words' ? 'Key words' : p === 'sheet' ? `Revision sheet: ${SUB[id] ? SUB[id].name : ''}` : p === 'atlas' ? 'Pictures' : p === 'bacteriology' ? BACT : p === 'own' || isOwn(id) ? 'My own cards' : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].name : 'Medicine, year 2'}`;
+    document.title = `${p === 'words' ? 'Key words' : p === 'sheet' ? `Revision sheet: ${SUB[id] ? SUB[id].name : ''}` : p === 'atlas' ? 'Pictures' : p === 'bacteriology' ? BACT : p === 'own' || isOwn(id) ? 'My own cards' : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].name : 'Medicine, year 2, semester 1'}`;
     if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id]) && id); else if (p === 'cards') cards((l || SUB[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own' || p === 'bacteriology') { const s = p === 'own' ? '' : BACT; if (s !== scope) topic = filter = ''; scope = s; ownPage(); } else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
   }
   addEventListener('hashchange', () => { $('#search').value = ''; route(); });

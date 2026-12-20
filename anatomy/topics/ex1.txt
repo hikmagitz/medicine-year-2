@@ -1,0 +1,827 @@
+@ 1
+# Serous membranes
+- A thin double layer: **parietal** (lines the wall) and **visceral** (covers organs), continuous at the root of each organ; a potential **cavity** between them with a film of fluid.
+- Structure: **mesothelium** (simple squamous) on a connective tissue layer.
+- Three systems: **pleura**, **pericardium**, **peritoneum** (and the tunica vaginalis of the testis).
+# Nerves
+- **Parietal** layer: somatic nerves: sharp, well-localised pain (intercostal, phrenic, lower thoracic nerves).
+- **Visceral** layer: autonomic nerves: insensitive to cuts, dull poorly localised pain from stretch and ischaemia.
+# Functions
+- Allow organs to slide; absorb and secrete fluid (the peritoneum has a large surface, about 2 m²); defence (omentum).
+# Clinical significance
+- **Effusions**: pleural effusion, pericardial effusion (tamponade), **ascites**.
+- Inflammation: pleurisy, pericarditis (friction rub), **peritonitis** (guarding, rigidity).
+- Air: pneumothorax, pneumoperitoneum (air under the diaphragm after perforation).
+- **Peritoneal dialysis** uses the peritoneum as a membrane; adhesions after surgery.
+? Which layer of a serous membrane gives sharp localised pain? = The parietal layer (somatic nerves).
+? Name the three main serous cavities. = Pleural, pericardial and peritoneal cavities.
+! Fluid in the peritoneal cavity is called… = Ascites | Hydrocele | Effusion of the pleura | Tamponade = It can be removed by paracentesis.
+-> peritoneum
+
+@ 2
+# Intraembryonic coelom
+- In the 3rd week, spaces appear in the **lateral plate mesoderm** and merge into a horseshoe-shaped **intraembryonic coelom**, splitting it into **somatic (parietal)** and **splanchnic (visceral)** layers.
+- With the folding of the embryo (4th week) the coelom forms one large body cavity from the thorax to the pelvis; the **somatic mesoderm** lines the wall, the **splanchnic mesoderm** covers the gut.
+- At first it communicates with the **extraembryonic coelom** at the umbilicus (later the site of the physiological hernia).
+# Parts
+- The bend of the horseshoe in front of the heart becomes the **pericardial cavity**; the limbs become the **peritoneal cavity**.
+- The **pericardioperitoneal canals**: two narrow passages behind the septum transversum, on each side of the foregut, linking the pericardial and peritoneal cavities.
+# Fate
+- The lung buds grow into the pericardioperitoneal canals, which become the **pleural cavities**; they are closed off by the pleuropericardial and pleuroperitoneal membranes (topic I.3).
+- **Septum transversum**: mesoderm between the pericardial cavity and the yolk stalk; gives the central tendon and the liver's connective tissue.
+? Where does the intraembryonic coelom form? = In the lateral plate mesoderm (3rd week).
+? What do the pericardioperitoneal canals become? = The pleural cavities.
+! The septum transversum gives rise to the… = Central tendon of the diaphragm | Crura of the diaphragm | Pleuropericardial membrane | Lung buds = It also forms the connective tissue of the liver.
+-> embryogut
+
+@ 3
+# Pleuropericardial membranes
+- Folds from the lateral body wall that carry the **phrenic nerves** and **common cardinal veins**; they grow medially and fuse with the mesoderm in front of the oesophagus (5th week).
+- They separate the **pericardial cavity** from the **pleural cavities** and form the **fibrous pericardium**.
+# Pleuroperitoneal membranes
+- Folds that close the pericardioperitoneal canals from the peritoneal cavity; fuse with the septum transversum and the mesentery of the oesophagus by the **7th week**. The **right** closes before the left.
+# Diaphragm: four sources
+| Source | Gives |
+| **Septum transversum** | Central tendon |
+| **Pleuroperitoneal membranes** | Small posterolateral parts |
+| **Dorsal mesentery of the oesophagus** | Median part, the **crura** |
+| **Body wall muscle** (from the lateral walls) | Peripheral muscular rim |
+# Position and innervation
+- The septum transversum starts at the level of the cervical somites (C3–C5), then the diaphragm descends to the thoracolumbar region: so the **phrenic nerve (C3–C5)** is long.
+# Anomalies
+- **Congenital diaphragmatic hernia (Bochdalek)**: posterolateral, usually **left** (the left canal closes later); bowel in the thorax causes **lung hypoplasia**.
+- Morgagni (parasternal) hernia, eventration (thin muscle).
+? Name the four sources of the diaphragm. = Septum transversum, pleuroperitoneal membranes, dorsal mesentery of the oesophagus, body wall muscle.
+? Why is the phrenic nerve so long? = The diaphragm starts at the level of C3–C5 and descends.
+! Congenital diaphragmatic hernia is most often… = Posterolateral on the left | Retrosternal on the right | Through the oesophageal hiatus | Through the caval foramen = The left pleuroperitoneal canal closes last.
+-> embryogut
+
+@ 4
+# Primitive gut
+- Formed in the 4th week when the embryo folds and takes in the dorsal part of the **yolk sac**; lined by **endoderm** (epithelium and glands), the rest from **splanchnic mesoderm** (muscle, connective tissue, peritoneum).
+- Closed at the two ends by the **oropharyngeal** and **cloacal membranes**.
+| Part | Arterial supply | Derivatives |
+| **Foregut** (proenteron) | Coeliac trunk | Pharynx, oesophagus, stomach, duodenum to the papilla, liver, biliary tree, pancreas, respiratory buds |
+| **Midgut** (mesenteron) | Superior mesenteric | Duodenum below the papilla to two-thirds of the transverse colon |
+| **Hindgut** (metenteron) | Inferior mesenteric | Last third of transverse colon to the upper anal canal, bladder epithelium |
+# Foregut boundaries and evolution
+- From the oropharyngeal membrane to the **major duodenal papilla** (liver bud).
+- **Pharyngeal gut**: pharynx, pouches (thymus, parathyroids, tonsils), thyroid.
+- **Postpharyngeal foregut**: **respiratory diverticulum** (separated by the **tracheo-oesophageal septum**), oesophagus, stomach, upper duodenum, **liver**, **gallbladder**, **pancreas**.
+- Mesenteries: ventral mesentery (lesser omentum, falciform ligament) and dorsal mesentery (greater omentum, gastrosplenic and splenorenal ligaments).
+? What is the arterial supply of the foregut? = The coeliac trunk.
+? Name four foregut derivatives below the pharynx. = Oesophagus, stomach, upper duodenum, liver, gallbladder, pancreas, lungs.
+! The epithelium of the gut tube comes from… = Endoderm | Ectoderm | Splanchnic mesoderm | Neural crest = Muscle and connective tissue come from splanchnic mesoderm.
+-> embryogut
+
+@ 5
+# Oesophagus
+- From the foregut just below the **respiratory diverticulum**, separated by the **tracheo-oesophageal septum**; lengthens with the descent of the heart and lungs.
+- The lumen is nearly closed by epithelium, then **recanalises**.
+- Muscle: upper third striated (pharyngeal arches), lower third smooth (splanchnic mesoderm).
+- Anomalies: **oesophageal atresia** with a **tracheo-oesophageal fistula** (most often upper pouch blind, lower oesophagus joined to the trachea): polyhydramnios, choking, aspiration; oesophageal stenosis; short oesophagus (congenital hiatal hernia).
+# Stomach
+- A fusiform swelling in the 4th week; the dorsal border grows faster (**greater curvature**).
+- Rotates **90° clockwise** around a longitudinal axis (left side faces forward: the left vagus becomes anterior), and around an anteroposterior axis (pylorus moves up and right).
+- Anomaly: **hypertrophic pyloric stenosis** (projectile non-bilious vomiting at 3–6 weeks, olive-shaped mass).
+# Omental bursa
+- The rotation pulls the **dorsal mesogastrium** to the left, creating a space behind the stomach: the **omental bursa** (lesser sac).
+- The dorsal mesogastrium grows down as a two-layered apron, the **greater omentum** (four layers), which fuses with the transverse mesocolon.
+- The **epiploic foramen** remains as its opening.
+? How does the stomach rotate? = 90° clockwise around its long axis, and the pylorus moves up and right.
+? How does the omental bursa form? = The dorsal mesogastrium is pulled to the left by stomach rotation, leaving a space behind the stomach.
+! A newborn who chokes at the first feed and had polyhydramnios likely has… = Oesophageal atresia with tracheo-oesophageal fistula | Pyloric stenosis | Duodenal atresia | Meckel diverticulum = The fetus could not swallow amniotic fluid.
+-> embryogut
+
+@ 6
+# Development
+- Mesenchyme between the two layers of the **dorsal mesogastrium** condenses in the **5th week**.
+- With the stomach rotation it moves to the **left**; the part of the mesogastrium between stomach and spleen becomes the **gastrosplenic ligament**, the part between spleen and kidney the **splenorenal ligament**.
+- Lobulated in the fetus (notches on the superior border remain).
+- **Mesodermal** origin, unlike the gut organs (endoderm); haematopoietic in the fetus.
+# Anomalies
+- **Accessory spleens** (spleniculi, about 10%), usually near the hilum or in the gastrosplenic ligament: may cause relapse after splenectomy.
+- **Asplenia** or **polysplenia** (with heterotaxy and heart defects).
+- **Wandering spleen** (long ligaments): torsion.
+# Clinical significance
+- Asplenia: infection by encapsulated bacteria; accessory spleen can mimic a tumour.
+? From which tissue does the spleen develop? = Mesenchyme of the dorsal mesogastrium (mesoderm).
+? Why does the spleen end up on the left? = The dorsal mesogastrium is carried left by stomach rotation.
+! Accessory spleens are most often found… = Near the splenic hilum or in the gastrosplenic ligament | In the pelvis | In the liver | Inside the kidney = They can be found and removed in splenectomy.
+-> embryogut
+
+@ 7
+# Duodenum
+- From the end of the foregut and start of the midgut (junction just below the **major papilla**): so it gets both the **coeliac** and the **superior mesenteric** artery.
+- Rotates with the stomach into a **C-loop** to the right; its mesentery fuses with the posterior wall: it becomes **secondarily retroperitoneal** (except the cap).
+- In the 5th–6th week its lumen is filled by cells, then **recanalises**.
+- Anomalies: **duodenal atresia** (failure of recanalisation; bilious vomiting, **double-bubble sign**; associated with **Down syndrome**), stenosis.
+# Pancreas
+- **Dorsal bud** (larger, into the dorsal mesentery) and **ventral bud** (near the bile duct).
+- With the duodenal rotation the **ventral bud rotates behind** and fuses with the dorsal bud (7th week).
+- Ventral bud → **uncinate process** and the lower **head**; dorsal bud → the rest of head, neck, body, tail.
+- Ducts: **main duct (Wirsung)** = ventral duct + distal dorsal duct; the proximal dorsal duct remains as the **accessory duct (Santorini)**.
+- Islets appear in the 3rd month; insulin from the 5th month.
+# Anomalies
+- **Annular pancreas**: the ventral bud splits and encircles the duodenum: obstruction.
+- **Pancreas divisum**: ducts fail to fuse (pancreatitis).
+- Accessory pancreatic tissue (stomach, Meckel diverticulum).
+? Which pancreatic bud forms the uncinate process? = The ventral bud.
+? What is the double-bubble sign? = Air in the stomach and dilated duodenum with no gas beyond: duodenal atresia.
+! A ring of pancreatic tissue around the duodenum is… = Annular pancreas | Pancreas divisum | Accessory pancreas | Meckel diverticulum = The bifid ventral bud wraps around.
+-> embryogut
+
+@ 8
+# Primary intestinal loop
+- Boundaries: from just below the **major papilla** to the junction of the **right two-thirds and left third of the transverse colon**.
+- U-shaped loop in the dorsal mesentery, with the **superior mesenteric artery** as its axis; its apex joins the yolk sac through the **vitelline duct**.
+- **Cranial limb** → distal duodenum, **jejunum**, most of the **ileum**.
+- **Caudal limb** → lower ileum, **caecum** (caecal bud), **appendix**, ascending colon, two-thirds of the transverse colon.
+# Evolution
+- Elongates fast, herniates into the umbilical cord (6th week), rotates **270° counterclockwise**, returns (10th week) — see topic I.9.
+- The vitelline duct normally disappears in the 7th–8th week.
+# Anomalies of the vitelline duct
+- **Meckel's diverticulum** (ileum, rule of 2s; may contain gastric mucosa: bleeding).
+- **Vitelline fistula** (meconium from the umbilicus), **vitelline cyst**, fibrous band (volvulus).
+# Clinical significance
+- Pain from midgut organs is felt around the **umbilicus**.
+? What are the boundaries of the midgut? = From just below the major papilla to the right two-thirds of the transverse colon.
+? What is the axis of the primary intestinal loop? = The superior mesenteric artery.
+! A Meckel diverticulum is a remnant of the… = Vitelline duct | Allantois | Urachus | Processus vaginalis = It lies on the ileum.
+-> embryogut
+
+@ 9
+# Physiological herniation
+- In the **6th week** the gut grows faster than the abdomen (liver and kidneys take space): the loop enters the **extraembryonic coelom** in the umbilical cord.
+- It returns in the **10th week** (abdomen bigger, liver and kidneys relatively smaller): the jejunum first (to the left), the caecum last (right upper quadrant, then descends to the right iliac fossa).
+# Rotation
+- Total **270° counterclockwise** (seen from the front) around the SMA: 90° in the herniation, 180° during the return.
+- The caecum and colon end up on the right and the transverse colon crosses in front of the duodenum.
+- The mesenteries of the ascending and descending colon fuse with the posterior wall (secondarily retroperitoneal).
+# Anomalies
+- **Omphalocele**: the gut fails to return; covered by amnion, in the umbilical cord; often with other defects (trisomy).
+- **Gastroschisis**: defect of the abdominal wall to the right of the umbilicus; bowel **not covered**.
+- **Malrotation** (only 90°: colon on the left, small bowel on the right), **reversed rotation** (duodenum in front of the SMA), **mixed rotation** with **Ladd's bands** across the duodenum.
+- **Midgut volvulus**: the narrow mesentery twists: bilious vomiting in a newborn, ischaemia: an emergency.
+- Subhepatic caecum (appendix in the right upper quadrant).
+? When does the physiological herniation return? = In the 10th week.
+? What is the total rotation of the midgut? = 270° counterclockwise around the SMA.
+! An abdominal wall defect with bowel covered by amnion at the umbilicus is… = Omphalocele | Gastroschisis | Umbilical hernia | Meckel diverticulum = Gastroschisis has no covering.
+-> embryogut
+
+@ 10
+# Boundaries
+- From the **left third of the transverse colon** to the **upper part of the anal canal** (pectinate line); artery: **inferior mesenteric**.
+# Derivatives
+- Distal transverse colon, descending colon, sigmoid, rectum, upper anal canal.
+- The **cloaca** (endodermal end) also gives the epithelium of the bladder and urethra (with the allantois).
+# Cloaca
+- The **urorectal septum** divides the cloaca (4th–7th week) into the **urogenital sinus** (front) and the **anorectal canal** (back); the septum's tip forms the **perineal body**.
+- The cloacal membrane splits into the **urogenital membrane** and the **anal membrane**, which ruptures in the 8th week.
+- Upper anal canal: endoderm (inferior mesenteric artery, visceral nerves); lower: ectoderm of the **proctodeum** (internal pudendal artery, pudendal nerve). The border is the **pectinate line**.
+# Anomalies
+- **Hirschsprung disease (congenital megacolon)**: no ganglion cells (neural crest did not migrate) in a distal segment; it stays contracted, the colon above dilates; delayed meconium.
+- **Anorectal malformations**: imperforate anus, **rectourethral**, rectovesical or **rectovaginal fistulas** (urorectal septum fault), anal stenosis.
+? What separates the cloaca into two parts? = The urorectal septum.
+? What is the cause of Hirschsprung disease? = Absent ganglion cells in the distal colon because neural crest cells did not migrate.
+! The tip of the urorectal septum becomes the… = Perineal body | Pectinate line | Anal membrane | Trigone = A key support of the perineum.
+-> embryogut
+
+@ 11
+# Liver
+- **Hepatic diverticulum** (liver bud) from the end of the foregut in the **3rd–4th week**; grows into the **septum transversum**.
+- **Hepatic cords** of endoderm (hepatocytes, bile duct epithelium) mix with the **vitelline and umbilical veins**, which form the **sinusoids**.
+- Kupffer cells, haematopoietic cells and connective tissue come from the **mesoderm** of the septum transversum.
+- **Haematopoiesis** is the main job of the fetal liver (6th week to birth; the liver is large: 10% of body weight at 10 weeks); bile from the 12th week.
+- The septum transversum between liver and ventral wall becomes the **falciform ligament**; between liver and foregut the **lesser omentum**; at the surface it remains as the **bare area**.
+# Biliary tree
+- The connection of the bud with the duodenum narrows into the **bile duct**; a ventral outgrowth forms the **gallbladder** and **cystic duct**.
+- The bile duct moves behind the duodenum with its rotation.
+# Anomalies
+- **Biliary atresia**: ducts obliterated: neonatal jaundice, pale stools, dark urine; Kasai operation or transplantation.
+- Double or absent gallbladder, accessory hepatic ducts (risk in cholecystectomy), Riedel lobe.
+? From which structure does the liver bud grow into the septum transversum? = The hepatic diverticulum of the foregut endoderm.
+? What forms the hepatic sinusoids? = The vitelline and umbilical veins.
+! Persistent neonatal jaundice with pale stools suggests… = Biliary atresia | Duodenal atresia | Pyloric stenosis | Physiological jaundice = Bile cannot reach the gut.
+-> embryogut
+
+@ 12
+# Three pairs of veins in the embryo
+- **Vitelline** veins (yolk sac, gut), **umbilical** veins (placenta), **cardinal** veins (body).
+# Vitelline veins → portal system
+- They form a network around the duodenum and pass through the septum transversum into the sinusoids of the liver.
+- Anastomoses around the duodenum: part of the left and right veins disappear, leaving one **S-shaped portal vein** that winds behind the duodenum.
+- The **superior mesenteric vein** and **splenic vein** develop from vitelline vessels and drain into it.
+- Above the liver, the right vitelline vein becomes the **hepatic part of the IVC** and the **hepatic veins**.
+# Umbilical veins
+- The **right umbilical vein** and the cranial part of the left disappear.
+- The **left umbilical vein** carries oxygenated blood from the placenta into the liver; the **ductus venosus** shunts it to the IVC, bypassing the sinusoids.
+- After birth: left umbilical vein → **ligamentum teres hepatis**; ductus venosus → **ligamentum venosum**.
+# Clinical significance
+- In the newborn the umbilical vein can be catheterised.
+- A preduodenal portal vein is a rare anomaly; in portal hypertension the paraumbilical veins can reopen (**caput medusae**).
+? Which embryonic veins form the portal vein? = The vitelline veins.
+? What becomes of the left umbilical vein after birth? = The ligamentum teres hepatis.
+! The ductus venosus connects the… = Left umbilical vein to the IVC | Portal vein to the splenic vein | Pulmonary trunk to the aorta | Right atrium to the left atrium = It bypasses the liver sinusoids.
+-> embryogut
+
+@ 13
+# Portocaval anastomoses: general
+- Places where veins of the **portal** system meet veins of the **systemic** (caval) system.
+- In **portal hypertension** (cirrhosis: pressure above about 10–12 mmHg) blood is diverted through them to the heart: they dilate into **varices**.
+# Oesophageal (gastro-oesophageal) anastomosis
+- Portal side: **left gastric (coronary) vein** and short gastric veins.
+- Caval side: **oesophageal veins** → **azygos** and hemiazygos → **superior vena cava**.
+- Site: submucosa of the lower oesophagus and cardia.
+# Clinical significance
+- **Oesophageal varices** bleed massively (haematemesis), the most dangerous complication of cirrhosis: endoscopic banding, beta-blockers, a balloon tube (Sengstaken–Blakemore), TIPS (a shunt from portal to hepatic vein).
+? Which two veins meet at the oesophageal portocaval anastomosis? = Left gastric (portal) and oesophageal veins draining to the azygos (caval).
+? Why do oesophageal varices bleed so badly? = They are dilated veins under portal pressure in the thin submucosa.
+! The caval side of the oesophageal anastomosis drains into the… = Azygos vein | Inferior mesenteric vein | Splenic vein | Renal vein = Then into the superior vena cava.
+-> vessels
+
+@ 14
+# Rectal anastomosis
+- Portal side: **superior rectal vein** → inferior mesenteric vein.
+- Caval side: **middle rectal** (internal iliac) and **inferior rectal** veins (internal pudendal → internal iliac) → IVC.
+- Site: the **internal rectal venous plexus** in the submucosa of the anal canal and the external plexus around it.
+# Haemorrhoidal plexuses
+- **Internal haemorrhoids**: enlarged **anal cushions** (internal venous plexus, arteriovenous) above the pectinate line; covered by mucosa, **painless**, bleed bright red; graded I–IV by prolapse.
+- **External haemorrhoids**: below the pectinate line (external plexus), covered by skin, **painful** when thrombosed (pudendal nerve).
+# Clinical significance
+- In portal hypertension **anorectal varices** form; they are different from ordinary haemorrhoids (which are not caused by portal hypertension).
+- Internal haemorrhoids are banded painlessly because the area has visceral innervation.
+? Which veins meet at the rectal portocaval anastomosis? = Superior rectal (portal) with middle and inferior rectal (caval).
+? Why are internal haemorrhoids painless? = They lie above the pectinate line, with visceral innervation.
+! External haemorrhoids are… = Below the pectinate line and painful | Above the pectinate line and painless | Caused only by portal hypertension | Supplied by the superior rectal artery = Skin with pudendal nerve supply.
+-> vessels
+
+@ 15
+# Parietal portocaval anastomoses
+- **Paraumbilical**: **paraumbilical veins** along the ligamentum teres (portal) with the **superficial epigastric** and **thoracoepigastric** veins and the **superior and inferior epigastric** veins: **caput medusae** around the umbilicus.
+- **Retroperitoneal (Retzius veins)**: veins of the ascending and descending colon, duodenum, pancreas with the **lumbar**, renal and gonadal veins.
+- **Bare area of the liver** (Sappey): small veins of the liver with the **phrenic** and intercostal veins.
+- Also in the splenorenal ligament (splenic with left renal) and through adhesions after surgery.
+# Accessory portal veins
+- Small veins that enter the liver outside the porta hepatis: **Sappey's veins** (in the falciform ligament), veins of the gallbladder bed, veins in the lesser omentum and the hepatic ligaments.
+- They let some blood reach the liver even if the portal vein is blocked, and they explain focal fatty sparing or changes next to the gallbladder.
+# Clinical significance
+- Caput medusae: dilated veins radiating from the umbilicus (flow away from it); a sign of portal hypertension.
+- Spontaneous splenorenal shunts can protect from variceal bleeding but cause encephalopathy.
+? What is caput medusae? = Dilated paraumbilical and abdominal wall veins radiating from the umbilicus in portal hypertension.
+? Name a retroperitoneal portocaval anastomosis. = Retzius veins: colic and duodenal veins with lumbar, renal veins.
+! The paraumbilical veins run in the… = Ligamentum teres (falciform ligament) | Gastrosplenic ligament | Splenorenal ligament | Mesentery proper = They reopen in portal hypertension.
+-> vessels
+
+@ 16
+# Cavocaval anastomoses
+- Links between the **superior** and **inferior vena cava** systems: they carry blood when one cava is blocked.
+# Main routes
+- **Azygos–lumbar**: the **azygos** and **hemiazygos** veins start from the **ascending lumbar veins** (or the IVC / left renal vein).
+- **Anterior abdominal wall**: **superior epigastric** (internal thoracic → SVC) with **inferior epigastric** (external iliac → IVC); **thoracoepigastric** (axillary → SVC) with **superficial epigastric** (femoral → IVC).
+- **Vertebral venous plexuses** (internal and external, no valves) along the whole spine, linking intercostal, lumbar and sacral veins.
+- Left renal vein ↔ hemiazygos; inferior phrenic and intercostal veins.
+# Clinical significance
+- **IVC obstruction** (thrombosis, tumour): dilated veins on the abdominal wall with flow **upwards** (from below the umbilicus to the chest), unlike caput medusae (flow away from the umbilicus).
+- SVC obstruction: veins on the chest, flow downwards.
+- The vertebral plexus spreads cancer (prostate, breast) to the spine.
+? Name two cavocaval anastomoses. = Azygos–ascending lumbar, superior–inferior epigastric, thoracoepigastric–superficial epigastric, vertebral venous plexuses.
+? How do you tell IVC obstruction from portal hypertension on the abdominal wall? = In IVC obstruction the veins drain upward even below the umbilicus.
+! The azygos vein links the SVC with the… = Ascending lumbar veins | Superior rectal vein | Splenic vein | Left gastric vein only = Part of the cavocaval collateral network.
+-> vessels
+
+@ 17
+# Wall of the gastrointestinal tract (oesophagus to anus)
+| Layer | Content |
+| **Mucosa** | Epithelium, **lamina propria** (connective tissue, glands, lymphoid tissue, MALT), **muscularis mucosae** |
+| **Submucosa** | Dense connective tissue, larger vessels, **submucosal plexus (Meissner)**, glands in the oesophagus and duodenum (Brunner) |
+| **Muscularis externa** | Inner **circular** and outer **longitudinal** smooth muscle (three layers in the stomach); **myenteric plexus (Auerbach)** between them |
+| **Serosa / adventitia** | Mesothelium (intraperitoneal parts) or connective tissue (oesophagus, retroperitoneal parts) |
+- Epithelium: stratified squamous (oesophagus, anal canal), simple columnar elsewhere; villi only in the small intestine.
+# Enteric nervous system
+- About 100 million neurons: "the second brain"; works on its own, modulated by the autonomic system.
+- **Myenteric plexus**: motility (peristalsis). **Submucosal plexus**: secretion, blood flow, the muscularis mucosae.
+- Interstitial cells of Cajal: pacemakers (slow waves).
+- Derived from **neural crest** (vagal and sacral).
+# Clinical significance
+- **Hirschsprung disease** (aganglionic distal colon), **achalasia** (loss of myenteric neurons in the lower oesophagus), Chagas disease.
+- Cancer staging uses wall layers (T stage).
+? Where is the myenteric (Auerbach) plexus? = Between the circular and longitudinal layers of the muscularis externa.
+? What does the submucosal plexus control? = Secretion, local blood flow and the muscularis mucosae.
+! Achalasia is caused by loss of… = Myenteric neurons in the lower oesophagus | Parietal cells | Brunner glands | Peyer's patches = The sphincter cannot relax.
+-> stomach
+
+@ 18
+# Classic lobule
+- Hexagonal, with a **central vein** in the middle and **portal triads** (or spaces) at the corners: branch of the **portal vein**, **hepatic artery**, **bile duct** (plus lymphatics), in connective tissue.
+- **Hepatocyte plates** (one or two cells thick) radiate from the centre; between them the **sinusoids** with fenestrated endothelium, **Kupffer cells** (macrophages).
+- **Space of Disse** between the sinusoid and the hepatocytes: microvilli, **stellate (Ito) cells** that store vitamin A.
+- **Bile canaliculi** between adjacent hepatocytes carry bile towards the portal triad (opposite to blood flow) via the canals of Hering.
+# Other ways to see the unit
+- **Portal lobule**: triangular, centred on a portal triad (bile secretion).
+- **Hepatic acinus (Rappaport)**: diamond-shaped, between two central veins; **zone 1** (periportal, best oxygen), **zone 2**, **zone 3** (centrilobular, least oxygen).
+# Clinical significance
+- **Zone 3** is damaged first by ischaemia and paracetamol toxicity; zone 1 by some toxins and viral hepatitis.
+- **Cirrhosis**: stellate cells make collagen → fibrosis, regenerating nodules, portal hypertension.
+? What does a portal triad contain? = A branch of the portal vein, of the hepatic artery and a bile duct.
+? Which acinar zone is most sensitive to ischaemia? = Zone 3 (around the central vein).
+! Stellate (Ito) cells store… = Vitamin A | Iron | Glycogen | Bile salts = When activated they cause fibrosis.
+-> liver
+
+@ 19
+# Exocrine pancreas (about 98%)
+- Lobules of **serous acini**: pyramidal cells with basophilic bases and **zymogen granules** at the apex (enzymes: trypsinogen, amylase, lipase).
+- **Centroacinar cells**: the start of the intercalated duct inside the acinus; they and the duct cells secrete **bicarbonate** (secretin).
+- Duct system: intercalated → intralobular → interlobular → main duct. **No striated ducts** (unlike salivary glands).
+# Endocrine pancreas: islets of Langerhans (1–2%)
+| Cell | Hormone | Share |
+| **Beta** | Insulin | About 70% (centre) |
+| **Alpha** | Glucagon | About 20% (periphery) |
+| **Delta** | Somatostatin | 5–10% |
+| PP (F) and epsilon | Pancreatic polypeptide, ghrelin | Few |
+- More islets in the **tail**; rich fenestrated capillaries.
+# Clinical significance
+- **Acute pancreatitis**: enzymes activated in the gland digest it.
+- **Type 1 diabetes**: autoimmune loss of beta cells; tumours: insulinoma.
+- Cystic fibrosis: thick secretions block ducts.
+? Which pancreatic cells secrete bicarbonate? = Centroacinar and duct cells.
+? Which islet cell makes insulin? = The beta cell.
+! Where are islets most numerous? = Tail of the pancreas | Head | Uncinate process | Neck = Relevant in distal pancreatectomy.
+-> liver
+
+@ 20
+# Framework
+- **Capsule** of dense connective tissue with some smooth muscle, **trabeculae** into the organ; reticular fibres form the meshwork.
+# White pulp (lymphoid)
+- **Periarteriolar lymphoid sheath (PALS)** around the central arteries: **T cells**.
+- **Lymphoid follicles** (Malpighian corpuscles): **B cells**, germinal centres.
+- **Marginal zone** around the white pulp: antigens are trapped, the first contact with blood.
+# Red pulp
+- **Splenic cords (Billroth)**: macrophages, blood cells, reticular cells.
+- **Venous sinusoids**: endothelial cells with gaps, an incomplete basement membrane (hoop-like).
+- Old or abnormal red blood cells cannot squeeze through and are eaten (culling, pitting).
+# Circulation
+- Splenic artery → trabecular → **central arteries** (white pulp) → penicillar arterioles → **open** (into cords) or **closed** circulation → sinusoids → trabecular → splenic vein.
+# Clinical significance
+- Removes old red cells and encapsulated bacteria (opsonised); after splenectomy, **Howell–Jolly bodies** and target cells appear and the risk of sepsis (pneumococcus) rises.
+- Splenomegaly (haemolysis, portal hypertension, infection).
+? What is the PALS? = A sheath of T lymphocytes around the central arteries in the white pulp.
+? What are the splenic cords? = Strands of red pulp between the sinusoids, rich in macrophages (Billroth cords).
+! After splenectomy which red-cell inclusions appear? = Howell–Jolly bodies | Heinz bodies only | Auer rods | Reed–Sternberg cells = The spleen normally pits them out.
+-> liver
+
+@ 21
+# Nephron (about 1 million per kidney)
+- **Renal corpuscle**: **glomerulus** (fenestrated capillaries) in **Bowman's capsule** (parietal squamous layer, visceral layer of **podocytes** with foot processes and slit diaphragms). Filtration barrier: endothelium, **glomerular basement membrane**, slit diaphragm.
+- **Proximal tubule**: cuboidal cells with a **brush border**, many mitochondria; reabsorbs about 65% of filtrate.
+- **Loop of Henle**: thin limbs (squamous), thick ascending limb (cuboidal, Na-K-2Cl pump).
+- **Distal tubule**: no brush border; the **macula densa** touches its own glomerulus.
+- **Collecting duct**: principal (ADH, aquaporins) and intercalated (acid–base) cells.
+# Juxtaglomerular apparatus
+- **Juxtaglomerular cells** (modified smooth muscle of the afferent arteriole: **renin**), **macula densa** (senses NaCl), **extraglomerular mesangial (Lacis) cells**.
+# Cortical and juxtamedullary nephrons
+- Cortical: short loops. Juxtamedullary: long loops deep in the medulla, **vasa recta**: concentrate urine.
+# Clinical significance
+- Glomerulonephritis (barrier damaged: protein and blood in urine), nephrotic syndrome (podocytes), acute tubular necrosis (proximal tubule most vulnerable).
+? Which cells secrete renin? = The juxtaglomerular cells of the afferent arteriole.
+? What are the three layers of the filtration barrier? = Fenestrated endothelium, glomerular basement membrane and podocyte slit diaphragms.
+! The segment with a brush border is the… = Proximal tubule | Distal tubule | Collecting duct | Thin loop of Henle = Microvilli increase reabsorption.
+-> kidney
+
+@ 22
+# Intermediate mesoderm
+- Between paraxial and lateral plate mesoderm; forms the **urogenital ridge** with the **nephrogenic cord** (urinary) and the gonadal ridge.
+- Three kidney systems appear one after the other, from head to tail.
+# Pronephros
+- In the **cervical** region, **4th week**; a few non-functional nephrotomes; disappears completely, but its duct continues downwards.
+# Mesonephros
+- In the thoracolumbar region, **4th–8th week**; **functions briefly** (mesonephric tubules with glomeruli).
+- Its **mesonephric (Wolffian) duct** opens into the cloaca.
+- Regresses; in **males** some tubules become the **efferent ductules** and the duct becomes the **epididymis, ductus deferens, seminal vesicle, ejaculatory duct**; in females only remnants (epoophoron, paroophoron, **Gartner duct cyst**).
+- The mesonephric duct gives the **ureteric bud** (topic I.23).
+? Which kidney system is functional for a while in the embryo but disappears? = The mesonephros.
+? What does the mesonephric duct form in males? = Epididymis, ductus deferens, seminal vesicle and ejaculatory duct.
+! The pronephros develops in the… = Cervical region | Lumbar region | Sacral region | Pelvis = It never functions in humans.
+-> embryouro
+
+@ 23
+# Metanephros (definitive kidney), from the 5th week
+- **Ureteric bud** (from the mesonephric duct): grows into the **metanephric blastema** and branches to form the **collecting system**: ureter, pelvis, major and minor calyces, **collecting ducts**.
+- **Metanephric blastema** (mesenchyme, caudal nephrogenic cord): capped on each collecting duct, it forms the **nephrons**: renal vesicle → S-shaped tubule → Bowman's capsule, proximal tubule, loop of Henle, distal tubule. Glomerular capillaries grow in.
+- The two parts induce each other (reciprocal induction: GDNF, WT1); new nephrons form until about the 34th–36th week; urine from the **10th–12th week** makes amniotic fluid.
+# Ascent
+- The kidney starts in the **pelvis** (sacral) and "ascends" to the lumbar region as the body grows below it, rotating 90° (the hilum turns medially); it takes new arteries at each level, so old ones may persist as **accessory renal arteries**.
+- Fetal lobulation disappears after birth.
+? Which part of the kidney comes from the ureteric bud? = The collecting system: ureter, pelvis, calyces, collecting ducts.
+? What does the metanephric blastema form? = The nephrons (capsule to distal tubule).
+! Accessory renal arteries are explained by… = The ascent of the kidney from the pelvis | Rotation of the gut | Fusion of the pancreatic buds | Descent of the testis = Lower arteries normally regress.
+-> embryouro
+
+@ 24
+# Indifferent (ambisexual) stage of the ducts
+- Until about the **7th week** both sexes have **two pairs of ducts**:
+| Duct | Origin | Opens into |
+| **Mesonephric (Wolffian)** | Mesonephros | Cloaca / urogenital sinus |
+| **Paramesonephric (Müllerian)** | Invagination of the coelomic epithelium, lateral to the mesonephric duct | Cranially into the coelom; caudally they cross medially and **fuse** into the uterovaginal canal at the sinus tubercle |
+- The urinary and genital tracts share the mesonephric duct: the **urogenital** link (ureteric bud from it).
+# Which duct stays
+- **Male**: testosterone (Leydig cells) keeps the mesonephric duct; **anti-Müllerian hormone** (Sertoli cells) makes the paramesonephric duct regress (remnants: appendix of the testis, prostatic utricle).
+- **Female**: no testosterone: the mesonephric duct regresses; no AMH: the paramesonephric ducts form tubes, uterus, upper vagina.
+# Clinical significance
+- **Persistent Müllerian duct syndrome**: AMH absent in a male (uterus and tubes present).
+- **Androgen insensitivity**: male gonads, female external appearance, no uterus.
+? What makes the paramesonephric ducts regress in males? = Anti-Müllerian hormone from Sertoli cells.
+? Until when are the genital ducts indifferent? = About the 7th week.
+! Without testosterone the mesonephric duct… = Regresses | Becomes the uterus | Becomes the ovary | Forms the uterine tube = In females only remnants remain.
+-> embryouro
+
+@ 25
+# Division of the cloaca
+- The **urorectal septum** separates the **urogenital sinus** (front) from the **anorectal canal** (back), 4th–7th week.
+# Urogenital sinus (three parts)
+- **Upper (vesical) part**: the **bladder**, continuous with the **allantois** (→ **urachus** → median umbilical ligament).
+- **Pelvic part**: the **prostatic and membranous urethra** in males; the whole **female urethra**.
+- **Phallic part**: the spongy urethra (male) or vestibule (female); grows towards the genital tubercle.
+# The trigone
+- The lower ends of the mesonephric ducts are absorbed into the bladder wall: the **ureters** open separately; the ducts move down to the prostatic urethra. At first the trigone was mesodermal; it is later covered by endoderm.
+# Glands
+- Endodermal buds of the urethra: **prostate**, bulbourethral glands (male); urethral, para-urethral and greater vestibular glands (female).
+# Anomalies
+- **Urachal fistula** (urine from the umbilicus), **urachal cyst**, **urachal sinus**.
+- **Bladder exstrophy** (anterior wall defect, bladder open on the abdomen).
+- Recto-urethral and rectovesical fistulas (urorectal septum).
+? What does the upper part of the urogenital sinus form? = The bladder.
+? What is the urachus? = The remnant of the allantois, the median umbilical ligament.
+! Urine leaking from the umbilicus of a newborn suggests… = A patent urachus | Meckel diverticulum | Omphalocele | Bladder exstrophy = The allantois stayed open.
+-> embryouro
+
+@ 26
+# Kidney
+- **Renal agenesis**: no ureteric bud. Bilateral: **Potter sequence** (oligohydramnios, lung hypoplasia, flat face, limb deformities), not compatible with life.
+- **Multicystic dysplastic kidney** and **polycystic kidney disease** (autosomal recessive in infants, dominant in adults).
+- **Pelvic kidney** (failed ascent), **horseshoe kidney** (lower poles fuse and are caught under the **inferior mesenteric artery**; prone to stones and infection), crossed ectopia.
+- **Accessory renal arteries** (polar arteries can compress the ureter: hydronephrosis).
+# Ureter
+- **Duplex ureter** (early splitting of the bud) or **bifid** ureter; ectopic ureter (opens in the urethra or vagina: constant dribbling in a girl); **ureterocele**; **pelviureteric junction obstruction**; **vesicoureteric reflux**.
+# Bladder and urethra
+- Bladder exstrophy, urachal anomalies (topic I.25).
+- **Posterior urethral valves** (boys): obstruct the urethra, the bladder and kidneys dilate.
+- **Hypospadias** / epispadias (topic I.31).
+# Clinical significance
+- Many are found on prenatal ultrasound (oligohydramnios, hydronephrosis).
+? What holds a horseshoe kidney low? = The inferior mesenteric artery catches the fused lower poles.
+? What is the Potter sequence? = Bilateral renal agenesis causing oligohydramnios, lung hypoplasia, typical face and limb deformities.
+! Constant dribbling in a girl who also voids normally suggests… = Ectopic ureter opening below the sphincter | Posterior urethral valves | Horseshoe kidney | Urachal cyst = It opens into the urethra or vagina.
+-> embryouro
+
+@ 27
+# Surface projection of abdominal organs
+| Organ | Projection |
+| **Liver** | Upper border right 5th rib to left 5th intercostal space; lower border along the right costal margin, crossing the epigastrium |
+| **Gallbladder fundus** | Right 9th costal cartilage at the lateral border of the rectus |
+| **Stomach** | Cardia left 7th costal cartilage (T11); pylorus on the transpyloric plane (L1) right of the midline |
+| **Spleen** | Left 9th–11th ribs, long axis along the 10th, behind the midaxillary line |
+| **Pancreas** | Along the transpyloric plane (L1–L2), head right, tail to the splenic hilum |
+| **Kidneys** | T12–L3; hila at L1 (transpyloric plane), 5 cm from the midline |
+| **Duodenojejunal flexure** | Left of L2 |
+| **Appendix base** | McBurney's point |
+| **Aortic bifurcation** | L4, just left of the umbilicus (supracristal plane) |
+# Clinical significance
+- Used for examination (palpation, percussion), placing incisions, needles (biopsy, paracentesis), reading imaging.
+- Projections change with breathing, posture and body build.
+? Where is the gallbladder fundus projected? = Right 9th costal cartilage where the lateral border of the rectus meets the costal margin.
+? At which level does the aorta bifurcate? = L4, a little left of the umbilicus.
+! The renal hila lie on the… = Transpyloric plane (L1) | Subcostal plane | Intertubercular plane | Supracristal plane = About 5 cm from the midline.
+-> walls
+
+@ 28
+# Why tender points
+- Visceral pain is first felt in the midline area of its embryonic segment (foregut: epigastrium; midgut: umbilicus; hindgut: hypogastrium), then over the organ when the **parietal peritoneum** is irritated.
+# Classic points
+| Point | Where | Organ |
+| **Epigastric point** | Midway between the xiphoid and umbilicus | Stomach, duodenum (ulcer) |
+| **Cystic (Murphy) point** | Right costal margin at the lateral border of the rectus | Gallbladder |
+| **Choledochopancreatic zone (Chauffard)** | Right upper quadrant between midline and the bisector of the angle above the umbilicus | Bile duct, head of pancreas |
+| **Desjardins point** | 5–7 cm from the umbilicus on the line to the right axilla | Head of pancreas |
+| **Mayo-Robson point** | Left costovertebral angle | Tail of pancreas |
+| **Solar point** | Midway between xiphoid and umbilicus, deep | Coeliac plexus |
+| **McBurney point** | See topic II.23 | Appendix |
+| **Ureteric points** | See topic III.11 | Ureter |
+# Clinical significance
+- Pain + rigidity + rebound (Blumberg) suggests peritonitis.
+- Referred pain: gallbladder to the right shoulder; pancreas to the back; kidney to the groin.
+? Where is the Mayo-Robson point? = In the left costovertebral angle: pancreatic tail.
+? Where is pain from foregut organs first felt? = In the epigastrium.
+! Tenderness at the right costal margin at the lateral edge of rectus points to the… = Gallbladder | Appendix | Left kidney | Sigmoid colon = Murphy point.
+-> walls
+
+@ 29
+# Indifferent gonad
+- **Gonadal (genital) ridges**: thickening of the coelomic epithelium and the mesenchyme medial to the mesonephros (5th week).
+- **Primordial germ cells** form in the wall of the **yolk sac** near the allantois (endoderm), migrate along the **dorsal mesentery of the hindgut** and reach the ridges in the **6th week**; without them the gonad does not form.
+- **Primitive sex cords** grow from the epithelium into the mesenchyme and surround the germ cells.
+- Until the **7th week** the gonad looks the same in both sexes (indifferent).
+# What decides the sex
+- **SRY gene** on the Y chromosome → testis-determining factor → testis; without it, the ovary develops (WNT4, FOXL2, DAX1).
+# Clinical significance
+- Germ cells that stray during migration can form **teratomas** (sacrococcygeal, mediastinal).
+- Gonadal dysgenesis (Turner 45,X: streak ovaries).
+? Where do primordial germ cells form? = In the wall of the yolk sac near the allantois.
+? Which gene makes the indifferent gonad a testis? = SRY on the Y chromosome.
+! Primordial germ cells migrate to the gonadal ridge along the… = Dorsal mesentery of the hindgut | Umbilical cord | Ventral mesentery | Neural tube = They arrive in the 6th week.
+-> embryouro
+
+@ 30
+# Testis
+- With SRY, the primitive sex cords grow deep into the medulla as **testis (medullary) cords**, which form the **seminiferous tubules** (Sertoli cells + spermatogonia), **straight tubules** and the **rete testis**.
+- A thick **tunica albuginea** separates the cords from the surface epithelium (typical of the testis).
+- **Sertoli cells**: **anti-Müllerian hormone** (from week 8). **Leydig cells** (mesenchyme): **testosterone** (week 8, stimulated by placental hCG).
+- The rete testis joins the **mesonephric tubules** (efferent ductules).
+- Cords remain solid until puberty (lumen and spermatogenesis then).
+# Hormonal effects
+- Testosterone: mesonephric duct → internal genital ducts.
+- **Dihydrotestosterone** (5-alpha reductase): **external genitalia** and prostate.
+# Clinical significance
+- 5-alpha reductase deficiency: ambiguous genitalia at birth, virilisation at puberty.
+? Which cells of the fetal testis produce testosterone? = Leydig cells.
+? Which hormone forms the external male genitalia? = Dihydrotestosterone.
+! The feature that first identifies a developing testis is the… = Tunica albuginea | Cortical cords | Primordial follicles | Germinal epithelium = It isolates the cords from the surface.
+-> embryouro
+
+@ 31
+# Male genital ducts
+- Under **testosterone**: mesonephric duct → **epididymis** (upper part), **ductus deferens**, **seminal vesicle** (bud), **ejaculatory duct**; some mesonephric tubules → **efferent ductules**.
+- Remnants: **appendix of the epididymis** (mesonephric), **paradidymis**; the paramesonephric duct leaves the **appendix of the testis** and the **prostatic utricle**.
+# Prostate
+- Endodermal buds of the **prostatic urethra** (urogenital sinus) grow into the mesenchyme (10th–12th week), stimulated by **DHT**; the mesenchyme gives stroma and smooth muscle. **Bulbourethral glands** from the spongy urethra.
+# External genitalia
+- **Genital tubercle** → glans and penis; **urethral (urogenital) folds** fuse along the midline → spongy urethra; **genital (labioscrotal) swellings** fuse → **scrotum**.
+# Anomalies
+- **Hypospadias** (1 in 300 boys): urethral folds do not fuse; the opening is on the **ventral** side (glandular to perineal), with chordee.
+- **Epispadias**: opening on the dorsal side, often with bladder exstrophy.
+- Congenital absence of the ductus deferens (cystic fibrosis: infertility).
+- **Micropenis**, bifid scrotum.
+? What failure causes hypospadias? = The urethral folds do not fuse completely.
+? From which tissue does the prostate develop? = Endodermal buds of the prostatic urethra (urogenital sinus).
+! Congenital absence of both ductus deferens is associated with… = Cystic fibrosis | Down syndrome | Turner syndrome | Hirschsprung disease = CFTR mutations.
+-> embryouro
+
+@ 32
+# Ovary
+- Without SRY, the primitive sex cords break up and disappear from the medulla (their remnant: rete ovarii); the medulla becomes vascular stroma.
+- The surface epithelium produces **cortical cords** (secondary sex cords) in the 7th week; in the 4th month they split into clusters around each oogonium: **follicular cells**.
+- **Oogonia** multiply by mitosis (about 7 million by the 5th month), many die; those left enter **meiosis I** and stop in **prophase (diplotene)** as **primary oocytes**, each surrounded by flat follicular cells: **primordial follicles**.
+- At birth about 1–2 million; by puberty about 400 000; only about 400 ovulate.
+- **No tunica albuginea** at first (a thin one forms later).
+# Female hormone environment
+- External female genitalia develop without androgens (oestrogens from the placenta and mother help).
+# Clinical significance
+- **Turner syndrome (45,X)**: oocytes die early: streak ovaries, primary amenorrhoea, infertility.
+- Germ-cell tumours, ovarian cysts.
+? At which stage do oocytes arrest before birth? = Prophase (diplotene) of meiosis I.
+? What happens to the primitive sex cords in the female? = They degenerate in the medulla; cortical cords form follicles.
+! About how many oocytes are present at birth? = 1–2 million | 400 | 7 million | 40 000 = The peak of about 7 million is at the 5th month.
+-> embryouro
+
+@ 33
+# Female genital ducts
+- Without AMH, the **paramesonephric (Müllerian) ducts** develop:
+- **Cranial unfused parts** → **uterine tubes** (open into the coelom: infundibulum).
+- **Caudal fused parts** → **uterovaginal canal** → **uterus** and cervix (the septum between them disappears), possibly the upper vagina.
+- **Vagina**: the uterovaginal canal touches the urogenital sinus at the **sinus tubercle**; **sinovaginal bulbs** form the **vaginal plate**, which canalises (5th month). The **hymen** is the membrane left between vagina and sinus. Upper vagina: paramesonephric mesoderm (classic view); lower: sinus endoderm.
+- The fused ducts carry a fold of peritoneum: the **broad ligament** (rectouterine and vesicouterine pouches form on either side).
+- Mesonephric remnants: **epoophoron**, **paroophoron**, **Gartner duct** (cyst on the side of the vagina).
+# Anomalies (failure of fusion or resorption)
+- **Uterus didelphys** (two uteri, two cervices, double vagina), **bicornuate uterus** (two horns), **septate uterus** (septum not resorbed; miscarriage), **unicornuate uterus**.
+- **Müllerian agenesis (MRKH)**: absent uterus and upper vagina, normal ovaries.
+- **Vaginal atresia**, **imperforate hymen** (haematocolpos at puberty: cyclic pain, no periods).
+# Clinical significance
+- Recurrent miscarriage, preterm birth, renal anomalies with them (the ducts develop together).
+? What forms the uterus? = The fused caudal parts of the paramesonephric ducts.
+? What is a septate uterus? = The septum between the fused ducts was not resorbed.
+! Cyclic pelvic pain without menstruation in a teenager with a bulging membrane suggests… = Imperforate hymen | Bicornuate uterus | Turner syndrome | Ovarian torsion = Blood collects in the vagina.
+-> embryouro
+
+@ 34
+# Descent of the testis
+- **Gubernaculum**: a band of mesenchyme from the lower pole of the gonad to the **labioscrotal swellings**.
+- The **processus vaginalis** (peritoneum) evaginates through the abdominal wall, pulling its layers: **inguinal canal**.
+- Steps: **transabdominal** (to the deep ring by the 3rd month, the abdomen grows) → **inguinoscrotal** (through the canal at **7th–8th month**, into the scrotum by birth): helped by **androgens**, the shortening gubernaculum and abdominal pressure.
+- The processus vaginalis closes, leaving the **tunica vaginalis** around the testis.
+- The testis keeps its abdominal vessels (testicular artery from the aorta) and lymph drainage (para-aortic nodes).
+# Ovary
+- Descends only into the pelvis; the gubernaculum attaches to the uterus and becomes the **ligament of the ovary** and the **round ligament**; the processus vaginalis (canal of Nuck) usually closes.
+# Anomalies
+- **Cryptorchidism** (undescended testis; about 3% at term, 30% in preterm boys): infertility and cancer risk; orchiopexy before 1 year.
+- Ectopic testis; **congenital indirect inguinal hernia**, **hydrocele** (patent processus vaginalis), **communicating hydrocele**.
+? What guides the testis to the scrotum? = The gubernaculum.
+? When does the testis pass through the inguinal canal? = In the 7th–8th month.
+! A patent processus vaginalis can cause… = Indirect inguinal hernia | Direct inguinal hernia | Femoral hernia | Epigastric hernia = Also a hydrocele.
+-> embryouro
+
+@ 35
+# Retroperitoneal space
+- Between the **parietal peritoneum** in front and the **transversalis fascia** behind (posterior abdominal wall), from the diaphragm to the pelvic brim (continues into the pelvic subperitoneal space).
+# Divisions (by the renal fascia)
+- **Anterior pararenal space**: pancreas, duodenum (2nd–4th parts), ascending and descending colon.
+- **Perirenal space**: kidneys, adrenals, renal vessels, proximal ureter, perirenal fat.
+- **Posterior pararenal space**: fat only.
+- **Great vessels space** (midline): **aorta**, **IVC**, lymph nodes, **thoracic duct origin (cisterna chyli)**, autonomic plexuses, sympathetic trunks.
+# All retroperitoneal organs
+- Suprarenal glands, aorta and IVC, duodenum (except the cap), pancreas (except the tail), ureters, ascending and descending colon, kidneys, rectum (middle and lower parts).
+# Clinical significance
+- **Retroperitoneal haematoma** (aortic aneurysm rupture, pelvic fracture): flank bruising (Grey Turner sign).
+- Retroperitoneal fibrosis traps the ureters; psoas abscess; tumours (sarcoma) grow large before symptoms.
+? What are the boundaries of the retroperitoneal space? = Parietal peritoneum in front, transversalis fascia and posterior wall behind, diaphragm above, pelvic brim below.
+? Which retroperitoneal space contains only fat? = The posterior pararenal space.
+! Flank bruising after acute pancreatitis or retroperitoneal bleeding is… = Grey Turner sign | Cullen sign | Murphy sign | Kehr sign = Cullen is periumbilical bruising.
+-> pelvis
+
+@ 36
+# Pelvic subperitoneal space
+- Between the **pelvic peritoneum** (above) and the **pelvic diaphragm** (below); surrounds the pelvic organs (bladder, rectum, uterus and vagina or prostate and seminal vesicles).
+- Filled with fat and **visceral pelvic fascia**, which condenses around the organs and vessels into ligaments (topic III.36).
+# Divisions
+- **Prevesical (retropubic)** space in front, **paravesical** spaces, **parauterine** (parametrium) / **paracervical** spaces at the sides, **pararectal** and **retrorectal (presacral)** spaces behind.
+# Contents
+- Internal iliac vessels and branches, venous plexuses (vesical, uterine, rectal, prostatic), **ureters**, **inferior hypogastric plexus**, lymph nodes, ductus deferens.
+# Clinical significance
+- **Parametritis** (infection after delivery) spreads through the parametrium.
+- Pelvic haematoma in pelvic fractures (venous plexuses); spread of cervical cancer into the parametrium (stage II B).
+- Surgeons use avascular planes (presacral space in rectal surgery).
+? What are the boundaries of the pelvic subperitoneal space? = Pelvic peritoneum above, pelvic diaphragm below.
+? What is the parametrium? = The connective tissue beside the uterus in the subperitoneal space.
+! Which plexus lies in the pelvic subperitoneal space? = Inferior hypogastric plexus | Coeliac plexus | Brachial plexus | Superior mesenteric plexus = Pelvic autonomic nerves.
+-> pelvis
+
+@ 37
+# Properitoneal and preperitoneal spaces
+- Fat between the **transversalis fascia** and the **parietal peritoneum** of the anterior abdominal wall; contains the inferior epigastric vessels, the umbilical folds' contents (urachus, umbilical arteries), fat.
+- In the groin: the **preperitoneal space of Bogros** (laterally, behind the inguinal region): used in laparoscopic hernia repair (TEP, TAPP).
+# Retropubic space (Retzius)
+- Between the **pubic symphysis** and the **bladder**, filled with fat and the **vesical (and prostatic) venous plexus**; bounded below by the puboprostatic or pubovesical ligaments; continues upwards with the preperitoneal space.
+- Allows the bladder to expand upwards.
+# Pelvic venous plexuses
+- **Vesical**, **prostatic (Santorini)**, **uterine**, **vaginal** and **rectal** plexuses; they interconnect and drain to the **internal iliac veins**; **no valves**; linked to the **vertebral venous plexus (Batson)**.
+# Clinical significance
+- Retropubic approach for prostatectomy and bladder surgery (avoids the peritoneum); suprapubic catheter.
+- Bleeding from the dorsal venous complex in prostatectomy; spread of prostate cancer to the spine.
+- Pelvic fractures can tear the bladder into the retropubic space (extraperitoneal rupture).
+? What fills the retropubic space? = Fat and the vesical (and prostatic) venous plexus.
+? What is the space of Bogros? = The lateral preperitoneal space behind the inguinal region, used in laparoscopic hernia repair.
+! The pelvic venous plexuses drain mainly into the… = Internal iliac veins | External iliac veins | Inferior mesenteric vein | Gonadal veins = They also connect with the vertebral plexus.
+-> pelvis
+
+@ 38
+# Abdominal aorta
+- Enters at **T12** (aortic hiatus), descends left of the midline on the vertebrae, divides at **L4** into the common iliac arteries.
+- Relations: front: coeliac plexus, pancreas, splenic vein, left renal vein, third part of the duodenum, root of the mesentery; right: IVC, cisterna chyli; left: left sympathetic trunk.
+# Branches
+| Type | Branches |
+| **Anterior (unpaired)** | Coeliac trunk (T12), superior mesenteric (L1), inferior mesenteric (L3) |
+| **Lateral (paired visceral)** | Middle suprarenal (L1), renal (L1–L2), gonadal (L2) |
+| **Posterolateral (parietal)** | Inferior phrenic (T12), four pairs of lumbar arteries |
+| **Terminal** | Common iliac arteries, median sacral artery |
+# Common and external iliac arteries
+- **Common iliac**: from L4 to the **sacroiliac joint**, where it divides into internal and external; crossed by the ureter at the bifurcation.
+- **External iliac**: along the psoas, under the inguinal ligament (midinguinal point) → **femoral artery**. Branches: **inferior epigastric**, **deep circumflex iliac**.
+# Clinical significance
+- **Abdominal aortic aneurysm** (usually below the renal arteries): pulsatile mass, rupture into the retroperitoneum.
+- **Leriche syndrome** (aortoiliac occlusion): buttock claudication, impotence, absent femoral pulses.
+? At what level does the aorta bifurcate? = L4.
+? Name the three unpaired anterior branches of the abdominal aorta. = Coeliac trunk, superior mesenteric and inferior mesenteric arteries.
+! The external iliac artery becomes the femoral artery at the… = Inguinal ligament | Sacroiliac joint | Obturator foramen | Adductor hiatus = At the midinguinal point.
+-> pelvis
+
+@ 39
+# Common and external iliac veins
+- **External iliac**: continuation of the femoral vein under the inguinal ligament; medial to the artery; receives the inferior epigastric and deep circumflex iliac veins.
+- **Common iliac**: external + internal iliac in front of the sacroiliac joint; they unite at **L5** to the **right of the midline** (behind the right common iliac artery).
+- The **left common iliac vein** is longer and passes **behind the right common iliac artery**: it can be compressed (**May–Thurner syndrome**: left leg deep vein thrombosis).
+# Inferior vena cava
+- From L5 up the right side of the vertebrae, through the **bare area of the liver**, the **caval foramen (T8)**, into the right atrium.
+- Tributaries: common iliac, lumbar, right gonadal, renal (left longer), right suprarenal, inferior phrenic, hepatic veins (left gonadal and suprarenal drain into the left renal vein).
+- Relations: front: root of the mesentery, third part of the duodenum, head of the pancreas, portal vein (epiploic foramen), liver. Behind: right crus, right renal artery, right sympathetic trunk. Left: aorta.
+- Development: from several veins (posterior cardinal, subcardinal, supracardinal, right vitelline): anomalies such as a double or left IVC.
+# Clinical significance
+- IVC obstruction: leg oedema, cavocaval collaterals; IVC filter to prevent pulmonary embolism.
+? Where does the IVC form? = At L5, right of the midline, from the two common iliac veins.
+? What is May–Thurner syndrome? = Compression of the left common iliac vein by the right common iliac artery.
+! The IVC passes through the diaphragm at… = T8 | T10 | T12 | L1 = Through the central tendon.
+-> pelvis
+
+@ 40
+# Abdominal lymph nodes
+- **Preaortic** nodes (gut): **coeliac**, **superior mesenteric**, **inferior mesenteric** groups, receiving the node chains along each artery (e.g. gastric, pancreaticosplenic, hepatic; ileocolic, colic; sigmoid).
+- **Lateral aortic (para-aortic, lumbar)** nodes: kidneys, adrenals, **gonads**, uterine fundus and tubes, posterior abdominal wall; and the iliac nodes.
+- **Retroaortic** nodes.
+- These drain into the **intestinal** and **lumbar trunks** → **cisterna chyli** (L1–L2, right of the aorta) → **thoracic duct** (aortic hiatus).
+# Pelvic lymph nodes
+- **External iliac** (along the vessels; from the inguinal nodes, bladder, upper vagina, cervix), **internal iliac** (pelvic organs, perineum, gluteal region), **obturator**, **sacral** nodes → **common iliac** nodes → lumbar nodes.
+- **Superficial inguinal** nodes (skin below the umbilicus, perineum, anal canal below the pectinate line, lower vagina, vulva, scrotum, uterine horn) → deep inguinal → external iliac.
+# Clinical significance
+- Node spread decides cancer surgery and staging (gastric D2 dissection, rectal mesorectal excision, cervical cancer pelvic nodes, testicular cancer para-aortic nodes).
+- Chylous ascites from injury to the cisterna chyli.
+? Where does the cisterna chyli lie? = Right of the aorta at L1–L2, behind the right crus.
+? To which nodes does the testis drain? = Lateral aortic (para-aortic) nodes.
+! Lymph from the anal canal below the pectinate line drains to the… = Superficial inguinal nodes | Internal iliac nodes | Inferior mesenteric nodes | Para-aortic nodes = Like the skin of the perineum.
+-> pelvis
+
+@ 41
+# Prevertebral plexus
+- A continuous network of nerves and ganglia in front of and beside the **abdominal aorta**, from the coeliac trunk to the pelvis: **coeliac**, **aorticorenal**, **superior mesenteric**, **intermesenteric**, **inferior mesenteric**, **superior hypogastric**, **inferior hypogastric** plexuses; secondary plexuses follow each artery.
+# Functional components
+- **Sympathetic preganglionic** fibres: from **T5–L2** via the **thoracic splanchnic** (greater T5–T9, lesser T10–T11, least T12) and **lumbar splanchnic** nerves; they pass through the sympathetic trunk **without synapsing** and synapse in the prevertebral ganglia. Postganglionic fibres follow the arteries.
+- **Parasympathetic preganglionic** fibres: **vagus** (to the midgut, up to the left colic flexure) and **pelvic splanchnic nerves (S2–S4)** (hindgut, pelvic organs); synapse in the wall of the organ.
+- **Visceral afferents**: pain fibres travel with the **sympathetic** nerves to T5–L2 (referred pain); reflex afferents (stretch, nausea) with the vagus and pelvic splanchnics.
+- The **adrenal medulla** receives preganglionic fibres directly.
+# Efferent effects
+| | Sympathetic | Parasympathetic |
+| Gut motility, secretion | Decreased | Increased |
+| Sphincters | Contracted | Relaxed |
+| Vessels | Constricted | — |
+# Clinical significance
+- Referred pain (foregut epigastric, midgut umbilical, hindgut hypogastric).
+- **Coeliac plexus block** for pancreatic cancer pain; **sympathectomy**; damage in para-aortic surgery causes ejaculation problems.
+? Where do sympathetic splanchnic fibres synapse? = In the prevertebral ganglia (coeliac, mesenteric, aorticorenal).
+? Which nerves carry the parasympathetic supply of the hindgut? = Pelvic splanchnic nerves (S2–S4).
+! Visceral pain from abdominal organs travels mostly with… = Sympathetic nerves to T5–L2 | Vagus nerve | Phrenic nerve | Pudendal nerve = That is why pain is referred to those dermatomes.
+-> pelvis
+
+@ 42
+# Coeliac plexus (solar plexus)
+- The largest prevertebral plexus, around the **coeliac trunk** and the root of the SMA at **T12–L1**, on the crura and the aorta, behind the stomach and lesser sac, above the pancreas.
+- **Coeliac ganglia** (right and left, the largest autonomic ganglia), with **aorticorenal ganglia** below.
+# Roots
+- **Greater** and **lesser splanchnic nerves** (preganglionic sympathetic, T5–T11).
+- **Posterior vagal trunk** (coeliac branch) and branches of the anterior trunk (parasympathetic, passing through without synapse); right phrenic nerve branches.
+# Branches (secondary plexuses along arteries)
+- Hepatic, splenic, gastric, suprarenal, renal, superior mesenteric, intermesenteric plexuses.
+- Supplies foregut and midgut organs, kidneys, adrenals, gonads (via renal/aortic plexuses).
+# Clinical significance
+- **Coeliac plexus block** (alcohol injection, CT-guided) relieves pain of pancreatic cancer and chronic pancreatitis.
+- A blow to the epigastrium ("solar plexus punch") can cause a vagal reaction.
+? At what level is the coeliac plexus? = T12–L1, around the coeliac trunk.
+? Which nerves bring sympathetic fibres to the coeliac ganglia? = Greater and lesser splanchnic nerves.
+! The coeliac plexus block is used to relieve pain from… = Pancreatic cancer | Appendicitis | Ovarian cyst | Haemorrhoids = It interrupts visceral afferents.
+-> pelvis
+
+@ 43
+# Inferior hypogastric (pelvic) plexus
+- Paired plexus on the **side walls of the rectum**, bladder base and (in women) cervix and vaginal fornices, in the **subperitoneal space**.
+# Roots
+- **Hypogastric nerves** from the **superior hypogastric plexus** (in front of L5, sympathetic).
+- **Sacral splanchnic nerves** (from the sacral sympathetic trunk).
+- **Pelvic splanchnic nerves (S2–S4)**: **parasympathetic** ("nervi erigentes").
+- Visceral afferents.
+# Branches (secondary plexuses)
+- **Middle rectal**, **vesical**, **prostatic** (with the **cavernous nerves** in the neurovascular bundles) / **uterovaginal** (Frankenhäuser) plexuses.
+- Ascending fibres from the pelvic splanchnic nerves reach the descending and sigmoid colon (hindgut).
+# Functions
+- Parasympathetic: **bladder emptying**, **defecation**, **erection**.
+- Sympathetic: **emission**, closure of the bladder neck, continence.
+# Clinical significance
+- Damage in rectal or prostate surgery and hysterectomy: **urinary retention**, **erectile dysfunction**, ejaculation problems (nerve-sparing techniques).
+? Name the parasympathetic roots of the inferior hypogastric plexus. = Pelvic splanchnic nerves, S2–S4.
+? Where is the inferior hypogastric plexus? = On the side walls of the rectum, bladder base and cervix, in the subperitoneal space.
+! Injury to the inferior hypogastric plexus during rectal surgery commonly causes… = Erectile dysfunction and urinary retention | Loss of thigh sensation | Paralysis of the diaphragm | Faecal impaction only = It carries the nerves of the pelvic organs.
+-> pelvis
+
+@ 44
+# Origin and divisions
+- From the **common iliac** bifurcation in front of the **sacroiliac joint**; descends to the greater sciatic foramen and divides into **anterior** and **posterior** divisions.
+# Posterior division (parietal)
+- **Iliolumbar**, **lateral sacral**, **superior gluteal** (largest; leaves above the piriformis).
+# Anterior division (visceral and parietal)
+- **Umbilical artery** (patent part → **superior vesical** arteries; obliterated part → medial umbilical ligament).
+- **Obturator** (through the obturator canal; may arise from the inferior epigastric: abnormal obturator artery, "corona mortis").
+- **Inferior vesical** (male) / **vaginal** (female), **uterine** (female), **middle rectal**.
+- **Internal pudendal** and **inferior gluteal** (terminal branches, below the piriformis).
+# Relations
+- Front: **ureter**; behind: internal iliac vein, lumbosacral trunk, sacroiliac joint; laterally: external iliac vein, obturator nerve.
+# Clinical significance
+- **Internal iliac ligation or embolisation** to control postpartum or pelvic fracture bleeding (collaterals keep organs alive).
+- **Corona mortis**: an abnormal obturator vessel crossing the superior pubic ramus, injured in hernia and pelvic surgery.
+? Name the branches of the posterior division of the internal iliac artery. = Iliolumbar, lateral sacral and superior gluteal arteries.
+? What does the patent part of the umbilical artery give? = The superior vesical arteries.
+! The "corona mortis" is an abnormal… = Obturator artery from the inferior epigastric | Superior gluteal artery | Uterine artery | Median sacral artery = It crosses the superior pubic ramus.
+-> pelvis
+
+@ 45
+# Perineum
+- Diamond-shaped region below the pelvic diaphragm, bounded by the **pubic symphysis**, **ischiopubic rami**, **ischial tuberosities**, **sacrotuberous ligaments** and **coccyx**.
+- A line between the **ischial tuberosities** divides it into the **urogenital triangle** (front) and the **anal triangle** (back).
+# Layers of the urogenital triangle (from skin)
+- Skin → superficial fat → **membranous layer (Colles fascia)** → **superficial perineal pouch** → **perineal membrane** → **deep perineal pouch** → pelvic diaphragm.
+# Anal triangle
+- Anal canal, external anal sphincter, **ischioanal fossae** (fat), **pudendal canal**.
+# Perineal body
+- At the centre between the two triangles: attachment of the external anal sphincter, bulbospongiosus, superficial and deep transverse perineal muscles, levator ani.
+# Vessels and nerves
+- **Internal pudendal** artery and **pudendal nerve (S2–S4)**: inferior rectal, perineal and dorsal nerve of penis or clitoris.
+# Clinical significance
+- Obstetric tears and episiotomy; perineal abscess; urine extravasation; pudendal block.
+? What line divides the perineum into two triangles? = The line between the ischial tuberosities.
+? Which nerve supplies the perineum? = The pudendal nerve (S2–S4).
+! The membranous layer of superficial fascia of the perineum is called… = Colles fascia | Scarpa fascia | Buck fascia | Denonvilliers fascia = It continues with the Scarpa fascia on the abdominal wall.
+-> pelvis
