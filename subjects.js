@@ -101,6 +101,18 @@ window.SUBJECTS = {
   "about": "Lectures 1 to 8 and the practical case studies.",
   "term": "y2s1"
  },
+ "anat1": {
+  "name": "Anatomy",
+  "term": "y1s1",
+  "groups": {
+   "ya1": "Exam topics I: embryology and joints",
+   "ya2": "Exam topics II: back, thoracic wall and upper limb",
+   "ya3": "Exam topics III: abdominal wall and lower limb"
+  },
+  "source": "Covers",
+  "said": "The topic list",
+  "about": "All 180 final exam topics of the first semester (academic year 2026–2027 list), one page each: embryology and joints, the back, thoracic wall and upper limb, the abdominal wall and lower limb. The explanations come from standard anatomy, not from the lectures: check details with your own course."
+ },
  "biochem1": {
   "name": "Biochemistry",
   "term": "y1s1",

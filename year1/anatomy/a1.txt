@@ -1,0 +1,997 @@
+@ 1
+# Ontogeny
+- **Ontogeny**: the development of an individual from **fertilisation** to death (phylogeny is the evolution of the species).
+# Prenatal periods
+- **Pre-embryonic** (germinal) period: weeks **1–2**: fertilisation, cleavage, implantation, bilaminar disc.
+- **Embryonic** period: weeks **3–8**: gastrulation, neurulation, **organogenesis**; the most sensitive time for **teratogens** (major malformations).
+- **Fetal** period: week **9 to birth**: growth and maturation of organs.
+- Pregnancy lasts about **38 weeks from fertilisation** (40 weeks, 280 days, from the last menstrual period).
+# Postnatal periods
+- Neonatal (first 28 days), infancy (to 1 year), childhood, puberty and adolescence, adulthood, senescence.
+* Gestational age counted by obstetricians starts at the last menstrual period, about 2 weeks before fertilisation.
+? Which period is most sensitive to teratogens? = The embryonic period (weeks 3–8), during organogenesis.
+? When does the fetal period start? = At the beginning of week 9.
+! Organogenesis mainly takes place in… = Weeks 3–8 | Weeks 1–2 | Weeks 9–12 | The third trimester = The embryonic period.
+
+@ 2
+# Reproduction
+- **Sexual reproduction** joins two **haploid gametes** (23 chromosomes) to form a **diploid zygote** (46): genetic variety by **meiosis** (crossing-over, independent assortment) and fertilisation.
+- **Gametogenesis**: spermatogenesis in the **testis**, oogenesis in the **ovary**.
+# Meiosis
+- **Meiosis I** (reduction division): homologous chromosomes pair (synapsis), exchange segments (**crossing-over**) and separate: 2 cells with 23 double-chromatid chromosomes.
+- **Meiosis II**: sister chromatids separate (like mitosis): 4 haploid cells.
+- **Non-disjunction** gives gametes with 22 or 24 chromosomes → trisomy or monosomy.
+# Human reproduction
+- Internal fertilisation in the **ampulla of the uterine tube**; implantation in the uterus; placental (viviparous) development.
+? What does meiosis I separate? = Homologous chromosomes (reduction division).
+? Where does fertilisation normally take place? = In the ampulla of the uterine tube.
+! Crossing-over takes place in… = Prophase of meiosis I | Meiosis II | Mitosis | Fertilisation = Exchange between homologous chromosomes.
+
+@ 3
+# Primordial germ cells
+- Appear in the **2nd–3rd week** in the wall of the **yolk sac** near the **allantois** (from the epiblast).
+- **Migrate** by amoeboid movement along the **dorsal mesentery of the hindgut** to the **genital ridges** (weeks 4–6).
+- On arrival they induce the formation of the **gonad** (indifferent gonad); without them the gonad does not develop.
+# Fate
+- In the male: become **spermatogonia** (enclosed in sex cords, wait until puberty).
+- In the female: become **oogonia**, which enter meiosis before birth.
+# Clinical significance
+- Germ cells that stray from the route can form **teratomas** (e.g. **sacrococcygeal teratoma**, the commonest tumour in newborns), with tissues of all three germ layers.
+? Where do primordial germ cells first appear? = In the wall of the yolk sac near the allantois.
+? What tumour can stray germ cells form? = A teratoma (e.g. sacrococcygeal teratoma).
+! Primordial germ cells reach the gonad by migrating along… = The dorsal mesentery of the hindgut | The umbilical cord | The neural tube | The ventral mesentery = They arrive at the genital ridges in weeks 4–6.
+
+@ 4
+# Spermatogenesis
+- In the **seminiferous tubules** from **puberty** to old age; takes about **64–74 days**; continuous.
+- **Spermatogonia** (type A dark: stem cells; type A pale; type B) divide by mitosis at the basal compartment.
+- Type B → **primary spermatocytes** (46, 4n DNA) → **meiosis I** → **secondary spermatocytes** (23, 2n DNA, short-lived) → **meiosis II** → **spermatids** (23, 1n).
+- One primary spermatocyte gives **4 spermatids**; cells stay joined by **cytoplasmic bridges** (synchronised development).
+# Regulation
+- **FSH** acts on **Sertoli cells** (ABP, inhibin); **LH** on **Leydig cells** (testosterone); temperature about 2–3 °C below body temperature.
+* Cryptorchidism (undescended testis) impairs spermatogenesis because of higher temperature.
+? How many spermatids come from one primary spermatocyte? = Four.
+? How long does spermatogenesis take? = About 64–74 days.
+! Which cell completes meiosis I in spermatogenesis? = Primary spermatocyte | Spermatogonium | Spermatid | Spermatozoon = It gives two secondary spermatocytes.
+
+@ 5
+# Spermiogenesis
+- The change of a round **spermatid** into a **spermatozoon** without division:
+- **Golgi phase**: acrosomal vesicle forms.
+- **Cap phase**: the acrosome covers the front of the nucleus.
+- **Acrosome phase**: nucleus condenses (histones replaced by **protamines**), flagellum grows from the distal centriole, mitochondria gather around the middle piece.
+- **Maturation phase**: excess cytoplasm shed as **residual bodies**, phagocytosed by Sertoli cells.
+# Spermiation
+- Release of mature spermatozoa from Sertoli cells into the lumen of the tubule; they are not yet motile (gain motility in the **epididymis**).
+# Blood–testis barrier
+- **Tight junctions between Sertoli cells** divide the epithelium into a **basal compartment** (spermatogonia) and an **adluminal compartment** (spermatocytes, spermatids).
+- Protects haploid cells, which are **antigenically foreign**, from the immune system; damage (trauma, vasectomy) → **antisperm antibodies**, infertility.
+? What is spermiogenesis? = The transformation of spermatids into spermatozoa, without cell division.
+? What forms the blood–testis barrier? = Tight junctions between neighbouring Sertoli cells.
+! Where do sperm become motile? = In the epididymis | In the seminiferous tubule | In the rete testis | In the prostate = Final maturation continues in the female tract (capacitation).
+
+@ 6
+# Structure of the spermatozoon
+- Length about **60 µm**.
+- **Head** (about 5 µm): condensed **haploid nucleus** and the **acrosome** (cap with enzymes: **hyaluronidase**, **acrosin**).
+- **Neck**: proximal centriole (becomes the zygote's centrosome).
+- **Middle piece**: **mitochondrial sheath** (energy for movement) around the axoneme.
+- **Principal piece** and **end piece**: the flagellum with the **9 + 2 axoneme** and outer dense fibres.
+# Characteristics
+- Forward speed about 2–3 mm/min; survive about **3–5 days** in the female tract (fertile for about 48 h); the oocyte about 24 h.
+- Normal semen (WHO): volume **≥1.5 mL**, concentration **≥15 million/mL**, progressive motility ≥32%, normal forms ≥4%.
+- Male mitochondria are destroyed after fertilisation: **mitochondrial DNA comes from the mother**.
+% Sperm concentration (WHO lower limit) | 15 million/mL
+% Semen volume (lower limit) | 1.5 mL
+? What does the acrosome contain? = Enzymes such as hyaluronidase and acrosin for penetrating the oocyte coats.
+? Which part of the sperm holds the mitochondria? = The middle piece.
+! Immotile cilia and sperm (Kartagener syndrome) are due to a defect of… = Dynein arms of the axoneme | The acrosome | The nucleus | The mitochondrial sheath = The 9 + 2 axoneme cannot beat.
+
+@ 7
+# Oogenesis
+- **Oogonia** multiply by mitosis in the fetal ovary (peak about **7 million** at 5 months), then many degenerate (**atresia**).
+- Before birth all oogonia become **primary oocytes**, which start **meiosis I** and stop in **prophase I (diplotene)**.
+- At birth about **1–2 million**; at puberty about **400 000**; only about **400–500 ovulate** in a lifetime.
+# Dictyotene
+- The long **arrest in diplotene** of prophase I (dictyotene stage): from fetal life up to **12–50 years**, kept by **OMI (oocyte maturation inhibitor)** and cAMP from follicle cells.
+- **Meiosis I** completes just before **ovulation** (LH surge) → **secondary oocyte** + first polar body.
+- **Meiosis II** stops at **metaphase II** and completes only if **fertilisation** occurs → ovum + second polar body.
+* The long arrest explains why the risk of non-disjunction (e.g. trisomy 21) rises with maternal age.
+% Oogonia at 5 months of fetal life | about 7 million
+% Oocytes at birth | about 1–2 million
+% Ovulated in a lifetime | about 400–500
+? In which stage are primary oocytes arrested until puberty? = Diplotene of prophase I (dictyotene).
+? When is meiosis II completed? = Only at fertilisation.
+! A secondary oocyte at ovulation is arrested in… = Metaphase II | Prophase I | Anaphase I | Telophase II = It completes meiosis II if fertilised.
+
+@ 8
+# Follicle stages
+- **Primordial follicle**: primary oocyte with one layer of **flat** follicular cells.
+- **Primary follicle**: follicular cells become **cuboidal** (unilaminar, then **multilaminar** granulosa); the **zona pellucida** (glycoproteins ZP1–ZP3) forms around the oocyte; theca begins.
+- **Secondary (antral) follicle**: fluid spaces join into an **antrum** with follicular fluid; **theca interna** (vascular, makes androgens → oestrogens in granulosa) and **theca externa** (fibrous).
+- **Mature (Graafian, tertiary) follicle**: about **20–25 mm**, the oocyte on a mound of granulosa (**cumulus oophorus**), surrounded by the **corona radiata**; bulges on the ovary surface.
+# Selection
+- Each cycle a group of follicles is recruited (FSH); one **dominant follicle** usually reaches ovulation, the rest undergo **atresia**.
+# Hormonal cooperation
+- **Two-cell theory**: **LH → theca** cells make androgens; **FSH → granulosa** cells convert them to **oestradiol** (aromatase).
+? What is the zona pellucida? = A glycoprotein coat around the oocyte, formed in the primary follicle.
+? What does the theca interna produce? = Androgens, which granulosa cells convert to oestrogens.
+! A follicle with a fluid-filled antrum is a… = Secondary (antral) follicle | Primordial follicle | Unilaminar primary follicle | Corpus albicans = The antrum forms from merging fluid spaces.
+
+@ 9
+# The ovarian cycle
+- About **28 days**, from puberty to menopause.
+- **Follicular phase** (days 1–14): **FSH** recruits follicles; the dominant follicle makes rising **oestradiol**; variable in length.
+- **Ovulation** (about day **14**): triggered by the **LH surge** (positive feedback of high oestradiol).
+- **Luteal phase** (days 15–28): fixed about **14 days**: the **corpus luteum** makes **progesterone** and oestrogen.
+# Oocyte changes in the cycle
+- In the follicular phase the primary oocyte grows; with the LH surge it **completes meiosis I** (first polar body) and arrests in **metaphase II** as a secondary oocyte.
+# Hormones
+- **GnRH** (hypothalamus, pulsatile) → FSH and LH (anterior pituitary) → ovarian steroids → feedback.
+- **Inhibin** from granulosa lowers FSH.
+? What triggers ovulation? = The LH surge.
+? Which phase of the cycle has a fixed length? = The luteal phase (about 14 days).
+! The dominant follicle grows mainly under the influence of… = FSH | Progesterone | Prolactin | hCG = LH is needed later for ovulation.
+
+@ 10
+# Endometrial (menstrual) cycle
+- **Menstrual phase** (days **1–4/5**): fall of progesterone → spasm of **spiral arteries** → ischaemia → shedding of the **functional layer** (**stratum functionale**); about 35 mL of blood.
+- **Proliferative phase** (days **5–14**): **oestrogen** rebuilds the functional layer from the **basal layer**: straight glands, growing stroma and spiral arteries.
+- **Secretory phase** (days **15–28**): **progesterone** from the corpus luteum: coiled glands full of **glycogen**, oedematous stroma, coiled spiral arteries: ready for **implantation** (window about days 20–24).
+# Layers
+- **Stratum basale**: kept at menstruation; regenerates the endometrium (straight arteries).
+- **Stratum functionale** (compactum and spongiosum): shed each month; supplied by **spiral arteries**.
+# If pregnancy occurs
+- **hCG** from the trophoblast keeps the corpus luteum → progesterone → the endometrium becomes the **decidua**.
+? Which hormone drives the proliferative phase? = Oestrogen.
+? Which layer of the endometrium is not shed? = The stratum basale.
+! Glands become coiled and secrete glycogen in the… = Secretory phase | Proliferative phase | Menstrual phase | Follicular phase only = Under progesterone from the corpus luteum.
+
+@ 11
+# Ovulation
+- About **day 14**, **14 days before the next period**; 24–36 hours after the start of the **LH surge**.
+- The mature follicle bulges (**stigma**); collagenase and prostaglandins break the wall; the **secondary oocyte** with the **corona radiata** and cumulus is released and caught by the **fimbriae** of the uterine tube.
+- Signs: rise of basal body temperature (about 0.3–0.5 °C, progesterone), clear stretchy cervical mucus, **mittelschmerz** (mid-cycle pain).
+# Corpus luteum
+- The remaining granulosa and theca cells, under **LH**, become **lutein cells** (yellow, lipid-rich): granulosa lutein → **progesterone**; theca lutein → androgens and oestrogens.
+- Without pregnancy it lives about **10–14 days** (**corpus luteum of menstruation**) → regresses to a white scar: **corpus albicans**.
+- With pregnancy, **hCG** keeps it (**corpus luteum of pregnancy**) for about **3–4 months** until the placenta takes over progesterone production.
+? How long does the corpus luteum last without pregnancy? = About 10–14 days.
+? What keeps the corpus luteum alive in pregnancy? = hCG from the trophoblast.
+! The scar left by a regressed corpus luteum is the… = Corpus albicans | Corpus haemorrhagicum | Stigma | Cumulus oophorus = A white fibrous body.
+
+@ 12
+# Sperm selection in natural conception
+- About **200–300 million** sperm are deposited in the vagina; only about **200** reach the ampulla; one fertilises the oocyte.
+# Barriers and filters
+- **Vagina**: acidic pH kills many sperm (semen buffers it briefly).
+- **Cervical mucus**: thin and aligned at ovulation (oestrogen) lets motile normal sperm through; thick at other times (progesterone); cervical crypts act as **reservoirs**.
+- **Uterus**: contractions transport sperm; immune cells remove many.
+- **Uterotubal junction**: narrow; selects motile sperm with normal morphology.
+- **Isthmus of the tube**: sperm bind the epithelium, wait and are released gradually (capacitation).
+- **Chemotaxis and thermotaxis** guide sperm toward the oocyte (progesterone, temperature gradient).
+# Meaning
+- These steps select sperm with good motility, morphology and DNA, unlike assisted techniques such as **ICSI** that bypass them.
+% Sperm deposited | about 200–300 million
+% Reaching the ampulla | about 200
+? Why is cervical mucus easy to cross at ovulation? = Oestrogen makes it thin, watery and aligned.
+? Which narrow passage selects motile sperm before the tube? = The uterotubal junction.
+! Which technique bypasses natural sperm selection? = ICSI | Natural conception | Timed intercourse | Cervical mucus testing = The sperm is injected directly into the oocyte.
+
+@ 13
+# Capacitation
+- A period of conditioning of sperm in the **female tract** (mainly the uterine tube), about **7 hours**.
+- **Cholesterol** and glycoproteins are removed from the sperm membrane over the acrosome; the membrane becomes more fluid; calcium enters.
+- Result: **hyperactivated motility** and the ability to undergo the acrosome reaction.
+- Sperm from the epididymis cannot fertilise until capacitated (IVF uses capacitating media).
+# Acrosome reaction
+- Triggered when the sperm binds the **zona pellucida** (**ZP3**) after passing the corona radiata.
+- The outer acrosomal membrane fuses with the plasma membrane; **acrosin**, hyaluronidase and other enzymes are released to digest a path through the **zona pellucida**.
+# Order of events
+- Capacitation → crossing the **corona radiata** (hyaluronidase, tail movement) → binding **ZP3** → **acrosome reaction** → crossing the zona → fusion with the oocyte membrane.
+? Where does capacitation take place? = In the female genital tract, mainly the uterine tube.
+? What triggers the acrosome reaction? = Binding of the sperm to the zona pellucida protein ZP3.
+! During capacitation the sperm loses… = Cholesterol and glycoproteins over the acrosome | Its nucleus | Its flagellum | Its mitochondria = The membrane becomes able to fuse.
+
+@ 14
+# Fertilisation
+- In the **ampulla** of the uterine tube, within about **24 hours** of ovulation.
+- **Phases**: penetration of the **corona radiata** → penetration of the **zona pellucida** (acrosome reaction) → **fusion** of the sperm and oocyte membranes.
+- **Block to polyspermy**: fast (membrane depolarisation) and slow: **cortical reaction**: cortical granules release enzymes that change the zona (**zona reaction**: ZP3 inactivated).
+- The oocyte **completes meiosis II** (second polar body); male and female **pronuclei** form, replicate DNA, membranes dissolve: **zygote** (46 chromosomes).
+# Results
+- Restores the **diploid** number; determines **chromosomal sex** (X or Y sperm); starts **cleavage**; genetic variation.
+# Anomalies
+- **Polyspermy** (two sperm) → **triploidy** (69, lethal, or partial mole); **diandry/digyny**.
+- **Non-disjunction** → trisomy, monosomy.
+- **Ectopic fertilisation** and implantation (tube, ovary, abdomen).
+- **Complete hydatidiform mole**: empty ovum fertilised (46,XX paternal); **partial mole**: triploid.
+? What prevents polyspermy? = Membrane depolarisation and the cortical (zona) reaction.
+? What decides the chromosomal sex of the embryo? = Whether the sperm carries an X or a Y chromosome.
+! Fertilisation of one oocyte by two sperm causes… = Triploidy | Trisomy 21 | Monosomy X | Twins = 69 chromosomes, usually lethal.
+
+@ 15
+# Cleavage
+- Rapid **mitotic divisions** of the zygote without growth: cells (**blastomeres**) get smaller; the whole stays inside the **zona pellucida**.
+- 2-cell stage about **30 hours** after fertilisation; 4 cells about 40 h; **morula** (12–32 cells) at about **3 days**, entering the uterus.
+- **Compaction** (8-cell stage): blastomeres flatten and join tightly (E-cadherin).
+# Morula and blastocyst
+- Morula: **inner cell mass** (embryoblast → embryo) and **outer cell mass** (→ trophoblast).
+- Fluid enters (day 4): **blastocyst** with a cavity (**blastocoele**), **embryoblast** at one pole and **trophoblast** around.
+- The **zona pellucida disappears** (hatching, day 5) so the blastocyst can implant (day 6).
+# Clinical significance
+- Splitting of the early embryo gives **monozygotic twins**.
+- **Preimplantation genetic testing** (IVF) removes one or a few cells at this stage.
+? What is a morula? = The solid ball of 12–32 blastomeres about 3 days after fertilisation.
+? What does the inner cell mass become? = The embryo (embryoblast).
+! Why must the zona pellucida disappear before implantation? = So the trophoblast can attach to the endometrium | To start cleavage | To block polyspermy | To form the amnion = Hatching occurs about day 5.
+
+@ 16
+# Implantation
+- Begins about **day 6**, usually in the **posterior wall of the body of the uterus**, during the secretory phase.
+- The **embryonic pole** of the blastocyst attaches; the **trophoblast** divides into the inner **cytotrophoblast** and the outer **syncytiotrophoblast**, which invades the endometrium.
+- By **day 10–12** the blastocyst is fully buried (**interstitial implantation**); a fibrin plug then the epithelium closes the defect.
+- Syncytiotrophoblast makes **hCG** (basis of pregnancy tests).
+# Decidual reaction
+- Endometrial stromal cells swell with **glycogen and lipids** (decidual cells), under progesterone: nutrition for the embryo and control of invasion.
+- **Decidua basalis** (under the embryo: maternal part of the placenta), **decidua capsularis** (over it), **decidua parietalis** (rest of the uterus).
+# Anomalies
+- **Ectopic pregnancy**: most in the **uterine tube** (ampulla): rupture with bleeding; also ovary, abdomen, cervix.
+- **Placenta praevia**: implantation near or over the internal os: painless bleeding late in pregnancy.
+- Excessive invasion: **placenta accreta/increta/percreta**.
+? Which layer of the trophoblast invades the endometrium and makes hCG? = The syncytiotrophoblast.
+? Where is the most common site of ectopic pregnancy? = The uterine tube (ampulla).
+! The decidua under the implanted embryo is the… = Decidua basalis | Decidua capsularis | Decidua parietalis | Chorion laeve = It forms the maternal part of the placenta.
+
+@ 17
+# Second week: "week of twos"
+- Two trophoblast layers, two layers of the embryonic disc, two cavities (amnion and yolk sac), two layers of extraembryonic mesoderm.
+# Evolution of the trophoblast
+- **Day 8**: cytotrophoblast (cellular) and **syncytiotrophoblast** (multinucleate, invasive).
+- **Days 9–11**: **lacunae** appear in the syncytiotrophoblast (lacunar stage); it erodes maternal **sinusoids** and glands → maternal blood fills the lacunae: **uteroplacental circulation** begins (day 11–12).
+- **Day 13**: cytotrophoblast pushes columns into the syncytium: **primary villi**.
+# Extraembryonic mesoderm and coelom
+- Extraembryonic mesoderm fills the space between trophoblast and amnion/yolk sac; spaces merge into the **extraembryonic coelom** (**chorionic cavity**).
+- It splits into **somatic** (lining trophoblast and amnion) and **splanchnic** (covering the yolk sac) layers.
+- **Chorion** = trophoblast + extraembryonic somatic mesoderm; the **connecting stalk** (future umbilical cord) links embryo and chorion.
+? When does the uteroplacental circulation begin? = About day 11–12, when lacunae fill with maternal blood.
+? What forms primary villi? = Cytotrophoblast columns covered by syncytiotrophoblast (day 13).
+! The chorion is formed by trophoblast and… = Extraembryonic somatic mesoderm | Endoderm | Amnion | Splanchnic mesoderm of the yolk sac = The connecting stalk joins it to the embryo.
+
+@ 18
+# Embryonic disc in the second week
+- **Day 8**: the embryoblast splits into the **epiblast** (tall columnar, dorsal) and **hypoblast** (cuboidal, ventral): **bilaminar disc**.
+- **Amniotic cavity** appears inside the epiblast; amnioblasts line it.
+- **Hypoblast** cells line the blastocyst cavity: **Heuser's membrane** → **primary (exocoelomic) yolk sac** (day 9); later a smaller **secondary (definitive) yolk sac** (day 13).
+- **Prechordal plate**: a thickening of hypoblast at the future **cranial** end: first sign of the cranio-caudal axis; later part of the oropharyngeal membrane.
+# Fate
+- The **epiblast** forms **all three germ layers** of the embryo in week 3; the hypoblast is replaced by endoderm.
+? Which layer of the bilaminar disc gives rise to the whole embryo? = The epiblast.
+? What is the prechordal plate? = A hypoblast thickening marking the future cranial end.
+! The amniotic cavity forms within the… = Epiblast | Hypoblast | Syncytiotrophoblast | Extraembryonic mesoderm = Amnioblasts line it.
+
+@ 19
+# Gastrulation (week 3)
+- Formation of the **three germ layers** (ectoderm, mesoderm, endoderm) from the epiblast; sets the body axes.
+- **Primitive streak** appears (day 15) on the epiblast at the caudal end, with the **primitive node** and **primitive pit** at its cranial tip.
+- Epiblast cells move to the streak and **invaginate**: the first replace the hypoblast → **endoderm**; the next spread between → **intraembryonic mesoderm**; those left on the surface → **ectoderm**.
+- Mesoderm spreads everywhere except at the **oropharyngeal** (buccopharyngeal) and **cloacal membranes**, where ectoderm and endoderm stay in contact.
+# Regression of the streak
+- The streak shrinks and disappears by the end of week 4.
+# Clinical significance
+- Remnants → **sacrococcygeal teratoma**.
+- Disturbed gastrulation → **caudal dysgenesis (sirenomelia)**; laterality defects (situs inversus) from abnormal node signalling.
+- Very sensitive to teratogens (alcohol → holoprosencephaly).
+? Which structure starts gastrulation? = The primitive streak (day 15).
+? Where is there no mesoderm between ectoderm and endoderm? = At the oropharyngeal and cloacal membranes.
+! Persistence of the primitive streak may cause a… = Sacrococcygeal teratoma | Cleft lip | Spina bifida occulta only | Polydactyly = Pluripotent cells remain.
+
+@ 20
+# Notochord
+- Cells from the **primitive node** migrate cranially in the midline to the **prechordal plate**: **notochordal (head) process**.
+- It becomes a hollow canal, fuses with the endoderm (temporary **neurenteric canal** linking amnion and yolk sac), then folds off as a solid rod: the **definitive notochord** (end of week 3–4).
+# Roles
+- The **primary axis** of the embryo; induces the overlying ectoderm to form the **neural plate** (neurulation); signals (sonic hedgehog) to somites → **sclerotome**.
+- Around it the **vertebral bodies** form.
+# Fate
+- Disappears where the vertebral bodies form; persists as the **nucleus pulposus** of the intervertebral discs.
+# Clinical significance
+- **Chordoma**: a tumour of notochord remnants (skull base, sacrum).
+? What does the notochord induce? = The neural plate in the overlying ectoderm.
+? What remains of the notochord in the adult? = The nucleus pulposus of the intervertebral discs.
+! A tumour of notochord remnants is a… = Chordoma | Teratoma | Neuroblastoma | Meningioma = It occurs at the skull base or sacrum.
+
+@ 21
+# Neurulation (weeks 3–4)
+- The notochord induces the ectoderm to thicken into the **neural plate** (neuroectoderm).
+- The edges rise as **neural folds** with a **neural groove** between them; the folds meet and fuse first at the **cervical region** (day 22) and zip cranially and caudally.
+- The **neural tube** stays open at the **cranial neuropore** (closes day **25**) and **caudal neuropore** (day **27–28**).
+- Neural tube → **brain** (cranial part) and **spinal cord**.
+# Neural crest
+- Cells at the edges of the folds detach and migrate: **spinal and autonomic ganglia**, Schwann cells, **melanocytes**, **adrenal medulla**, meninges (pia, arachnoid), facial bones and cartilages, odontoblasts, parts of the heart (aorticopulmonary septum).
+# Clinical significance
+- Failure of closure: **anencephaly** (cranial), **spina bifida** (caudal: occulta, meningocele, **myelomeningocele**), raised **alpha-fetoprotein**.
+- **Folic acid** before conception reduces neural tube defects.
+- Neural crest disorders: Hirschsprung disease, neurofibromatosis.
+% Cranial neuropore closes | day 25
+% Caudal neuropore closes | day 27–28
+? When does the caudal neuropore close? = About day 27–28.
+? Name three neural crest derivatives. = Spinal ganglia, melanocytes, adrenal medulla (also Schwann cells, facial bones).
+! Which vitamin reduces the risk of neural tube defects? = Folic acid | Vitamin A | Vitamin D | Vitamin K = Taken before conception and in early pregnancy.
+
+@ 22
+# Intraembryonic mesoderm
+- On each side of the notochord: **paraxial**, **intermediate** and **lateral plate** mesoderm.
+# Somites
+- Paraxial mesoderm segments into **somitomeres** and then **somites** from day **20**, cranial to caudal, about **3 per day**; **42–44 pairs** (later some disappear: 4 occipital, 8 cervical, 12 thoracic, 5 lumbar, 5 sacral, 8–10 coccygeal).
+- The number of somites is used to **date the embryo** in week 4–5.
+# Differentiation
+- **Sclerotome** (ventromedial): surrounds the notochord and neural tube → **vertebrae**, ribs.
+- **Dermomyotome**: **dermatome** → dermis of the back; **myotome** → skeletal muscles: **epimere** (epaxial: back muscles, dorsal rami) and **hypomere** (hypaxial: body wall and limb muscles, ventral rami).
+- Each somite keeps its own **spinal nerve** (segmental innervation).
+% Somite pairs | 42–44
+% First somites | day 20
+? What does the sclerotome form? = Vertebrae and ribs.
+? Which muscles come from the epimere? = The deep (intrinsic) back muscles, supplied by dorsal rami.
+! Somites develop from the… = Paraxial mesoderm | Intermediate mesoderm | Lateral plate mesoderm | Endoderm = They form on each side of the neural tube.
+
+@ 23
+# Angiogenesis
+- **Vasculogenesis**: new vessels from mesodermal **angioblasts** that form **blood islands** (day 17) first in the wall of the **yolk sac**, then in the chorion, connecting stalk and embryo.
+- The outer cells of blood islands → **endothelium**; inner cells → primitive **blood cells** (first haematopoiesis in the yolk sac, then liver, spleen, bone marrow).
+- **Angiogenesis** (in the strict sense): sprouting of new vessels from existing ones (VEGF).
+- The heart starts beating about **day 21–22**: the first functioning organ.
+# Intraembryonic coelom
+- Spaces in the **lateral plate mesoderm** join into a horseshoe-shaped cavity, splitting it into **somatic (parietal)** and **splanchnic (visceral)** layers.
+- The bend in front becomes the **pericardial cavity**; the side limbs → **pericardioperitoneal canals** (→ pleural cavities) and the **peritoneal cavity**.
+- At first it opens into the extraembryonic coelom.
+? Where do blood islands first appear? = In the mesoderm of the yolk sac wall (day 17).
+? Which mesoderm layer covers the gut? = The splanchnic (visceral) layer of lateral plate mesoderm.
+! When does the embryonic heart begin to beat? = About day 21–22 | Day 8 | Week 8 | Week 12 = It is the first organ to function.
+
+@ 24
+# Ectoderm derivatives
+- **Surface ectoderm**: **epidermis**, hair, nails, skin glands, **mammary glands**, enamel, lens, inner ear, anterior pituitary.
+- **Neuroectoderm**: brain, spinal cord, retina, posterior pituitary, pineal gland.
+- **Neural crest**: peripheral ganglia, Schwann cells, melanocytes, adrenal medulla, facial skeleton.
+# Mesoderm derivatives
+- **Paraxial**: somites → vertebrae, skeletal muscle, dermis.
+- **Intermediate**: **kidneys, gonads** and their ducts.
+- **Lateral plate**: somatic → body wall, limb bones and connective tissue, parietal serosa; splanchnic → gut wall muscle, heart, visceral serosa, blood vessels.
+# Endoderm derivatives
+- **Epithelium** of the gut, liver, pancreas, respiratory tract, bladder, urethra, thyroid, parathyroids, thymus, tympanic cavity.
+# Segmental units
+- **Dermatome**: area of skin supplied by one spinal nerve (and the somite part giving dermis).
+- **Myotome**: muscles supplied by one spinal segment.
+- **Neuromere**: segment of the neural tube (spinal nerve segment).
+- **Visceral metamere** (splanchnotome): the segmental part of viscera supplied by one segment: explains **referred pain**.
+? Which germ layer forms the kidneys? = Intermediate mesoderm.
+? What is a dermatome? = The area of skin supplied by one spinal nerve.
+! The epithelium of the respiratory tract comes from… = Endoderm | Ectoderm | Paraxial mesoderm | Neural crest = Its muscles and cartilage come from mesoderm.
+
+@ 25
+# The fetal period (week 9 to birth)
+- **Growth** of the body and **maturation** of tissues and organs; few new structures.
+- The head grows slowly compared with the body: at the 3rd month the head is about **half** of the crown–rump length; at birth about **a quarter** of the total length.
+- **Length**: crown–rump length (CRL) in early pregnancy; crown–heel later. Weight gain mostly in the last 2 months.
+# Landmarks
+- **Month 3**: face more human, eyes in front, external genitalia recognisable (week 12), primary ossification centres.
+- **Month 4–5**: fetal movements felt (**quickening**, weeks 16–20), **lanugo**, **vernix caseosa**.
+- **Month 6**: wrinkled skin, **surfactant** begins (week 24): **viability** about 22–24 weeks with intensive care.
+- **Months 7–9**: subcutaneous fat, surfactant matures, testes descend.
+- Term baby: about **50 cm**, **3000–3500 g**.
+# Dating
+- Gestational age by the **last menstrual period** (280 days) and early **ultrasound** (CRL).
+% Term length | about 50 cm
+% Term weight | about 3000–3500 g
+% Viability | about 22–24 weeks
+? What happens to head proportion in the fetal period? = The head becomes smaller relative to the body.
+? When does surfactant production begin? = Around week 24.
+! Fetal movements are first felt by the mother at about… = 16–20 weeks | 8 weeks | 28 weeks | 36 weeks = Called quickening.
+
+@ 26
+# Yolk sac
+- The **primary yolk sac** (week 2) is replaced by the smaller **secondary yolk sac** (day 13), lined by endoderm and splanchnic mesoderm.
+- With folding, part is taken into the embryo as the **primitive gut**; the rest stays outside connected by the **vitelline (omphalomesenteric) duct**.
+- Roles: transfers nutrients early; **first blood islands** and blood cells; **primordial germ cells** in its wall.
+- Normally the duct regresses (weeks 5–6).
+# Clinical: vitelline duct remnants
+- **Meckel's diverticulum**: "rule of 2s": about **2%** of people, about **60 cm (2 feet)** from the ileocaecal valve, about 5 cm long, may contain gastric or pancreatic tissue (bleeding, inflammation).
+- Vitelline fistula (umbilicus to ileum), cyst, fibrous cord.
+# Allantois
+- A small diverticulum from the yolk sac (hindgut) into the connecting stalk (day 16); blood vessels in its wall become the **umbilical vessels**.
+- Its proximal part becomes the **urachus** → **median umbilical ligament**.
+- **Urachal anomalies**: patent urachus (urine from the umbilicus), cyst, sinus.
+? What does the vitelline duct remnant form? = Meckel's diverticulum.
+? What does the allantois become in the adult? = The urachus, then the median umbilical ligament.
+! Urine leaking from the umbilicus in a newborn suggests… = Patent urachus | Meckel's diverticulum | Omphalocele | Gastroschisis = The allantois remnant stayed open.
+
+@ 27
+# Amnion
+- A thin membrane forming the **amniotic cavity**, from **epiblast** cells (amnioblasts) with somatic mesoderm.
+- With folding it surrounds the whole embryo and covers the **umbilical cord**; about week 8–12 it fuses with the chorion (**amniochorionic membrane**), obliterating the chorionic cavity.
+# Amniotic fluid
+- Volume: about 30 mL at 10 weeks, 350 mL at 20 weeks, **800–1000 mL** at 37 weeks.
+- From maternal plasma early, then mostly **fetal urine**; removed by **fetal swallowing** and absorption by the gut; renewed every few hours.
+- Roles: free movement and muscle development, **lung development**, protection from injury and infection, constant temperature, prevents adhesions.
+- **Oligohydramnios** (below 400 mL): kidney agenesis, urinary obstruction → lung hypoplasia, limb deformities (**Potter sequence**).
+- **Polyhydramnios** (above 2 L): oesophageal atresia, anencephaly, maternal diabetes.
+- **Amniocentesis** (weeks 15–18): karyotype, alpha-fetoprotein, lung maturity.
+# Chorionic plate
+- The part of the chorion facing the fetus at the placenta: amnion, chorionic mesoderm with the umbilical (chorionic) vessels and the cytotrophoblast and syncytiotrophoblast layer; the villi hang from it into the intervillous space.
+% Amniotic fluid at term | 800–1000 mL
+% Oligohydramnios | below about 400 mL
+% Polyhydramnios | above about 2000 mL
+? What is the main source of amniotic fluid in late pregnancy? = Fetal urine.
+? Name a cause of polyhydramnios. = Oesophageal atresia (also anencephaly, maternal diabetes).
+! Oligohydramnios with lung hypoplasia suggests… = Bilateral renal agenesis | Oesophageal atresia | Anencephaly | Maternal diabetes = Potter sequence: no fetal urine.
+
+@ 28
+# The human placenta
+- **Discoid**: disc 15–25 cm wide, about 3 cm thick, about **500–600 g** at term.
+- **Haemochorial**: maternal blood directly bathes the chorionic villi (no maternal epithelium or endothelium between).
+- **Deciduate**: part of the decidua is shed at birth.
+- **Villous**: exchange through **chorionic villi**.
+# Parts
+- **Fetal part**: **chorion frondosum** (villous chorion).
+- **Maternal part**: **decidua basalis**, divided by **placental septa** into **15–20 cotyledons**.
+- **Fetal surface**: smooth, covered by amnion, umbilical vessels branching. **Maternal surface**: rough, cotyledons.
+# Variants
+- Succenturiate (accessory lobe), bipartite, circumvallate placenta; **battledore** (cord at the edge) and **velamentous** insertion (cord vessels run in the membranes: risk of rupture, **vasa praevia**).
+- Abnormal site or invasion: **placenta praevia**, **accreta**.
+% Placenta at term | about 500–600 g, 15–25 cm
+% Cotyledons | 15–20
+? Why is the human placenta called haemochorial? = Maternal blood is in direct contact with the chorion (villi).
+? What forms the maternal part of the placenta? = The decidua basalis.
+! The fetal surface of the placenta is… = Smooth, covered by amnion with umbilical vessels | Divided into cotyledons | Made of decidua basalis | Rough and red = Cotyledons are on the maternal surface.
+
+@ 29
+# Development of chorionic villi
+- **Primary villi** (end of week 2): **cytotrophoblast** core covered by syncytiotrophoblast.
+- **Secondary villi** (week 3): **extraembryonic mesoderm** grows into the core.
+- **Tertiary villi** (end of week 3): **blood vessels** form in the mesoderm and connect with the embryo's heart: placental circulation begins.
+- **Cytotrophoblastic shell**: cytotrophoblast grows through the syncytium and attaches the chorion to the decidua (**anchoring villi**); **free (floating) villi** branch into the intervillous space.
+# Chorion frondosum and laeve
+- Villi on the side of the **decidua basalis** grow: **chorion frondosum** (bushy) → fetal placenta.
+- Villi facing the **decidua capsularis** degenerate: **chorion laeve** (smooth).
+- By month 4 the decidua capsularis fuses with the parietalis; the uterine cavity disappears.
+# Maturation
+- In late pregnancy the cytotrophoblast thins and the barrier gets thinner (syncytial knots, vasculosyncytial membranes).
+? What distinguishes tertiary from secondary villi? = Tertiary villi contain blood vessels.
+? What is the chorion frondosum? = The bushy villous chorion facing the decidua basalis, forming the fetal placenta.
+! Villi that attach the chorion to the decidua are called… = Anchoring villi | Free villi | Primary villi | Chorion laeve = Through the cytotrophoblastic shell.
+
+@ 30
+# Roles of the placenta
+- **Exchange of gases** (O₂, CO₂ by diffusion), **nutrients** (glucose by facilitated diffusion, amino acids actively), water, electrolytes; removal of **waste** (urea, bilirubin).
+- **Transfer of maternal antibodies**: **IgG** (passive immunity of the newborn).
+- **Endocrine**: **hCG**, **progesterone** (takes over from the corpus luteum by month 4), oestrogens (with fetal adrenal and liver), **human placental lactogen** (raises maternal glucose), relaxin, CRH.
+- Barrier to some microbes and drugs (incomplete).
+# Placental barrier
+- Layers: **syncytiotrophoblast** → cytotrophoblast (thin later) → basement membrane → connective tissue of the villus → **fetal capillary endothelium**.
+- Thins from about 25 µm early to about **2–4 µm** at term.
+- Crosses it: gases, glucose, lipophilic drugs, alcohol, nicotine, IgG, many viruses (rubella, CMV, HIV), Treponema, Toxoplasma; **warfarin**, isotretinoin, thalidomide (teratogens). Heparin and IgM do not cross.
+# Mature placenta
+- Term: 500–600 g, cotyledons, **intervillous space** with about **150 mL** of maternal blood renewed 3–4 times a minute; signs of ageing: calcifications, fibrin deposits, infarcts.
+? Which immunoglobulin crosses the placenta? = IgG.
+? Which placental hormone is the basis of pregnancy tests? = hCG.
+! Which anticoagulant does NOT cross the placenta? = Heparin | Warfarin | Both equally | Neither = Heparin is large and charged; warfarin is teratogenic.
+
+@ 31
+# Umbilical cord
+- Forms from the **connecting stalk** and the yolk sac stalk wrapped by the **amnion** as the embryo folds (week 5).
+- At term about **50–60 cm** long, 1–2 cm wide.
+- Contains **two umbilical arteries** (deoxygenated blood to the placenta) and **one umbilical vein** (oxygenated blood to the fetus), in **Wharton's jelly** (mucous connective tissue); early also the allantois and vitelline duct.
+- No nerves; spiral twisting of the vessels.
+# Clinical significance
+- **Single umbilical artery** (about 1%): associated with heart and kidney anomalies.
+- **True knots**, cord around the neck (nuchal cord), **cord prolapse**, short or long cord.
+- **Physiological umbilical hernia** (weeks 6–10): gut loops in the cord; failure to return → **omphalocele** (covered by amnion).
+- After birth: umbilical vein → **ligamentum teres** of the liver; arteries → **medial umbilical ligaments**.
+% Cord length at term | 50–60 cm
+% Vessels | 2 arteries, 1 vein
+? Which vessel of the cord carries oxygenated blood? = The single umbilical vein.
+? What surrounds the cord vessels? = Wharton's jelly (mucous connective tissue).
+! An omphalocele results from… = Failure of the gut to return from the umbilical cord | A defect beside the umbilicus without covering | Patent urachus | Meckel's diverticulum = It is covered by amnion.
+
+@ 32
+# Twins
+- About 1 in 80–90 pregnancies.
+- **Dizygotic (fraternal)**: two oocytes fertilised by two sperm (about **2/3**); always **dichorionic diamniotic**; may differ in sex; run in families, more with age and fertility treatment.
+- **Monozygotic (identical)**: one zygote splits; same genes and sex. Membranes depend on **when** it splits:
+|! Time of splitting | Membranes |
+| Days 0–3 (2-cell to morula) | **Dichorionic diamniotic** (about 25–30%) |
+| Days 4–8 (inner cell mass of blastocyst) | **Monochorionic diamniotic** (most common, about 70%) |
+| Days 8–12 (bilaminar disc) | **Monochorionic monoamniotic** |
+| After day 13 | **Conjoined twins** |
+# Pathology
+- **Twin–twin transfusion syndrome** (monochorionic): vascular anastomoses in the shared placenta: donor small and anaemic, recipient large and polycythaemic.
+- **Cord entanglement** (monoamniotic), **vanishing twin**, **acardiac twin**, prematurity, growth restriction, **conjoined twins** (thoracopagus most common).
+? What membranes do dizygotic twins always have? = Two chorions and two amnions (dichorionic diamniotic).
+? Splitting after which day gives conjoined twins? = After about day 13.
+! Twin–twin transfusion syndrome occurs in… = Monochorionic twins | Dizygotic twins | Dichorionic diamniotic twins only | Singleton pregnancies = They share placental vessels.
+
+@ 33
+# Development of the vertebral column
+- **Sclerotome** cells surround the **notochord** and neural tube (week 4).
+- Each sclerotome splits into a cranial (loose) and caudal (dense) half; the **caudal half of one fuses with the cranial half of the next** (**resegmentation**) → **vertebral body** between two myotomes; so spinal nerves pass between vertebrae and muscles bridge them (movement).
+- The notochord disappears in the bodies, persists as the **nucleus pulposus**; the **annulus fibrosus** forms from sclerotome between bodies.
+- Stages: **mesenchymal** → **cartilaginous** (week 6) → **bony**: primary centres (one in the centrum, two in the neural arches) at week 7–8; secondary centres at puberty; fusion of arches about 3–5 years.
+# Anomalies
+- **Spina bifida occulta** (unfused arch, often L5/S1, tuft of hair) to **myelomeningocele**.
+- **Hemivertebra** → congenital **scoliosis**; block vertebrae; **Klippel–Feil** (fused cervical vertebrae, short neck).
+- **Sacralisation of L5**, **lumbarisation of S1**, cervical rib (C7: thoracic outlet compression), spondylolysis.
+? What is resegmentation? = The caudal half of one sclerotome fuses with the cranial half of the next to form a vertebral body.
+? Which part of the disc comes from the notochord? = The nucleus pulposus.
+! A hemivertebra causes… = Congenital scoliosis | Spina bifida | Klippel–Feil syndrome | Cervical rib = Only half the body forms.
+
+@ 34
+# Development of the limbs
+- **Limb buds** appear at the end of **week 4**: upper limbs (day 26–27, opposite C5–T1) a little before lower limbs (L2–S2).
+- Core of **lateral plate (somatic) mesoderm** (bones, cartilage, connective tissue) under ectoderm; **muscle** precursors migrate in from the **somites** (hypomere).
+- **Apical ectodermal ridge (AER)**: thickened ectoderm at the tip: controls **proximo-distal** growth (FGFs).
+- **Zone of polarising activity (ZPA)**: posterior mesenchyme: **antero-posterior** axis (sonic hedgehog; little finger side).
+- Dorsal ectoderm (Wnt7a) sets the **dorso-ventral** axis.
+# Shaping
+- Proximal to distal: stylopod (arm/thigh), zeugopod (forearm/leg), autopod (hand/foot).
+- **Hand and foot plates** (week 5–6); **digits** separate by **apoptosis** in the webs (week 7–8).
+- **Rotation** (week 7): upper limb **90° laterally** (thumb lateral, elbow points back); lower limb **90° medially** (big toe medial, knee points forward): explains the spiral **dermatome** pattern.
+- Ossification: endochondral, primary centres by week 12.
+? What does the apical ectodermal ridge control? = Proximo-distal outgrowth of the limb.
+? In which direction does the lower limb rotate? = About 90° medially.
+! Digits separate by… = Apoptosis of the tissue between them | Growth of the AER | Fusion of rays | Muscle contraction = Failure gives syndactyly.
+
+@ 35
+# Limb malformations
+- Critical period: **weeks 4–8** (days 24–36 most sensitive).
+- **Amelia** (absent limb), **meromelia** (partial absence), **phocomelia** (hands or feet attached close to the trunk: **thalidomide**, 1957–1962).
+- **Syndactyly** (fused digits: failed apoptosis), **polydactyly** (extra digits, often hereditary, Patau syndrome), **brachydactyly**, **ectrodactyly** (cleft hand or foot, "lobster claw").
+- **Amniotic band syndrome**: rings and amputations from amnion strands.
+- **Clubfoot (talipes equinovarus)**: foot turned down and in; about 1/1000; boys more.
+- **Developmental dysplasia of the hip**: girls, breech, family history: **Ortolani and Barlow** tests.
+- **Achondroplasia** (FGFR3, short limbs, autosomal dominant), osteogenesis imperfecta.
+- Causes: genetic, teratogens, vascular disruption, mechanical (oligohydramnios).
+? What drug caused phocomelia? = Thalidomide.
+? What is syndactyly? = Fused digits from failed apoptosis between them.
+! Which tests screen for developmental dysplasia of the hip? = Ortolani and Barlow | Lachman and drawer | Phalen and Tinel | Trendelenburg and Thomas = Done in newborns.
+
+@ 36
+# Classification of joints
+- **Fibrous (synarthroses)**: immovable or slightly movable, joined by fibrous tissue:
+- **Sutures** (skull: serrate, squamous, plane), **gomphoses** (tooth in socket), **syndesmoses** (interosseous membrane, distal tibiofibular joint).
+- **Cartilaginous (amphiarthroses)**: slightly movable:
+- **Primary (synchondroses)**: hyaline cartilage: epiphyseal plate, first sternocostal joint, spheno-occipital.
+- **Secondary (symphyses)**: fibrocartilage, in the midline: **intervertebral discs**, **pubic symphysis**, manubriosternal.
+- **Synovial (diarthroses)**: freely movable, with a cavity.
+# Synovial joints by shape
+|! Type | Axes | Example |
+| Plane | gliding | Acromioclavicular, intercarpal |
+| Hinge (ginglymus) | 1 | Elbow (humero-ulnar), interphalangeal |
+| Pivot (trochoid) | 1 | Atlanto-axial median, proximal radioulnar |
+| Condylar (ellipsoid) | 2 | Radiocarpal, metacarpophalangeal |
+| Bicondylar | 2 | Knee, temporomandibular |
+| Saddle (sellar) | 2 | Carpometacarpal of the thumb, sternoclavicular |
+| Ball-and-socket (spheroid) | 3 | Shoulder, hip |
+? Give an example of a symphysis. = Pubic symphysis or an intervertebral disc.
+? What type of joint is the carpometacarpal joint of the thumb? = A saddle (sellar) joint.
+! A gomphosis is found… = Between a tooth and its socket | Between skull bones | At the pubic symphysis | In the knee = A fibrous joint.
+
+@ 37
+# Synovial joint: anatomy
+- **Articular surfaces** covered by **hyaline cartilage** (no vessels or nerves; nourished by synovial fluid).
+- **Joint capsule**: outer **fibrous layer** (with ligaments; rich in nerves) and inner **synovial membrane** (lines everything except articular cartilage; makes synovial fluid).
+- **Joint cavity** with **synovial fluid**: hyaluronic acid and lubricin: lubrication, nutrition of cartilage, shock absorption.
+- **Ligaments**: capsular (thickenings), extracapsular, intracapsular (cruciate ligaments).
+# Accessory structures
+- **Articular discs** (temporomandibular, sternoclavicular) and **menisci** (knee): improve fit, absorb shock.
+- **Labra** (glenoid, acetabular): deepen sockets.
+- **Fat pads**, **bursae**, tendon sheaths.
+# Vessels and nerves
+- Arterial **anastomoses** around joints; **Hilton's law**: nerves supplying the muscles acting on a joint also supply the joint and the overlying skin.
+# Clinical
+- **Effusion** and **haemarthrosis**, **osteoarthritis** (cartilage loss), **rheumatoid arthritis** (synovitis), septic arthritis, dislocation, sprain.
+? What covers articular surfaces in a synovial joint? = Hyaline cartilage.
+? What does Hilton's law state? = The nerves to the muscles moving a joint also supply the joint and the skin over it.
+! Synovial fluid is made by… = The synovial membrane | The fibrous capsule | Articular cartilage | The ligaments = Rich in hyaluronic acid.
+
+@ 38
+# Principles of joint biomechanics
+- **Degrees of freedom**: a joint can move around 1, 2 or 3 axes (uniaxial, biaxial, multiaxial).
+- **Movements**: flexion/extension (transverse axis), abduction/adduction (sagittal axis), medial/lateral rotation (vertical axis), circumduction; special: pronation/supination, inversion/eversion, opposition.
+- **Arthrokinematics**: rolling, gliding (sliding) and spinning of joint surfaces; **convex–concave rule**: a convex surface moving on a concave one glides in the **opposite** direction to the bone movement; concave on convex: **same** direction.
+# Stability
+- Factors: **shape of the surfaces** (hip), **ligaments** (knee), **muscles** (shoulder: rotator cuff), atmospheric pressure, labra.
+- **Close-packed position**: maximum contact, ligaments tight (knee in full extension); **loose-packed**: least contact.
+- Mobility and stability are **inversely related** (shoulder: mobile, unstable; hip: stable, less mobile).
+# Levers
+- 1st class (fulcrum in the middle: atlanto-occipital nodding), 2nd class (load in the middle: rising on tiptoe), 3rd class (effort in the middle: elbow flexion by biceps, most common: speed over force).
+? What is the close-packed position? = The position of maximal joint surface contact with tight ligaments (most stable).
+? Which class of lever is most common in the body? = Third class (effort between fulcrum and load).
+! The shoulder depends mainly on which factor for stability? = Muscles (rotator cuff) | Bony shape | Atmospheric pressure | Intracapsular ligaments = Its socket is shallow.
+
+@ 39
+# Atlanto-occipital joints
+- Between the **occipital condyles** (convex) and **superior facets of the atlas** (concave): **condylar (ellipsoid)**, synovial, paired.
+- Membranes: **anterior** and **posterior atlanto-occipital membranes** (the posterior one is pierced by the **vertebral artery** and C1 nerve).
+- Movements: **flexion–extension** ("yes" nodding, about 15–20°), slight lateral flexion.
+# Atlanto-axial joints
+- **Median**: **pivot** between the **dens** of the axis and the **anterior arch of the atlas** + **transverse ligament** (part of the **cruciform ligament**).
+- **Lateral**: plane joints between the facets of C1 and C2.
+- Movement: **rotation** ("no"), about **40–45°** each side, half of cervical rotation.
+# Ligaments joining axis to occiput
+- **Tectorial membrane** (continuation of the posterior longitudinal ligament), **alar ligaments** (dens to occipital condyles: limit rotation), **apical ligament** of the dens.
+# Clinical significance
+- **Rupture of the transverse ligament** (rheumatoid arthritis, Down syndrome, trauma) → atlanto-axial instability → **compression of the spinal cord / medulla**.
+- **Odontoid (dens) fracture**, **Jefferson fracture** (burst of the atlas), hangman's fracture (C2 pedicles).
+? What movement occurs at the atlanto-occipital joints? = Flexion and extension (nodding "yes").
+? Which ligament holds the dens against the atlas? = The transverse ligament of the atlas (cruciform ligament).
+! Which ligaments limit rotation of the head at the atlanto-axial joint? = The alar ligaments | The ligamenta flava | The supraspinous ligament | The nuchal ligament = They run from the dens to the occipital condyles.
+
+@ 40
+# Joints between vertebral bodies
+- **Intervertebral discs** (secondary cartilaginous joints): **annulus fibrosus** (concentric fibrocartilage lamellae, fibres crossing obliquely) around the **nucleus pulposus** (gel, 80–90% water in youth); cartilaginous end plates.
+- About **1/4 of the length** of the column above the sacrum; thickest in the lumbar region; no disc between C1 and C2.
+- **Anterior longitudinal ligament** (broad, strong: limits extension) and **posterior longitudinal ligament** (narrow, in the canal; weak laterally).
+# Joints between vertebral arches
+- **Zygapophyseal (facet) joints**: plane synovial joints; their orientation decides the movement of each region.
+- **Ligamenta flava** (yellow, elastic, between laminae), **interspinous**, **supraspinous**, **nuchal ligament** (neck), **intertransverse** ligaments.
+- **Uncovertebral (Luschka) joints** in the cervical region (C3–C7).
+# Clinical significance
+- **Disc herniation**: the nucleus bulges **posterolaterally** (where the posterior longitudinal ligament is weak), mostly **L4–L5** and **L5–S1**, compressing the **nerve root below** (e.g. L5–S1 disc → S1 root).
+- Disc degeneration with age (loses water: height loss), facet arthrosis, spinal stenosis.
+? Why do discs herniate posterolaterally? = The posterior longitudinal ligament is narrow and weak there.
+? Which ligament joins the laminae and is elastic? = The ligamentum flavum.
+! An L4–L5 posterolateral disc herniation usually compresses the… = L5 nerve root | L4 nerve root | S1 nerve root | Cauda equina only = The root that exits below.
+
+@ 41
+# Biomechanics of the vertebral column
+- **Curvatures**: primary (fetal) **kyphoses**: thoracic and sacral; secondary **lordoses**: **cervical** (holding the head, about 3 months) and **lumbar** (walking, about 1 year). They increase resistance to axial loads.
+- Movements: **flexion, extension, lateral flexion, rotation**; each region differs by the orientation of its facets:
+|! Region | Main movements |
+| Cervical | All, very mobile; rotation at C1–C2 |
+| Thoracic | **Rotation**; flexion limited by the ribs |
+| Lumbar | **Flexion–extension**, lateral flexion; little rotation (sagittal facets) |
+- The **nucleus pulposus** moves opposite to the bending (posterior in flexion): flexion with load stresses the posterior annulus.
+- Disc pressure is highest when **sitting bent forward lifting a load**, lowest lying down.
+# Clinical significance
+- Abnormal curves: **hyperkyphosis** (osteoporosis, Scheuermann), **hyperlordosis** (pregnancy, obesity), **scoliosis** (lateral curve with rotation).
+- Lifting with a straight back and bent knees protects the discs.
+- **Spondylolisthesis**: forward slip of a vertebra (L5 on S1).
+? Which curvatures are secondary? = The cervical and lumbar lordoses.
+? Which movement is free in the thoracic region? = Rotation.
+! Which posture puts the highest pressure on lumbar discs? = Sitting bent forward lifting a weight | Lying on the back | Standing straight | Lying on the side = Flexion with load.
+
+@ 42
+# Costovertebral joints
+- **Joints of the heads of the ribs**: the head (two facets) articulates with the **bodies of two vertebrae** and the disc between them (ribs 2–9); ribs 1, 10, 11, 12 with one vertebra; **intra-articular ligament** divides the cavity; **radiate ligament**.
+- **Costotransverse joints**: tubercle of the rib with the **transverse process** (ribs 1–10; not 11–12); costotransverse ligaments.
+# Sternocostal joints
+- Rib cartilages 1–7 with the sternum: **1st: synchondrosis** (immovable); **2nd–7th: synovial** (plane); radiate sternocostal ligaments. The 2nd cartilage meets the **sternal angle**.
+- **Interchondral** joints (6–9); costochondral joints (hyaline cartilage, no movement).
+# Biomechanics of breathing
+- Upper ribs (2–6): **pump-handle** movement: sternum moves forward and up: **antero-posterior** diameter increases.
+- Lower ribs (7–10): **bucket-handle** movement: **transverse** diameter increases.
+- Axis of rotation runs through the costovertebral and costotransverse joints.
+# Clinical significance
+- **Ankylosing spondylitis**: costovertebral fusion → reduced chest expansion.
+- Rib fractures, flail chest; **Tietze syndrome** (costochondritis: painful swelling of upper cartilages).
+? Which movement of the ribs increases the antero-posterior diameter? = Pump-handle movement of the upper ribs.
+? What type of joint is the first sternocostal joint? = A synchondrosis (primary cartilaginous).
+! Ribs 11 and 12 lack… = Costotransverse joints | Joints with vertebral bodies | Ligaments | Cartilage = Their tubercles do not articulate with transverse processes.
+
+@ 43
+# Sternoclavicular joint
+- **Saddle** synovial joint between the **medial end of the clavicle**, the **clavicular notch of the manubrium** and the **1st costal cartilage**.
+- **Articular disc** divides it into two cavities; strong **anterior and posterior sternoclavicular**, **interclavicular** and **costoclavicular** ligaments (the main stabiliser).
+- The **only bony joint between the upper limb and the axial skeleton**.
+- Movements: elevation–depression, protraction–retraction, rotation of the clavicle (about 30–40°).
+# Acromioclavicular joint
+- **Plane** synovial joint between the **acromion** and the lateral end of the clavicle; sometimes a disc.
+- **Acromioclavicular ligament** (weak) and the strong **coracoclavicular ligament** (**conoid** and **trapezoid** parts): carries the weight of the upper limb.
+- Allows scapular rotation on the clavicle.
+# Clinical significance
+- **Clavicle fracture** (middle third, most common): lateral fragment pulled down by limb weight, medial up by sternocleidomastoid.
+- **AC joint separation** ("shoulder separation"): fall on the shoulder; step deformity when the coracoclavicular ligament tears.
+- **Sternoclavicular dislocation**: posterior type may compress great vessels and trachea.
+? What is the main stabiliser of the sternoclavicular joint? = The costoclavicular ligament.
+? Which ligament carries the weight of the upper limb through the clavicle? = The coracoclavicular ligament (conoid and trapezoid).
+! The only bony connection between the upper limb and the trunk is the… = Sternoclavicular joint | Acromioclavicular joint | Glenohumeral joint | Scapulothoracic junction = It is a saddle joint with a disc.
+
+@ 44
+# Glenohumeral joint: anatomy
+- **Ball-and-socket**: large **head of the humerus** in the small shallow **glenoid cavity** (about 1/3 to 1/4 of the head's surface), deepened by the **glenoid labrum**.
+- **Capsule**: loose; attached around the labrum and the **anatomical neck** (medially down to the surgical neck); weak **inferiorly**.
+- Ligaments: **glenohumeral** (superior, middle, inferior), **coracohumeral**, **transverse humeral** (over the bicipital groove); **coracoacromial arch** above.
+- **Long head of biceps** tendon runs **inside the capsule** to the supraglenoid tubercle.
+- **Rotator cuff**: supraspinatus, infraspinatus, teres minor, subscapularis: hold the head in the socket.
+- Bursae: **subacromial (subdeltoid)**, subscapular.
+# Skeletal landmarks
+- Acromion, coracoid process, greater tubercle (most lateral bony point), lesser tubercle, intertubercular groove; deltoid gives the rounded contour.
+# Clinical significance
+- **Anterior (anteroinferior) dislocation** (about 95%): flattened shoulder, head below the coracoid; risk to the **axillary nerve**; **Bankart lesion** (labrum), Hill–Sachs lesion.
+- **Rotator cuff tears** (supraspinatus), subacromial impingement, bursitis, **frozen shoulder** (adhesive capsulitis).
+? Where is the capsule of the shoulder weakest? = Inferiorly (no cuff muscle there).
+? Which tendon passes inside the shoulder joint capsule? = The long head of biceps.
+! The nerve most at risk in anterior shoulder dislocation is the… = Axillary nerve | Radial nerve | Ulnar nerve | Musculocutaneous nerve only = It winds round the surgical neck.
+
+@ 45
+# Glenohumeral biomechanics
+- **Three axes**: flexion (about 180° with the scapula)/extension (about 50°), abduction/adduction, medial/lateral rotation, circumduction.
+- **Abduction**: **supraspinatus** starts it (first **15°**), **deltoid** continues; the humerus must **rotate laterally** so the greater tubercle clears the acromion.
+- Flexion: anterior deltoid, pectoralis major (clavicular), coracobrachialis, biceps. Extension: latissimus dorsi, teres major, posterior deltoid.
+- Medial rotation: subscapularis, pectoralis major, latissimus dorsi, teres major. Lateral rotation: infraspinatus, teres minor.
+# Scapulohumeral rhythm
+- For **180°** of elevation: about **120° at the glenohumeral joint** and **60° from scapular rotation** (ratio about **2:1**).
+- **Rotation of the scapula** (upward rotation: glenoid turns up): **trapezius** (upper and lower fibres) and **serratus anterior** (lower fibres): needed above 90°.
+- Downward rotation: levator scapulae, rhomboids, pectoralis minor.
+# Clinical significance
+- **Painful arc** (60–120°): supraspinatus impingement.
+- **Winged scapula** (long thoracic nerve: serratus anterior) and trapezius paralysis (accessory nerve): cannot raise the arm above the head.
+? Which muscle starts abduction? = Supraspinatus (first 15°).
+? What is the scapulohumeral rhythm? = About 2° of glenohumeral movement for 1° of scapular rotation.
+! Which muscles rotate the scapula upward to raise the arm above the head? = Trapezius and serratus anterior | Rhomboids and levator scapulae | Pectoralis minor and subclavius | Teres major and latissimus dorsi = Needed for abduction beyond 90°.
+
+@ 46
+# Elbow joint: anatomy
+- A compound synovial joint in **one capsule**: **humero-ulnar** (hinge: trochlea with trochlear notch), **humeroradial** (ball: capitulum with radial head), **proximal radioulnar** (pivot).
+- **Capsule**: thin in front and behind, strengthened at the sides.
+- **Ulnar (medial) collateral ligament**: anterior, posterior and oblique bands (anterior band most important).
+- **Radial (lateral) collateral ligament**: blends with the **annular ligament**, which encircles the radial head.
+# Skeletal landmarks
+- **Medial and lateral epicondyles** and the **olecranon** form a straight line in extension and an **isosceles triangle** in flexion (**Hueter's line and triangle**): disturbed in dislocation, not in supracondylar fracture.
+- Radial head palpable below the lateral epicondyle on pronation–supination.
+- **Carrying angle**: about 10–15° (more in women).
+# Clinical significance
+- **Posterior dislocation** (fall on the outstretched hand), **supracondylar fracture** in children (brachial artery, median nerve: Volkmann ischaemic contracture).
+- **Pulled elbow** (subluxation of the radial head from the annular ligament) in toddlers.
+- **Ulnar nerve** behind the medial epicondyle ("funny bone"); lateral epicondylitis (tennis elbow), medial (golfer's elbow).
+? What forms Hueter's triangle? = The two epicondyles and the olecranon, with the elbow flexed.
+? What is a pulled elbow? = Subluxation of the radial head out of the annular ligament in young children.
+! Which nerve lies behind the medial epicondyle? = Ulnar nerve | Median nerve | Radial nerve | Musculocutaneous nerve = Easily injured or compressed there.
+
+@ 47
+# Elbow biomechanics
+- **Flexion–extension** at the humero-ulnar and humeroradial joints: about **0–145°** (hinge, one axis); hyperextension up to about 5–10° in some people.
+- **Pronation–supination** at the radioulnar joints (separate axis, see radioulnar joints).
+- Flexion limited by contact of soft tissues (muscles) and the coronoid in its fossa; extension by the **olecranon in its fossa** and the anterior capsule.
+# Muscles
+- **Flexors**: **brachialis** (main, in all positions), **biceps brachii** (strongest in supination; also supinator), **brachioradialis** (mid-prone position).
+- **Extensors**: **triceps brachii**, anconeus.
+- Biceps acts as a third-class lever: speed and range.
+# Carrying angle
+- The forearm deviates laterally in extension (cubitus valgus about 10–15°); disappears in flexion and pronation.
+- Abnormal: **cubitus varus** ("gunstock" deformity after supracondylar fracture), excessive valgus (Turner syndrome; tardy ulnar nerve palsy).
+% Elbow flexion range | about 0–145°
+% Carrying angle | about 10–15°
+? Which muscle is the main flexor of the elbow in all positions? = Brachialis.
+? What limits extension of the elbow? = The olecranon fitting into the olecranon fossa.
+! Biceps brachii flexes the elbow most strongly when the forearm is… = Supinated | Pronated | Mid-prone only | Fully extended and pronated = It is also a powerful supinator.
+
+@ 48
+# Radioulnar joints: anatomy
+- **Proximal**: **pivot** joint: radial head turns within the **annular ligament** and the radial notch of the ulna (shares the elbow capsule); **quadrate ligament**.
+- **Middle**: **interosseous membrane** (syndesmosis): fibres run down and medially from radius to ulna: transfer force from the hand (radius) to the ulna and humerus.
+- **Distal**: **pivot** joint between the **ulnar head** and the ulnar notch of the radius; **articular disc** (triangular fibrocartilage, TFCC) binds them and separates the ulna from the carpus.
+# Biomechanics
+- **Pronation–supination**: the **radius rotates around the ulna** about an axis from the radial head to the ulnar head (about **80–90° each way**; more with shoulder rotation).
+- **Supinators**: **biceps brachii** (strongest, elbow flexed), **supinator**.
+- **Pronators**: **pronator quadratus** (main), **pronator teres**.
+# Clinical significance
+- **Pulled elbow** (radial head subluxation) in children.
+- **Monteggia** fracture (ulna shaft + radial head dislocation) and **Galeazzi** fracture (radius shaft + distal radioulnar dislocation).
+- **TFCC tears**: ulnar-sided wrist pain.
+? Which bone moves in pronation and supination? = The radius rotates around the ulna.
+? What is the main pronator? = Pronator quadratus.
+! Fracture of the ulnar shaft with dislocation of the radial head is a… = Monteggia fracture | Galeazzi fracture | Colles fracture | Smith fracture = Galeazzi is the reverse pattern.
+
+@ 49
+# Radiocarpal (wrist) joint: anatomy
+- **Condylar (ellipsoid)** synovial joint: **distal radius** and the **articular disc** (TFCC) above; **scaphoid, lunate, triquetrum** below (proximal row; pisiform not included).
+- The **ulna does not articulate** with the carpus (separated by the disc).
+- **Ligaments**: palmar and dorsal radiocarpal, ulnocarpal, **radial (lateral) collateral** (to scaphoid) and **ulnar (medial) collateral** (to triquetrum and pisiform).
+# Skeletal landmarks
+- **Radial styloid** is about **1 cm lower** than the **ulnar styloid** (explains greater ulnar deviation).
+- **Lister's tubercle** on the dorsal radius; **anatomical snuffbox** with the **scaphoid** in its floor; pisiform and hook of hamate on the palmar side; wrist creases.
+# Clinical significance
+- **Colles fracture**: distal radius, dorsal displacement ("dinner fork" deformity), fall on the outstretched hand in older women (osteoporosis); **Smith** fracture: palmar displacement.
+- **Scaphoid fracture**: tenderness in the snuffbox; risk of **avascular necrosis** of the proximal pole (blood enters distally).
+- **Lunate dislocation** (into the carpal tunnel: median nerve).
+? Which bones form the distal surface of the radiocarpal joint? = Scaphoid, lunate and triquetrum.
+? Why is the scaphoid prone to avascular necrosis? = Its blood enters distally, so a waist fracture cuts off the proximal pole.
+! A Colles fracture shows… = Dorsal displacement of the distal radius | Palmar displacement | Scaphoid fracture | Ulnar shaft fracture = The "dinner fork" deformity.
+
+@ 50
+# Radiocarpal and midcarpal joints: biomechanics
+- The wrist works with two joints: **radiocarpal** and **midcarpal** (between proximal and distal rows; S-shaped cavity).
+- **Flexion** (about 80°): more at the **midcarpal** joint. **Extension** (about 70°): more at the **radiocarpal** joint.
+- **Ulnar deviation** (adduction, about 30–40°) is larger than **radial deviation** (abduction, about 15–20°): the radial styloid is lower.
+- **Circumduction** combines them. No rotation (that is the radioulnar joints).
+# Muscles
+- Flexors: flexor carpi radialis, flexor carpi ulnaris, palmaris longus (+ finger flexors).
+- Extensors: extensor carpi radialis longus and brevis, extensor carpi ulnaris (+ finger extensors).
+- Radial deviation: FCR + ECRL/ECRB; ulnar deviation: FCU + ECU.
+# Functional position
+- Slight **extension (about 20–30°)** and slight ulnar deviation: strongest grip (finger flexors at optimal length); splints are made in this position.
+- **Tenodesis effect**: wrist extension passively flexes the fingers.
+% Wrist flexion | about 80°
+% Wrist extension | about 70°
+% Ulnar / radial deviation | about 30–40° / 15–20°
+? Why is ulnar deviation greater than radial deviation? = The radial styloid reaches lower than the ulnar styloid.
+? What is the functional position of the wrist? = Slight extension (about 20–30°) and slight ulnar deviation.
+! Wrist flexion happens mostly at the… = Midcarpal joint | Radiocarpal joint | Distal radioulnar joint | Carpometacarpal joints = Extension is mostly radiocarpal.
+
+@ 51
+# Sacroiliac joint
+- Between the **auricular surfaces** of the sacrum and ilium: a **synovial** joint in front (irregular surfaces, interlocking) and a **syndesmosis** behind.
+- Ligaments: **anterior sacroiliac** (thin), **interosseous sacroiliac** (strongest), **posterior sacroiliac**; accessory: **sacrotuberous** and **sacrospinous** (resist the sacrum tipping forward), iliolumbar.
+- Very stable; small **nutation** (sacral promontory tips forward and down) and counter-nutation.
+# Pubic symphysis
+- **Secondary cartilaginous** joint: fibrocartilaginous **interpubic disc** between the pubic bodies (hyaline cartilage on each surface); **superior** and **inferior (arcuate) pubic ligaments**.
+# Skeletal landmarks
+- **Posterior superior iliac spines** under the skin dimples (level **S2**); iliac crests (top at **L4**: lumbar puncture); pubic tubercles; ASIS.
+# Clinical significance
+- In pregnancy **relaxin** loosens the ligaments: wider pelvis but pelvic girdle pain; **symphysis pubis dysfunction**.
+- **Sacroiliitis** (ankylosing spondylitis: early sign on imaging).
+- Pelvic ring fractures (open-book injury), symphysis diastasis.
+? Which is the strongest sacroiliac ligament? = The interosseous sacroiliac ligament.
+? What lies under the dimples of the lower back? = The posterior superior iliac spines (level S2).
+! The pubic symphysis is a… = Secondary cartilaginous joint | Synovial joint | Synchondrosis | Suture = It has a fibrocartilaginous disc.
+
+@ 52
+# Hip joint: anatomy
+- **Ball-and-socket**: **head of the femur** (about 2/3 of a sphere) in the deep **acetabulum** deepened by the **acetabular labrum**; the **transverse acetabular ligament** bridges the notch.
+- Articular cartilage is **lunate**; the acetabular fossa holds fat and the **ligament of the head** (ligamentum teres, with a small artery from the obturator).
+- **Capsule**: strong; in front attached to the intertrochanteric line; behind only halfway along the neck.
+- **Ligaments**: **iliofemoral** (Y-shaped, Bigelow; the strongest ligament in the body: prevents hyperextension), **pubofemoral**, **ischiofemoral**; **zona orbicularis** around the neck.
+# Blood supply
+- **Medial and lateral circumflex femoral arteries** (retinacular branches along the neck; the medial is the most important) + artery of the ligament of the head.
+# Skeletal landmarks
+- Greater trochanter (on the **Nélaton line**: ASIS to ischial tuberosity), ASIS, pubic tubercle; the femoral head lies below the midpoint of the inguinal ligament.
+# Clinical significance
+- **Femoral neck fracture** (elderly): shortened, laterally rotated limb; **avascular necrosis** of the head (retinacular vessels torn).
+- **Posterior dislocation** (dashboard injury): limb shortened, flexed, adducted, medially rotated; **sciatic nerve** at risk.
+- **Developmental dysplasia**, osteoarthritis (hip replacement), Perthes disease.
+? What is the strongest ligament of the hip? = The iliofemoral ligament (Y ligament).
+? Which artery is most important for the femoral head? = The medial circumflex femoral artery.
+! A posterior hip dislocation can injure the… = Sciatic nerve | Femoral nerve | Obturator nerve | Femoral artery = The limb is flexed, adducted and medially rotated.
+
+@ 53
+# Hip biomechanics
+- Three axes: **flexion** (about 120° with knee bent, about 90° with knee straight: hamstrings), **extension** (about 10–20°: limited by the iliofemoral ligament), **abduction** (about 45°), **adduction** (about 30°), **medial rotation** (about 35°), **lateral rotation** (about 45°).
+- **Angle of inclination** (neck–shaft): about **125°** in adults (coxa vara below, coxa valga above).
+- **Angle of anteversion** (torsion): about **12–15°**.
+- Stability from bony shape, labrum, strong capsule and ligaments, and atmospheric pressure; **close-packed position**: extension, abduction, medial rotation.
+# Muscles
+- Flexors: **iliopsoas** (main), rectus femoris, sartorius, tensor fasciae latae.
+- Extensors: **gluteus maximus**, hamstrings.
+- Abductors: **gluteus medius and minimus** (keep the pelvis level in walking).
+- Adductors: adductor group, gracilis, pectineus.
+# Walking
+- When standing on one leg, the abductors of that side hold the pelvis level; weakness (superior gluteal nerve) → **Trendelenburg sign** (pelvis drops on the opposite side).
+- Forces on the hip in walking reach about **2.5–3 × body weight** (a cane in the opposite hand reduces it).
+% Neck–shaft angle | about 125°
+% Anteversion | about 12–15°
+? Which muscles keep the pelvis level when standing on one leg? = Gluteus medius and minimus of the standing side.
+? What is the normal neck–shaft angle of the femur? = About 125°.
+! Hip extension is limited mainly by the… = Iliofemoral ligament | Ligament of the head | Pubofemoral ligament | Transverse acetabular ligament = It tightens in extension.
+
+@ 54
+# Knee joint: anatomy
+- The largest synovial joint: **bicondylar** (modified hinge): two **femorotibial** joints + **patellofemoral** joint.
+- **Menisci** (fibrocartilage): **medial** (C-shaped, larger, attached to the **medial collateral ligament**: less mobile, torn more often) and **lateral** (nearly O-shaped, more mobile; popliteus attaches).
+- **Cruciate ligaments** (intracapsular but extrasynovial): **anterior (ACL)**: anterior tibia to the medial side of the lateral femoral condyle: stops anterior tibial slide; **posterior (PCL)**: posterior tibia to the medial condyle: stronger, stops posterior slide.
+- **Collateral ligaments**: **tibial (medial)**: broad, fused to the capsule and meniscus; **fibular (lateral)**: cord-like, separate from the capsule.
+- **Patellar ligament**, retinacula; **suprapatellar bursa** (communicates with the joint), prepatellar, infrapatellar bursae; infrapatellar fat pad.
+# Skeletal landmarks
+- Patella, tibial tuberosity, femoral and tibial condyles, head of the fibula (common fibular nerve below it), adductor tubercle.
+# Clinical significance
+- **"Unhappy triad"**: **ACL + MCL + medial meniscus** from a blow to the lateral side of the flexed knee.
+- Tests: **anterior drawer** and **Lachman** (ACL), posterior drawer (PCL), McMurray (meniscus).
+- Effusion (**patellar tap**), prepatellar bursitis ("housemaid's knee"), osteoarthritis.
+? Why is the medial meniscus torn more often? = It is attached to the medial collateral ligament and less mobile.
+? What does the anterior cruciate ligament prevent? = Anterior sliding of the tibia on the femur.
+! The "unhappy triad" involves the… = ACL, medial collateral ligament and medial meniscus | PCL, LCL and lateral meniscus | ACL, PCL and patella | Both menisci only = A blow to the lateral side of the knee.
+
+@ 55
+# Knee biomechanics
+- **Flexion** about **130–140°** (more passively); **extension** to 0° (slight hyperextension); **rotation** only when flexed (about 40° lateral, 30° medial).
+- **Roll and glide**: in flexion the femoral condyles roll back and glide forward on the tibia; the menisci move backward.
+# Locking and unlocking ("screw-home")
+- In the last 30° of extension the **femur rotates medially on the fixed tibia** (or tibia laterally): the knee **locks** (close-packed; ligaments tight; stand with little muscle effort).
+- **Popliteus** **unlocks** it by rotating the femur laterally at the start of flexion.
+# Muscles
+- Extensor: **quadriceps femoris** (via the patella: increases the lever arm).
+- Flexors: **hamstrings**, gracilis, sartorius, gastrocnemius, popliteus.
+- Medial rotators: semitendinosus, semimembranosus, gracilis, sartorius, popliteus; lateral rotator: biceps femoris.
+# Patellofemoral joint
+- The patella tends to move laterally (Q angle about 15°, more in women): held by the vastus medialis obliquus and the higher lateral femoral condyle; lateral dislocation of the patella.
+% Knee flexion | about 130–140°
+% Q angle | about 15°
+? Which muscle unlocks the knee? = Popliteus.
+? What happens in the screw-home mechanism? = The femur rotates medially on the tibia in the last degrees of extension, locking the knee.
+! Rotation at the knee is possible only when… = The knee is flexed | The knee is fully extended | Standing | The quadriceps contracts = In extension the ligaments are tight.
+
+@ 56
+# Tibiofibular joints: anatomy
+- **Proximal (superior)**: **plane synovial** joint between the head of the fibula and the lateral condyle of the tibia; anterior and posterior ligaments of the fibular head. Sometimes communicates with the knee.
+- **Middle**: **interosseous membrane** (syndesmosis): attachment for leg muscles; openings for the anterior tibial vessels (above) and the perforating branch of the fibular artery (below).
+- **Distal (inferior)**: **syndesmosis** (fibrous): interosseous ligament, **anterior and posterior tibiofibular ligaments**, inferior transverse ligament: holds the **ankle mortise** together.
+# Biomechanics
+- Small movements: in **dorsiflexion of the ankle** the wider front of the talus pushes the malleoli apart: the fibula moves laterally, slightly up and rotates.
+- The fibula carries about **1/6 of the body weight** and gives muscle attachments and the lateral malleolus.
+# Clinical significance
+- **High ankle sprain** (syndesmosis injury: external rotation).
+- **Maisonneuve fracture**: proximal fibula fracture with torn syndesmosis and medial ankle injury.
+- **Common fibular nerve** winds around the neck of the fibula: injury in fractures, tight casts → **foot drop**.
+? What kind of joint is the distal tibiofibular joint? = A syndesmosis (fibrous joint).
+? Which nerve is at risk at the neck of the fibula? = The common fibular nerve.
+! In ankle dorsiflexion the malleoli are pushed apart because… = The front of the talus is wider | The calcaneus rotates | The tibia shortens | The fibula rotates medially = The distal syndesmosis gives a little.
+
+@ 57
+# Ankle (talocrural) joint: anatomy
+- **Hinge** synovial joint: the **mortise** formed by the **tibia** (inferior surface and **medial malleolus**) and the **lateral malleolus** of the fibula, holding the **trochlea of the talus** (wider in front).
+- **Medial (deltoid) ligament**: strong, four parts (tibionavicular, tibiocalcaneal, anterior and posterior tibiotalar).
+- **Lateral ligaments** (weaker): **anterior talofibular** (most often torn), **calcaneofibular**, **posterior talofibular**.
+# Skeletal landmarks
+- **Lateral malleolus** is lower and more posterior than the medial; navicular tuberosity; base of the 5th metatarsal; sustentaculum tali; Achilles tendon behind.
+# Clinical significance
+- **Inversion sprain** (most common sprain): anterior talofibular ± calcaneofibular ligaments.
+- **Bimalleolar (Pott) and trimalleolar fractures**; eversion injuries may avulse the medial malleolus (the deltoid ligament is stronger than the bone).
+- Ottawa ankle rules for X-rays; posterior tibial pulse behind the medial malleolus.
+? Which ankle ligament is most often injured? = The anterior talofibular ligament.
+? Which malleolus is lower? = The lateral malleolus.
+! The medial ligament of the ankle is also called the… = Deltoid ligament | Spring ligament | Calcaneofibular ligament | Bifurcate ligament = Strong, with four parts.
+
+@ 58
+# Ankle biomechanics
+- One axis (through the malleoli, slightly oblique): **dorsiflexion** (about **20°**) and **plantar flexion** (about **40–50°**).
+- **Dorsiflexion** = close-packed: the wide anterior trochlea fills the mortise: **stable**.
+- **Plantar flexion**: the narrow posterior trochlea sits in the mortise: some side play: **unstable** → most sprains happen in plantar flexion with inversion (e.g. high heels, landing).
+# Muscles
+- Dorsiflexors: **tibialis anterior**, extensor hallucis longus, extensor digitorum longus, fibularis tertius (deep fibular nerve).
+- Plantar flexors: **triceps surae** (gastrocnemius, soleus) via the Achilles tendon, plus tibialis posterior, flexor hallucis longus, flexor digitorum longus, fibularis longus and brevis.
+# Gait
+- Dorsiflexion is needed for heel strike and swing (foot clearance); plantar flexion pushes off.
+- Weakness of dorsiflexors → **foot drop** (high-stepping gait); short Achilles → toe walking.
+% Dorsiflexion | about 20°
+% Plantar flexion | about 40–50°
+? In which position is the ankle most stable? = Dorsiflexion (close-packed).
+? What is the main plantar flexor? = The triceps surae (gastrocnemius and soleus).
+! Ankle sprains happen most often in… = Plantar flexion with inversion | Dorsiflexion with eversion | Neutral standing | Full dorsiflexion = The narrow back of the talus is in the mortise.
+
+@ 59
+# Subtalar (talocalcaneal) joint
+- Between the **posterior facet** of the talus and calcaneus; separated from the front joint by the **tarsal sinus/canal** with the **interosseous talocalcaneal ligament** (strongest bond).
+# Talocalcaneonavicular joint
+- **Ball-and-socket**-like: the **head of the talus** fits into a socket made by the **navicular**, the anterior and middle facets of the calcaneus (sustentaculum tali) and the **plantar calcaneonavicular (spring) ligament** below the head.
+- Together with the subtalar joint it forms the functional **lower ankle joint**.
+# Biomechanics
+- **Inversion** (sole turned in, about 20–30°) and **eversion** (sole out, about 10–15°) around an oblique axis (Henke's axis); with the transverse tarsal (Chopart) joint they adapt the foot to uneven ground.
+- Inverters: **tibialis posterior**, tibialis anterior. Evertors: **fibularis longus and brevis**, fibularis tertius.
+- **Supination** = inversion + adduction + plantar flexion; **pronation** = eversion + abduction + dorsiflexion.
+# Clinical significance
+- **Spring ligament** failure → the talar head sinks → **flat foot**.
+- **Calcaneal fractures** (falls from a height) involve the subtalar joint: stiffness, pain; tarsal coalition (rigid flat foot); clubfoot involves these joints.
+? Which ligament supports the head of the talus from below? = The plantar calcaneonavicular (spring) ligament.
+? Which joints produce inversion and eversion? = The subtalar and talocalcaneonavicular joints (with the transverse tarsal joint).
+! Which muscles evert the foot? = Fibularis longus and brevis | Tibialis anterior and posterior | Gastrocnemius and soleus | Flexor hallucis longus = Supplied by the superficial fibular nerve.
+
+@ 60
+# Arches of the foot
+- **Medial longitudinal arch** (high): calcaneus, talus, navicular, three cuneiforms, metatarsals 1–3; keystone: **head of the talus**.
+- **Lateral longitudinal arch** (low, rests on the ground in standing): calcaneus, cuboid, metatarsals 4–5.
+- **Transverse arch**: cuneiforms, cuboid and bases of the metatarsals.
+- Weight passes from the talus to the **heel** and the **heads of the metatarsals** (tripod: heel, 1st and 5th metatarsal heads).
+# Supports
+- **Bones**: wedge shapes.
+- **Ligaments**: **plantar aponeurosis** (tie-beam; windlass mechanism when the toes extend), **long** and **short plantar ligaments**, **spring ligament**.
+- **Muscles**: **tibialis posterior**, **fibularis longus** (a "stirrup" under the foot with tibialis anterior), flexor hallucis longus, intrinsic muscles.
+# Functions
+- Spread weight, absorb shock, act as a spring and a lever in walking and running; protect plantar vessels and nerves.
+# Clinical significance
+- **Pes planus (flat foot)**: fallen medial arch (flexible in children; acquired with tibialis posterior dysfunction).
+- **Pes cavus**: high arch (neuromuscular disease).
+- **Plantar fasciitis**: heel pain; metatarsalgia; march (stress) fractures of the metatarsals.
+? What is the keystone of the medial longitudinal arch? = The head of the talus.
+? Which structure acts as a tie-beam of the arches? = The plantar aponeurosis.
+! Which muscles form a "stirrup" supporting the arches? = Tibialis anterior and fibularis longus | Gastrocnemius and soleus | Extensor digitorum longus and brevis | Quadriceps and hamstrings = Both insert on the medial cuneiform and 1st metatarsal.

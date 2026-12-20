@@ -1,0 +1,1014 @@
+@ 1
+# Skeletal landmarks of the back
+- **External occipital protuberance** (inion); **C7 spinous process** (vertebra prominens: the first clearly felt, does not move with neck flexion as C6 does); **T1** below it.
+- **Spine of the scapula** at **T3**; **inferior angle of the scapula** at **T7** (arms by the side).
+- **12th rib**; **iliac crests**: the line joining their highest points (**Tuffier's / supracristal line**) crosses **L4** spinous process (or L4–L5 space).
+- **Posterior superior iliac spines** (skin dimples): **S2** (end of the dural sac and subarachnoid space).
+# Counting vertebrae
+- Start from **C7** (prominens) and count down, or from the iliac crest (L4) up; check with the scapular landmarks.
+# Lumbar puncture and epidural anaesthesia
+- The **spinal cord ends at L1–L2** in adults (L3 in newborns); the dural sac at S2: puncture **below L2**, usually **L3–L4 or L4–L5**, patient curled to open the spaces.
+- Needle layers: skin → subcutaneous tissue → **supraspinous** → **interspinous ligament** → **ligamentum flavum** (resistance, "give") → **epidural space** (stop here for **epidural** anaesthesia: loss of resistance) → dura and arachnoid → **subarachnoid space** (CSF: lumbar puncture, spinal anaesthesia).
+- Contraindications: raised intracranial pressure (risk of herniation), infection at the site, bleeding disorders. Complication: post-dural puncture headache.
+% Spinal cord ends | L1–L2 (adult)
+% Dural sac ends | S2
+% Supracristal line | L4
+? Where is lumbar puncture done and why? = At L3–L4 or L4–L5, below the end of the spinal cord (L1–L2).
+? At what level is the inferior angle of the scapula? = T7.
+! In epidural anaesthesia the needle stops after passing the… = Ligamentum flavum | Dura mater | Arachnoid | Posterior longitudinal ligament = Loss of resistance marks the epidural space.
+
+@ 2
+# Trapezius
+- **Origin**: external occipital protuberance, medial third of the superior nuchal line, **nuchal ligament**, spinous processes of **C7–T12**.
+- **Insertion**: lateral third of the **clavicle**, **acromion** and **spine of the scapula**.
+- **Innervation**: **accessory nerve (CN XI)** (motor) + C3–C4 (proprioception).
+- **Blood**: transverse cervical (superficial cervical) artery, dorsal scapular, occipital.
+# Actions
+- **Upper fibres**: elevate the scapula (shrug), with the lower fibres **rotate the glenoid upward** (arm above the head); extend and laterally flex the neck.
+- **Middle fibres**: retract the scapula.
+- **Lower fibres**: depress the scapula; help upward rotation.
+# Clinical significance
+- **Accessory nerve injury** (surgery in the posterior triangle, lymph node biopsy): **cannot shrug**, drooping shoulder, weak abduction above 90°, slight scapular winging.
+- Testing: shrug the shoulders against resistance.
+? What nerve supplies trapezius? = The accessory nerve (CN XI).
+? What does trapezius do together with serratus anterior? = Rotates the scapula upward so the arm can be raised above the head.
+! After a lymph node biopsy in the posterior triangle a patient cannot shrug: which nerve was cut? = Accessory nerve | Long thoracic nerve | Dorsal scapular nerve | Suprascapular nerve = It crosses the posterior triangle superficially.
+
+@ 3
+# Latissimus dorsi
+- **Origin**: spinous processes of **T7–T12**, **thoracolumbar fascia** (L1–S5), posterior third of the **iliac crest**, lower 3–4 ribs, sometimes the inferior angle of the scapula.
+- **Insertion**: floor of the **intertubercular (bicipital) groove** of the humerus (twisting tendon, in front of teres major).
+- **Innervation**: **thoracodorsal nerve** (C6–C8, from the posterior cord).
+- **Blood**: thoracodorsal artery (from the subscapular).
+# Actions
+- **Extends, adducts and medially rotates** the humerus ("swimmer's muscle", climbing, pulling down).
+- Raises the trunk toward fixed arms (crutch walking, pull-ups); forced expiration (coughing).
+# Clinical significance
+- Used as a **pedicled flap** (latissimus dorsi flap) in breast reconstruction, based on the thoracodorsal vessels.
+- Thoracodorsal nerve can be injured in axillary surgery (mastectomy).
+- Its lateral border forms a side of the **lumbar (Petit) triangle** and the posterior axillary fold (with teres major).
+? Where does latissimus dorsi insert? = Into the floor of the intertubercular groove of the humerus.
+? What nerve supplies latissimus dorsi? = The thoracodorsal nerve.
+! Latissimus dorsi produces which movement of the arm? = Extension, adduction and medial rotation | Abduction and lateral rotation | Flexion only | Elevation of the scapula = Used in pulling and swimming.
+
+@ 4
+# Rhomboids
+- **Rhomboid minor**: from the lower **nuchal ligament** and spines of **C7–T1** → medial border of the scapula at the root of the spine.
+- **Rhomboid major**: from spines of **T2–T5** → medial border below the spine to the inferior angle.
+- **Innervation**: **dorsal scapular nerve** (C5).
+- **Actions**: **retract** the scapula, **rotate it downward** (glenoid down), fix it to the chest wall.
+# Levator scapulae
+- **Origin**: posterior tubercles of the transverse processes of **C1–C4**.
+- **Insertion**: medial border of the scapula above the spine (superior angle).
+- **Innervation**: **dorsal scapular nerve** (C5) and C3–C4.
+- **Actions**: **elevates** the scapula, rotates it downward; bends the neck to the side.
+# Clinical significance
+- Dorsal scapular nerve lesion: the medial border of the scapula moves away from the chest (mild winging), weak retraction.
+- Levator scapulae: common site of neck stiffness and trigger points.
+? What nerve supplies the rhomboids? = The dorsal scapular nerve (C5).
+? Where does levator scapulae originate? = From the transverse processes of C1–C4.
+! Which movement do the rhomboids produce? = Retraction and downward rotation of the scapula | Protraction | Upward rotation | Depression only = They pull the scapula toward the spine.
+
+@ 5
+# Serratus posterior superior
+- **Origin**: lower nuchal ligament and spines of **C7–T3**.
+- **Insertion**: upper borders of **ribs 2–5**, lateral to their angles.
+- **Innervation**: **intercostal nerves T2–T5**.
+- **Action**: **elevates** the ribs (inspiration, weak).
+# Serratus posterior inferior
+- **Origin**: spines of **T11–L2** and the thoracolumbar fascia.
+- **Insertion**: lower borders of **ribs 9–12**.
+- **Innervation**: ventral rami of **T9–T12** (lower intercostal and subcostal nerves).
+- **Action**: **depresses** the lower ribs (forced expiration, or fixes them against the pull of the diaphragm).
+# Notes
+- Both are thin **intermediate back muscles** (respiratory group), lying under the superficial (appendicular) muscles and over the deep (erector spinae) muscles; supplied by **ventral rami**, unlike the deep back muscles (dorsal rami).
+- Clinical role is small: may be a source of upper back pain (trigger points under the scapula).
+? Which ribs does serratus posterior superior elevate? = Ribs 2–5.
+? What supplies the serratus posterior muscles? = Intercostal nerves (ventral rami).
+! Serratus posterior inferior inserts into… = Ribs 9–12 | Ribs 2–5 | The scapula | The iliac crest = It depresses the lower ribs.
+
+@ 6
+# Lumbar triangle (Petit's, inferior)
+- **Boundaries**: **iliac crest** (base, below), posterior border of the **external oblique** (lateral), anterior border of **latissimus dorsi** (medial).
+- **Floor**: **internal oblique** (and transversus abdominis).
+- Site of rare **lumbar hernias** (inferior lumbar hernia); also used in regional block (transversus abdominis plane).
+# Lumbar tetragon (Grynfeltt–Lesshaft space, superior lumbar triangle)
+- **Boundaries**: **12th rib** and **serratus posterior inferior** above, **erector spinae** medially, **internal oblique** laterally (below) .
+- **Floor**: **aponeurosis of transversus abdominis**; roof: latissimus dorsi.
+- The **subcostal, iliohypogastric and ilioinguinal** nerves cross it; site of the more common **superior lumbar hernia**; surgical approach to the kidney.
+# Lumbar pentagon
+- A larger weak area formed when the two spaces join (the edges of latissimus dorsi, external and internal oblique, erector spinae, serratus posterior inferior, 12th rib and iliac crest); a weak area for lumbar hernias.
+? What forms the floor of the lumbar (Petit) triangle? = The internal oblique muscle.
+? Which lumbar space is the more common site of lumbar hernia? = The superior lumbar space (Grynfeltt–Lesshaft tetragon).
+! The medial boundary of Petit's triangle is the… = Latissimus dorsi | External oblique | Erector spinae | Quadratus lumborum = The iliac crest forms the base.
+
+@ 7
+# Erector spinae
+- A large column of muscles in the groove beside the spinous processes, under the **thoracolumbar fascia**; deep (intrinsic) back muscles.
+- **Common origin**: posterior iliac crest, sacrum, sacroiliac ligaments and lumbar spinous processes (broad tendon).
+- **Three columns** (lateral to medial: "I Love Spine"):
+- **Iliocostalis** (lumborum, thoracis, cervicis): to the angles of the ribs and cervical transverse processes.
+- **Longissimus** (thoracis, cervicis, capitis): to transverse processes and the **mastoid process**.
+- **Spinalis** (thoracis, cervicis, capitis): spinous processes to spinous processes.
+- **Innervation**: **dorsal rami** of the spinal nerves (segmental).
+# Actions
+- Both sides: **extend** the vertebral column and the head; control flexion (eccentric) when bending forward; keep the upright posture.
+- One side: lateral flexion to the same side.
+# Clinical significance
+- Back strain and spasm (low back pain); weakness → poor posture.
+- Relaxes in full forward flexion (**flexion–relaxation phenomenon**): ligaments carry the load: lifting with a bent back is risky.
+? What are the three columns of erector spinae, lateral to medial? = Iliocostalis, longissimus, spinalis.
+? What supplies the erector spinae? = Dorsal rami of the spinal nerves.
+! Which column of erector spinae reaches the mastoid process? = Longissimus (capitis) | Iliocostalis | Spinalis | Multifidus = Longissimus capitis.
+
+@ 8
+# Nuchal region
+- The back of the neck from the **superior nuchal line** to the C7–T1 level; layers: skin (thick), subcutaneous tissue, **trapezius**, **splenius capitis and cervicis**, semispinalis capitis, longissimus capitis, then the suboccipital muscles.
+- **Nuchal ligament**: a fibrous midline septum from the external occipital protuberance to C7 (a muscle attachment).
+# Suboccipital triangle
+- **Boundaries**: **rectus capitis posterior major** (superomedial), **obliquus capitis superior** (superolateral), **obliquus capitis inferior** (inferior).
+- **Floor**: posterior atlanto-occipital membrane and the posterior arch of the atlas. **Roof**: semispinalis capitis.
+- **Contents**: **vertebral artery** (third part, in the groove of the atlas), **suboccipital nerve** (dorsal ramus of **C1**, motor only).
+- The **greater occipital nerve** (dorsal ramus of C2) emerges below obliquus capitis inferior and goes up to the scalp.
+# Suboccipital muscles
+- Rectus capitis posterior major and minor, obliquus capitis superior and inferior; supplied by the suboccipital nerve; fine movements and posture of the head (extension, rotation), rich in muscle spindles.
+# Clinical significance
+- **Occipital neuralgia** (greater occipital nerve); tension headache; whiplash; vertebral artery compression with head rotation.
+? What are the boundaries of the suboccipital triangle? = Rectus capitis posterior major, obliquus capitis superior and inferior.
+? Which artery lies in the suboccipital triangle? = The vertebral artery (third part).
+! The suboccipital nerve is the dorsal ramus of… = C1 | C2 | C3 | CN XI = It is purely motor; C2 forms the greater occipital nerve.
+
+@ 9
+# Skeletal landmarks of the thoracic wall
+- **Jugular (suprasternal) notch** (T2–T3), **sternal angle** (of Louis, T4–T5 disc: 2nd costal cartilage; arch of aorta, tracheal bifurcation), **xiphisternal joint** (T9), **costal margin**, **infrasternal angle**.
+- **Clavicle**, **nipple** (4th intercostal space in men), **inferior angle of the scapula** (7th rib / T7).
+# Counting ribs
+- Find the **sternal angle** → the **2nd costal cartilage** beside it → count down obliquely in the midclavicular line; the 1st rib is hidden by the clavicle.
+- From behind: count up from the 12th rib (may be short) or use the scapula.
+# Orientation lines
+- Anterior **median (midsternal)**, **sternal**, **parasternal**, **midclavicular** lines.
+- **Anterior**, **mid-** and **posterior axillary** lines (from the axillary folds and apex).
+- **Scapular** line, **paravertebral** line, posterior median (vertebral) line.
+# Clinical uses
+- **Apex beat**: 5th left intercostal space in the midclavicular line.
+- **Pleural reflections**: 8th rib midclavicular, 10th midaxillary, 12th paravertebral.
+- **Tension pneumothorax** needle decompression: 2nd intercostal space, midclavicular line (or 5th, anterior to the midaxillary line); chest drain in the "safe triangle".
+% Sternal angle | T4–T5, 2nd costal cartilage
+% Apex beat | 5th left ICS, midclavicular
+? Which costal cartilage joins the sternum at the sternal angle? = The 2nd.
+? Where is the normal apex beat? = The 5th left intercostal space in the midclavicular line.
+! The pleura reaches which rib in the midaxillary line? = 10th rib | 8th rib | 12th rib | 6th rib = 8 midclavicular, 10 midaxillary, 12 paravertebral.
+
+@ 10
+# Intercostal space
+- Between two ribs: **11 spaces** each side.
+- Muscles (outside in):
+- **External intercostal**: fibres down and forward ("hands in pockets"); from the tubercle to the costochondral junction, then the **external intercostal membrane**; **inspiration**.
+- **Internal intercostal**: fibres down and back (at right angles); from the sternum to the angle, then the internal membrane; **expiration** (interosseous part), interchondral part helps inspiration.
+- **Innermost intercostal** (with **subcostales** and **transversus thoracis**): same direction as the internal.
+- **Neurovascular bundle**: between internal and innermost layers in the **costal groove** at the lower border of the rib, in order from above: **Vein, Artery, Nerve (VAN)**.
+# Thoracocentesis
+- Needle above the **upper border of the rib below** (avoids the bundle), in the **midaxillary/posterior axillary line**, at the 7th–9th space during expiration (below fluid level, above the diaphragm).
+# Intercostal nerve block
+- Needle at the **lower border of the rib** near the angle (posterior axillary line), slipped below it into the groove; blocks a dermatome strip (rib fractures, thoracic surgery). Also block the spaces above and below (overlap). Risk: pneumothorax.
+? In which order do structures lie in the costal groove from above? = Vein, artery, nerve (VAN).
+? Why is a chest needle inserted above the upper border of a rib? = To avoid the intercostal vessels and nerve under the rib above.
+! Fibres of the external intercostal muscle run… = Downward and forward | Downward and backward | Vertically | Horizontally = Like hands in front pockets.
+
+@ 11
+# Pectoralis major
+- **Clavicular head**: medial half of the clavicle. **Sternocostal head**: sternum, upper 6 costal cartilages, aponeurosis of the external oblique.
+- **Insertion**: **lateral lip of the intertubercular groove** (crest of the greater tubercle), the tendon folded (bilaminar).
+- **Innervation**: **lateral** and **medial pectoral nerves** (C5–T1).
+- **Actions**: **adducts and medially rotates** the humerus; clavicular head **flexes**; sternocostal head extends the flexed arm; accessory muscle of inspiration with fixed arm. Forms the **anterior axillary fold**.
+# Pectoralis minor
+- **Origin**: ribs **3–5** near their cartilages. **Insertion**: **coracoid process**.
+- **Innervation**: **medial pectoral nerve** (and lateral).
+- **Actions**: depresses and protracts the scapula; elevates ribs (forced inspiration).
+- **Landmark**: divides the **axillary artery** into three parts.
+# Subclavius
+- From the 1st rib and cartilage to the underside of the **clavicle**; **nerve to subclavius** (C5–C6); steadies the clavicle; cushions vessels in clavicle fractures.
+# Clinical significance
+- **Poland syndrome**: absent sternocostal pectoralis major (± syndactyly).
+- Pectoralis major flap (head and neck reconstruction); rupture in weight-lifters.
+? What landmark divides the axillary artery into three parts? = Pectoralis minor.
+? Where does pectoralis major insert? = The lateral lip of the intertubercular groove of the humerus.
+! Which muscle inserts into the coracoid process? = Pectoralis minor | Pectoralis major | Subclavius | Serratus anterior = Also coracobrachialis and short head of biceps arise there.
+
+@ 12
+# Serratus anterior
+- **Origin**: outer surfaces of the upper **8–9 ribs** by fleshy slips (saw-tooth, interdigitating with the external oblique).
+- **Insertion**: costal (anterior) surface of the **medial border of the scapula** from the superior to the inferior angle (most fibres to the inferior angle).
+- **Innervation**: **long thoracic nerve** (of Bell, **C5–C7**: "C5, 6, 7 raise the wings to heaven"), running on the outer surface of the muscle in the midaxillary line.
+- **Blood**: lateral thoracic, thoracodorsal arteries.
+# Actions
+- **Protracts** the scapula (punching, pushing: "boxer's muscle").
+- **Rotates the scapula upward** (lower fibres, with trapezius): arm above 90°.
+- Holds the scapula against the chest wall.
+# Clinical significance
+- **Long thoracic nerve injury** (axillary surgery, mastectomy, carrying heavy bags, stab wounds): **winged scapula**: the medial border lifts off the chest wall, seen when **pushing against a wall**; difficulty raising the arm above the head.
+? What nerve supplies serratus anterior? = The long thoracic nerve (C5–C7).
+? What sign follows injury to the long thoracic nerve? = Winged scapula, best seen when pushing against a wall.
+! Serratus anterior inserts on the… = Medial border of the scapula (costal surface) | Coracoid process | Lateral border of the scapula | Spine of the scapula = Most fibres reach the inferior angle.
+
+@ 13
+# Breast and mammary gland
+- Lies on the **pectoral fascia** (pectoralis major, serratus anterior), from rib **2 to 6** and from the sternum to the midaxillary line; the **axillary tail (of Spence)** goes into the axilla.
+- **Retromammary space** (loose tissue) allows movement over the fascia.
+- **Gland**: **15–20 lobes**, each with a **lactiferous duct** that widens into a **lactiferous sinus** and opens on the **nipple**; fat between lobes gives the size.
+- **Suspensory ligaments (of Cooper)**: fibrous bands from the skin to the fascia.
+- **Areola**: pigmented, with **Montgomery glands** (areolar sebaceous glands); nipple at the 4th intercostal space in men.
+- Blood: **internal thoracic** (perforating branches), **lateral thoracic**, thoracoacromial, intercostal arteries. Nerves: intercostal nerves 4–6.
+# Clinical significance
+- **Carcinoma**: **skin dimpling** (Cooper's ligaments pulled), **peau d'orange** (blocked lymphatics), **nipple retraction**, fixation to the chest wall (spread to the fascia); most in the **upper outer quadrant** (most tissue).
+- **Mammoplasty**: augmentation (implant behind the gland or behind pectoralis major, via inframammary, periareolar or axillary incisions), reduction (keep the nipple's blood and nerve supply: 4th intercostal nerve), reconstruction (latissimus dorsi or abdominal flaps, implants).
+- Accessory nipples along the **milk line** (axilla to groin); gynaecomastia.
+? What causes skin dimpling in breast cancer? = Tumour shortening the suspensory ligaments (Cooper).
+? In which quadrant do most breast cancers arise? = The upper outer quadrant.
+! Peau d'orange of the breast is caused by… = Blocked lymphatic drainage with skin oedema | Shortened Cooper's ligaments | Duct retraction | Infection only = The skin looks like orange peel.
+
+@ 14
+# Lymphatic drainage of the breast
+- **About 75%** → **axillary nodes** (mainly from the lateral quadrants), via the **pectoral (anterior)** group first.
+- Medial quadrants → **parasternal (internal thoracic)** nodes (can drain to the opposite breast).
+- Inferior quadrants → abdominal nodes (through the rectus sheath: subdiaphragmatic), and the liver.
+- Subareolar plexus (Sappey) collects from the nipple and areola.
+# Axillary nodes
+- Groups: **pectoral**, **subscapular (posterior)**, **humeral (lateral)**, **central**, **apical** → **subclavian trunk**.
+- Surgical **levels** by pectoralis minor: **level I** (below/lateral), **II** (behind), **III** (above/medial); Rotter's nodes between the pectoral muscles.
+# Sentinel lymph node biopsy
+- The **first node** receiving lymph from the tumour; found by injecting a **radioactive tracer** and/or **blue dye** near the tumour or areola.
+- If the sentinel node has **no cancer**, the rest of the axilla is likely clear: **axillary dissection is avoided** (less **lymphoedema**, less nerve injury).
+- If positive: further treatment of the axilla (dissection or radiotherapy).
+# Clinical
+- Axillary clearance can cause arm **lymphoedema** and damage the **long thoracic**, **thoracodorsal** and **intercostobrachial** nerves.
+? Where does most lymph from the breast drain? = To the axillary nodes (about 75%).
+? What is the sentinel lymph node? = The first node that receives lymph from the tumour.
+! Medial breast tumours may spread to the… = Parasternal (internal thoracic) nodes | Popliteal nodes | Inguinal nodes | Submandibular nodes = Along the internal thoracic vessels.
+
+@ 15
+# Arteries of the thoracic wall
+- **Posterior intercostal arteries**: 1st–2nd from the **superior (supreme) intercostal artery** (costocervical trunk); 3rd–11th from the **thoracic aorta**; **subcostal** artery below the 12th rib.
+- **Anterior intercostal arteries**: spaces 1–6 from the **internal thoracic artery**; 7–9 from its **musculophrenic** branch; two per space; anastomose with the posterior ones.
+- **Internal thoracic artery** (from the subclavian): runs about 1 cm lateral to the sternum behind the cartilages; ends at the 6th space as the **superior epigastric** and **musculophrenic** arteries; perforating branches (breast).
+- Lateral thoracic, thoracoacromial, superior thoracic arteries (from the axillary).
+# Veins
+- **Posterior intercostal veins** → **azygos** (right) and **hemiazygos/accessory hemiazygos** (left); left superior intercostal vein → left brachiocephalic.
+- **Anterior intercostal veins** → internal thoracic and musculophrenic veins.
+- **Thoracoepigastric vein**: superficial link between the axillary and femoral systems (cavo-caval anastomosis).
+# Nerves
+- **Intercostal nerves** (ventral rami T1–T11) and the **subcostal nerve** (T12): run in the costal groove; give **lateral** and **anterior cutaneous branches**, muscular branches; T7–T11 continue to the abdominal wall.
+- T1 mostly joins the brachial plexus; **intercostobrachial nerve** (T2) to the medial arm.
+? Where does the internal thoracic artery end? = In the 6th intercostal space, dividing into the superior epigastric and musculophrenic arteries.
+? Where do the posterior intercostal veins on the right drain? = Into the azygos vein.
+! Posterior intercostal arteries 3–11 arise from the… = Thoracic aorta | Internal thoracic artery | Subclavian artery | Axillary artery = The first two come from the costocervical trunk.
+
+@ 16
+# Skeletal landmarks of the upper limb
+- **Shoulder**: clavicle (whole length), **acromion** (lateral tip, acromial angle behind), **coracoid process** (below the clavicle in the deltopectoral groove), **greater tubercle** (lateral, below the acromion), spine and **inferior angle of the scapula**.
+- **Arm**: shaft of the humerus is covered by muscles; **medial and lateral epicondyles**, supracondylar ridges.
+- **Elbow**: **olecranon**, **head of the radius** (turns on pronation–supination), ulnar nerve groove behind the medial epicondyle.
+- **Forearm**: posterior border of the ulna (subcutaneous, whole length); lower radius.
+- **Wrist**: **radial styloid** (lower) and **ulnar styloid**, **Lister's (dorsal) tubercle**, **pisiform**, hook of hamate, **scaphoid** (snuffbox) and **tubercles of scaphoid and trapezium**.
+- **Hand**: metacarpal heads (knuckles), phalanges.
+# Uses
+- Measure arm length (acromion to lateral epicondyle to radial styloid).
+- Landmarks for pulses (brachial in the cubital fossa, radial at the wrist), injections (deltoid, 3 fingers below the acromion: avoid the axillary nerve), nerve blocks and fractures (displacement).
+? Which bony point of the shoulder is most lateral? = The greater tubercle of the humerus.
+? Where can the coracoid process be felt? = Below the clavicle in the deltopectoral groove.
+! Which bone's posterior border is subcutaneous along the forearm? = Ulna | Radius | Humerus | Scaphoid = It can be felt from olecranon to styloid.
+
+@ 17
+# Deltoid
+- **Origin**: lateral third of the **clavicle**, **acromion**, **spine of the scapula** (mirrors the trapezius insertion).
+- **Insertion**: **deltoid tuberosity** of the humerus (mid-shaft, lateral).
+- **Innervation**: **axillary nerve** (C5–C6). **Blood**: posterior circumflex humeral, thoracoacromial (deltoid branch).
+# Actions
+- **Anterior fibres**: flex and medially rotate.
+- **Middle (acromial) fibres**: **abduct** the arm from 15° to 90° (multipennate, strong).
+- **Posterior fibres**: extend and laterally rotate.
+- Rounded contour of the shoulder; with the rotator cuff it forms a force couple.
+# Clinical significance
+- **Axillary nerve injury** (fracture of the **surgical neck**, anterior shoulder dislocation, wrong injection site): flat shoulder, weak abduction, **loss of sensation over the lower deltoid** ("regimental badge" area).
+- **Intramuscular injections**: in the upper-middle part, about 2–3 fingers below the acromion, to avoid the axillary nerve.
+? Which nerve supplies the deltoid? = The axillary nerve (C5–C6).
+? Which fibres of the deltoid abduct the arm? = The middle (acromial) fibres.
+! Loss of sensation over the "regimental badge" area points to injury of the… = Axillary nerve | Radial nerve | Musculocutaneous nerve | Suprascapular nerve = Its upper lateral cutaneous nerve of the arm.
+
+@ 18
+# Supraspinatus
+- **Origin**: **supraspinous fossa** of the scapula.
+- **Insertion**: **superior facet of the greater tubercle**; passes under the **acromion** and coracoacromial arch, over the joint.
+- **Innervation**: **suprascapular nerve** (C5–C6), through the **suprascapular notch** (under the superior transverse scapular ligament; the artery passes above it).
+- **Action**: **initiates abduction** (first 15°), rotator cuff stabiliser.
+# Infraspinatus
+- **Origin**: **infraspinous fossa**. **Insertion**: **middle facet of the greater tubercle**.
+- **Innervation**: **suprascapular nerve** (after it passes the **spinoglenoid notch**).
+- **Action**: **lateral rotation** of the arm; stabilises the head.
+# Clinical significance
+- **Supraspinatus tendinopathy / tear** (most common cuff tear): **painful arc** 60–120°, weak initiation of abduction (**drop-arm test**, empty-can test); **subacromial impingement**, calcific tendinitis.
+- **Suprascapular nerve entrapment** at the notch (both muscles weak) or the spinoglenoid notch (infraspinatus only: e.g. ganglion cyst, volleyball players).
+? What nerve supplies both supraspinatus and infraspinatus? = The suprascapular nerve.
+? Which cuff muscle is most often torn? = Supraspinatus.
+! Infraspinatus mainly produces… = Lateral rotation of the arm | Medial rotation | Abduction | Flexion = It inserts on the middle facet of the greater tubercle.
+
+@ 19
+# Subscapularis
+- **Origin**: **subscapular fossa** (costal surface of the scapula); multipennate, the largest cuff muscle.
+- **Insertion**: **lesser tubercle** of the humerus (the only cuff muscle on the front); upper fibres into the capsule.
+- **Innervation**: **upper and lower subscapular nerves** (C5–C6, posterior cord).
+- **Actions**: **medial rotation** and adduction of the arm; holds the head of the humerus in the glenoid; prevents anterior dislocation (anterior part of the cuff).
+# Relations
+- Forms most of the **posterior wall of the axilla** (with teres major and latissimus dorsi).
+- **Subscapular bursa** under its tendon communicates with the joint cavity (between the superior and middle glenohumeral ligaments).
+# Clinical significance
+- **Subscapularis tear**: weak medial rotation: **lift-off test** (cannot lift the hand off the back), belly-press test; increased passive lateral rotation.
+- Stretched or torn in anterior dislocation.
+? Where does subscapularis insert? = The lesser tubercle of the humerus.
+? Which test checks subscapularis? = The lift-off test (or belly-press test).
+! Subscapularis is supplied by… = Upper and lower subscapular nerves | Suprascapular nerve | Axillary nerve | Thoracodorsal nerve = Branches of the posterior cord.
+
+@ 20
+# Teres major
+- **Origin**: posterior surface of the **inferior angle** of the scapula.
+- **Insertion**: **medial lip of the intertubercular groove**.
+- **Innervation**: **lower subscapular nerve** (C5–C6).
+- **Actions**: **adducts, medially rotates and extends** the arm ("lat's little helper"); with latissimus dorsi forms the **posterior axillary fold**.
+- Not part of the rotator cuff.
+# Teres minor
+- **Origin**: upper two-thirds of the **lateral border** of the scapula.
+- **Insertion**: **inferior facet of the greater tubercle**.
+- **Innervation**: **axillary nerve** (C5–C6).
+- **Actions**: **lateral rotation**; part of the **rotator cuff**.
+# Spaces between them (with the long head of triceps and humerus)
+- **Quadrangular space**: teres minor (above), teres major (below), long head of triceps (medial), surgical neck of the humerus (lateral): **axillary nerve** and **posterior circumflex humeral vessels**.
+- **Triangular space** (upper): teres minor, teres major, long head of triceps: **circumflex scapular artery**.
+- **Triangular interval** (lower): teres major, long head of triceps, humerus: **radial nerve** and **profunda brachii artery**.
+? What passes through the quadrangular space? = The axillary nerve and posterior circumflex humeral vessels.
+? Which teres muscle belongs to the rotator cuff? = Teres minor.
+! The radial nerve leaves the axilla through the… = Triangular interval | Quadrangular space | Triangular space | Suprascapular notch = Below teres major, with the profunda brachii artery.
+
+@ 21
+# Axilla: shape and boundaries
+- A **pyramid-shaped** space between the arm and the chest wall: a passage for vessels and nerves to the upper limb.
+- **Apex** (cervico-axillary canal): between the **1st rib**, **clavicle** and **upper border of the scapula**: opens into the neck.
+- **Base**: skin and **axillary fascia** (armpit) between the anterior and posterior axillary folds.
+- **Anterior wall**: **pectoralis major**, **pectoralis minor**, subclavius and the **clavipectoral fascia**; **anterior axillary fold** = lower border of pectoralis major.
+- **Posterior wall**: **subscapularis**, **teres major**, **latissimus dorsi**; **posterior axillary fold** = latissimus dorsi + teres major.
+- **Medial wall**: upper **4–5 ribs** and intercostal spaces covered by **serratus anterior**.
+- **Lateral wall**: **intertubercular groove** of the humerus (narrow), coracobrachialis and short head of biceps.
+# Contents
+- Axillary artery and vein, **brachial plexus** (cords and branches), **axillary lymph nodes**, fat, long thoracic and intercostobrachial nerves.
+# Clinical significance
+- Infections and **abscesses** (hidradenitis), node enlargement (breast cancer), **axillary dissection**.
+? What forms the apex of the axilla? = The space between the 1st rib, clavicle and upper border of the scapula.
+? Which muscles form the posterior axillary fold? = Latissimus dorsi and teres major.
+! The medial wall of the axilla is formed by… = Serratus anterior over the upper ribs | Subscapularis | Pectoralis minor | Coracobrachialis = The long thoracic nerve runs on it.
+
+@ 22
+# Axillary vasculonervous bundle
+- **Axillary artery** (from the lateral border of the 1st rib to the lower border of teres major), divided into **three parts** by **pectoralis minor**.
+- **Axillary vein**: medial (in front) to the artery; formed by the basilic and brachial veins; becomes the subclavian vein at the 1st rib; receives the **cephalic vein**.
+- **Brachial plexus cords**: **lateral, posterior, medial**, named by their position **around the second part of the artery**.
+- All wrapped in the **axillary sheath** (from the prevertebral fascia).
+# Relations
+- Medial cord and its branches (ulnar, medial cutaneous nerves) lie between the artery and vein.
+- **Median nerve** forms in front of the artery from its lateral and medial roots ("M").
+- **Axillary lymph nodes** along the vessels.
+- **Long thoracic nerve** on the medial wall; **thoracodorsal bundle** on the posterior wall; **intercostobrachial nerve** crosses the axilla.
+# Clinical significance
+- **Axillary (brachial plexus) block**: anaesthetic injected into the axillary sheath around the artery.
+- Axillary artery injury in anterior shoulder dislocation and fractures; crutch palsy (radial nerve).
+? Where do the cords of the brachial plexus take their names from? = Their position around the second part of the axillary artery.
+? What divides the axillary artery into three parts? = Pectoralis minor.
+! Where is the axillary vein in relation to the artery? = Medial (and in front) | Lateral | Posterior | Within the posterior cord = It receives the cephalic vein.
+
+@ 23
+# Axillary gateways (exits)
+- **Superior (cervico-axillary canal)**: from the neck: brachial plexus, subclavian/axillary vessels.
+- **Anterior**: through the **clavipectoral fascia** (between pectoralis minor and subclavius): **cephalic vein** (in), **thoracoacromial artery**, **lateral pectoral nerve**, lymphatics.
+- **Posterior** spaces:
+- **Quadrangular space**: **axillary nerve** + **posterior circumflex humeral** vessels (to deltoid, teres minor).
+- **Triangular (medial) space**: **circumflex scapular** vessels (to the scapular anastomosis).
+- **Triangular interval (lower)**: **radial nerve** + **profunda brachii artery** (to the back of the arm).
+- **Inferolateral**: into the arm along the vessels (brachial artery, median, ulnar nerves) between coracobrachialis/biceps and the fold.
+- **Medial**: lymphatics and nerves from the chest wall (lateral cutaneous branches, intercostobrachial).
+# Clinical significance
+- **Quadrilateral space syndrome**: compression of the axillary nerve (throwers): deltoid and teres minor weakness.
+- Infections and tumours spread along these routes; cephalic vein used for pacemaker leads (through the deltopectoral groove).
+? What goes through the clavipectoral fascia? = The cephalic vein, thoracoacromial artery and lateral pectoral nerve (and lymphatics).
+? Which nerve passes through the triangular interval? = The radial nerve.
+! The circumflex scapular artery passes through the… = Triangular space | Quadrangular space | Triangular interval | Suprascapular notch = It joins the scapular anastomosis.
+
+@ 24
+# Biceps brachii
+- **Long head**: **supraglenoid tubercle**, tendon inside the shoulder capsule then in the **intertubercular groove**.
+- **Short head**: tip of the **coracoid process** (with coracobrachialis).
+- **Insertion**: **radial tuberosity** + **bicipital aponeurosis** (lacertus fibrosus) into the deep fascia of the forearm (ulna).
+- **Innervation**: **musculocutaneous nerve** (C5–C6). **Blood**: brachial artery.
+# Actions
+- **Supination** (most powerful, elbow flexed: "screwdriver"), **elbow flexion**, weak shoulder flexion; long head steadies the humeral head.
+# Relations
+- The **bicipital aponeurosis** protects the **brachial artery and median nerve** in the cubital fossa (and is a landmark for venepuncture).
+# Clinical significance
+- **Biceps reflex**: **C5–C6**.
+- **Rupture of the long head** (older people): "**Popeye**" bulge; distal rupture: weak supination.
+- Tendinitis of the long head (pain in the groove).
+? Where does biceps brachii insert? = The radial tuberosity and, through the bicipital aponeurosis, the forearm fascia.
+? Which spinal segments does the biceps reflex test? = C5–C6.
+! A "Popeye" deformity follows rupture of the… = Long head of biceps | Short head of biceps | Brachialis | Triceps = The belly slides down the arm.
+
+@ 25
+# Coracobrachialis
+- **Origin**: tip of the **coracoid process** (with the short head of biceps).
+- **Insertion**: middle of the **medial surface of the humerus**.
+- **Innervation**: **musculocutaneous nerve** (C5–C7), which **pierces it**.
+- **Actions**: flexes and adducts the arm; holds the head in the glenoid.
+- Landmark: the brachial artery lies along its medial border in the upper arm.
+# Brachialis
+- **Origin**: lower half of the **anterior humerus**.
+- **Insertion**: **coronoid process** and **tuberosity of the ulna**.
+- **Innervation**: **musculocutaneous nerve** (+ a small part from the radial nerve, laterally).
+- **Action**: **main flexor of the elbow** in every position ("workhorse"); not affected by pronation or supination.
+# Clinical significance
+- Musculocutaneous nerve can be compressed in coracobrachialis (weak elbow flexion, numb lateral forearm).
+- Brachialis lies in front of the elbow joint: injured in supracondylar fractures and dislocations → **myositis ossificans** (bone forms in the muscle).
+? Which muscle is pierced by the musculocutaneous nerve? = Coracobrachialis.
+? Where does brachialis insert? = Coronoid process and tuberosity of the ulna.
+! The main flexor of the elbow regardless of forearm position is… = Brachialis | Biceps brachii | Brachioradialis | Coracobrachialis = It inserts into the ulna, which does not rotate.
+
+@ 26
+# Triceps brachii
+- **Long head**: **infraglenoid tubercle** of the scapula (crosses the shoulder).
+- **Lateral head**: posterior humerus **above** the radial groove.
+- **Medial head**: posterior humerus **below** the radial groove (deep).
+- **Insertion**: **olecranon** (common tendon) and deep fascia of the forearm.
+- **Innervation**: **radial nerve** (C6–C8; mainly C7). **Blood**: profunda brachii artery.
+# Actions
+- **Main extensor of the elbow**; long head also extends and adducts the arm, supports the lower shoulder joint.
+- **Anconeus** helps extension (and abducts the ulna in pronation).
+# Relations
+- The **radial nerve** and **profunda brachii** artery run in the **radial (spiral) groove** between the lateral and medial heads.
+- The long head separates the quadrangular space from the triangular spaces.
+# Clinical significance
+- **Triceps reflex**: **C7** (C6–C8).
+- In **mid-shaft humeral fracture** the radial nerve is injured in the groove: **wrist drop** but triceps is usually **spared** (branches leave higher).
+? Which nerve supplies triceps? = The radial nerve.
+? Why is triceps usually spared in mid-shaft humeral fractures? = Its nerve branches leave the radial nerve above the spiral groove.
+! The triceps reflex mainly tests the segment… = C7 | C5 | C8 | T1 = Range C6–C8.
+
+@ 27
+# Medial bicipital groove (sulcus)
+- Between **biceps** (in front) and **triceps/coracobrachialis** behind, on the medial side of the arm.
+- Contents (upper arm): **brachial artery** with its veins, **median nerve** (lateral to the artery above, crosses in front to its medial side at mid-arm), **ulnar nerve** (leaves the groove at mid-arm through the medial intermuscular septum), **medial cutaneous nerves** of arm and forearm, **basilic vein** (pierces the deep fascia at mid-arm).
+- **Clinical**: brachial artery **pulse** and **blood pressure** measurement (stethoscope over it in the cubital fossa); compression to stop bleeding (against the humerus, pressing laterally); arterial access; injury in fractures.
+# Lateral bicipital groove
+- Between **biceps** and **brachioradialis/brachialis**, on the lateral side.
+- Contains: the **cephalic vein** (superficial, ends in the deltopectoral groove); lower down, deep: **radial nerve** (between brachialis and brachioradialis) with the **radial collateral artery**; the musculocutaneous nerve becomes the lateral cutaneous nerve of the forearm here.
+- **Clinical**: cephalic vein for cannulation and pacemaker leads; radial nerve injury above the elbow.
+? Where can the brachial artery be compressed in the arm? = In the medial bicipital groove, against the humerus.
+? Which vein lies in the lateral bicipital groove? = The cephalic vein.
+! Which nerve crosses in front of the brachial artery from lateral to medial at mid-arm? = Median nerve | Ulnar nerve | Radial nerve | Musculocutaneous nerve = It ends medial to the artery at the elbow.
+
+@ 28
+# Cubital fossa
+- A triangular hollow in front of the elbow.
+- **Boundaries**: **base** (superior): line between the **epicondyles**; **lateral**: **brachioradialis**; **medial**: **pronator teres**; **apex**: where they meet.
+- **Floor**: **brachialis** and **supinator**. **Roof**: skin, superficial fascia with the **median cubital vein** (joins cephalic and basilic), cutaneous nerves, deep fascia and **bicipital aponeurosis**.
+# Contents (lateral to medial: "TAN" or "Really Need Beer To Be At My Nicest")
+- **Radial nerve** (laterally, at the edge, dividing into superficial and deep branches), **biceps tendon**, **brachial artery** (divides into **radial** and **ulnar** arteries at the apex, at the neck of the radius), **median nerve** (most medial).
+# Clinical significance
+- **Venepuncture** in the median cubital vein (the bicipital aponeurosis protects the artery and median nerve below).
+- **Blood pressure** auscultation over the brachial artery.
+- **Supracondylar fracture**: brachial artery and median nerve injury → **Volkmann ischaemic contracture**.
+? What are the contents of the cubital fossa from lateral to medial? = (Radial nerve), biceps tendon, brachial artery, median nerve.
+? What protects the brachial artery during venepuncture at the elbow? = The bicipital aponeurosis.
+! The medial boundary of the cubital fossa is… = Pronator teres | Brachioradialis | Brachialis | Biceps = The lateral boundary is brachioradialis.
+
+@ 29
+# Anterior region of the forearm: muscles
+- **Superficial layer** (from the **medial epicondyle**, common flexor origin): **pronator teres**, **flexor carpi radialis**, **palmaris longus** (absent in about 15%), **flexor carpi ulnaris**.
+- **Intermediate**: **flexor digitorum superficialis** (to the middle phalanges, split tendons).
+- **Deep**: **flexor digitorum profundus** (to the distal phalanges), **flexor pollicis longus**, **pronator quadratus**.
+- **Innervation**: **median nerve**, except **flexor carpi ulnaris** and the **medial half of FDP** (ulnar nerve); FPL, lateral FDP and pronator quadratus by the **anterior interosseous nerve** (median).
+# Vessels and nerves
+- **Radial artery** (under brachioradialis), **ulnar artery** with the **ulnar nerve** (under FCU), **median nerve** between FDS and FDP, **anterior interosseous** bundle on the membrane.
+# Clinical significance
+- **Golfer's elbow** (medial epicondylitis).
+- **Compartment syndrome** (fractures, crush) → Volkmann contracture.
+- Testing: FDS (hold other fingers straight, flex the PIP), FDP (flex the DIP).
+- **Anterior interosseous nerve palsy**: cannot make the "OK" sign (FPL and FDP to the index).
+? Which forearm flexors are supplied by the ulnar nerve? = Flexor carpi ulnaris and the medial half of flexor digitorum profundus.
+? Where do the superficial forearm flexors arise? = From the medial epicondyle (common flexor origin).
+! Flexor digitorum superficialis inserts into the… = Middle phalanges | Distal phalanges | Metacarpals | Proximal phalanges = Profundus goes to the distal phalanges.
+
+@ 30
+# Lateral region of the forearm
+- Muscles (from the **lateral supracondylar ridge**): **brachioradialis** and **extensor carpi radialis longus**; plus **extensor carpi radialis brevis** (lateral epicondyle); deep: **supinator**.
+- **Brachioradialis**: to the base of the **radial styloid**; **radial nerve**; flexes the elbow in **mid-prone** position, returns the forearm to mid-prone; **brachioradialis reflex** (C5–C6).
+- **ECRL and ECRB**: to the bases of the **2nd and 3rd metacarpals**; extend and abduct the wrist (ECRB from the deep branch); essential for a strong grip.
+- **Supinator**: from the lateral epicondyle and supinator crest of the ulna, wraps the radius; the **deep branch of the radial nerve** passes through it (becomes the **posterior interosseous nerve**).
+# Vessels and nerves
+- **Radial artery** and **superficial branch of the radial nerve** under brachioradialis (the nerve lateral to the artery, then to the back of the hand).
+- **Radial recurrent** artery.
+# Clinical significance
+- **Tennis elbow** (lateral epicondylitis: ECRB origin).
+- **Posterior interosseous nerve compression** in the supinator (arcade of Frohse): weak finger extension without sensory loss.
+- Radial artery harvest for bypass grafts (check ulnar flow: Allen test).
+? Which nerve passes through the supinator? = The deep branch of the radial nerve (posterior interosseous nerve).
+? In which forearm position is brachioradialis the strongest elbow flexor? = Mid-prone (thumb up).
+! Tennis elbow mainly affects the origin of… = Extensor carpi radialis brevis | Flexor carpi radialis | Pronator teres | Biceps = At the lateral epicondyle.
+
+@ 31
+# Posterior region of the forearm: muscles
+- **Superficial layer** (from the **lateral epicondyle**, common extensor origin): **extensor carpi radialis brevis**, **extensor digitorum**, **extensor digiti minimi**, **extensor carpi ulnaris**, **anconeus** (with brachioradialis and ECRL from the ridge).
+- **Deep layer**: **supinator**, **abductor pollicis longus**, **extensor pollicis brevis**, **extensor pollicis longus**, **extensor indicis**.
+- **Innervation**: all by the **radial nerve**, mostly its deep branch, the **posterior interosseous nerve**.
+- **Blood**: **posterior interosseous artery** (from the common interosseous) and anterior interosseous perforating branches.
+# Actions
+- Extend the wrist and the fingers at the MCP joints (the interphalangeal joints are extended mainly by the interossei and lumbricals through the **extensor expansion**).
+- APL, EPB, EPL move the thumb (outcropping muscles).
+# Clinical significance
+- **Radial nerve lesion** above the elbow → **wrist drop**; **posterior interosseous nerve** lesion → **finger drop** (wrist extension partly kept by ECRL), no sensory loss.
+- **Tennis elbow**; **de Quervain tenosynovitis** (APL + EPB, Finkelstein test); **mallet finger** (extensor tendon avulsion at the DIP).
+? Which nerve supplies the posterior forearm muscles? = The radial nerve (mostly the posterior interosseous branch).
+? What is de Quervain tenosynovitis? = Inflammation of the APL and EPB tendon sheath at the radial styloid.
+! A posterior interosseous nerve lesion causes… = Finger drop without sensory loss | Wrist drop with sensory loss | Claw hand | Ape hand = ECRL (supplied higher) keeps some wrist extension.
+
+@ 32
+# Radial pulse furrow
+- At the distal forearm between the tendon of **flexor carpi radialis** (medial) and **brachioradialis** (lateral), over the lower **radius**.
+- Contains the **radial artery** with its veins; the radial pulse is felt here against the bone.
+- Site for **arterial blood gas** sampling and arterial lines (do the **Allen test** first to check the ulnar artery).
+# Anatomical snuffbox
+- A triangular hollow on the lateral wrist when the thumb is extended.
+- **Boundaries**: **lateral (anterior)**: tendons of **abductor pollicis longus** and **extensor pollicis brevis**; **medial (posterior)**: tendon of **extensor pollicis longus**; proximal: radial styloid.
+- **Floor**: **scaphoid** and **trapezium** (and the radial styloid, base of the 1st metacarpal).
+- **Contents**: **radial artery** (crossing to the back of the hand), the **cephalic vein** begins over it; branches of the **superficial radial nerve** cross the roof.
+# Clinical significance
+- **Tenderness in the snuffbox** after a fall on the outstretched hand = **scaphoid fracture** until proven otherwise (risk of avascular necrosis, non-union).
+- Snuffbox approach for distal radial artery access (cardiology).
+? What forms the floor of the anatomical snuffbox? = The scaphoid and trapezium.
+? Between which tendons is the radial pulse felt? = Flexor carpi radialis and brachioradialis.
+! Which tendon forms the medial (posterior) border of the snuffbox? = Extensor pollicis longus | Extensor pollicis brevis | Abductor pollicis longus | Flexor carpi radialis = APL and EPB form the lateral border.
+
+@ 33
+# Flexor retinaculum and carpal tunnel
+- **Flexor retinaculum** (transverse carpal ligament): from the **pisiform and hook of hamate** (medial) to the **scaphoid tubercle and trapezium** (lateral); converts the carpal arch into the **carpal tunnel**.
+- **Contents** (10): **median nerve**, 4 tendons of **FDS**, 4 of **FDP**, **flexor pollicis longus** (flexor carpi radialis runs in its own split of the retinaculum).
+- **Over** the retinaculum: ulnar nerve and artery (in **Guyon's canal**), palmaris longus, palmar cutaneous branch of the median nerve.
+# Extensor retinaculum
+- Band across the back of the wrist from the radius to the triquetrum and pisiform; septa form **6 compartments** for extensor tendons (1: APL + EPB; 2: ECRL + ECRB; 3: EPL around Lister's tubercle; 4: ED + EI; 5: EDM; 6: ECU); stops bowstringing.
+# Clinical significance
+- **Carpal tunnel syndrome** (pregnancy, hypothyroidism, rheumatoid arthritis, repetitive work): tingling in the lateral 3½ fingers, worse at night; **thenar wasting**; **Tinel** and **Phalen** tests; **palm sensation spared** (palmar cutaneous branch passes above the tunnel). Treated by cutting the retinaculum.
+- **De Quervain** (1st compartment); EPL rupture after Colles fracture (3rd).
+? What passes through the carpal tunnel? = The median nerve and the tendons of FDS, FDP and FPL.
+? Why is palm sensation spared in carpal tunnel syndrome? = The palmar cutaneous branch of the median nerve passes over the retinaculum.
+! Which structure passes superficial to the flexor retinaculum? = Ulnar nerve | Median nerve | Flexor pollicis longus | Flexor digitorum profundus = It runs in Guyon's canal.
+
+@ 34
+# Fibrous digital sheaths
+- Tunnels of fibrous tissue on the front of each finger from the metacarpal heads to the distal phalanx, holding the flexor tendons against the bones.
+- Thickened into **annular (A1–A5)** and **cruciform (C1–C3)** **pulleys**; **A2** and **A4** (over the proximal and middle phalanges) are the most important (prevent bowstringing).
+# Synovial sheaths
+- **Common flexor sheath (ulnar bursa)**: wraps FDS and FDP tendons in the carpal tunnel and continues to the **little finger**.
+- **Sheath of FPL (radial bursa)**: continues to the **thumb**.
+- **Index, middle, ring fingers**: separate digital sheaths from the metacarpal heads to the distal phalanges (not joined to the bursae).
+- **Vincula**: small folds carrying blood vessels to the tendons.
+# Clinical significance
+- **Tenosynovitis** (infection of a sheath, from a puncture wound): **Kanavel signs**: finger held flexed, fusiform swelling, tenderness along the sheath, pain on passive extension.
+- Infection of the little finger or thumb sheath can spread to the palm and wrist (ulnar and radial bursae, sometimes joined: "**horseshoe abscess**").
+- **Trigger finger**: thickening at the **A1 pulley** locks the tendon.
+? Which finger sheaths continue into the palm and wrist? = Those of the thumb (radial bursa) and little finger (ulnar bursa).
+? What is a trigger finger? = Locking of a flexor tendon at the thickened A1 pulley.
+! Which pulleys are most important to prevent bowstringing? = A2 and A4 | A1 and A3 | C1 and C2 | A5 only = Over the proximal and middle phalanges.
+
+@ 35
+# Thenar eminence
+- Muscles of the thumb at the base (lateral palm):
+- **Abductor pollicis brevis** (superficial, lateral): abduction.
+- **Flexor pollicis brevis** (superficial, medial): flexion at the MCP.
+- **Opponens pollicis** (deep): **opposition** (rotates the 1st metacarpal).
+- **Innervation**: the **recurrent (motor) branch of the median nerve** ("million-dollar nerve"), except the deep head of FPB (ulnar).
+- **Adductor pollicis** (deep, in the central palm, ulnar nerve) acts on the thumb but is not part of the eminence.
+# Fascial space
+- **Thenar space**: a potential space in the palm behind the flexor tendons of the index (lateral to the septum to the 3rd metacarpal).
+# Clinical significance
+- **Carpal tunnel syndrome**: **thenar wasting**, weak abduction and opposition.
+- Injury to the recurrent branch (superficial cuts at the base of the thenar eminence): loss of opposition (**ape hand**).
+- Thenar space infection.
+? What nerve supplies most thenar muscles? = The recurrent (motor) branch of the median nerve.
+? Which thenar muscle produces opposition? = Opponens pollicis.
+! Wasting of the thenar eminence suggests a lesion of the… = Median nerve | Ulnar nerve | Radial nerve | Musculocutaneous nerve = Seen in carpal tunnel syndrome.
+
+@ 36
+# Central palmar region
+- **Palmar aponeurosis**: a triangular thickening of deep fascia with its apex continuous with **palmaris longus**; slips to the fingers; protects tendons, vessels and nerves.
+- Under it: **superficial palmar arch**, **common palmar digital arteries and nerves** (median and ulnar), **flexor tendons** (FDS, FDP) with the **lumbricals**, then the **deep palmar arch** and **deep branch of the ulnar nerve**, the **interossei** and metacarpals.
+# Lumbricals
+- Four small muscles from the **FDP tendons** to the radial side of the **extensor expansions**.
+- **Flex the MCP and extend the IP joints** ("table-top" position).
+- 1st and 2nd: **median nerve**; 3rd and 4th: **deep branch of the ulnar nerve**.
+# Interossei
+- **Palmar (3)**: **adduct** the fingers toward the middle finger (**PAD**). **Dorsal (4)**: **abduct** away from the middle finger (**DAB**). Also flex MCP, extend IP. **Ulnar nerve**.
+# Fascial spaces
+- **Midpalmar space** (behind the tendons of the medial 3 fingers) and thenar space.
+# Clinical significance
+- **Dupuytren contracture**: thickening and shortening of the palmar aponeurosis → fixed flexion of the ring and little fingers.
+- Midpalmar space infection.
+? What do the lumbricals do? = Flex the MCP joints and extend the interphalangeal joints.
+? What is Dupuytren contracture? = Thickening and shortening of the palmar aponeurosis, flexing the ring and little fingers.
+! The palmar interossei… = Adduct the fingers | Abduct the fingers | Oppose the thumb | Extend the wrist = PAD: palmar adduct; DAB: dorsal abduct.
+
+@ 37
+# Hypothenar eminence
+- Muscles of the little finger (medial palm):
+- **Abductor digiti minimi** (from the pisiform): abduction.
+- **Flexor digiti minimi brevis**: flexion at the MCP.
+- **Opponens digiti minimi**: draws the 5th metacarpal forward (cupping the hand).
+- **Palmaris brevis**: small subcutaneous muscle wrinkling the skin; protects the ulnar nerve and artery.
+- **Innervation**: **deep branch of the ulnar nerve** (palmaris brevis: superficial branch).
+# Guyon's canal (ulnar canal)
+- Between the **pisiform** and the **hook of hamate**, roofed by the palmar carpal ligament: contains the **ulnar nerve and artery**.
+- The nerve divides into **superficial** (sensory to the medial 1½ fingers, palmaris brevis) and **deep** (motor) branches.
+# Clinical significance
+- **Ulnar nerve compression in Guyon's canal** (cyclists, hook of hamate fracture): hypothenar and interosseous weakness, **claw** of ring and little fingers, sensory loss on the little finger (the **dorsal branch is spared**: dorsum sensation normal).
+- **Hypothenar hammer syndrome**: ulnar artery thrombosis from repeated blows.
+? Which nerve supplies the hypothenar muscles? = The deep branch of the ulnar nerve.
+? Between which bones is Guyon's canal? = The pisiform and the hook of the hamate.
+! In ulnar nerve compression at Guyon's canal, sensation on the dorsum of the hand is… = Normal, because the dorsal branch leaves higher | Lost completely | Lost only on the thumb | Increased = The dorsal cutaneous branch arises in the forearm.
+
+@ 38
+# Dorsum of the hand
+- **Skin**: thin and mobile (oedema shows on the back of the hand even with palmar infection).
+- **Dorsal venous network** → **cephalic vein** (lateral, from the snuffbox) and **basilic vein** (medial): common site for IV cannulas.
+- **Nerves**: **superficial branch of the radial nerve** (lateral 3½ fingers, back of the hand to the middle phalanges), **dorsal branch of the ulnar nerve** (medial 1½ fingers); the nail beds of the lateral 3½ fingers: **median nerve**.
+- **Extensor tendons** under the extensor retinaculum, joined by **juncturae tendinum** (intertendinous connections); **extensor expansions (dorsal hood)** over the fingers, receiving lumbricals and interossei.
+- **Dorsal interossei** between metacarpals; **radial artery** crosses the snuffbox and enters the palm between the two heads of the 1st dorsal interosseous; **dorsal carpal arch** and **dorsal metacarpal arteries**.
+# Clinical significance
+- **Boutonnière deformity** (central slip tear: PIP flexed, DIP extended), **swan-neck deformity** (rheumatoid arthritis), **mallet finger**.
+- Extensor tendon cuts (punching injuries over the knuckles: "fight bite" infections).
+- **Ganglion cysts** on the dorsum of the wrist.
+? Which nerves give sensation to the dorsum of the hand? = The superficial branch of the radial nerve and the dorsal branch of the ulnar nerve (median for the fingertips of the lateral 3½ fingers).
+? What is a boutonnière deformity? = Tear of the central slip: PIP flexed, DIP hyperextended.
+! Where does the radial artery enter the palm? = Between the two heads of the 1st dorsal interosseous | Through the carpal tunnel | Through Guyon's canal | Over the hypothenar eminence = It then forms the deep palmar arch.
+
+@ 39
+# Pulse points of the upper limb
+- **Subclavian artery**: above the middle of the clavicle, pressed down against the **1st rib** (in the supraclavicular fossa).
+- **Axillary artery**: in the axilla against the humerus (lateral wall), with the arm abducted.
+- **Brachial artery**: in the **medial bicipital groove** (mid-arm, against the humerus) and in the **cubital fossa** medial to the biceps tendon (blood pressure).
+- **Radial artery**: at the wrist between **flexor carpi radialis** and **brachioradialis**, against the radius (most used); also in the **anatomical snuffbox**.
+- **Ulnar artery**: lateral to the **flexor carpi ulnaris** tendon, proximal to the pisiform (weaker).
+# Clinical uses
+- Heart rate, rhythm, volume; comparing both sides (subclavian stenosis, aortic dissection, coarctation: **radio-femoral delay**).
+- **Allen test**: compress both radial and ulnar arteries, make a fist, release one: colour should return within about 5–10 s (checks the palmar arches before radial cannulation).
+- Compression points to control bleeding (brachial against the humerus).
+? Where is the radial pulse felt? = At the wrist, between FCR and brachioradialis, against the radius.
+? What does the Allen test check? = The collateral flow through the ulnar artery and palmar arches.
+! The subclavian artery can be compressed against the… = 1st rib | Clavicle | Humerus | Scapula = Pressing down behind the middle of the clavicle.
+
+@ 40
+# Axillary artery
+- Continuation of the **subclavian** at the **lateral border of the 1st rib**; becomes the **brachial artery** at the **lower border of teres major**.
+- Divided by **pectoralis minor** into three parts with **1, 2 and 3 branches**:
+|! Part | Branches |
+| 1st (above pectoralis minor) | **Superior thoracic** artery |
+| 2nd (behind) | **Thoracoacromial** trunk, **lateral thoracic** artery |
+| 3rd (below) | **Subscapular** (→ circumflex scapular, thoracodorsal), **anterior** and **posterior circumflex humeral** |
+- Mnemonic: "Screw The Lawyer, Save A Patient".
+# Relations
+- Surrounded by the brachial plexus cords (2nd part); axillary vein medial; enclosed in the **axillary sheath**.
+- Thoracoacromial gives pectoral, acromial, clavicular and deltoid branches.
+# Clinical significance
+- Injury in **anterior shoulder dislocation**, fractures of the humeral neck, crutch pressure.
+- Can be **ligated** between the thyrocervical trunk and subscapular branches because of the **scapular anastomosis**.
+- Access for catheterisation; aneurysm compresses the plexus.
+? Which landmarks mark the beginning and end of the axillary artery? = The lateral border of the 1st rib and the lower border of teres major.
+? What is the largest branch of the axillary artery? = The subscapular artery.
+! The posterior circumflex humeral artery arises from which part of the axillary artery? = Third | First | Second | It is a subclavian branch = It runs with the axillary nerve.
+
+@ 41
+# Arterial anastomoses around the shoulder
+- **Scapular anastomosis**: joins branches of the **subclavian** artery (1st part, via the thyrocervical trunk) with the **axillary** artery (3rd part):
+- **Suprascapular artery** (thyrocervical trunk) → supraspinous and infraspinous fossae.
+- **Dorsal scapular** artery (deep branch of the transverse cervical, or directly from the subclavian) → along the medial border.
+- **Circumflex scapular artery** (subscapular, from the axillary) → infraspinous fossa.
+- Also the thoracodorsal and intercostal arteries.
+- **Around the surgical neck**: anterior and posterior **circumflex humeral** arteries form a ring; join the deltoid branch of the thoracoacromial and the profunda brachii.
+- **Acromial network**: acromial branches of thoracoacromial, suprascapular, posterior circumflex humeral.
+# Clinical significance
+- If the subclavian or axillary artery is blocked or **ligated** between the **thyrocervical trunk** and the **subscapular artery**, blood reaches the arm through the scapular anastomosis.
+- Ligation **distal** to the subscapular artery cuts off this route (more risk).
+- Coarctation of the aorta: these and intercostal vessels enlarge (rib notching).
+? Which arteries form the scapular anastomosis? = Suprascapular, dorsal scapular and circumflex scapular arteries (subclavian with axillary branches).
+? Where can the axillary artery be safely ligated? = Between the thyrocervical trunk and the subscapular artery.
+! The circumflex scapular artery is a branch of the… = Subscapular artery | Thyrocervical trunk | Brachial artery | Suprascapular artery = Third part of the axillary artery.
+
+@ 42
+# Brachial artery
+- Continuation of the axillary artery at the **lower border of teres major**; ends in the **cubital fossa** at the **neck of the radius** by dividing into the **radial** and **ulnar** arteries.
+- Course: in the **medial bicipital groove** (along coracobrachialis, then biceps), superficial; covered by the **bicipital aponeurosis** at the elbow.
+- **Relations**: median nerve lateral above, crosses in front to medial; ulnar nerve medial above; basilic vein medial.
+# Branches
+- **Profunda brachii** (deep artery of the arm): with the radial nerve in the spiral groove → middle and radial collateral arteries.
+- **Superior** and **inferior ulnar collateral** arteries (elbow anastomosis), nutrient artery of the humerus, muscular branches.
+# Clinical significance
+- **Blood pressure** measurement and the brachial pulse (medial to the biceps tendon).
+- Compression against the humerus in the arm (medially) to stop bleeding.
+- **Supracondylar fracture** (children): artery kinked or torn → forearm ischaemia, **Volkmann ischaemic contracture** (flexor muscle necrosis and fibrosis).
+- High division (variant) of the brachial artery.
+? Where does the brachial artery divide? = In the cubital fossa at the level of the neck of the radius.
+? Which branch of the brachial artery runs with the radial nerve? = The profunda brachii artery.
+! Volkmann ischaemic contracture follows injury to the brachial artery in… = Supracondylar fracture of the humerus | Clavicle fracture | Colles fracture | Scaphoid fracture = Flexor muscles of the forearm die and shorten.
+
+@ 43
+# Arterial anastomoses around the elbow
+- Connect the **brachial** (and profunda brachii) artery above with the **radial** and **ulnar** arteries below:
+- **Lateral side**: **radial collateral** (profunda brachii) ↔ **radial recurrent** (radial artery); **middle collateral** (profunda) ↔ **recurrent interosseous** (posterior interosseous artery).
+- **Medial side**: **superior ulnar collateral** ↔ **posterior ulnar recurrent**; **inferior ulnar collateral** ↔ **anterior ulnar recurrent**.
+# Clinical significance
+- Keep the forearm supplied when the brachial artery is blocked or ligated **below the profunda brachii** (above the inferior ulnar collateral it is still fairly safe).
+- Ligation of the brachial artery **above the profunda** is riskier.
+- May not be enough in sudden injury (supracondylar fracture), hence compartment syndrome.
+? Which artery joins the radial recurrent artery? = The radial collateral artery (from the profunda brachii).
+? Why can the forearm survive a brachial artery block below the profunda brachii? = Collateral flow through the elbow anastomoses.
+! The superior ulnar collateral artery anastomoses with the… = Posterior ulnar recurrent artery | Radial recurrent artery | Recurrent interosseous artery | Anterior ulnar recurrent only = On the back of the medial epicondyle.
+
+@ 44
+# Radial artery
+- The smaller terminal branch of the brachial artery (but in line with it), from the neck of the radius.
+- **Forearm**: under **brachioradialis** (on supinator, pronator teres, FDS, FPL, pronator quadratus), with the **superficial radial nerve** lateral to it in the middle third.
+- **Wrist**: lateral to the **FCR** tendon (radial pulse); winds around the wrist through the **anatomical snuffbox** (on the scaphoid and trapezium) to the dorsum.
+- **Hand**: enters the palm between the two heads of the **1st dorsal interosseous** and the adductor pollicis; forms the **deep palmar arch** with the deep branch of the ulnar artery.
+# Branches
+- **Radial recurrent** (elbow), muscular, **palmar carpal**, **superficial palmar branch** (completes the superficial arch), **dorsal carpal**, **princeps pollicis** (thumb), **radialis indicis**.
+# Clinical significance
+- **Radial pulse**, **arterial blood gas**, **arterial line**, **transradial coronary catheterisation** (Allen test first).
+- Radial artery graft for **coronary bypass**; **arteriovenous fistula** for dialysis (radiocephalic, Brescia–Cimino).
+? Where does the radial artery enter the palm? = Between the two heads of the first dorsal interosseous.
+? Which arch does the radial artery mainly form? = The deep palmar arch.
+! Radial artery cannulation should be preceded by… = The Allen test | Phalen test | Tinel test | Finkelstein test = Checks the ulnar collateral supply.
+
+@ 45
+# Ulnar artery
+- The larger terminal branch of the brachial artery, from the cubital fossa.
+- **Forearm**: deep to pronator teres (and the median nerve crosses over it), then under **flexor carpi ulnaris** on FDP, with the **ulnar nerve on its medial side** in the distal two-thirds.
+- **Wrist**: lateral to the **FCU** tendon and the pisiform, superficial to the flexor retinaculum, through **Guyon's canal** with the ulnar nerve.
+- **Hand**: forms most of the **superficial palmar arch**; deep palmar branch joins the deep arch.
+# Branches
+- **Anterior and posterior ulnar recurrent** (elbow anastomosis).
+- **Common interosseous artery** → **anterior interosseous** (on the membrane, with the anterior interosseous nerve) and **posterior interosseous** (back of the forearm); median artery (sometimes).
+- Palmar and dorsal carpal branches, deep palmar branch.
+# Clinical significance
+- Ulnar pulse (weaker), Allen test.
+- Cuts at the medial wrist injure the ulnar artery and nerve together.
+- **Hypothenar hammer syndrome** (thrombosis in Guyon's canal from repeated trauma): cold, painful ulnar fingers.
+? What is the large branch of the ulnar artery in the forearm? = The common interosseous artery.
+? Which nerve accompanies the ulnar artery at the wrist? = The ulnar nerve (medial to it).
+! The ulnar artery mainly forms the… = Superficial palmar arch | Deep palmar arch | Dorsal carpal arch | Princeps pollicis = Completed by the superficial palmar branch of the radial artery.
+
+@ 46
+# Superficial palmar arch
+- Formed mainly by the **ulnar artery**, completed by the **superficial palmar branch of the radial artery** (or radialis indicis, princeps pollicis); complete in only about a third to a half of people.
+- Lies **under the palmar aponeurosis**, **superficial to the flexor tendons** and the digital nerves.
+- **Surface marking**: the most distal point at the level of the **distal border of the extended thumb** (Kaplan's line), distal to the deep arch.
+- **Branches**: **three common palmar digital arteries** (each joined by palmar metacarpal arteries from the deep arch) → **proper palmar digital arteries** to the sides of the fingers; a branch to the medial side of the little finger.
+# Clinical significance
+- **Palm wounds**: cuts distal to the flexor retinaculum may injure the arch: bleeds from both ends; compress both radial and ulnar arteries.
+- Surgery in the palm (Dupuytren, trigger finger): arch must be protected.
+- **Allen test** shows whether one artery alone can supply the hand.
+? What forms the superficial palmar arch? = Mainly the ulnar artery, completed by the superficial palmar branch of the radial artery.
+? Where does the superficial palmar arch lie? = Under the palmar aponeurosis, superficial to the flexor tendons.
+! Which arch lies more distally in the palm? = Superficial palmar arch | Deep palmar arch | Dorsal carpal arch | They are at the same level = The deep arch is about 1 cm proximal.
+
+@ 47
+# Deep palmar arch
+- Formed mainly by the **radial artery** (after it passes between the heads of the 1st dorsal interosseous), completed by the **deep palmar branch of the ulnar artery**.
+- Lies **deep to the long flexor tendons**, on the bases of the metacarpals and the interossei, about **1 cm proximal** to the superficial arch.
+- Accompanied by the **deep branch of the ulnar nerve** (in its concavity).
+# Branches
+- **Three palmar metacarpal arteries** (join the common palmar digital arteries).
+- **Perforating branches** (to the dorsal metacarpal arteries) and recurrent branches (to the palmar carpal network).
+- Before forming it, the radial artery gives the **princeps pollicis** (thumb) and **radialis indicis** (index).
+# Clinical significance
+- Deep palm wounds injure the arch and the deep ulnar nerve together (claw, interosseous weakness).
+- Double arterial supply (two arches + carpal networks) gives the hand a rich collateral circulation: important in replantation and radial artery harvest.
+? What mainly forms the deep palmar arch? = The radial artery.
+? Which nerve runs with the deep palmar arch? = The deep branch of the ulnar nerve.
+! The deep palmar arch gives off the… = Palmar metacarpal arteries | Common palmar digital arteries | Proper digital arteries | Ulnar recurrent arteries = They join the common palmar digital arteries.
+
+@ 48
+# Superficial veins of the upper limb
+- Begin in the **dorsal venous network** of the hand.
+- **Cephalic vein**: lateral side; from the snuffbox up the lateral forearm, in front of the elbow, in the **lateral bicipital groove**, then the **deltopectoral groove**; pierces the **clavipectoral fascia** to join the **axillary vein**.
+- **Basilic vein**: medial side; up the medial forearm, in front of the medial epicondyle, pierces the deep fascia at **mid-arm**, joins the brachial veins to form the **axillary vein** (at the lower border of teres major).
+- **Median cubital vein**: links cephalic to basilic across the cubital fossa (over the bicipital aponeurosis).
+- **Median antebrachial vein** (median vein of the forearm): from the palmar network.
+- Variable pattern; valves present.
+# Clinical significance
+- **Venepuncture**: median cubital vein (big, fixed, protected deep structures by the aponeurosis).
+- **Cannulas**: dorsum of the hand, cephalic vein at the wrist ("houseman's vein").
+- **Cephalic vein** for pacemaker leads and central lines; **AV fistula** for dialysis.
+- Thrombophlebitis from cannulas.
+? Where does the cephalic vein end? = In the axillary vein, after piercing the clavipectoral fascia.
+? Which vein is used most for venepuncture? = The median cubital vein.
+! The basilic vein pierces the deep fascia at… = Mid-arm | The wrist | The deltopectoral groove | The axilla = Then it joins the brachial veins to form the axillary vein.
+
+@ 49
+# Lymphatic drainage of the upper limb
+- **Superficial lymphatics** follow the superficial veins:
+- Along the **basilic vein** (medial side): to the **cubital (supratrochlear) nodes** above the medial epicondyle → **lateral (humeral) axillary nodes**.
+- Along the **cephalic vein** (lateral side): to the **deltopectoral (infraclavicular) nodes** → **apical** axillary nodes (some directly).
+- **Deep lymphatics** follow the deep veins to the **lateral (humeral) axillary** nodes.
+# Axillary nodes
+- **Humeral (lateral)**, **pectoral (anterior)**, **subscapular (posterior)** → **central** → **apical** → **subclavian lymph trunk** → right lymphatic duct (right) or **thoracic duct** (left).
+# Clinical significance
+- Infection of the **medial fingers or hand** → enlarged, tender **cubital nodes**; lateral side → axillary nodes directly.
+- **Lymphangitis**: red streaks up the arm along lymphatics.
+- **Lymphoedema** after **axillary node dissection** or radiotherapy (breast cancer): swollen arm, infection risk; avoid cannulas and BP cuffs on that side.
+? Where does lymph from the medial fingers first drain? = To the cubital (supratrochlear) nodes.
+? Which axillary node group receives lymph from the upper limb? = The lateral (humeral) group.
+! Arm lymphoedema is a complication of… = Axillary node dissection | Carpal tunnel release | Venepuncture | Radial artery harvest = Lymph flow from the arm is blocked.
+
+@ 50
+# Brachial plexus: composition
+- Formed by the **ventral rami of C5–T1** (prefixed with C4, postfixed with T2).
+- **Roots** (5): between the scalenes. **Trunks** (3): **upper** (C5–C6), **middle** (C7), **lower** (C8–T1), in the posterior triangle.
+- **Divisions** (6): each trunk splits into anterior (flexor) and posterior (extensor) divisions, behind the clavicle.
+- **Cords** (3), in the axilla around the axillary artery:
+- **Lateral** (anterior divisions of upper and middle trunks: C5–C7).
+- **Medial** (anterior division of the lower trunk: C8–T1).
+- **Posterior** (all three posterior divisions: C5–T1).
+- **Terminal branches** (5): **musculocutaneous** (lateral cord), **median** (lateral + medial roots), **ulnar** (medial cord), **axillary** and **radial** (posterior cord).
+- Mnemonic: "**R**eal **T**exans **D**rink **C**old **B**eer".
+# Pattern
+- Anterior divisions → front (flexor) muscles: musculocutaneous, median, ulnar.
+- Posterior divisions → back (extensor) muscles: axillary, radial.
+? Which ventral rami form the brachial plexus? = C5 to T1.
+? Which cord forms the radial and axillary nerves? = The posterior cord.
+! The lateral cord is formed by the… = Anterior divisions of the upper and middle trunks | Posterior divisions of all trunks | Anterior division of the lower trunk | Upper trunk only = It carries C5–C7.
+
+@ 51
+# Brachial plexus: relations
+- **Roots**: emerge between **scalenus anterior and medius** (interscalene groove) with the **subclavian artery** (which lies in front of the lower trunk on the 1st rib); the **subclavian vein** passes in front of scalenus anterior.
+- **Trunks**: in the **posterior triangle** of the neck, covered by skin, platysma and deep fascia; crossed by the omohyoid and transverse cervical artery; **lower trunk on the 1st rib** behind the artery.
+- **Divisions**: **behind the clavicle** (and subclavius), over the 1st rib.
+- **Cords**: in the **axilla**, first above and lateral to the axillary artery, then around its **second part** (behind pectoralis minor) in their named positions.
+- All wrapped in the **axillary sheath** (prevertebral fascia).
+# Clinical significance
+- **Upper plexus injury (Erb–Duchenne, C5–C6)**: fall on the shoulder or difficult birth (head and shoulder pulled apart): **"waiter's tip"** position (arm adducted, medially rotated, elbow extended, forearm pronated).
+- **Lower plexus injury (Klumpke, C8–T1)**: arm pulled up (grabbing when falling, breech birth): **claw hand**, intrinsic hand muscle wasting, ± **Horner syndrome** (T1 sympathetic).
+- **Thoracic outlet syndrome** (cervical rib, scalenes): lower trunk compression.
+- **Pancoast tumour** (lung apex): lower trunk and sympathetic chain.
+- **Nerve blocks**: interscalene, supraclavicular, infraclavicular, axillary.
+? What posture follows an Erb–Duchenne palsy? = "Waiter's tip": arm adducted, medially rotated, elbow extended, forearm pronated.
+? Which roots are injured in Klumpke palsy? = C8 and T1.
+! The roots of the brachial plexus pass between… = Scalenus anterior and scalenus medius | Sternocleidomastoid and trapezius | Pectoralis major and minor | Scalenus medius and posterior = With the subclavian artery.
+
+@ 52
+# Collateral (non-terminal) branches
+- **From roots**: **dorsal scapular nerve** (C5: rhomboids, levator scapulae); **long thoracic nerve** (C5–C7: serratus anterior); branch to the phrenic (C5).
+- **From the upper trunk**: **suprascapular nerve** (C5–C6: supraspinatus, infraspinatus); **nerve to subclavius** (C5–C6).
+- **From the lateral cord**: **lateral pectoral nerve** (pectoralis major).
+- **From the medial cord**: **medial pectoral nerve** (pectoralis minor and major), **medial cutaneous nerve of the arm**, **medial cutaneous nerve of the forearm**.
+- **From the posterior cord**: **upper subscapular** (subscapularis), **thoracodorsal** (C6–C8: latissimus dorsi), **lower subscapular** (subscapularis, teres major).
+# Clinical significance
+- **Long thoracic** (axillary surgery, heavy backpacks): **winged scapula**.
+- **Suprascapular** (notch entrapment, fractures): weak abduction start and lateral rotation, wasting above and below the spine.
+- **Thoracodorsal**: weak adduction and extension (climbing); preserved for latissimus flaps.
+- **Dorsal scapular**: rhomboid weakness.
+? Which nerve arises from the roots C5–C7 and supplies serratus anterior? = The long thoracic nerve.
+? Which nerve comes from the upper trunk and passes through the suprascapular notch? = The suprascapular nerve.
+! The thoracodorsal nerve arises from the… = Posterior cord | Lateral cord | Medial cord | Upper trunk = It supplies latissimus dorsi.
+
+@ 53
+# Median nerve
+- **Origin**: lateral (C5–C7) and medial (C8–T1) roots joining in front of the axillary artery.
+- **Arm**: with the brachial artery; lateral to it above, medial below; **no branches in the arm**.
+- **Elbow**: in the cubital fossa medial to the artery; passes between the two heads of **pronator teres**; gives the **anterior interosseous nerve** (FPL, lateral FDP, pronator quadratus).
+- **Forearm**: between FDS and FDP; supplies all anterior forearm muscles except FCU and medial FDP; **palmar cutaneous branch** above the wrist.
+- **Hand**: through the **carpal tunnel**; **recurrent branch** to thenar muscles (APB, FPB, OP), **lateral two lumbricals**; skin of the **lateral 3½ fingers** (palm side and nail beds) and lateral palm.
+- Mnemonic "LOAF": Lumbricals 1–2, Opponens, Abductor, Flexor pollicis brevis.
+# Clinical significance
+- **At the elbow** (supracondylar fracture, pronator syndrome): **"hand of benediction"** when trying to make a fist (index and middle stay straight), weak pronation, thenar wasting, sensory loss.
+- **At the wrist** (cuts, **carpal tunnel syndrome**): **ape hand** (thumb lies in the plane of the palm, no opposition), sensory loss on the lateral 3½ fingers.
+- **Anterior interosseous**: cannot make the "OK" sign.
+? Where does the median nerve enter the hand? = Through the carpal tunnel.
+? What is the "hand of benediction"? = When a patient with a high median nerve lesion tries to make a fist, the index and middle fingers stay extended.
+! Which muscles does the median nerve supply in the hand? = Lateral two lumbricals, opponens pollicis, abductor pollicis brevis, flexor pollicis brevis | All interossei | Adductor pollicis | Hypothenar muscles = "LOAF".
+
+@ 54
+# Musculocutaneous nerve
+- **Origin**: **lateral cord** (C5–C7).
+- **Course**: pierces **coracobrachialis**, runs between **biceps** and **brachialis** down the arm, emerges at the lateral side of the biceps tendon above the elbow as the **lateral cutaneous nerve of the forearm** (lateral antebrachial cutaneous).
+- **Motor**: the three anterior arm muscles: **coracobrachialis, biceps brachii, brachialis** (BBC).
+- **Sensory**: skin of the **lateral forearm** (front and back).
+# Clinical significance
+- Isolated injury is rare (protected in the axilla); stab wounds, shoulder surgery, strenuous exercise, compression in coracobrachialis.
+- Effects: **weak elbow flexion** (brachioradialis still flexes; supinator still supinates), **weak supination**, absent **biceps reflex**, **numb lateral forearm**.
+- The lateral cutaneous nerve of the forearm can be injured in cephalic vein cannulation at the elbow.
+? What muscles does the musculocutaneous nerve supply? = Coracobrachialis, biceps brachii and brachialis.
+? What is its sensory territory? = The lateral side of the forearm.
+! After musculocutaneous nerve injury, elbow flexion is still possible thanks to… = Brachioradialis and pronator teres | Triceps | Deltoid | Anconeus = Supplied by the radial and median nerves.
+
+@ 55
+# Medial cutaneous nerve of the arm (medial brachial cutaneous)
+- **Origin**: **medial cord** (C8–T1); the smallest branch of the plexus.
+- **Course**: medial to the axillary vein, joins the **intercostobrachial nerve** (T2), pierces the deep fascia at mid-arm.
+- **Supplies**: skin of the **medial side of the arm** (lower medial arm), with the intercostobrachial nerve (axilla and upper medial arm).
+# Medial cutaneous nerve of the forearm (medial antebrachial cutaneous)
+- **Origin**: **medial cord** (C8–T1).
+- **Course**: between the axillary artery and vein, then medial to the brachial artery; pierces the deep fascia at mid-arm **with the basilic vein**; anterior and posterior (ulnar) branches.
+- **Supplies**: skin of the **medial forearm** down to the wrist; also a small area over the lower arm.
+# Clinical significance
+- Injury in **venepuncture or cannulation of the basilic / median cubital vein** (painful neuroma, numbness).
+- Lower trunk / medial cord lesions (thoracic outlet syndrome, Pancoast tumour) cause sensory loss along the medial arm and forearm (C8–T1).
+- **Intercostobrachial nerve**: cut in axillary dissection → numbness of the inner arm; cardiac pain may be referred to the medial arm via T1–T2.
+? From which cord do the medial cutaneous nerves of arm and forearm arise? = The medial cord (C8–T1).
+? With which vein does the medial cutaneous nerve of the forearm pierce the deep fascia? = The basilic vein.
+! Pain of angina referred to the inner arm travels via segments… = T1–T2 | C5–C6 | L1–L2 | S2–S4 = Including the intercostobrachial nerve.
+
+@ 56
+# Ulnar nerve
+- **Origin**: **medial cord** (C8–T1).
+- **Arm**: medial to the brachial artery, pierces the **medial intermuscular septum** at mid-arm; **no branches in the arm**.
+- **Elbow**: **behind the medial epicondyle** (cubital tunnel), between the two heads of **FCU**.
+- **Forearm**: under FCU, on FDP, medial to the ulnar artery; supplies **FCU** and the **medial half of FDP**; gives the **dorsal cutaneous branch** (back of medial hand) and palmar cutaneous branch.
+- **Hand**: through **Guyon's canal**: **superficial branch** (palmaris brevis, skin of the medial 1½ fingers) and **deep branch** (hypothenar muscles, **all interossei**, **3rd and 4th lumbricals**, **adductor pollicis**, deep head of FPB).
+# Clinical significance
+- **"Musician's nerve"**: fine finger movements.
+- **Claw hand** (ring and little fingers: MCP hyperextended, IP flexed). The **ulnar paradox**: a lesion at the elbow gives **less** clawing than one at the wrist (FDP medial half also paralysed).
+- **Froment sign** (paper held by flexing the thumb IP: adductor pollicis weak), wasting of the first web space, cannot cross fingers.
+- Common sites: **cubital tunnel** (elbow fracture, leaning on the elbow), **Guyon's canal**.
+? Which muscles does the deep branch of the ulnar nerve supply? = Hypothenar muscles, all interossei, 3rd and 4th lumbricals, adductor pollicis.
+? What is Froment sign? = Flexing the thumb IP to hold paper because adductor pollicis is weak (ulnar lesion).
+! In the "ulnar paradox", a more proximal lesion causes… = Less clawing | More clawing | No sensory loss | Wrist drop = FDP to the ring and little fingers is also lost.
+
+@ 57
+# Radial nerve
+- **Origin**: **posterior cord** (C5–T1), the largest branch.
+- **Axilla/arm**: behind the axillary artery, leaves through the **triangular interval** with the profunda brachii; branches to **triceps** and the posterior cutaneous nerve of the arm; runs in the **radial (spiral) groove**; pierces the lateral intermuscular septum.
+- **Elbow**: between **brachialis** and **brachioradialis** (lateral cubital fossa); supplies brachioradialis, ECRL (anconeus); divides into:
+- **Superficial branch** (sensory): under brachioradialis → back of the lateral hand and lateral 3½ fingers (to the middle phalanges).
+- **Deep branch** → through the **supinator** → **posterior interosseous nerve**: all other extensors.
+- Mnemonic "BEST": Brachioradialis, Extensors, Supinator, Triceps.
+# Clinical significance
+- **Axilla** (crutches, "Saturday night palsy" from the arm over a chair): **wrist drop** + **triceps weakness** + sensory loss.
+- **Spiral groove** (mid-shaft humeral fracture): **wrist drop**, triceps spared, sensory loss on the dorsum (first web space).
+- **Elbow / posterior interosseous**: finger drop, no sensory loss.
+- **Wrist** (tight watch, handcuffs): superficial branch only: numbness (Wartenberg).
+? Which nerve is injured in mid-shaft humeral fractures? = The radial nerve in the spiral groove.
+? What sign results from a radial nerve lesion in the arm? = Wrist drop.
+! Which area loses sensation most reliably in radial nerve injury? = Dorsum of the first web space | Palm of the little finger | Tip of the index (palmar) | Medial forearm = Supplied by the superficial branch.
+
+@ 58
+# Axillary nerve
+- **Origin**: **posterior cord** (C5–C6).
+- **Course**: behind the axillary artery, in front of subscapularis, leaves the axilla through the **quadrangular space** with the **posterior circumflex humeral artery**, winds around the **surgical neck** of the humerus under the deltoid.
+- **Branches**:
+- **Anterior branch**: deltoid (most), skin over it.
+- **Posterior branch**: **teres minor** and posterior deltoid; becomes the **superior lateral cutaneous nerve of the arm** (skin over the lower deltoid: "**regimental badge**" area).
+- Articular branch to the shoulder joint.
+# Clinical significance
+- Injury in **fracture of the surgical neck**, **anterior dislocation** of the shoulder, wrong deltoid injection, crutches, quadrilateral space syndrome.
+- Effects: **flat (squared) shoulder** after deltoid wasting, **weak abduction** (15–90°), weak lateral rotation, **numbness of the regimental badge area**.
+- Always test sensation over the deltoid **before** reducing a dislocated shoulder.
+? Through which space does the axillary nerve leave the axilla? = The quadrangular space.
+? Which muscles does the axillary nerve supply? = Deltoid and teres minor.
+! Before reducing a shoulder dislocation, sensation should be tested over the… = Lower deltoid (regimental badge area) | Medial forearm | Thumb | Little finger = To document axillary nerve function.
+
+@ 59
+# Nerves in contact with bone in the upper limb
+|! Nerve | Bony contact | Typical injury |
+| **Axillary** | **Surgical neck** of the humerus | Fracture, anterior dislocation |
+| **Radial** | **Radial (spiral) groove** of the shaft | Mid-shaft fracture → wrist drop |
+| **Ulnar** | Behind the **medial epicondyle** | Fracture of the medial epicondyle, cubital tunnel |
+| **Median** | Near the supracondylar region; carpal bones | Supracondylar fracture, lunate dislocation |
+| **Deep radial / posterior interosseous** | Neck of the radius | Radial head and neck fractures, Monteggia |
+| **Suprascapular** | Suprascapular notch | Scapular fractures |
+| **Superficial radial** | Lower radius | Colles fracture, wrist injuries |
+# Why it matters
+- These nerves are fixed to the bone and cannot move away, so fractures and dislocations at these points stretch, compress or cut them; check nerve function **before and after** reduction or surgery.
+- Memorise the "3 at the humerus": **neck–axillary, shaft–radial, medial epicondyle–ulnar**.
+? Which nerve is in contact with the surgical neck of the humerus? = The axillary nerve.
+? Which nerve lies behind the medial epicondyle? = The ulnar nerve.
+! A fracture of the neck of the radius may damage the… = Posterior interosseous (deep radial) nerve | Median nerve | Musculocutaneous nerve | Axillary nerve = It winds around the radius in the supinator.
+
+@ 60
+# Cutaneous innervation of the upper limb
+- **Supraclavicular nerves** (C3–C4): over the shoulder tip and clavicle.
+- **Axillary**: upper lateral arm (**regimental badge**).
+- **Radial**: lower lateral arm, posterior arm (posterior cutaneous nerve of the arm), **posterior forearm** (posterior cutaneous nerve of the forearm), **dorsum** of the lateral hand and 3½ fingers (to the middle phalanges).
+- **Musculocutaneous**: **lateral forearm**.
+- **Medial cord** nerves: medial arm (with the **intercostobrachial**, T2) and medial forearm.
+- **Median**: lateral palm and the **palmar side of the lateral 3½ fingers** + their nail beds.
+- **Ulnar**: medial palm and **medial 1½ fingers** (both sides).
+# Dermatomes
+- **C5**: lateral arm (badge area). **C6**: lateral forearm and **thumb**. **C7**: **middle finger**. **C8**: little finger and medial hand. **T1**: medial forearm. **T2**: medial arm and axilla.
+- Autonomous zones (best to test): **median**: tip of the index; **ulnar**: tip of the little finger; **radial**: dorsum of the first web space.
+# Clinical significance
+- Dermatomes help localise **root lesions** (cervical disc herniation: C6 → thumb; C7 → middle finger) and peripheral nerve patterns differ from root patterns.
+? Which dermatome includes the middle finger? = C7.
+? Where is the autonomous zone of the ulnar nerve? = The tip of the little finger.
+! Numbness of the thumb with a cervical disc problem suggests root… = C6 | C8 | T1 | C4 = C6 supplies the lateral forearm and thumb.
