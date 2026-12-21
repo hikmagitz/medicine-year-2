@@ -10,6 +10,7 @@ NAMES = {'1': 'Development, microstructure, vessels and nerves', '2': 'Walls, pe
 sys.path.insert(0, os.path.join(here, '..', '..', 'tools'))
 from mini import inline, section_html as _sh, load_more, add_more
 MORE = load_more(os.path.join(here, 'more.txt')) # notes added from the books
+CLASS = load_more(os.path.join(here, 'class.txt')) # notes from the anatomy classes
 section_html = lambda ls: _sh(ls, legacy=True)
 lessons = []
 for n in '123':
@@ -40,9 +41,9 @@ for n in '123':
         sections = [{'h': h, 'html': section_html(ls)} for h, ls in secs]
         lessons.append({'id': f'ex{n}t{k:02d}', 'system': f'ex{n}', 'title': f'{ROMAN[n]}.{k} {short}', 'deck': f'Final exam topics, list {ROMAN[n]}, topic {k}', 'new': True, 'topic': True,
             'goal': f'Exam topic {ROMAN[n]}.{k}: {title}.', 'rel': link, 'sections': sections, 'numbers': [], 'checks': [], 'cards': cards, 'quiz': quiz})
-        add_more(lessons[-1], MORE)
+        add_more(lessons[-1], MORE); add_more(lessons[-1], CLASS)
     assert nums == list(range(1, len(TITLES[n]) + 1)), (n, nums)
-assert not MORE, list(MORE)
+assert not MORE and not CLASS, list(MORE) + list(CLASS)
 js = '// Built by anatomy/topics/build.py from ex1.txt, ex2.txt and ex3.txt: one page per official exam topic.\nwindow.LESSONS.push(\n' + ',\n'.join(json.dumps(l, ensure_ascii=False) for l in lessons) + '\n);\n'
 open(os.path.join(here, '..', 'topics.js'), 'w', encoding='utf8').write(js)
 print(len(lessons), 'topics,', sum(len(l['cards']) for l in lessons), 'cards,', sum(len(l['quiz']) for l in lessons), 'quiz')

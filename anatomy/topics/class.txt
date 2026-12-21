@@ -1,0 +1,574 @@
+// Notes from the anatomy classes (lectures, practicals and board drawings, October-December 2026). Same format as more.txt.
+@ ex1t01
+# From class: the peritoneum
+- The **third serosa** of the body, thin like the pleura: **mesothelium** (one layer of flat cells) on a basement membrane and a little connective tissue.
+- It covers the whole cavity and makes **reflections** that attach the organs to the wall or to each other: **ligaments, mesenteries, omenta**. Vessels and nerves travel between their layers.
+- The peritoneal cavity is **closed in men** and **open through the uterine tubes in women**.
+|! Type | Mobility | Organs |
+| **Intraperitoneal** | High | Stomach, D1, jejunum, ileum, transverse and sigmoid colon, spleen, liver |
+| **Secondary retroperitoneal** | Low | Ascending and descending colon, D2–D4, most of the pancreas |
+| **Primary retroperitoneal** | None or very low | Kidneys, suprarenal glands, ureters, aorta, IVC |
+- **Coalescence**: the visceral peritoneum of an organ fuses with the parietal peritoneum of the posterior wall (**fusion fascia of Toldt**). The organ loses its mesentery and becomes fixed.
+? What is coalescence of the peritoneum? = Fusion of the visceral peritoneum with the posterior parietal peritoneum (Toldt fascia): the organ loses its mesentery and becomes fixed.
+? Why is the peritoneal cavity "open" in women? = Each uterine tube opens into it by its abdominal ostium.
+! Which organ is secondary retroperitoneal? = Descending colon | Kidney | Sigmoid colon | Spleen = The kidney is primary retroperitoneal; the sigmoid colon and spleen are intraperitoneal.
+
+@ ex1t14
+~ rectalvessels
+# From class: the rectal anastomosis
+- **Portal way**: superior rectal vein → inferior mesenteric vein → hepatic portal vein.
+- **Caval way**: middle rectal veins → internal iliac vein; inferior rectal veins → internal pudendal vein → internal iliac vein → common iliac vein → IVC.
+- The two meet in the wall of the rectum: **internal haemorrhoidal plexus** above the pectinate line, **external** plexus below it.
+? By which veins does blood from the inferior rectal vein reach the IVC? = Internal pudendal → internal iliac → common iliac → IVC.
+
+@ ex1t18
+~ liverlobule
+# From class: the hepatic lobule on the board
+- **In**: the interlobular branches of the **portal vein** and of the **proper hepatic artery** open into the **sinusoids**; blood flows to the **central vein**.
+- **Out**: bile flows the **other way**, between the hepatocytes → **cholangiole** → **interlobular biliary duct**.
+- **Kupffer macrophages** lie in the sinusoid wall; the **space of Disse** is between the wall and the hepatocytes.
+- **Portal space of Kiernan**: the meeting point of the lobules, with the triad wrapped in **Glisson's capsule** tissue.
+|! Unit | Shape | Centre |
+| **Classic lobule** | Hexagon | Central vein |
+| **Reversed (portal) lobule** | Triangle between three central veins | Portal space |
+| **Hepatic acinus** | Diamond between two central veins and two portal spaces | Terminal vessels |
+? What is at the centre of the reversed (portal) hepatic lobule? = The portal space; its three corners are central veins.
+? Where is the portal space of Kiernan? = Where neighbouring lobules meet; it holds the portal triad.
+! In the hepatic lobule, bile flows… = Opposite to the blood, towards the portal space | With the blood, to the central vein | Inside the sinusoids | In the space of Disse = Blood goes to the centre, bile to the edge.
+
+@ ex1t21
+~ nephronmap
+# From class: the nephron
+- About **1.3 million** nephrons in each kidney; after 40 years of age about **1% is lost each year**.
+- **Order**: renal corpuscle → proximal convoluted tubule → loop of Henle → distal convoluted tubule → collecting tube → **papillary duct (Bellini)** → minor calyx.
+- **Vascular pole**: the arterioles enter and leave, next to the distal tubule. **Urinary pole**: the proximal tubule starts.
+|! | Cortical nephron | Juxtamedullary nephron |
+| **Loop of Henle** | Short | Long, deep in the medulla |
+| **Share** | 80% or more | 15–20% |
+| **Role** | Volume of urine | Dilution and concentration of urine |
+- **Pyramids of Ferrein** (medullary rays) are the small "sun rays" of medulla inside the cortex. **Vasa recta spuria** come from the efferent arteriole; **vasa recta vera** from the arcuate artery.
+# From class: how urine is formed
+- **1. Glomerular ultrafiltration**: 125 ml/min (about **180 L a day**; only 1.5 L becomes urine). Net pressure: 55 − 30 − 15 = **10 mmHg**. Primary urine is plasma **without protein**: the slits are tiny and the membrane is negatively charged.
+- **2. Tubular reabsorption**, mostly in the proximal tubule. Active: glucose, amino acids, sodium, potassium, calcium. Passive: water, urea, chloride.
+- **3. Tubular secretion**, from the peritubular capillaries. Active: H⁺, uric acid, drugs such as penicillin. Passive: ammonia, urea.
+- **Final urine**: about 95% water. **No glucose**: if there is some, think of diabetes (blood glucose above about 180 mg/dl) or a tubule disease.
+|! Hormone | Effect |
+| **ADH** | Water back from the collecting tubes: less, more concentrated urine |
+| **Aldosterone** | Na⁺ back (water follows), K⁺ out |
+| **Parathyroid hormone** | Calcium back, phosphate out |
+- **Renin** rises when pressure or volume falls, with sympathetic (β1) activity, or with less NaCl at the macula densa. It leads to angiotensin II and aldosterone: pressure goes up. High pressure and atrial natriuretic peptide stop it.
+% Primary urine per day | about 180 L (125 ml/min)
+% Net filtration pressure | about 10 mmHg
+? Name the three stages of urine formation. = Glomerular ultrafiltration, tubular reabsorption, tubular secretion.
+? Which nephrons concentrate the urine? = The juxtamedullary nephrons, with long loops of Henle (15–20%).
+? What are the pyramids of Ferrein? = Medullary rays: small extensions of the medulla inside the cortex.
+? Where do the vasa recta spuria and vera come from? = Spuria from the efferent arteriole, vera from the arcuate artery.
+! Which substance should NOT be in normal final urine? = Glucose | Urea | Creatinine | Chloride = It is all taken back in the proximal tubule unless blood glucose is too high.
+! Which signal increases renin release? = Less NaCl at the macula densa | High blood pressure | Atrial natriuretic peptide | High blood volume = Less salt or lower pressure means the kidney asks for more pressure.
+
+@ ex1t37
+# From class: the full bladder and Retzius
+- When the bladder fills, its apex climbs in the **preperitoneal space** against the anterior wall and **lifts the peritoneum**. It can be felt (**vesical globe**) and punctured above the pubis without opening the peritoneum.
+? What is a vesical globe? = A full bladder that can be felt above the pubis.
+
+@ ex2t01
+# From class: doors of the pelvis
+|! Opening | What passes |
+| **Obturator canal** | Obturator vessels and nerve; the rest of the foramen is closed by the obturator membrane |
+| **Suprapiriform orifice** | Superior gluteal vessels and nerve |
+| **Infrapiriform orifice** | Inferior gluteal vessels and nerve, sciatic nerve, posterior cutaneous nerve of the thigh, internal pudendal vessels, pudendal nerve |
+| **Lesser sciatic foramen** | Tendon of obturator internus; internal pudendal vessels and pudendal nerve entering the perineum |
+- The **piriformis** divides the greater sciatic foramen into the two orifices.
+- **Limits of the abdominopelvic cavity**: respiratory diaphragm above, pelvic diaphragm below; the pelvic inlet separates its two continuous parts.
+? Which muscle divides the greater sciatic foramen? = The piriformis.
+? What passes above the piriformis? = The superior gluteal vessels and nerve.
+! Which structure leaves the pelvis BELOW the piriformis? = Sciatic nerve | Superior gluteal nerve | Obturator nerve | Femoral nerve = It uses the infrapiriform orifice.
+
+@ ex2t02
+# From class: fibres and weak areas
+- **Convex above, concave below.** The right dome is higher because of the liver.
+- **Sternal fibres** (small, from the xiphoid process), **costal fibres** (large, ribs 7–12), **lumbar fibres** (two crura and the arcuate ligaments).
+- **Arcuate ligaments**: median in front of the aorta, medial over psoas major, lateral over quadratus lumborum.
+- **Crura**: right from L1–L3 (longer), left from L1–L2. Their fibres cross like a **figure 8** and make two openings.
+|! Opening | Border | Result |
+| **Aortic hiatus** (T12) | Strong tendon | The aorta is not squeezed |
+| **Oesophageal hiatus** (T10) | Muscle of the right crus | Hiatal hernia is possible |
+| **Caval foramen** (T8) | Central tendon | It widens in inspiration and helps venous return |
+- **Sternocostal triangle** (Larrey, Morgagni): superior epigastric vessels. **Lumbocostal triangle** (Bochdalek): only fat between the kidney and the base of the lung.
+- **Central tendon**: a **cloverleaf** with three leaves; the middle one is fused with the fibrous pericardium, a "pillow for the heart".
+? Why is the aorta not compressed when the diaphragm contracts? = Its hiatus has a tendinous border (median arcuate ligament), not a muscular one.
+? What happens to the caval foramen in inspiration? = It widens, which helps venous return.
+! Which vessels pass through the sternocostal triangle? = Superior epigastric vessels | Internal pudendal vessels | Left gastric vessels | Inferior phrenic vessels = This is also the place of the Morgagni hernia.
+
+@ ex2t03
+~ rectussheath
+# From class: the rectus sheath
+|! | Above the arcuate line | Below the arcuate line |
+| **In front of the rectus** | External oblique aponeurosis + anterior layer of the internal oblique aponeurosis | All three aponeuroses |
+| **Behind the rectus** | Posterior layer of the internal oblique + transversus aponeurosis, then transversalis fascia and peritoneum | Only transversalis fascia and peritoneum |
+- The **superior epigastric** vessels come down and the **inferior epigastric** vessels go up behind the rectus; they join inside the sheath.
+? What lies behind the rectus abdominis below the arcuate line? = Only the transversalis fascia and the parietal peritoneum.
+! Above the arcuate line, the aponeurosis of the internal oblique… = Splits into two layers around the rectus | Passes only in front | Passes only behind | Stops at the semilunar line = One layer joins the front of the sheath, the other the back.
+
+@ ex2t04
+~ peritcross
+# From class: section through the upper abdomen
+- From right to left: **liver** with its **bare area** between the layers of the coronary ligament, **stomach**, **spleen**. The **falciform ligament** separates the right and left subphrenic recesses.
+- The **lesser omentum**, **gastrosplenic** and **pancreaticosplenic (splenorenal)** ligaments separate the greater sac from the **lesser sac**, which lies behind the stomach and in front of the pancreas.
+? Which ligament separates the right and left subphrenic recesses? = The falciform ligament.
+
+@ ex2t05
+~ peritcross
+# From class: section through the lower abdomen
+- The **mesentery proper** leaves the posterior wall in front of the spine and aorta. To its right is the **right mesentericocolic space (sinus)**, to its left the **left** one.
+- Lateral to the ascending and descending colon are the **right and left paracolic gutters**.
+- This compartment is made for the small intestine, which is **mobile**: intestinal loops framed by the colon.
+? What are the spaces on each side of the mesentery called in class? = The right and left mesentericocolic spaces (sinuses).
+
+@ ex2t06
+# From class: the pouches
+- **Man**: one pouch, **rectovesical**, between bladder and rectum.
+- **Woman**: **vesico-uterine** in front and **recto-uterine (Douglas)** behind, the deepest point: fluid, blood or pus collects there.
+? How many peritoneal pouches does the female pelvis have, and which is deepest? = Two: vesico-uterine and recto-uterine (Douglas); Douglas is the deepest.
+
+@ ex2t07
+# From class: the peritoneum in side view
+- The bursa lies **behind the stomach and lesser omentum**, in front of the pancreas, and above the transverse mesocolon.
+- **Greater omentum** = gastrocolic ligament + free portion, from the greater curvature. **Lesser omentum**: from the lesser curvature to the liver.
+? Name the two portions of the greater omentum drawn in class. = The gastrocolic ligament and the free portion.
+
+@ ex2t10
+~ gastriclig
+# From class: parts and notches
+- **Cardiac orifice** at T11; **cardiac notch** between the oesophagus and the **fornix (fundus)**.
+- **Lesser curvature**: angular notch. **Greater curvature**: gastric genu (knee) and prepyloric notch. The lines between them mark off the **antrum** (A) and the **pyloric canal**.
+- **Pylorus**: the **prepyloric vein (Mayo)** crosses in front of it and shows the surgeon where the stomach ends.
+- **Pars digestoria** = fornix and body. **Pars egestoria** = pyloric region.
+# From class: ligaments
+- To the **diaphragm**: gastrophrenic. To the **spleen**: gastrosplenic (gastrolienal). To the **transverse colon**: gastrocolic, then the free portion of the greater omentum.
+- To the **liver**: hepatogastric ligament, the thin **pars flaccida** of the lesser omentum.
+? Which vein marks the pylorus for the surgeon? = The prepyloric vein (of Mayo).
+? What are the digestive and evacuating parts of the stomach? = Pars digestoria: fornix and body. Pars egestoria: pyloric region.
+! Which ligament belongs to the LESSER omentum? = Hepatogastric | Gastrosplenic | Gastrocolic | Gastrophrenic = The other three leave the greater curvature.
+
+@ ex2t13
+# From class: the two arches
+- **Arch of the lesser curvature**: left gastric (coeliac trunk) + right gastric (proper hepatic).
+- **Arch of the greater curvature**: right gastro-omental (gastroduodenal) + left gastro-omental (splenic).
+- **Short gastric arteries** (2–3 on the board) from the splenic artery to the fornix.
+? Which two arteries form the arterial arch of the lesser curvature? = The left and right gastric arteries.
+
+@ ex2t18
+# From class: the two pancreaticoduodenal arches
+- **Anterior arch**: anterior superior (gastroduodenal) + anterior inferior (SMA).
+- **Posterior arch**: posterior superior (gastroduodenal) + posterior inferior (SMA).
+- Together they join the **coeliac trunk** with the **superior mesenteric artery**.
+? Which two great arteries are joined by the pancreaticoduodenal arches? = The coeliac trunk and the superior mesenteric artery.
+
+@ ex2t19
+~ jejil
+# From class: the intestinal loop
+- **One loop** = an ascending limb, a descending limb and a foot attached to the mesentery.
+- **Which way does it run?** The surgeon waits for the **peristaltic wave**, which goes towards the ileocaecal valve, or follows the mesentery to its root.
+- **Jejunal loops** are mostly horizontal, **ileal loops** vertical.
+- **Plexuses in the wall**: submucosal (Meissner) for secretion, myenteric (Auerbach) for movement.
+# From class: the two margins
+- **Mesenteric margin**: the vessels arrive between the layers of the mesentery.
+- **Free (antimesenteric) margin**: **bloodless**, because the terminal straight arteries do not join. The surgeon opens the intestine here.
+- The vessels form a net, so a resection takes a **wedge of mesentery** together with the loop it supplies.
+# From class: relations and wall
+- **Front**: greater omentum and anterior wall. **Behind**: D3, D4, lower part of the pancreatic head, lower half of the left kidney, ureters, aorta, IVC, gonadal vessels. **Above**: transverse mesocolon. **Below**: pelvic organs.
+- Each **villus** has one central lymph vessel (**lacteal**) for fat. **Crypts of Lieberkühn** lie between the villi.
+- **Jejunum** absorbs most food; the last **ileum** takes back **vitamin B12 and bile salts**.
+? Which margin of the small intestine does the surgeon open, and why? = The free (antimesenteric) margin: the straight arteries do not join there, so it bleeds little.
+? How does the surgeon find the direction of a loop? = By watching the peristaltic wave (towards the ileocaecal valve) or following the mesentery to its root.
+? What is absorbed mainly in the terminal ileum? = Vitamin B12 and bile salts.
+! Long vasa recta and only 1–2 arcades are typical of the… = Jejunum | Ileum | Caecum | Sigmoid colon = The ileum has 4–5 arcades and short vasa recta.
+
+@ ex2t20
+# From class: three portions of the root
+- Shaped like a **hand fan**: fixed root about 15 cm, free edge 6–7 m.
+- **1st, oblique**: bloodless, before the superior mesenteric artery enters.
+- **2nd, vertical**: in front of D3, the aorta and the IVC.
+- **3rd, oblique**: to the right iliac fossa, crossing the right psoas, right ureter and right gonadal vessels.
+- It keeps the loops horizontal; without it, the peristaltic wave would have to push food up against gravity.
+? Which portion of the root of the mesentery is bloodless? = The first, oblique portion, before the superior mesenteric artery enters.
+! The second (vertical) portion of the root passes in front of… = D3, the aorta and the IVC | The left kidney | The right psoas and ureter | The sigmoid colon = The right psoas and ureter are crossed by the third portion.
+
+@ ex2t21
+~ caecumart
+# From class: folds and recesses
+|! Recess | Its fold |
+| **Superior ileocaecal** | Vascular fold of the caecum, with the anterior caecal artery |
+| **Inferior ileocaecal** | Between the ileocaecal fold (bloodless) and the mesoappendix |
+| **Retrocaecal** | Behind the caecum, between the parietocaecal folds; the appendix can hide here |
+# From class: arteries
+- The end of the SMA joins the ileocolic artery in a loop; inside it lies the **bloodless area of Treves**.
+- **Ileo-colo-bicaeco-appendicular trunk**: gives the **ascending colic** artery, the **anterior and posterior caecal** arteries, the **appendicular** artery and a **recurrent ileal** branch.
+# From class: valve and neighbours
+- The valve has a **superior and an inferior lip** joined by the **frenula**. Its muscle layers are doubled, so it works like a sphincter and stops reflux into the ileum.
+- **Behind the caecum**: iliopsoas and nerves of the lumbar plexus. An inflamed appendix can irritate the **femoral** or the **lateral cutaneous nerve of the thigh**: pain at the front or side of the thigh.
+? Name the five branches of the ileo-colo-bicaeco-appendicular trunk. = Ascending colic, anterior caecal, posterior caecal, appendicular and recurrent ileal.
+? What is the bloodless area of Treves? = The area of mesentery inside the loop between the ileocolic artery and the end of the SMA.
+! The vascular fold of the caecum contains the… = Anterior caecal artery | Posterior caecal artery | Appendicular artery | Right colic artery = It covers the superior ileocaecal recess.
+$ Peritoneum of the caecum | Extraperitoneal, with about 30% intraperitoneal | Usually covered all round by peritoneum, without a mesentery
+
+@ ex2t22
+~ caecumart
+# From class: finding the appendix
+- Three segments: **base, body, tip**. The base is **2–3 cm below** the ileocaecal valve, where the **three taeniae meet**: follow a taenia to find it.
+- **Positions**: retrocaecal about 65%, pelvic about 25%, pre-ileal or post-ileal about 5%.
+- Its longitudinal muscle is **complete** (no taeniae) and the submucosa is full of lymph follicles.
+- The **appendicular artery** runs in the free margin of the mesoappendix. It is an **end artery**: inflammation can cause gangrene.
+? How does the surgeon find the base of the appendix? = By following the taeniae coli of the caecum to where they meet.
+
+@ ex2t23
+~ appendpoints
+# From class: six tender points
+|! Point | Where |
+| **McBurney 1** | Right spino-umbilical line, lateral third with medial two-thirds |
+| **McBurney 2** | Middle of the right spino-umbilical line |
+| **Monro** | Right spino-umbilical line, two-thirds from the spine, one-third from the umbilicus |
+| **Morris** | Right spino-umbilical line × right pararectal line |
+| **Lanz** | Bispinous line, right third with left two-thirds |
+| **Sonnenburg** | Bispinous line × right pararectal line |
+- **Iacobovici triangle**: between the spino-umbilical line, the bispinous line and the right pararectal line.
+- **Jaworski–Lapinski manoeuvre**: press on the caecum while the patient lifts the straight right leg. Pain suggests a **retrocaecal** appendix squeezed by the psoas.
+- The Sonnenburg point is also the **right middle ureteric point**: pain there can come from the appendix or the ureter.
+? Which three lines form the Iacobovici triangle? = Right spino-umbilical line, bispinous line, right pararectal line.
+? Where is the Sonnenburg point? = Bispinous line × right pararectal line.
+? What does the Jaworski–Lapinski manoeuvre look for? = A retrocaecal appendix, squeezed by the psoas when the straight leg is raised.
+! The Lanz point lies on the… = Bispinous line, at its right third | Spino-umbilical line, at its middle | Umbilical line | Left pararectal line = McBurney, Monro and Morris lie on the spino-umbilical line.
+
+@ ex2t24
+# From class: two colons
+|! | Stasis colon | Delivery colon |
+| **Parts** | Caecum, ascending, right two-thirds of transverse | Left third of transverse, descending, sigmoid |
+| **Origin** | Midgut | Hindgut |
+| **Artery** | Superior mesenteric | Inferior mesenteric |
+| **Parasympathetic** | Vagus nerve | Pelvic splanchnic nerves, S2–S4 |
+- **Stasis colon**: takes back water and is the place of putrefaction. Gas then collects at the **left colic flexure**, the highest point.
+- **Surgeons** divide it differently: the right colon ends after the **right third** of the transverse colon.
+? What are the stasis colon and the delivery colon? = Stasis: caecum to the right two-thirds of the transverse (midgut, SMA). Delivery: from there to the sigmoid (hindgut, IMA).
+! The parasympathetic supply of the ascending colon comes from the… = Vagus nerve | Pelvic splanchnic nerves | Pudendal nerve | Phrenic nerve = It is midgut; S2–S4 begins at the left third of the transverse colon.
+
+@ ex2t25
+~ colonsurface
+# From class: outside of the colon
+- **Haustra** are limited by notches (incisurae) outside, which match the **semilunar folds** inside. (Circular folds belong to the small intestine.)
+- **Omental appendices**: small bags of fat.
+- **Three taeniae**: **omental** (in front, greater omentum), **mesocolic** (behind and above, transverse mesocolon), **free** (behind and below).
+? Name the three taeniae of the transverse colon. = Omental, mesocolic and free.
+! Semilunar folds are found in the… = Colon | Jejunum | Duodenum | Stomach = They match the notches between the haustra.
+
+@ ex2t26
+~ kidneyfront
+# From class: line of the root
+- The root crosses the **right kidney**, **D2**, the **head of the pancreas**, follows the **anterior margin of its body** and ends on the **left kidney**.
+- So each kidney has a **supracolic** and an **infracolic** part.
+? What does the root of the transverse mesocolon cross, from right to left? = Right kidney, D2, head of the pancreas, body of the pancreas, left kidney.
+
+@ ex2t28
+# From class: length and arteries
+- Two segments: **abdominal (iliac)** and **pelvic**, down to S3.
+- **Sigmoid arteries**: superior, middle and inferior, often from a common trunk.
+- **Sudeck area**: few vessels between the last sigmoid artery and the superior rectal artery.
+? What is the Sudeck area? = The poorly supplied area between the last sigmoid artery and the superior rectal artery.
+$ Length of the sigmoid colon | About 15 cm (topic list) | About 40 cm, very variable
+
+@ ex2t30
+~ analcanal
+# From class: rectum and anal canal
+- **Side view**: **sacral curvature** (concave forwards), then the **perineal flexure** where the gut turns back.
+- **Inside**: transverse folds (**Houston's valves**); the middle one is the **Kohlrausch fold**.
+- The **pelvic peritoneum** leaves the rectum high up; below it is the **subperitoneal space**, and under levator ani the **ischioanal fossa**.
+# From class: lines of the anal canal
+|! Level | Lining |
+| Above the **pectinate line** | Digestive mucosa; **anal columns** with **sinuses** and **crypts** between them |
+| Pectinate line to the **anocutaneous line (Hilton)** | Stratified squamous mucosa |
+| Below Hilton's line | Skin |
+- **Internal sphincter**: smooth muscle, involuntary. **External sphincter**: subcutaneous, superficial and deep parts, voluntary.
+- Hilton's line is the **intersphincteric groove**, which a finger can feel.
+? Name the three parts of the external anal sphincter. = Subcutaneous, superficial and deep.
+? What is Hilton's line? = The anocutaneous line, at the groove between the internal and external sphincters.
+? What is the Kohlrausch fold? = The middle transverse fold of the rectum.
+! Which epithelium lies just BELOW the pectinate line? = Stratified squamous | Simple columnar | Transitional | Simple cuboidal = Above the line the mucosa is of digestive type.
+
+@ ex2t32
+~ rectalvessels
+# From class: one, two, two
+- **One superior rectal** artery, the end of the IMA. **Two middle rectal** arteries from the internal iliac. **Two inferior rectal** arteries from the internal pudendal.
+- The superior and middle ones arrive **above levator ani**, the inferior ones **below** it, through the ischioanal fossa.
+? How many rectal arteries are there? = Five: one superior, two middle, two inferior.
+! Which rectal artery is unpaired? = Superior | Middle | Inferior | None of them = It is the continuation of the inferior mesenteric artery.
+
+@ ex2t36
+~ liversegments
+# From class: names of the segments
+|! Lobe | Segments |
+| **Independent** | I caudate |
+| **Left** | II posterior lateral, III anterior lateral, IV medial |
+| **Right** | V anterior medial, VI anterior lateral, VII posterior lateral, VIII posterior medial |
+- **Three hepatic veins** cut the liver from top to bottom: right (VI–VII from V–VIII), middle (right liver from left liver), left (IV from II–III).
+- The branches of the **portal vein** cut it across, into posterior and anterior segments.
+? Which vein separates the right liver from the left liver? = The middle hepatic vein.
+? Which segments lie lateral to the right hepatic vein? = VI (anterior) and VII (posterior).
+! Which segment is the caudate lobe? = I | IV | V | VIII = It is independent and drains straight into the IVC.
+
+@ ex2t41
+~ pancarteries
+# From class: branches of the splenic artery
+- Along its waves the splenic artery gives the **dorsal pancreatic**, the **great pancreatic** and the **artery of the tail**. They join in the **inferior pancreatic artery**.
+- The dorsal pancreatic also sends a branch to the **uncinate process**.
+- The head is supplied by the **anterior and posterior pancreaticoduodenal arches**.
+? Which three branches of the splenic artery join in the inferior pancreatic artery? = Dorsal pancreatic, great pancreatic, artery of the tail.
+
+@ ex2t42
+~ spleenface
+# From class: the spleen
+- Soft, very vascular, dark purple. **Intraperitoneal** except at the hilum. Two surfaces, two poles, **notched superior border**.
+- **Visceral surface**: stomach in front, left kidney behind, left colic flexure below, tail of the pancreas at the hilum.
+- The **phrenicocolic ligament** holds it from below **without being attached to it**.
+- **Lymph**: splenic hilar → pancreaticosplenic → coeliac nodes.
+? Which ligament supports the spleen without being attached to it? = The phrenicocolic ligament.
+! Which organ touches the visceral surface of the spleen at the hilum? = Tail of the pancreas | Left kidney | Stomach | Left colic flexure = It arrives inside the splenorenal ligament.
+
+@ ex2t43
+~ pancarteries
+# From class: the whole tree
+- **Left gastric** → arch of the lesser curvature.
+- **Common hepatic** → **proper hepatic** (right gastric; right hepatic with the cystic artery; left hepatic) and **gastroduodenal** (right gastro-omental, superior pancreaticoduodenal arteries).
+- **Splenic** → pancreatic branches, left gastro-omental, short gastric, terminal splenic branches.
+? Which two arteries does the common hepatic artery become? = The proper hepatic and the gastroduodenal arteries.
+
+@ ex2t44
+# From class: branches of the SMA
+- **Inferior pancreaticoduodenal**, **middle colic**, **right colic**, **ileocolic**, and the jejunal and ileal branches with their arcades of the first, second and third order, ending in **straight arteries**.
+- **Right paracolic arch**: middle colic, right colic and ascending colic arteries join along the colon.
+- **Bloodless area of Treves**: between the ileocolic artery and the end of the SMA.
+? What is the bloodless area of Treves used for? = It is a safe window in the mesentery near the last ileal loop, without large vessels.
+
+@ ex2t45
+# From class: arches of the colon
+- **Arc of Riolan (Haller)**: middle colic (SMA) + ascending branch of the left colic (IMA).
+- **Left paracolic arch**: left colic with the sigmoid arteries.
+- **Sudeck area**: weak supply between the last sigmoid and the superior rectal artery.
+? Which arteries form the arc of Riolan? = The middle colic (SMA) and the left colic (IMA).
+
+@ ex3t01
+# From class: inside the kidney
+- **Malpighi pyramids** = medulla, papilla towards the sinus. **Ferrein pyramids** = medullary rays in the cortex. **Bertin columns** = cortex between two pyramids.
+- **Kidney → 5 segments → lobes → lobules → nephrons.** A **lobe** is one Malpighi pyramid with its cortex; there are as many **lobules** as Ferrein pyramids.
+- **Drainage**: papilla → minor calyx → major calyx → renal pelvis → ureter. Depending on the **pH**, salts can clump into sand or stones.
+? What is a renal lobe? = One Malpighi pyramid with the cortex around it.
+? What is the difference between the pyramids of Malpighi and of Ferrein? = Malpighi: the medulla itself. Ferrein: medullary rays inside the cortex.
+$ Number of renal pyramids | 7–18 in class, 10–14 in the topic list | 8–18
+
+@ ex3t02
+# From class: behind the kidney
+- Two muscles matter: **psoas major** (medial) and **quadratus lumborum** (lateral). The **obturator nerve** is deeper, behind the psoas.
+- The ribs protect the kidney, but a **broken rib can pierce it**, and it bleeds a lot.
+- The lumbar route reaches the kidney **without opening the peritoneum**.
+? Why do surgeons like the lumbar route to the kidney? = It does not open the peritoneum.
+
+@ ex3t03
+~ kidneyfront
+# From class: areas in front of the right kidney
+- **Liver** (the superior pole meets the bare area), **D2** (the "prerenal" duodenum) at the medial margin, **right colic flexure**, small ileal loops, suprarenal gland.
+- The **root of the transverse mesocolon** divides the surface into a supracolic and an infracolic part.
+? Which part of the duodenum is called prerenal? = D2, in front of the medial part of the right kidney.
+
+@ ex3t04
+~ kidneyfront
+# From class: areas in front of the left kidney
+- **Stomach** (through the omental bursa), **body of the pancreas** in front of the hilum and its **tail**, **spleen** laterally, **left colic flexure**, jejunal loops, suprarenal gland.
+- The stomach and spleen areas are **supracolic**; the jejunal area is **infracolic**.
+? What separates the stomach from the left kidney? = The omental bursa (lesser sac).
+
+@ ex3t05
+~ renalfascia
+# From class: the renal loge
+- **Prerenal fascia (Gerota)** in front, **retrorenal fascia (Zuckerkandl)** behind, thicker.
+- **Laterally** they unite: **lateroconal fascia**. **Above** they unite over the suprarenal gland and reach the diaphragm. **Medially** they stay in contact without fusing, so disease can pass to the **other loge**. **Below** they go down to the pelvis with the ureter.
+- The **renosuprarenal septum** separates the gland from the kidney: the gland stays in place when the kidney is removed or drops.
+- **Perirenal fat** is inside the fascia, **pararenal fat** outside, behind it.
+- No ligament holds the kidney: after a strict diet the fat disappears, the kidney drops (**nephroptosis**) and the ureter can kink.
+? Why does the suprarenal gland stay in place when the kidney drops? = The renosuprarenal septum separates the two inside the renal fascia.
+? What does the lateroconal fascia come from? = The union of the prerenal and retrorenal fasciae, lateral to the kidney.
+! The retrorenal fascia is named after… = Zuckerkandl | Gerota | Toldt | Retzius = Gerota is the anterior layer in class.
+$ Lower end of the renal fascia | Open towards the pelvis (lecture); usually closed below (topic list) | Older books: open. Newer studies: the layers fuse loosely, but fluid can still pass down
+
+@ ex3t06
+# From class: the pedicle
+- From front to back: **vein, artery, pelvis**. The pedicle is very short; the ureter is long.
+? Order of the renal pedicle from front to back? = Renal vein, renal artery, renal pelvis.
+
+@ ex3t07
+~ kidneysegments
+# From class: two trunks, five segments
+- **Anterior trunk**: superior (apical), anterior superior, anterior inferior and inferior segmental arteries. **Posterior trunk** (**retropyelic artery**): the posterior one.
+- **Nephrectomy line (Brödel)**: a groove behind the lateral margin, between anterior and posterior segments, with few vessels.
+- **Arteries**: renal → segmental → interlobar → arcuate → interlobular → afferent arteriole → glomerulus → efferent arteriole.
+- **Veins**: stellate veins of **Verheyen** → interlobular → arcuate (with the vasa recta) → interlobar → around the calyces → renal vein → IVC.
+- **Right artery** longer, behind the IVC. **Left vein** longer, in front of the aorta below the SMA.
+? What is the retropyelic artery? = The posterior trunk of the renal artery, behind the renal pelvis; it supplies the posterior segment.
+? What are the stellate veins of Verheyen? = Star-shaped veins under the capsule, the start of the renal veins.
+! How many segmental arteries come from the anterior trunk? = Four | One | Two | Five = The posterior trunk gives only the posterior one.
+
+@ ex3t09
+# From class: segments and flexures
+- **Abdominal** segment: lumbar and iliac parts. **Pelvic** segment: parietal and visceral parts. **Intramural** segment: in the bladder wall.
+- **Three flexures**: renal, marginal (at the pelvic inlet), and the pelvic curvature along the sacrum.
+? Name the parts of the abdominal and pelvic segments of the ureter. = Abdominal: lumbar and iliac. Pelvic: parietal and visceral.
+
+@ ex3t10
+# From class: narrow points and peristalsis
+- Class names: **ureteral neck** (below the renal pelvis), **marginal** narrowing (pelvic inlet), **vesical** narrowing.
+- The ureter has **peristaltic waves**, so a stent cannot stay for a long time.
+? What is the marginal narrowing of the ureter? = The narrow point at the pelvic inlet, where it crosses the iliac vessels.
+
+@ ex3t11
+~ ureterpoints
+# From class: three points
+|! Point | Where |
+| **Superior** | Horizontal line through the umbilicus × pararectal line |
+| **Middle** | Bispinous line × pararectal line |
+| **Inferior** | No projection on the abdominal wall: only by rectal or vaginal examination |
+- **Man**: the inferior point is above and lateral to the prostate. **Woman**: at the lateral vaginal fornix.
+- On the right, the middle point is the same place as the **Sonnenburg point** of the appendix.
+? Where is the middle ureteric point? = Where the bispinous line crosses the pararectal line.
+! On the right side, the middle ureteric point is the same place as the… = Sonnenburg point | McBurney point | Lanz point | Monro point = So pain there can come from the ureter or the appendix.
+
+@ ex3t12
+~ bladderback
+# From class: the bladder
+- **Vesical triangle (Lieutaud)**: smooth even when the bladder is empty, because it has another origin (**mesonephric ducts**); the rest comes from the urogenital sinus.
+- **Full bladder**: like an inflated balloon; the margins become surfaces and the apex climbs behind the anterior wall.
+- **Peritoneum**: only the superior surface and part of the posterior surface.
+- **Two sphincters**: internal (smooth, automatic) and external (voluntary, pudendal nerve).
+- **Need to urinate**: first felt at about **150 ml**.
+? Why does the vesical triangle stay smooth? = It comes from the mesonephric ducts, unlike the rest of the bladder.
+? At about what volume is the first need to urinate felt? = About 150 ml.
+! The vesical triangle lies between the two ureteric orifices and the… = Internal urethral orifice | External urethral orifice | Apex of the bladder | Openings of the ejaculatory ducts = It is also called the trigone, or triangle of Lieutaud.
+$ Morning erection | The full bladder presses on the deep dorsal vein of the penis | Mainly linked to REM sleep; the role of the bladder is doubtful
+
+@ ex3t13
+~ bladderback
+# From class: behind and below
+- **Man**: seminal vesicles, and medial to them the ampullae of the vasa deferentia, lie on the back; the **neck rests on the prostate**.
+- **Woman**: the neck rests on the pelvic fascia and urogenital diaphragm; the **vesicovaginal septum** joins bladder, cervix and anterior vaginal wall.
+- **Parasympathetic S2–S4** empties, **sympathetic T11–L2** stores, and the **cortex** lets us wait through the external sphincter.
+? What does the neck of the bladder rest on in men and in women? = Men: the base of the prostate. Women: the pelvic fascia and urogenital diaphragm.
+
+@ ex3t18
+~ cordsection
+# From class: section of the cord
+- **Anterior group**: testicular artery inside the **pampiniform plexus**.
+- **Middle**: the **closed peritoneovaginal canal** (remnant of the processus vaginalis).
+- **Posterior group**: vas deferens with its artery, cremasteric artery, posterior veins.
+? What lies between the anterior and posterior groups of the spermatic cord? = The closed peritoneovaginal canal.
+! In the board section of the cord, the vas deferens lies… = In the posterior group | In front of the testicular artery | Outside the fasciae | In the middle of the pampiniform plexus = It can be felt as a hard cord at the back.
+
+@ ex3t25
+# From class: the ovarian fossa
+|! | Krause | Claudius |
+| **Woman** | Has never given birth | Has given birth several times |
+| **In front** | Broad ligament | Ureter and internal iliac vessels |
+| **Behind** | Ureter and internal iliac vessels | Sacrum |
+| **Limit** | Between the external iliac (above) and uterine (below) arteries | Piriformis below |
+| **In the floor** | Obturator vessels and nerve | Superior gluteal vessels and nerve |
+- **Three ligaments**: suspensory (lumbo-ovarian, with the ovarian vessels), proper (utero-ovarian), tubo-ovarian (infundibulo-ovarian).
+? Where does the ovary lie in a woman who has given birth several times? = In the fossa of Claudius, further back, near the sacrum.
+? What lies in the floor of the ovarian fossa of Krause? = The obturator vessels and nerve.
+! The ovarian fossa of Krause is typical of a woman who… = Has never given birth | Has given birth several times | Is pregnant | Has had a hysterectomy = After births the ovary lies in the fossa of Claudius.
+
+@ ex3t26
+~ adnexa
+# From class: the tube
+- **10–12 cm**. The **ovarian fimbria** is the longest and is attached to the ovary.
+- The **abdominal ostium** opens into the peritoneal cavity, so an infection can climb into the abdomen.
+? What does the abdominal ostium of the uterine tube open into? = The peritoneal cavity.
+
+@ ex3t27
+# From class: who supplies the tube
+- **Lateral third**: ovarian artery. **Medial two-thirds**: uterine artery.
+? Which artery supplies the medial two-thirds of the uterine tube? = The uterine artery.
+
+@ ex3t28
+~ fundalheight
+# From class: height of the pregnant uterus
+|! Weeks | Level |
+| **12** | Upper border of the pubic symphysis |
+| **16** | Halfway to the umbilicus |
+| **20** | Umbilicus |
+| **24–28** | 2–3 fingers above the umbilicus |
+| **32** | Halfway between umbilicus and xiphoid process |
+| **36** | Near the xiphoid process: the **highest** level |
+| **40** | A little lower: the head has engaged in the pelvis |
+- A **mucus plug** closes the cervical canal and protects the uterus from infection.
+- The pregnant uterus can press on the IVC when the woman lies on her back; lying on the **left side** frees it.
+? When is the pregnant uterus at the level of the umbilicus? = At about 20 weeks.
+? Why is the fundus lower at 40 weeks than at 36? = The fetal head has engaged in the pelvis.
+! The fundus is highest at about… = 36 weeks | 40 weeks | 28 weeks | 20 weeks = Near the xiphoid process.
+
+@ ex3t29
+# From class: cervix and bladder
+- The peritoneum covers the uterine **body** but not the front of the **cervix**: there the cervix touches the **fundus of the bladder**, with only loose tissue between them. This adhesion also helps to support the uterus.
+- **Behind**, it goes lower: body, supravaginal cervix and posterior fornix, then up on the rectum (Douglas).
+? Why is there no peritoneum on the front of the cervix? = The peritoneum passes from the uterine body straight to the bladder; the cervix touches the bladder directly.
+
+@ ex3t30
+~ adnexa
+# From class: suspension and support
+- **Suspension**: broad ligament (mesosalpinx, mesovarium, mesometrium) and round ligament.
+- **Support, active**: pelvic diaphragm, above all **levator ani**, a U-shaped sling open in front.
+- **Support, passive**: sacrogenital, cardinal (Mackenrodt) and pubocervical ligaments and the tendinous arches of the pelvic fascia. They pass the weight on to the **bones** of the pelvis.
+- **Perineal body**: the point where the muscles meet. If a tear or episiotomy is not repaired, the uterus or vagina can come down (**prolapse**).
+- The **round ligament** (10–12 cm) and the **proper ligament of the ovary** both come from the ovarian gubernaculum.
+? What is the difference between suspension and support of the uterus? = Suspension: broad and round ligaments. Support: pelvic diaphragm (active) and pelvic fascia ligaments (passive), plus the perineal body.
+! Which structure gives ACTIVE support to the uterus? = Levator ani | Cardinal ligament | Broad ligament | Round ligament = Muscle is active; connective tissue is passive.
+
+@ ex3t31
+# From class: arteries and veins
+- **Uterine artery**: medially in the base of the broad ligament, above the ureter about 2 cm from the cervix, then **tortuous** up the side of the uterus. It becomes huge in pregnancy.
+- **Ovarian artery**: second supply, by anastomosis.
+- **Veins**: uterine plexus → uterine veins → internal iliac → common iliac → IVC.
+? Which artery is the second supply of the uterus? = The ovarian artery, which joins the uterine artery.
+
+@ ex3t32
+# From class: three pathways
+- **Long**: fundus and upper body, along the ovarian vessels to the **lumbar (aortic)** nodes.
+- **Short**: lower body and cervix, along the uterine vessels to the **internal and external iliac** nodes.
+- **Along the ligaments**: round ligament → **superficial inguinal** nodes; sacrogenital ligament → **sacral** nodes.
+? Name the three lymph pathways of the uterus. = Long (ovarian vessels to lumbar nodes), short (uterine vessels to iliac nodes), along the round and sacrogenital ligaments.
+$ Third lymph pathway of the uterus | Along the tendinous arches of the pelvic fascia (unsure in the notes) | Along the round ligament to inguinal nodes and the sacrogenital ligament to sacral nodes
+
+@ ex3t36
+# From class: weight goes to bone
+- All these ligaments are **thick bands of endopelvic fascia** and hold mostly the **cervix**. The **tendinous arches of the pelvic fascia** run from the pubis backwards on each side and carry the weight of the organs to the bones.
+? What do the tendinous arches of the pelvic fascia do? = They pass the weight of the pelvic organs on to the bones of the pelvis.
+
+@ ex3t43
+~ inguinalback
+# From class: back wall and its four ligaments
+|! Ligament | Comes from |
+| **Reflex (reflected) ligament** | External oblique aponeurosis |
+| **Conjoint tendon** | Internal oblique and transversus aponeuroses |
+| **Henle's ligament** | Rectus abdominis and transversus aponeurosis |
+| **Interfoveolar ligament** | Transversalis fascia |
+- They strengthen the **transversalis fascia**. **Hesselbach's triangle** is the weak part, medial to the inferior epigastric vessels.
+? Which four ligaments strengthen the back wall of the inguinal canal? = Reflex ligament, conjoint tendon, Henle's ligament, interfoveolar ligament.
+? Which structure gives the interfoveolar ligament? = The transversalis fascia.
+! Henle's ligament is linked to the… = Rectus abdominis | External oblique | Iliopsoas | Pectoralis major = It is the lateral expansion of the rectus tendon.
+
+@ ex3t45
+~ umbilicalfolds
+# From class: three folds, three hernias
+|! Fossa | Between | Hernia |
+| **Lateral inguinal** | Lateral to the epigastric vessels | **Oblique external** (indirect) |
+| **Medial inguinal** | Epigastric vessels and medial umbilical fold | **Straight** (direct) |
+| **Supravesical (median)** | Medial and median umbilical folds | **Internal oblique**, rare |
+- The **median** fold holds the urachus, the **medial** fold the closed umbilical artery, the **lateral** fold the inferior epigastric vessels.
+? Which hernia comes out of the medial inguinal fossa? = The direct (straight) inguinal hernia.
+? Through which fossa does the rare internal oblique hernia pass? = The supravesical (median) fossa.
+! The lateral umbilical fold covers the… = Inferior epigastric vessels | Closed umbilical artery | Urachus | Round ligament = It separates indirect from direct hernias.

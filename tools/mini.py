@@ -85,8 +85,14 @@ def load_more(*files):
             more[k]['first'] = [l[2:].strip() for l in lines[1:i] if l.startswith('~ ')]
     return more
 def add_more(lesson, more):
-    """Appends the extra notes to a lesson. Cards and questions only ever go at the end: saved progress counts on their order."""
+    """Appends the extra notes to a lesson. Cards and questions only ever go at the end: saved progress counts on their order.
+    Class notes are shown before the notes from the books."""
     m = more.pop(lesson['id'], None)
     if not m: return
-    if m['first']: lesson['sections'][0].setdefault('draw', []).extend(m['first'])
-    for k in ('sections', 'cards', 'quiz', 'numbers'): lesson[k] = lesson[k] + m[k]
+    if m['first']: # a drawing is shown once per lesson
+        old = [x for s in lesson['sections'] for x in s.get('draw', [])]
+        lesson['sections'][0].setdefault('draw', []).extend(x for x in m['first'] if x not in old)
+    sec = lesson['sections']
+    at = next((i for i, s in enumerate(sec) if s['h'].startswith('From the books')), len(sec))
+    lesson['sections'] = sec[:at] + m['sections'] + sec[at:]
+    for k in ('cards', 'quiz', 'numbers', 'checks'): lesson[k] = lesson[k] + m[k]

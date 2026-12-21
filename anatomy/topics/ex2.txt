@@ -390,8 +390,8 @@
 # Points
 - **McBurney's point**: at the junction of the lateral third and medial two-thirds of the line from the **right anterior superior iliac spine to the umbilicus**: base of the appendix, the classic tender point.
 - **Lanz point**: on the line joining both anterior superior iliac spines, at the junction of the right third and middle third (a pelvic appendix).
-- **Morris point**: on the umbilico-spinal line, about 4 cm from the umbilicus (a retrocaecal or medial appendix).
-- **Sonnenburg point**: where the umbilico-spinal line crosses the right lateral border of the rectus abdominis.
+- **Morris point**: on the umbilico-spinal line, about 4 cm from the umbilicus, where it crosses the right lateral border of the rectus abdominis.
+- **Sonnenburg point**: where the line joining both anterior superior iliac spines crosses the right lateral border of the rectus abdominis.
 # Signs
 - **Blumberg** (rebound tenderness): pain on releasing pressure, peritoneal irritation.
 - **Rovsing**: pressing the left iliac fossa causes pain on the right.

@@ -7,6 +7,7 @@ here = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(here, '..', '..', 'tools'))
 from mini import parse_body, load_more, add_more
 MORE = load_more(*sorted(glob.glob(os.path.join(here, 'more-*.txt')))) # notes added from the books
+CLASS = load_more(os.path.join(here, 'class.txt')) # notes from the anatomy practicals
 TITLES = json.load(open(os.path.join(here, 'titles.json'), encoding='utf8'))
 ROMAN = {'1': 'I', '2': 'II', '3': 'III'}
 SEM = {'a': ('anat1', 'semester 1'), 'b': ('anat2', 'semester 2')}
@@ -32,9 +33,9 @@ for s, (out, label) in SEM.items():
             lessons.append({'id': f'y{s}{n}t{k:02d}', 'system': f'y{s}{n}', 'title': f'{ROMAN[n]}.{k} {short(title)}', 'topic': True,
                 'deck': f'Final exam topics, {label}, list {ROMAN[n]}, topic {k}', 'goal': f'Exam topic {ROMAN[n]}.{k}: {title.rstrip(".")}.',
                 'rel': d['rel'], 'sections': d['sections'], 'numbers': d['numbers'], 'checks': d['checks'], 'cards': d['cards'], 'quiz': d['quiz']})
-            add_more(lessons[-1], MORE)
+            add_more(lessons[-1], MORE); add_more(lessons[-1], CLASS)
         assert nums == list(range(1, len(nums) + 1)), (s, n, nums)
         print(f'{s}{n}: {len(nums)} of {len(TITLES[s][n])} topics')
     js = f'// Built by year1/anatomy/build.py: one page per official anatomy exam topic, year 1 {label}.\nwindow.LESSONS.push(\n' + ',\n'.join(json.dumps(l, ensure_ascii=False) for l in lessons) + '\n);\n'
     open(os.path.join(here, '..', out + '.js'), 'w', encoding='utf8').write(js)
-assert not MORE, list(MORE)
+assert not MORE and not CLASS, list(MORE) + list(CLASS)

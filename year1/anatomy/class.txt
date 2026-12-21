@@ -1,0 +1,61 @@
+// Notes from the anatomy practicals (board drawings, autumn 2026). Same format as the other topic files.
+@ ya2t21
+# From class: the walls in section
+- **In front**: pectoralis major, pectoralis minor and their fascia. The **suspensory ligament of the axilla** goes down from pectoralis minor to the skin and keeps the armpit hollow.
+- **Behind**: subscapularis, teres major, latissimus dorsi. **Below**: axillary fascia.
+? What keeps the armpit hollow? = The suspensory ligament of the axilla.
+
+@ ya2t22
+# From class: nerves around the axillary artery
+|! Side | Nerves |
+| **Behind** | Radial, axillary |
+| **Lateral** | Musculocutaneous, median |
+| **Medial**, between artery and vein | Ulnar, medial cutaneous nerve of the forearm |
+| **Medial to the vein** | Medial cutaneous nerve of the arm |
+? Which nerves lie between the axillary artery and vein? = The ulnar nerve and the medial cutaneous nerve of the forearm.
+
+@ ya2t23
+# From class: three gates
+|! Gate | From the axilla to | What passes |
+| **Quadrangular space** | Deltoid region | Axillary nerve, posterior circumflex humeral artery |
+| **Triangular space** | Infraspinous region | Circumflex scapular artery |
+| **Triangular interval** | Back of the arm | Radial nerve, deep brachial artery |
+? Which nerve and artery pass through the triangular interval? = The radial nerve and the deep brachial artery.
+! The circumflex scapular artery passes through the… = Triangular space | Quadrangular space | Triangular interval | Clavipectoral triangle = The quadrangular space holds the axillary nerve.
+
+@ ya2t40
+~ axillaryart
+# From class: 1, 2, 3 branches
+- Starts at the **margin of the clavicle and first rib**, ends at the lower margin of the axilla as the **brachial artery**. **Pectoralis minor** divides it into three parts.
+- **Part 1**: superior thoracic. **Part 2**: thoracoacromial (clavicular, acromial, deltoid, pectoral branches) and lateral thoracic. **Part 3**: subscapular (circumflex scapular, thoracodorsal), anterior and posterior circumflex humeral.
+|! Artery | Nerve beside it |
+| Lateral thoracic | Long thoracic |
+| Thoracodorsal | Thoracodorsal |
+| Posterior circumflex humeral | Axillary |
+? Which nerve runs beside the lateral thoracic artery? = The long thoracic nerve.
+? How many branches does each part of the axillary artery give? = One, two and three.
+
+@ ya2t52
+# From class: where each branch leaves
+- **Roots**: dorsal scapular (C5), long thoracic (C5–C7), branches to scalenes and longus colli, a root for the phrenic nerve.
+- **Superior trunk**: suprascapular, nerve to subclavius.
+- **Lateral cord**: lateral pectoral. **Medial cord**: medial pectoral, medial cutaneous nerves of the arm and forearm. The two pectoral nerves join in the **pectoral loop**.
+- **Posterior cord**: upper subscapular, thoracodorsal, lower subscapular.
+? Name the three collateral branches of the posterior cord. = Upper subscapular, thoracodorsal, lower subscapular.
+? What is the pectoral loop? = The link between the lateral and medial pectoral nerves.
+
+@ ya3t01
+~ rectussheath
+# From class: above and below the arcuate line
+- **Above**: the internal oblique aponeurosis splits. Front = external oblique + its anterior layer; back = its posterior layer + transversus.
+- **Below**: all three aponeuroses pass in front. Behind the muscle there is only **transversalis fascia and peritoneum**.
+? What changes in the rectus sheath at the arcuate line? = Below it all three aponeuroses pass in front of the rectus.
+
+@ ya3t08
+# From class: from lateral to medial
+- **Lacuna musculorum**: lateral cutaneous nerve of the thigh (near the anterior superior iliac spine), iliopsoas, femoral nerve.
+- **Lacuna vasorum**: femoral artery, femoral vein, then the **femoral ring** with a deep inguinal node, closed medially by the **lacunar ligament**.
+? What lies most medially under the inguinal ligament? = The femoral ring, with a deep inguinal node, against the lacunar ligament.
+
+@ ya3t10
+~ umbilicalfolds
