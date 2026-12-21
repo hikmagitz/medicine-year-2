@@ -2,10 +2,11 @@
 # a1.txt, a2.txt, a3.txt (semester 1, lists I–III) and b1.txt, b2.txt, b3.txt (semester 2).
 # Each topic starts with "@ n" (its number in the official list, titles in titles.json);
 # the body uses the line format described in tools/mini.py. A file may be missing while it is being written.
-import json, os, re, sys
+import glob, json, os, re, sys
 here = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(here, '..', '..', 'tools'))
-from mini import parse_body
+from mini import parse_body, load_more, add_more
+MORE = load_more(*sorted(glob.glob(os.path.join(here, 'more-*.txt')))) # notes added from the books
 TITLES = json.load(open(os.path.join(here, 'titles.json'), encoding='utf8'))
 ROMAN = {'1': 'I', '2': 'II', '3': 'III'}
 SEM = {'a': ('anat1', 'semester 1'), 'b': ('anat2', 'semester 2')}
@@ -31,7 +32,9 @@ for s, (out, label) in SEM.items():
             lessons.append({'id': f'y{s}{n}t{k:02d}', 'system': f'y{s}{n}', 'title': f'{ROMAN[n]}.{k} {short(title)}', 'topic': True,
                 'deck': f'Final exam topics, {label}, list {ROMAN[n]}, topic {k}', 'goal': f'Exam topic {ROMAN[n]}.{k}: {title.rstrip(".")}.',
                 'rel': d['rel'], 'sections': d['sections'], 'numbers': d['numbers'], 'checks': d['checks'], 'cards': d['cards'], 'quiz': d['quiz']})
+            add_more(lessons[-1], MORE)
         assert nums == list(range(1, len(nums) + 1)), (s, n, nums)
         print(f'{s}{n}: {len(nums)} of {len(TITLES[s][n])} topics')
     js = f'// Built by year1/anatomy/build.py: one page per official anatomy exam topic, year 1 {label}.\nwindow.LESSONS.push(\n' + ',\n'.join(json.dumps(l, ensure_ascii=False) for l in lessons) + '\n);\n'
     open(os.path.join(here, '..', out + '.js'), 'w', encoding='utf8').write(js)
+assert not MORE, list(MORE)

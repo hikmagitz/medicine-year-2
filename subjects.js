@@ -40,7 +40,7 @@ window.SUBJECTS = {
   },
   "source": "Covers",
   "said": "Class notes",
-  "about": "All 135 final exam topics of the first semester, one page each (lists I, II and III), followed by the overview lessons with labelled drawings. Most explanations come from standard anatomy, not from the lectures: check details with your own course.",
+  "about": "All 135 final exam topics of the first semester, one page each (lists I, II and III), followed by the overview lessons with labelled drawings. Most explanations come from standard anatomy; the sections called “From the books” come from medical books, with the page to read. Check details with your own course.",
   "term": "y2s1"
  },
  "sleepcourse": {
@@ -111,7 +111,7 @@ window.SUBJECTS = {
   },
   "source": "Covers",
   "said": "The topic list",
-  "about": "All 159 final exam topics of the second semester (academic year 2025–2026 list), one page each: head and neck development, the skull and its cavities, neck muscles, vessels, cranial nerves and glands, then the lungs, pleura, mediastinum and heart. The explanations come from standard anatomy, not from the lectures: check details with your own course."
+  "about": "All 159 final exam topics of the second semester (academic year 2025–2026 list), one page each: head and neck development, the skull and its cavities, neck muscles, vessels, cranial nerves and glands, then the lungs, pleura, mediastinum and heart. The explanations come from standard anatomy; the sections called “From the books” come from medical books, with the page to read. Check details with your own course."
  },
  "anat1": {
   "name": "Anatomy",
@@ -123,7 +123,7 @@ window.SUBJECTS = {
   },
   "source": "Covers",
   "said": "The topic list",
-  "about": "All 180 final exam topics of the first semester (academic year 2026–2027 list), one page each: embryology and joints, the back, thoracic wall and upper limb, the abdominal wall and lower limb. The explanations come from standard anatomy, not from the lectures: check details with your own course."
+  "about": "All 180 final exam topics of the first semester (academic year 2026–2027 list), one page each: embryology and joints, the back, thoracic wall and upper limb, the abdominal wall and lower limb. The explanations come from standard anatomy; the sections called “From the books” come from medical books, with the page to read. Check details with your own course."
  },
  "biochem1": {
   "name": "Biochemistry",

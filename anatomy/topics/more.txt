@@ -1,0 +1,402 @@
+// Notes added from the medical books (paraphrased). Format: see load_more in tools/mini.py.
+@ ex1t03
+~ diaphragm
+# From the books: diaphragmatic hernias
+- **Bochdalek**: posterolateral, much more often on the **left** (the liver protects the right). The bowel in the chest squeezes the lung: a newborn who cannot breathe.
+- **Morgagni**: in front, beside the sternum; rarer and usually small.
+- **Hiatal hernia** is usually acquired: the stomach slides through the oesophageal opening.
+^ PR 80,117
+? Where is a Bochdalek hernia? = At the back and side of the diaphragm, usually on the left.
+! A newborn with breathing trouble has bowel loops in the left chest. This is a… = Bochdalek hernia | Morgagni hernia | Hiatal hernia | Umbilical hernia = The left pleuroperitoneal canal stayed open.
+
+@ ex1t05
+# From the books: oesophageal atresia
+- **80–90%**: the upper end is blind and the **lower** part opens into the trachea.
+- **5–10%**: atresia without fistula: **no gas** in the bowel on the X-ray.
+- **5–8%**: "H" fistula without atresia: cough at each feed.
+- **Clues**: too much amniotic fluid, foamy saliva, a stomach tube that stops.
+^ PR 121–122
+? How do you recognise oesophageal atresia without a lower fistula on an X-ray? = There is no gas in the stomach and bowel.
+
+@ ex1t04
+# From the books: pyloric stenosis
+- Thick pyloric muscle, mostly in **boys**, at about **6 weeks**: **projectile** vomiting **without bile**, weight loss, an **olive-shaped** lump. Diagnosis by ultrasound.
+^ PR 76–77
+? Why is the vomit free of bile in pyloric stenosis? = The block is above the opening of the bile duct.
+
+@ ex1t07
+~ duodpanc
+# From the books: duodenal atresia
+- X-ray: **"double bubble"** (air in the stomach and in the first part of the duodenum), no gas beyond it.
+- Vomiting from the first day, usually **with bile**, because most blocks are below the papilla. Often linked with **Down syndrome**.
+^ PR 123
+? What is the "double bubble" sign? = Air in the stomach and proximal duodenum: duodenal atresia.
+! A newborn vomits bile and the X-ray shows two air bubbles. The diagnosis is… = Duodenal atresia | Pyloric stenosis | Meckel's diverticulum | Hirschsprung disease = Stomach + first part of the duodenum.
+
+@ ex1t08
+# From the books: Meckel's diverticulum
+- Remnant of the **vitelline duct** on the free border of the **ileum**. It can hold gastric mucosa and **bleed**, become inflamed like appendicitis, or start an **intussusception**.
+^ PR 79
+? From which duct does Meckel's diverticulum come? = The vitelline (omphaloenteric) duct.
+
+@ ex1t09
+~ midrot
+# From the books: malrotation and volvulus
+- If the loop does not turn fully, the mesentery has a **narrow root** and the bowel can twist round the **superior mesenteric artery**: **volvulus**. The vessels are squeezed and the bowel dies within hours.
+- **Vomiting bile** in a newborn is a surgical emergency until proven otherwise.
+- The plain X-ray can look normal; the test of choice is an **upper contrast study**.
+- **Meconium ileus**: thick meconium blocks the last ileum; over 90% of these babies have **cystic fibrosis**.
+^ PR 123–124
+? Why is malrotation dangerous? = The bowel can twist round its narrow mesentery and lose its blood supply.
+? Which disease is behind most cases of meconium ileus? = Cystic fibrosis.
+! In a newborn, green (bilious) vomiting must make you exclude first… = Volvulus from malrotation | Pyloric stenosis | Reflux | Umbilical hernia = Pyloric stenosis gives vomiting without bile.
+
+@ ex1t10
+# From the books: Hirschsprung disease
+- **No ganglion cells** in the last part of the bowel: that part cannot relax, and the **normal** bowel above it becomes huge.
+- The baby does not pass **meconium** in the first 24–48 hours.
+- It causes 10–20% of bowel blocks in newborns.
+^ PR 125
+? Which part of the bowel is dilated in Hirschsprung disease? = The normal bowel above the part without ganglion cells.
+! Hirschsprung disease is caused by… = Missing ganglion cells in the bowel wall | A twisted mesentery | A thick pylorus | An open vitelline duct = Neural crest cells did not reach the end of the bowel.
+
+@ ex1t11
+# From the books: biliary atresia
+- **Jaundice** that lasts longer than about 2 weeks with **pale stools** and dark urine: think of **biliary atresia**; ultrasound without delay.
+^ PR 127
+? Which stools suggest biliary atresia in a jaundiced baby? = Pale (white) stools.
+
+@ ex1t12
+# From the books: umbilical vein
+- A catheter in the **umbilical vein** passes through the **ductus venosus** into the inferior vena cava: the route of the fetal blood.
+^ PR 128
+? Which vessel lets umbilical blood bypass the liver? = The ductus venosus.
+
+@ ex1t13
+~ portal
+
+@ ex1t26
+# From the books: masses in the newborn
+- Most lumps felt in a newborn's abdomen come from the **urinary tract** (hydronephrosis, multicystic kidney). First test: **ultrasound**.
+- If one kidney is missing or destroyed, the other **grows larger**.
+^ PR 76,127
+? From which system do most abdominal masses of the newborn come? = The urinary system.
+
+@ ex1t27
+~ quadrants
+
+@ ex1t28
+~ refpain
+# From the books: where organs hurt
+|! Organ | Segments (about) | Felt in |
+| **Diaphragm** | C3–C5 | Shoulder tip |
+| **Stomach** | T6–T10 | Epigastrium |
+| **Liver, gallbladder** | T7–T10 | Right upper abdomen, right shoulder blade |
+| **Pancreas** | T6–T10 | Epigastrium, straight to the back |
+| **Small bowel** | T7–T10 | Around the navel |
+| **Appendix** | T10–T11 | Navel, then right iliac fossa |
+| **Kidney** | T10–L1 | Loin |
+| **Ureter** | T11–L2 | Loin to groin |
+| **Testis, ovary** | T10–T11 | Around the navel, groin |
+- **Why it moves**: first the **organ** hurts (dull, midline, badly located), then the **parietal peritoneum** (sharp, exactly over the organ).
+^ SN 11,16; PM 141
+? Why does appendicitis pain start at the navel? = Pain fibres of the appendix enter at T10, the segment of the navel.
+? Why does the pain later move to the right iliac fossa? = The parietal peritoneum over the appendix becomes irritated.
+! Pain straight through to the back, eased by leaning forward, suggests… = Pancreatitis | Appendicitis | Cystitis | Hepatitis = The pancreas lies on the posterior abdominal wall.
+
+@ ex1t34
+# From the books: the ovary in the child
+- At birth the **ovaries and bladder** still lie in the abdomen, at the pelvic brim. They reach the pelvis by about **6 years**.
+- **Testis**: undescended in 3–4% of term boys, more in premature babies.
+^ PR 76
+? Where are the ovaries at birth? = In the abdomen, at the level of the pelvic brim.
+
+@ ex1t38
+~ abdaorta
+# From the books: feeling the aorta
+- Press deeply between the **xiphoid and the navel**, just **left** of the midline. A wide pulse that pushes your fingers **apart** suggests an **aneurysm**.
+- **Umbilical artery catheter** (newborn): internal iliac artery → aorta. The tip must lie **above T12** or **below L3**, away from the renal arteries.
+^ SN 24; PR 127–128
+? Where do you feel the abdominal aorta? = Between the xiphoid process and the navel, just left of the midline.
+? Why must the tip of an umbilical artery catheter avoid T12–L3? = The coeliac, mesenteric and renal arteries arise there.
+
+@ ex1t41
+# From the books: autonomic nerves of the abdomen
+- **Pain** from the abdominal organs travels with the **sympathetic (splanchnic)** nerves. The **vagus** carries normal feelings: fullness, nausea.
+- The cell bodies lie in the **dorsal root ganglia** (pain) and in the **nodose ganglion** (vagus).
+- Organs feel **stretch, spasm and lack of blood**, not cutting.
+^ PM 141–142
+? Which nerves carry pain from the abdominal organs? = The sympathetic (splanchnic) nerves.
+
+@ ex1t42
+# From the books: coeliac plexus block
+- The ganglia lie in front of the **aorta** and the crura at **T12–L1**, round the coeliac trunk.
+- **Block** from the back, one needle on each side: strong relief of pain in cancer of the **pancreas**.
+- Effects: **low blood pressure** and **diarrhoea**, because the sympathetic tone is gone.
+^ PM 369
+? For which disease is a coeliac plexus block mostly used? = Painful cancer of the pancreas.
+! The coeliac plexus lies in front of the aorta at… = T12–L1 | T8–T9 | L3–L4 | S1–S2 = Around the origin of the coeliac trunk.
+
+@ ex1t43
+# From the books: pelvic nerve paths
+- **Superior hypogastric plexus**: in front of **L5–S1**, just below the aortic bifurcation; divides into right and left hypogastric nerves.
+- **Inferior hypogastric plexus**: beside the rectum, receives the hypogastric nerves and the **pelvic splanchnic nerves (S2–S4)**.
+- The two sympathetic chains end as one small ganglion in front of the coccyx: the **ganglion impar**. Blocking it helps pain of the **perineum**.
+- **Damage** in rectal or uterine surgery: bladder that does not empty, loss of erection.
+^ PM 177–178,185–186
+? Where is the superior hypogastric plexus? = In front of L5–S1, below the bifurcation of the aorta.
+? What is the ganglion impar? = The single last sympathetic ganglion, in front of the sacrococcygeal junction.
+
+@ ex1t44
+# From the books: umbilical arteries
+- Before birth the **umbilical arteries** come from the internal iliac arteries. In a newborn a catheter pushed into the navel runs **down first**, then up through the internal iliac artery.
+^ PR 127–128
+? From which arteries do the umbilical arteries arise? = From the internal iliac arteries.
+
+@ ex1t45
+~ perineum
+
+@ ex2t01
+# From the books: hernias in children
+- **Umbilical**: often closes by itself. **Inguinal**: does not close, may strangulate, is operated.
+- **Meckel** and **Bochdalek** belong to the same list of "doors that stayed open".
+^ PR 79–80
+? Which childhood hernia usually closes by itself? = The umbilical hernia.
+
+@ ex2t02
+~ diaphragm
+# From the books: shoulder pain from the diaphragm
+- **Centre**: phrenic nerve (C3–C5): pain at the **shoulder tip**. **Edges**: lower intercostal nerves: pain in the abdominal wall.
+- **Kehr sign**: left shoulder pain from blood under the diaphragm after a **ruptured spleen**.
+^ SN 11,16; PM 190
+? What does pain at the left shoulder tip after a blow to the abdomen suggest? = A ruptured spleen (Kehr sign).
+
+@ ex2t03
+~ quadrants
+
+@ ex2t04
+~ periton
+
+@ ex2t05
+~ periton
+
+@ ex2t06
+~ periton
+
+@ ex2t07
+~ periton
+
+@ ex2t09
+# From the books: heartburn or heart?
+- Pain fibres of the lower oesophagus enter the cord at **T5–T8**: pain over the heart or epigastrium, easily taken for **angina**.
+^ PM 192
+? With which heart condition is oesophageal pain easily confused? = Angina.
+
+@ ex2t10
+~ stomachd
+# From the books: the baby's stomach
+- It lies **horizontally** and holds only about **30 ml** at birth, about 500 ml at one year.
+^ PR 75
+? How much does the stomach hold at birth? = About 30 ml.
+
+@ ex2t14
+~ duodpanc
+
+@ ex2t15
+~ duodpanc
+
+@ ex2t16
+~ duodpanc
+
+@ ex2t17
+# From the books: flexure and rotation
+- On a contrast X-ray the **duodenojejunal flexure** must lie **left** of the spine, at the height of the pylorus. If not: **malrotation**.
+^ PR 123–124
+? Where should the duodenojejunal flexure lie? = To the left of the spine, at about the level of the pylorus (L2).
+
+@ ex2t19
+# From the books: small bowel in the child
+- In small children the bowel hardly reaches the pelvis until about **2 years**, and the folds are hard to see on X-rays.
+^ PR 75
+
+@ ex2t21
+# From the books: intussusception
+- One part of the bowel slides into the next, usually the **ileum into the caecum**. Age **6–18 months**: attacks of crying with legs pulled up, sausage-shaped lump, **red jelly** stools.
+- Ultrasound; an **air enema** pushes it back in up to 85%.
+^ PR 77
+? Where does intussusception usually start? = At the ileocaecal region.
+! A 9-month-old has attacks of crying and red jelly stools. Think of… = Intussusception | Pyloric stenosis | Umbilical hernia | Hirschsprung disease = The ileum slides into the caecum.
+
+@ ex2t22
+# From the books: signs by position of the appendix
+- **Behind the caecum**: **psoas sign** (stretching the right hip hurts), little abdominal tenderness.
+- **In the pelvis**: **obturator sign** (turning the bent hip in hurts), diarrhoea or bladder signs, pain on rectal examination.
+^ SN 99
+? What does a positive psoas sign suggest about the appendix? = It lies behind the caecum, on the psoas.
+
+@ ex2t23
+# From the books: the examination
+- **McBurney point**: **one third** of the way from the right **ASIS** to the navel.
+- **Blumberg sign**: pain when the hand is **quickly released**: irritated peritoneum.
+- **Rovsing sign**: pressing the **left** iliac fossa hurts on the right.
+^ SN 11,99
+? Where is McBurney's point? = One third of the way from the right ASIS to the navel.
+! Pain on sudden release of the hand is called… = Blumberg sign | Murphy sign | Kehr sign | Psoas sign = It shows irritation of the parietal peritoneum.
+
+@ ex2t24
+~ colon
+
+@ ex2t28
+# From the books: volvulus
+- A loop with a long mesentery and a narrow base twists on itself: sigmoid in **older adults**, midgut in **newborns**.
+^ PR 123
+? Which part of the colon twists most often? = The sigmoid colon.
+
+@ ex2t38
+~ biliary
+# From the books: gallbladder pain
+- Segments **T7–T10**: right upper abdomen, spreading to the tip of the **right shoulder blade**.
+- **Murphy sign**: the patient stops breathing in when your fingers press under the right costal margin.
+^ SN 11,16
+? What is Murphy's sign? = Breathing in stops because of pain when the examiner presses on the gallbladder.
+
+@ ex2t39
+~ duodpanc
+
+@ ex2t40
+# From the books: pancreatic pain
+- Felt in the epigastrium and **straight through to the back**, worse lying flat, better leaning **forward**.
+- Severe cancer pain can be treated by a **coeliac plexus block**.
+^ SN 155; PM 369
+? Which position eases pancreatic pain? = Leaning forward.
+
+@ ex2t42
+# From the books: ruptured spleen
+- A blow to the left lower ribs (**9–11**), contact sport, or a big spleen in **glandular fever**: no contact sport for several weeks.
+- Pain in the left upper abdomen and **left shoulder** (Kehr), fast pulse, low blood pressure.
+^ SN 11; SM 40
+? Which ribs lie over the spleen? = The left 9th, 10th and 11th ribs.
+
+@ ex2t43
+~ coeltrunk
+
+@ ex3t01
+~ kidneyd
+
+@ ex3t02
+# From the books: injury of the kidney
+- The kidney is the urinary organ most often injured in sport: a blow to the **loin**, broken ribs 11–12. Look for **blood in the urine**.
+- **Referred pain**: T10–L1: loin, spreading to the groin.
+^ SM 181–185; SN 16
+? What is the main sign of a kidney injury? = Blood in the urine after a blow to the loin.
+
+@ ex3t08
+# From the books: near the adrenal
+- A solid mass here in a **small child** may be a **neuroblastoma**, a tumour of the adrenal medulla or sympathetic chain. It can spread to the lungs and bones.
+^ PR 57
+
+@ ex3t09
+~ ureterd
+
+@ ex3t10
+~ ureterd
+# From the books: ureter in danger
+- It can be torn with **fractures of the pelvis**, and tied by mistake in **hysterectomy**, where the **uterine artery crosses above it** ("water under the bridge").
+^ SM 181–185
+? Which artery crosses above the pelvic ureter in women? = The uterine artery.
+
+@ ex3t11
+# From the books: pain of a stone
+- Waves of strong pain; the patient **cannot lie still** (unlike peritonitis). Segments **T11–L2**: loin → groin → scrotum or labium.
+^ SN 16
+? How does a patient with ureteric colic behave compared with peritonitis? = Restless in colic; lies still in peritonitis.
+
+@ ex3t12
+~ malepelvis
+# From the books: how the bladder empties
+- **Filling** (sympathetic T11–L2): the wall relaxes and the neck closes. **Emptying** (parasympathetic **S2–S4**): the detrusor contracts. **Will**: external sphincter, **pudendal nerve**.
+- **Lesion above the sacral cord**: small, overactive bladder. **Lesion of S2–S4 or cauda equina**: large, floppy bladder that overflows.
+^ NR 334–336; SN 16
+? Which nerves make the bladder contract? = The pelvic splanchnic nerves (parasympathetic S2–S4).
+! A lesion of the cauda equina gives a bladder that is… = Large, floppy and overflowing | Small and overactive | Normal | Ruptured = The reflex through S2–S4 is lost.
+
+@ ex3t13
+~ malepelvis
+# From the books: bladder injury
+- In small children the bladder is an **abdominal** organ. In adults a **full** bladder rises above the pubis and can burst after a blow.
+- **Rupture of the dome**: urine flows into the **peritoneal cavity**. **Fracture of the pubis**: urine leaks **outside** the peritoneum.
+^ PR 76; SM 181–185; WHO 81–83
+? Where does urine go when the dome of a full bladder bursts? = Into the peritoneal cavity.
+
+@ ex3t14
+~ malepelvis
+# From the books: urethral injury
+- **Pelvic fracture**: tears the **membranous** urethra. **Fall astride** (bicycle bar): crushes the **bulb**.
+- **Blood at the opening** = do **not** pass a catheter before an X-ray with contrast.
+^ WHO 81–83; SM 181–185
+? Which part of the urethra is torn in a pelvic fracture? = The membranous part.
+! Blood at the urethral opening after a pelvic fracture means… = No catheter before a urethrogram | Pass a catheter at once | Normal finding | Kidney injury only = A catheter could complete the tear.
+
+@ ex3t15
+# From the books: acute scrotum
+- **Torsion**: sudden pain, testis **high and horizontal**, no cremasteric reflex: surgery within about **6 hours**.
+- **Rupture** (sport): swollen scrotum, tunica albuginea torn: ultrasound and early repair.
+- Pain of the testis can be felt around the **navel** (T10–T11).
+^ SM 40,181–185; SN 16
+? Which reflex is lost in testicular torsion? = The cremasteric reflex.
+! Within how many hours should a twisted testis be operated? = About 6 hours | 24 hours | 3 days | 1 week = After that the testis usually dies.
+
+@ ex3t17
+~ spermpath
+
+@ ex3t20
+~ malepelvis
+
+@ ex3t28
+~ uterusd
+
+@ ex3t31
+# From the books: nerves of labour pain
+- **Body of the uterus and first stage**: sympathetic, **T10–L1**, through the superior hypogastric plexus.
+- **Cervix and upper vagina**: pelvic splanchnic nerves **S2–S4**. **Lower vagina and perineum** (second stage): **pudendal nerve**.
+^ PM 177–178; SN 16
+? Which nerve carries pain from the perineum in the second stage of labour? = The pudendal nerve (S2–S4).
+? Which segments receive pain from the body of the uterus? = T10–L1.
+
+@ ex3t37
+# From the books: levator ani pain
+- **Levator ani syndrome**: dull pressure in the rectum for more than 20 minutes, worse when sitting; the muscle is tight and tender. **Proctalgia fugax**: sudden sharp cramp that is gone within minutes.
+^ PM 182
+? How does levator ani syndrome differ from proctalgia fugax? = It lasts for a long time and is dull; proctalgia fugax is a short, sharp cramp.
+
+@ ex3t39
+~ perineum
+
+@ ex3t40
+~ perineum
+
+@ ex3t41
+~ perineum
+
+@ ex3t42
+# From the books: artery and nerve together
+- The **internal pudendal artery** and **pudendal nerve** turn round the **ischial spine**, then run in the **pudendal (Alcock) canal** on obturator internus.
+- **Pudendal block**: the needle goes to the ischial spine, just behind the sacrospinous ligament; the artery is very near, so always **aspirate** first. It numbs the lower vagina and most of the vulva.
+- **Entrapment**: pain when **sitting**, better standing or on a toilet seat.
+^ PM 184,188
+? What runs in the pudendal (Alcock) canal? = The internal pudendal vessels and the pudendal nerve.
+! The landmark for a pudendal block is the… = Ischial spine | Ischial tuberosity | Coccyx | Pubic tubercle = The nerve crosses behind it.
+
+@ ex3t43
+~ inguinal
+
+@ ex3t44
+~ inguinal
+# From the books: nerves in the canal
+- **Ilioinguinal nerve** (L1) runs through the canal but leaves only by the **superficial** ring: groin, upper scrotum or labium. It can be caught in hernia repair.
+- **Genitofemoral nerve** (L1–L2): cremaster muscle, cremasteric reflex.
+^ PM 178,306
+? Which nerve leaves by the superficial inguinal ring but does not enter by the deep ring? = The ilioinguinal nerve.
+
+@ ex3t45
+~ inguinal

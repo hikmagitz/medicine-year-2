@@ -1,0 +1,317 @@
+// Notes added from the medical books (paraphrased). Format: see load_more in tools/mini.py.
+@ ya3t05
+~ inguinal
+
+@ ya3t06
+~ inguinal
+
+@ ya3t07
+# From the books: groin pain
+- **Inguinal hernia** is commoner in **males**. It may be silent, or it can get stuck (**incarcerated**) and lose its blood supply (**strangulated**): an emergency.
+- **Ilioinguinal nerve** can be trapped after hernia repair: burning pain in the groin, scrotum or labium.
+- In athletes, groin pain is often a strain of **adductor longus**; also think of the hip joint, the **obturator nerve** and referred pain.
+^ PR 80; PM 306; SM 424
+? What is a strangulated hernia? = A hernia whose blood supply is cut off; it is an emergency.
+
+@ ya3t10
+# From the books: umbilical hernia
+- The fascia of the **umbilical ring** does not close fully. Seen in newborns, more often in premature babies; many close **by themselves**.
+^ PR 80
+? What happens to most umbilical hernias of infants? = They close by themselves.
+
+@ ya3t14
+# From the books: landmarks to touch
+- **Iliac crests**: L4. **PSIS**: S2. **Greater trochanter**: level with the hip joint.
+- **Adductor tubercle**: attachment of adductor magnus and near the medial patellofemoral ligament.
+- **Head of the fibula**: the **common fibular nerve** winds round just below it.
+- **Pes anserinus**: inner side of the upper tibia: **sartorius, gracilis, semitendinosus**.
+- **Tuberosity of the navicular**: attachment of tibialis posterior; **base of the 5th metatarsal**: fibularis brevis.
+^ PG 82–92,108–137
+? Which three tendons form the pes anserinus? = Sartorius, gracilis and semitendinosus.
+
+@ ya3t17
+~ glutsci
+# From the books: sciatic nerve and piriformis
+- The sciatic nerve passes **below** piriformis in about **88%** of people. In about **11%** the muscle is split and the fibular part passes **through** it.
+- **Piriformis syndrome**: buttock pain spreading down the thigh, worse when sitting; the pain appears when the hip is bent and turned in, or when it is abducted and rotated out against resistance (**Pace sign**).
+- **Injections**: use the **upper outer** quadrant, or the ventrogluteal area.
+- **Bursae**: **trochanteric** (outer hip pain, lying on that side), **ischiogluteal** (pain when sitting).
+^ PM 355–356; SM 363
+? Where does the sciatic nerve usually lie in relation to piriformis? = Below it, in about 88% of people.
+! Piriformis syndrome affects which nerve? = Sciatic nerve | Femoral nerve | Obturator nerve | Lateral femoral cutaneous nerve = It is squeezed as it leaves the greater sciatic foramen.
+
+@ ya3t18
+# From the books: iliopsoas
+- **Root**: L1–L3; main **hip flexor**.
+- **Thomas test**: lying on the back with the other knee on the chest, the thigh lifts off the table if iliopsoas is short.
+- **Iliopsoas bursa** lies between the tendon and the hip joint and often communicates with it; swelling can press on the femoral nerve.
+- **Psoas sign**: extending the right hip hurts when an inflamed appendix lies on the muscle.
+- **Avulsion of the lesser trochanter**: sport in teenagers; in an adult suspect a tumour.
+^ PG 92–103; SM 363; SN 99; WHO 84–86
+? What is the psoas sign? = Pain on extending the hip when an inflamed organ (such as the appendix) lies on the psoas.
+
+@ ya3t19
+# From the books: gluteal muscles tested
+- **Gluteus medius** (L5, superior gluteal nerve): stand on one leg. If the pelvis **drops on the raised side**, the abductors of the **standing** leg are weak (**Trendelenburg**).
+- **Gluteus maximus** (S1, inferior gluteal nerve): lift the thigh back with the knee bent. In weakness the patient throws the trunk **backwards** at heel strike.
+- A weak gluteus medius with a normal ankle reflex suggests an **L5** root problem.
+^ PG 86–103
+? In a right Trendelenburg sign, on which side does the pelvis drop? = On the left side, when standing on the right leg.
+
+@ ya3t20
+~ glutsci
+# From the books: piriformis
+- From the front of the sacrum (**S2–S4**) through the **greater sciatic foramen** to the greater trochanter; nerve from **S1–S2**.
+- With the hip straight it rotates **outwards**; with the hip bent it **abducts**.
+- It is the key to the buttock: **superior gluteal** vessels and nerve above; everything else below.
+^ PM 355
+? What does piriformis do when the hip is flexed? = It abducts the thigh.
+
+@ ya3t22
+# From the books: the extensor mechanism
+- **Quadriceps**: L2–L4, femoral nerve; reflex: knee jerk, mainly **L4**.
+- **Quadriceps tendon rupture**: usually over 40 years. The tendon has a poorly supplied zone 1–2 cm above the patella. The patella sits **low**.
+- **Patellar tendon rupture**: usually under 40 years, at the lower pole. The patella sits **high**.
+- In both, the patient **cannot lift the straight leg**.
+- **Osgood–Schlatter**: painful tibial tuberosity in active teenagers.
+- **Femoral nerve stretch**: lying face down, bending the knee hurts in the front of the thigh: L2–L4 root.
+^ SM 383–384; PG 92–121
+? Where does the patella sit after a patellar tendon rupture? = Higher than normal.
+! A 55-year-old cannot lift the straight leg and has a gap above the patella. This is a rupture of the… = Quadriceps tendon | Patellar tendon | Anterior cruciate ligament | Rectus femoris origin = Above the patella = quadriceps; below = patellar tendon.
+
+@ ya3t23
+# From the books: iliotibial tract
+- **Runner's knee**: the tract rubs over the **lateral femoral epicondyle** at about **30°** of flexion: pain on the outer side when running downhill.
+- **Ober test**: lying on the side, the upper leg does not fall to the table when the tract is tight.
+- **Snapping hip**: the tract jumps over the greater trochanter.
+^ SM 363,386; PG 92–103
+? At which angle does the iliotibial tract rub over the lateral epicondyle? = About 30° of knee flexion.
+
+@ ya3t25
+# From the books: adductor problems
+- **Adductor longus** is the one most often strained (football, hockey): pain near the pubis, worse when squeezing the knees together.
+- **Obturator nerve** (L2–L4) can be trapped under the fascia of adductor brevis: groin pain with exercise, weak adduction, numb patch on the inner thigh.
+^ SM 363,424; PG 92–103
+? Which adductor is most often strained? = Adductor longus.
+
+@ ya3t26
+~ femtri
+# From the books: using the femoral triangle
+- **NAVEL** from lateral to medial: **N**erve, **A**rtery, **V**ein, **E**mpty space (canal), **L**ymph nodes.
+- **Femoral nerve block**: needle just **lateral** to the artery at the groin crease; front of the thigh, knee and inner leg become numb.
+- The femoral pulse is felt **halfway** between the ASIS and the pubic symphysis.
+^ PM 127; PG 86–92
+? Where is the needle placed for a femoral nerve block? = Just lateral to the femoral artery at the groin crease.
+! In the femoral triangle, what lies just medial to the femoral artery? = Femoral vein | Femoral nerve | Femoral canal | Sartorius = From lateral to medial: nerve, artery, vein, canal.
+
+@ ya3t27
+# From the books: saphenous nerve in the canal
+- The **saphenous nerve** enters with the femoral artery but does **not** go through the adductor hiatus: it pierces the fascia on the inner side of the knee.
+- **Trapped here**: burning or numbness on the inner knee and leg, with **no weakness**.
+^ SM 424
+? What is lost when the saphenous nerve is trapped in the adductor canal? = Sensation on the inner knee and leg only; there is no weakness.
+
+@ ya3t28
+# From the books: hamstring injury
+- **Biceps femoris** is the hamstring torn most often, in **sprinting**, when the leg swings forward and the muscle brakes it.
+- The **short head** has a different nerve (**common fibular**) from the long head (**tibial**).
+- Avulsion of the **ischial tuberosity** in teenagers.
+^ PMD 36; PG 92–121; WHO 81–83
+? Which hamstring is torn most often? = Biceps femoris.
+
+@ ya3t29
+# From the books: Baker's cyst
+- A swelling at the back of the knee, between **semimembranosus** and the medial head of gastrocnemius, joined to the joint. In adults it means there is a problem **inside** the knee (meniscus, arthritis).
+- If it bursts, the calf swells and hurts like a **deep vein thrombosis**.
+^ PG 108–121
+? What is a Baker's cyst? = A swelling behind the knee filled with joint fluid, beside the semimembranosus tendon.
+
+@ ya3t30
+~ popfossa
+# From the books: popliteal vessels and nerves
+- **Order from skin to bone**: tibial **nerve**, popliteal **vein**, popliteal **artery**. The artery is deepest, on the capsule.
+- **Knee dislocation**: the artery is fixed above and below, so it tears. Check pulses even if the knee looks normal again.
+- **Popliteal sciatic block**: about 7–8 cm above the crease, just lateral to the midline: numbs the foot and ankle, except the inner side (saphenous nerve).
+^ PM 127; SM 41
+? What is the deepest structure of the popliteal fossa? = The popliteal artery.
+! Which structure must be checked after a knee dislocation? = Popliteal artery | Great saphenous vein | Sural nerve | Obturator nerve = It is tied down at both ends of the fossa.
+
+@ ya3t31
+~ legcomp
+# From the books: anterior compartment
+- **Tibialis anterior**: L4; **extensor hallucis longus**: L5.
+- **Compartment syndrome**: a fracture or hard exercise swells the muscles inside tight fascia. First signs: **severe pain, worse when the toes are pulled down**, tense leg, numb **first web space** (deep fibular nerve). The pulse can still be normal.
+- **Chronic form** in runners: pain that starts at the same distance each time and stops with rest.
+- **Safe needle route**: just lateral to the tibial border, at mid-leg; the vessels and nerve lie deep, on the interosseous membrane.
+^ SM 156,547; PG 92–103
+? Which skin area becomes numb in anterior compartment syndrome? = The first web space of the foot.
+! The earliest reliable sign of acute compartment syndrome is… = Severe pain, worse on passive stretch | Loss of the pulse | Paralysis | Pale skin = The pulse is lost late.
+
+@ ya3t32
+~ legcomp
+# From the books: lateral compartment
+- **Superficial fibular nerve** supplies both fibular muscles, then pierces the fascia about **10–12 cm above** the lateral malleolus; it can be trapped there.
+- **Fibularis brevis** can pull off the base of the 5th metatarsal; the tendons can slip out of their groove if the **superior retinaculum** tears.
+^ SM 156,359,422; WHO 97–100
+? Where does the superficial fibular nerve pierce the fascia? = About 10–12 cm above the lateral malleolus.
+
+@ ya3t33
+# From the books: Achilles tendon
+- **Rupture**: a sudden "kick" in the calf, 2–6 cm above the calcaneus, where the blood supply is poor.
+- **Thompson test**: squeeze the calf; if the foot does **not** move, the tendon is torn.
+- **Root**: **S1**; reflex: ankle jerk.
+^ PG 126–137
+? What is the Thompson test? = Squeezing the calf: no plantar flexion means a ruptured Achilles tendon.
+
+@ ya3t34
+~ legcomp
+# From the books: deep posterior compartment
+- Contents: **tibialis posterior, flexor digitorum longus, flexor hallucis longus**, tibial nerve, posterior tibial and fibular vessels.
+- It is the compartment most often **missed** in compartment syndrome: numb sole, pain when the toes are pulled **up**.
+- **Tibialis posterior failure**: adult flat foot; the heel tips outwards and the patient cannot stand on tiptoe on that leg.
+^ SM 156,547
+? Which numb area suggests deep posterior compartment syndrome? = The sole of the foot.
+
+@ ya3t35
+# From the books: fibular tendons
+- Behind the malleolus, **brevis lies against the bone**, longus behind it.
+- The tendons can **dislocate** over the malleolus when the superior fibular retinaculum tears: a snap when turning the foot out.
+^ SM 359
+? What holds the fibular tendons behind the lateral malleolus? = The superior fibular retinaculum.
+
+@ ya3t36
+~ tarstun
+# From the books: tarsal tunnel syndrome
+- "**Tom, Dick And Very Nervous Harry**": **T**ibialis posterior, flexor **D**igitorum longus, posterior tibial **A**rtery, **V**ein, tibial **N**erve, flexor **H**allucis longus.
+- **Syndrome**: burning pain and tingling in the **sole**, worse with standing; tapping behind the malleolus gives tingling (**Tinel**).
+- The **medial calcaneal** branch leaves early, so the heel may be spared.
+^ PG 126–137; SM 424
+? Which nerve is compressed in tarsal tunnel syndrome? = The tibial nerve.
+! Burning in the sole with a positive Tinel sign behind the medial malleolus suggests… = Tarsal tunnel syndrome | Morton neuroma | Plantar fasciitis | Sural nerve injury = The tibial nerve is squeezed under the flexor retinaculum.
+
+@ ya3t37
+# From the books: sole of the foot
+- **Plantar fasciitis**: pain at the medial tubercle of the calcaneus with the first steps.
+- **Jogger's foot**: the **medial plantar nerve** is squeezed where the **FHL and FDL** tendons cross (**master knot of Henry**), near the navicular.
+- **Morton neuroma**: digital nerve between the **3rd and 4th** metatarsal heads.
+^ SM 408,422; PG 126–137
+? What crosses at the master knot of Henry? = The tendons of flexor hallucis longus and flexor digitorum longus.
+
+@ ya3t39
+# From the books: femoral artery
+- Lines into the femoral vessels are placed below the inguinal ligament; the **vein is medial** to the pulse.
+- **Newborns**: umbilical and femoral vessels are the usual ways in. The **umbilical arterial** line runs **down** to the internal iliac artery, then up into the aorta.
+^ PM 127; PR 127–128
+? On which side of the femoral pulse is the vein? = Medial.
+
+@ ya3t42
+~ popfossa
+# From the books: popliteal artery trapped
+- **Popliteal entrapment**: the medial head of gastrocnemius squeezes the artery: calf pain with exercise in a **young** athlete, like a compartment syndrome.
+- **Knee dislocation** and fractures just above the knee can tear it.
+^ SM 41,156
+? What should you suspect in a young athlete with calf pain on exercise and weak foot pulses? = Popliteal artery entrapment.
+
+@ ya3t46
+# From the books: saphenous veins and nerves
+- The **great saphenous vein** passes **in front of** the medial malleolus with the **saphenous nerve**: stripping the vein can numb the inner leg.
+- The **small saphenous vein** passes **behind** the lateral malleolus with the **sural nerve**.
+^ SM 424; PR 128
+? Which nerve accompanies the small saphenous vein? = The sural nerve.
+
+@ ya3t48
+~ lumbplex
+# From the books: roots of the lower limb
+|! Root | Movement | Skin | Reflex |
+| **L3** | Knee extension | Front of the thigh to the knee | (Knee) |
+| **L4** | Ankle dorsiflexion | Inner leg, medial malleolus | Knee |
+| **L5** | Big toe extension, hip abduction | Back of the foot | – |
+| **S1** | Plantar flexion, hip extension | Outer heel and foot | Ankle |
+- **Psoas compartment block** numbs the whole lumbar plexus: femoral, obturator and lateral femoral cutaneous nerves.
+^ PG 92–106; PM 127
+? Which root supplies the big toe extensor? = L5.
+! Loss of the ankle jerk and a numb outer heel point to… = S1 | L3 | L4 | L5 = Typical of an L5–S1 disc hernia.
+
+@ ya3t49
+# From the books: small nerves of the groin
+- **Lateral femoral cutaneous nerve** squeezed under the inguinal ligament near the ASIS: **meralgia paraesthetica**: burning outer thigh, **no weakness**. Tight belts, pregnancy, weight.
+- **Ilioinguinal nerve**: at risk in hernia and Caesarean surgery.
+- **Genitofemoral nerve**: its genital branch gives the **cremasteric reflex**.
+^ PM 127,178,306
+? What is meralgia paraesthetica? = Burning and numbness of the outer thigh from compression of the lateral femoral cutaneous nerve.
+
+@ ya3t50
+~ lumbplex
+# From the books: femoral nerve
+- Test: **knee extension** against resistance, **knee jerk**, skin of the front of the thigh and inner leg.
+- A bleed in the iliacus or psoas (blood thinners) can press the nerve: the patient holds the hip bent.
+- **Block**: good for knee surgery; the **obturator** nerve often escapes it.
+^ PM 127; PG 92–121
+? Which nerve often escapes a "3-in-1" femoral block? = The obturator nerve.
+
+@ ya3t51
+~ lumbplex
+# From the books: obturator nerve
+- Supplies the **adductors** and a patch on the inner thigh; it also gives a branch to the **hip and the knee**: hip disease can be felt as **knee pain**, especially in children.
+- **Obturator sign**: turning the bent hip inwards hurts when an inflamed organ lies on obturator internus.
+^ SM 424; SN 99; PG 92–103
+? Why can a child with hip disease complain of knee pain? = The obturator (and femoral) nerve supplies both joints.
+
+@ ya3t53
+~ glutsci
+
+@ ya3t54
+~ glutsci
+# From the books: sciatic nerve
+- Passes **below piriformis** in about 88%; in about 11% the fibular part goes through the muscle.
+- It usually splits into **tibial** and **common fibular** nerves at the top of the popliteal fossa, sometimes much higher.
+- The **fibular part** lies laterally and is tied down at the fibular head, so it suffers more: a partial sciatic lesion can look like **foot drop** alone.
+- **Straight leg raise** stretches L5 and S1 (positive between about 35° and 70°); the **slump test** does the same when sitting.
+- **Causes**: posterior hip dislocation, hip surgery, wrong injection.
+^ PM 127,355–356; PG 82–106
+? Why does a partial sciatic injury often look like foot drop? = The fibular part is lateral, fixed at the fibular head, and more easily damaged.
+
+@ ya3t55
+~ glutsci
+# From the books: the pudendal nerve at the ischial spine
+- The **pudendal nerve** leaves by the greater sciatic foramen, crosses **behind the ischial spine / sacrospinous ligament** and enters the lesser sciatic foramen.
+- Between the **sacrospinous** and **sacrotuberous** ligaments it can be squeezed: perineal pain worse when **sitting** (cyclists), relieved by standing.
+- **Pudendal block**: the needle is guided to the **ischial spine**, felt through the vagina.
+^ PM 184,188
+? What is the landmark for a pudendal nerve block? = The ischial spine.
+! Perineal pain that gets worse when sitting suggests compression of the… = Pudendal nerve | Obturator nerve | Femoral nerve | Sural nerve = Between the sacrospinous and sacrotuberous ligaments.
+
+@ ya3t56
+~ legcomp
+# From the books: common and deep fibular nerves
+- **Neck of the fibula**: the commonest place of injury: crossed legs, plaster, fracture, long squatting.
+- **Foot drop** and **steppage gait** (the knee is lifted high). Turning the foot **in** is normal, because tibialis posterior (tibial nerve) works: this separates it from an **L5** root lesion.
+- **Deep fibular nerve** under the inferior extensor retinaculum (tight laces): pain on the back of the foot, numb **first web space**.
+^ SM 139,422
+? How do you separate a common fibular nerve lesion from an L5 root lesion? = In a nerve lesion inversion is normal; in an L5 lesion it is weak (tibialis posterior).
+! Foot drop after a tight plaster below the knee means pressure on the… = Common fibular nerve | Tibial nerve | Femoral nerve | Saphenous nerve = It winds round the neck of the fibula.
+
+@ ya3t57
+# From the books: superficial fibular and sural nerves
+- **Superficial fibular**: skin of the lower outer leg and most of the back of the foot, but **not** the first web space.
+- **Sural**: behind the lateral malleolus with the small saphenous vein: outer border of the foot. Injured by repeated sprains, fractures of the calcaneus or 5th metatarsal; often taken for **nerve biopsy or graft**.
+^ SM 422,424
+? Which nerve is often used for a nerve graft or biopsy? = The sural nerve.
+
+@ ya3t58
+~ tarstun
+# From the books: tibial nerve
+- Gives **plantar flexion and inversion**, and the skin of the heel and sole.
+- Test: stand on **tiptoe**; ankle jerk (**S1**).
+- Endings at the ankle: **medial calcaneal**, **medial plantar** (like the median nerve in the hand), **lateral plantar** (like the ulnar nerve).
+^ PM 127; SM 422–424
+? Which plantar nerve is like the median nerve of the hand? = The medial plantar nerve.
+
+@ ya3t60
+# From the books: quick skin test
+- **Femoral**: front of the thigh. **Obturator**: inner thigh. **Lateral cutaneous**: outer thigh.
+- **Saphenous**: inner leg. **Superficial fibular**: back of the foot. **Deep fibular**: first web space. **Tibial**: sole. **Sural**: outer border of the foot.
+- **Roots**: L3 front of the knee, L4 medial malleolus, L5 back of the foot, S1 outer heel, S2–S4 saddle area.
+^ PM 127; PG 92–106; SN 135
+? Which nerve supplies the first web space of the foot? = The deep fibular nerve.
+? Which roots supply the saddle area? = S2–S4.

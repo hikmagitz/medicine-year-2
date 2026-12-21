@@ -2,9 +2,20 @@
 # Lines inside a lesson: "# heading", "- bullet", "|! header | row |", "| table | row |", "* key point",
 # "? question = answer" (flashcard), "! question = right | wrong | wrong | wrong = explanation" (quiz),
 # "% name | value" (numbers to know), "$ point | the course says | textbooks say" (ask your lecturer),
+# "^ PG 37; WHO 46" (books used, with the page of the PDF file), "~ drawingid" (labelled drawing for this section),
 # "-> lessonid" (related lesson), "> goal", "= source". Other lines are paragraphs. **text** is bold.
 import re
 LEGACY_HEADS = ('', 'Feature', 'Level', 'Part', 'Wall', 'Layer', 'Type', 'Source', 'Cell', 'Duct', 'Point', 'Fold', 'Organ', 'Diameter')
+BOOKS = {'PG': 'Pocket Guide to Musculoskeletal Diagnosis', 'WHO': 'WHO Manual of Diagnostic Imaging: Musculoskeletal System', 'SM': 'Sports Medicine: Just the Facts',
+    'PM': 'Pain Medicine: Just the Facts', 'PMD': 'Paediatric Musculoskeletal Disease', 'PO': 'Pediatric Orthopedics for Primary Care', 'PR': 'Paediatric Radiography',
+    'AS': 'The Aging Spine', 'SN': 'Screening Notes (Rehabilitation Specialist)', 'MT': 'Quick Reference Dictionary for Massage Therapy', 'TMJ': 'TMJ Disorders',
+    'PN': 'Treatment of Pediatric Neurologic Disorders', 'NR': 'The Clinical Science of Neurologic Rehabilitation'}
+def sources(s):
+    out = []
+    for x in s.split(';'):
+        code, _, page = x.strip().partition(' ')
+        out.append(f'<i>{BOOKS[code]}</i>' + (', p. ' + re.sub(r',(?=\d)', ', ', page) if page else ''))
+    return '<p class="src">Read more: ' + '; '.join(out) + '</p>'
 def inline(s):
     s = s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
@@ -29,10 +40,10 @@ def section_html(lines, legacy=False):
             tb.append((mark, [c.strip() for c in x.strip().lstrip('|!').rstrip('|').split('|')]))
         else:
             flush()
-            out.append(f'<p class="key">{inline(x[2:])}</p>' if x.startswith('* ') else f'<p>{inline(x)}</p>')
+            out.append(sources(x[2:]) if x.startswith('^ ') else f'<p class="key">{inline(x[2:])}</p>' if x.startswith('* ') else f'<p>{inline(x)}</p>')
     flush()
     return ''.join(out)
-def parse_body(lines, where, legacy=False):
+def parse_body(lines, where, legacy=False, extra=False):
     """Returns a dict with sections, cards, quiz, numbers, checks, rel, goal, deck."""
     secs, cur, d = [], None, {'cards': [], 'quiz': [], 'numbers': [], 'checks': [], 'rel': None, 'goal': None, 'deck': None}
     for l in lines:
@@ -41,7 +52,7 @@ def parse_body(lines, where, legacy=False):
         elif l.startswith('? '):
             q, a = l[2:].split(' = ', 1); d['cards'].append([inline(q), inline(a)])
         elif l.startswith('! '):
-            q, o, e = l[2:].split(' = '); opts = [inline(x.strip()) for x in o.split(' | ')]
+            q, o, e = l[2:].split(' = ', 2); opts = [inline(x.strip()) for x in o.split(' | ')]
             assert len(opts) == 4 and len(set(opts)) == 4, (where, opts)
             d['quiz'].append({'q': inline(q), 'o': opts, 'e': inline(e)})
         elif l.startswith('% '):
@@ -54,6 +65,28 @@ def parse_body(lines, where, legacy=False):
         else:
             if cur is None: cur = ['Key facts', []]; secs.append(cur)
             cur[1].append(l)
-    assert secs and d['cards'] and d['quiz'], where
-    d['sections'] = [{'h': inline(h), 'html': section_html(ls, legacy)} for h, ls in secs]
+    assert extra or secs and d['cards'] and d['quiz'], where
+    d['sections'] = []
+    for h, ls in secs:
+        s = {'h': inline(h), 'html': section_html([x for x in ls if not x.startswith('~ ')], legacy)}
+        if any(x.startswith('~ ') for x in ls): s['draw'] = [x[2:].strip() for x in ls if x.startswith('~ ')]
+        d['sections'].append(s)
     return d
+def load_more(*files):
+    """Extra notes kept apart from the topic files: "@ lessonid", then the same line format. Returns {lesson id: parsed body}."""
+    more = {}
+    for f in files:
+        for b in [b for b in re.split(r'^@ ', open(f, encoding='utf8').read(), flags=re.M) if b.strip() and not b.startswith('//')]:
+            lines = [l.rstrip() for l in b.split('\n')]; k = lines[0].strip()
+            assert k not in more, k
+            # drawings listed before the first heading belong to the first section of the topic
+            i = next((i for i, l in enumerate(lines) if l.startswith('# ')), len(lines))
+            more[k] = parse_body([l for l in lines[1:i] if not l.startswith('~ ')] + lines[i:], k, extra=True)
+            more[k]['first'] = [l[2:].strip() for l in lines[1:i] if l.startswith('~ ')]
+    return more
+def add_more(lesson, more):
+    """Appends the extra notes to a lesson. Cards and questions only ever go at the end: saved progress counts on their order."""
+    m = more.pop(lesson['id'], None)
+    if not m: return
+    if m['first']: lesson['sections'][0].setdefault('draw', []).extend(m['first'])
+    for k in ('sections', 'cards', 'quiz', 'numbers'): lesson[k] = lesson[k] + m[k]

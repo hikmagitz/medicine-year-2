@@ -15,7 +15,7 @@ window.DRAWINGS = (() => {
   const svg = (h, body, alt) => `<svg viewBox="0 0 ${W} ${h}" role="img" aria-label="${alt}"><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>${body}</svg>`;
   const many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
   const D = {};
-  const add = (id, t, h, body, at) => { D[id] = { t, at, svg: svg(h, body, t) }; };
+  const add = (id, t, h, body, at) => { if (D[id]) throw Error('Drawing name used twice: ' + id); D[id] = { t, at, svg: svg(h, body, t) }; };
 
   /* ---------- Heart and circulation ---------- */
   add('heartcond', 'Conduction system of the heart', 400,
@@ -242,5 +242,6 @@ window.DRAWINGS = (() => {
      <ellipse class="v" cx="150" cy="156" rx="34" ry="20"/><ellipse class="v" cx="490" cy="156" rx="34" ry="20"/><path class="line gs thick" d="M184 156L242 130M456 156L398 130"/><path class="line gs xthick" d="M284 280L120 300M356 280L520 300"/>
      <path class="s" d="M268 300L284 310Q320 330 356 310L372 300V396H268z"/><path class="line rs thick" d="M520 330Q430 250 376 264Q392 180 406 110"/><circle class="y" cx="440" cy="300" r="8"/>
      ${L('Fundus', 320, 34, 320, 72, 'm')}${L('Uterine tube', 60, 50, 180, 84)}${L('Fimbriae', 10, 170, 94, 122)}${L('Ovary', 10, 220, 140, 168)}${L('Ligament of the ovary', 630, 210, 430, 146, 'e')}${L('Cardinal ligament', 10, 340, 170, 296)}${L('Broad ligament', 630, 60, 540, 130, 'e')}${L('Uterine artery', 630, 260, 480, 296, 'e')}${L('Ureter, below it', 630, 360, 446, 306, 'e')}${L('Cervix', 10, 380, 290, 300)}${L('Vagina', 320, 384, null, null, 'm')}${L('Body', 260, 200)}`, 'female-2');
+  window.DRAWKIT = { L, T, A, B, many, add }; // used by drawings-2.js
   return D;
 })();

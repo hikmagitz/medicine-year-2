@@ -1,0 +1,519 @@
+// Notes added from the medical books (paraphrased). Format: see load_more in tools/mini.py.
+@ yb1t02
+# From the books: facial fractures
+- **Zygoma or floor of the orbit**: numb cheek, upper lip and side of the nose, because the **infraorbital nerve** runs in the orbital floor.
+- **Orbital blow**: the thin floor and medial wall break; the eye can be stuck when looking **up** (double vision).
+^ PM 308; SM 39
+? Which nerve is damaged in a fracture of the orbital floor? = The infraorbital nerve (V2).
+
+@ yb1t03
+# From the books: skull shape
+- **Positional plagiocephaly**: one side of the back of the head is flat because the baby always lies on it. The ear on that side moves **forward**.
+- In **craniosynostosis** a suture closes too early: the skull cannot grow **across** that suture and grows along it instead.
+^ PO 50; PN 40
+? In which direction does the skull grow when a suture closes early? = Parallel to the closed suture, not across it.
+
+@ yb1t04
+~ fontanel
+# From the books: early closure of a suture
+|! Suture | Skull shape |
+| **Sagittal** (commonest) | Long and narrow (scaphocephaly) |
+| **Both coronal** | Short and wide (brachycephaly) |
+| **One coronal** | Crooked forehead (plagiocephaly) |
+| **Metopic** | Triangle-shaped forehead (trigonocephaly) |
+- A **bulging** fontanelle in a calm, upright baby means high pressure; a **sunken** one means dehydration.
+^ PN 40; PO 50
+? Which skull shape follows early closure of the sagittal suture? = Scaphocephaly: long and narrow.
+! Early closure of the metopic suture gives a skull that is… = Triangular in front (trigonocephaly) | Long and narrow | Short and wide | Normal in shape = The metopic suture lies between the two frontal bones.
+
+@ yb1t10
+~ archph
+
+@ yb1t11
+~ archph
+
+@ yb1t12
+~ archph
+
+@ yb1t13
+~ archph
+
+@ yb1t14
+~ archph
+
+@ yb1t18
+~ tmj
+# From the books: the disc and the bilaminar zone
+- **Development**: the capsule appears at about **9–11 weeks**, the **lower** joint space at about **10 weeks**, the **upper** at about **12 weeks**.
+- **Disc**: no vessels and no nerves in its centre, only at the edges. So a damaged centre does not hurt and does not heal.
+- **Bilaminar zone** behind the disc: the **upper** layer is **elastic** and pulls the disc back; the **lower** layer is **collagen** and ties the disc to the condyle. If the lower layer is overstretched, the disc slips **forward**.
+- The capsule is attached further forward and is weak in front, where the **lateral pterygoid** comes in.
+- **Lateral ligament**: outer oblique part (limits opening) and inner horizontal part (stops the condyle from moving back).
+- **Sphenomandibular ligament** goes to the **lingula**; **stylomandibular** ligament to the angle.
+^ TMJ
+? Which part of the TMJ disc has no vessels and no nerves? = Its centre.
+? What holds the disc on the condyle behind? = The lower, collagen layer of the bilaminar zone.
+! When the lower layer of the bilaminar zone is overstretched, the disc usually slips… = Forward | Backward | Laterally only | Upward = Anterior disc displacement.
+
+@ yb1t19
+~ tmj
+# From the books: opening the mouth step by step
+- **1. Rotation** (first 20–25 mm): the condyle turns under the disc, in the **lower** space. Muscles: **digastric, mylohyoid, geniohyoid**.
+- **2. Translation**: condyle and disc slide **forward** to the crest of the articular eminence, in the **upper** space. Muscle: **lateral pterygoid**, lower head.
+- **Closing**: masseter, temporalis, medial pterygoid; the **upper head** of the lateral pterygoid steadies the disc.
+- **Click**: the disc lies in front of the condyle; it jumps back into place on opening (**click**) and slips off again on closing. If it no longer jumps back, the mouth opens only a little: **closed lock**, and the jaw deviates to the **bad** side.
+^ TMJ; PM 175
+? Which movement of the TMJ comes first when the mouth opens? = Rotation, in the lower joint space.
+? What causes a TMJ click? = A disc displaced forward that jumps back onto the condyle.
+! Translation of the condyle takes place in the… = Upper joint space | Lower joint space | Bilaminar zone | Glenoid cartilage = The lower space is for rotation.
+
+@ yb1t20
+# From the books: temporalis
+- **Front fibres** are vertical and **close** the jaw; **back fibres** are horizontal and pull it **back**.
+- The tendon reaches the **coronoid process** and the front edge of the **ramus** down to the last molar; some fibres reach the disc.
+- **Nerves**: deep temporal (V3). Overuse (clenching) gives a headache at the temple.
+^ TMJ
+? Which part of temporalis pulls the jaw back? = The posterior, horizontal fibres.
+
+@ yb1t21
+# From the books: masseter
+- **Superficial part**: zygomatic arch to the **angle** (masseteric tuberosity). **Deep part**: to the **ramus**, with fibres to the capsule and disc.
+- The deep part is rich in **muscle spindles** (stretch sensors): it finely controls the bite.
+- Trigger points in the deep part are felt as **earache**.
+^ TMJ
+? Where is pain from the deep masseter often felt? = In the ear.
+
+@ yb1t22
+# From the books: pterygoid muscles
+- **Lateral pterygoid** acts like two muscles: the **lower head** pulls the condyle forward (**opening**, protrusion); the **upper head** works during **closing** and steadies the disc.
+- One side alone moves the chin to the **opposite** side.
+- **Medial pterygoid** makes a sling with masseter around the angle of the jaw.
+- **V3 motor lesion**: on opening, the jaw deviates **towards** the weak side.
+^ TMJ; SN 14
+? To which side does the jaw deviate in a V3 lesion? = Towards the weak (injured) side.
+! Which head of the lateral pterygoid is active when the mouth opens? = The lower head | The upper head | Both equally | Neither = The upper head works in closing.
+
+@ yb1t23
+# From the books: a tooth knocked out
+- A **permanent** tooth can be saved if it is put back within about **15–30 minutes**. Hold it by the **crown**, rinse it gently, or carry it in milk or saliva.
+- Never put back a **milk** tooth: it can damage the permanent one.
+^ SM 194–195
+? Within what time should a knocked-out permanent tooth be replaced? = Within about 15–30 minutes.
+? Why is a knocked-out milk tooth not put back? = It could damage the permanent tooth below it.
+
+@ yb1t28
+# From the books: adenoids
+- The **pharyngeal tonsil** is small at birth, grows until about **8 years**, then shrinks.
+- Large adenoids block the nose (**mouth breathing, snoring**) and the opening of the **auditory tube** (repeated **middle ear infections**).
+- **Nasal bleeding**: over 90% starts in the front of the septum (**Kiesselbach area**), not here; bleeding from the back runs down the throat.
+^ PR 42–44; SM 189–191
+? Why do large adenoids cause ear infections? = They block the opening of the auditory tube.
+! The pharyngeal tonsil is largest at about… = 8 years | Birth | 2 years | 18 years = Then it shrinks.
+
+@ yb1t29
+# From the books: tonsil pain
+- **Glossopharyngeal neuralgia**: short electric pain in the **tonsil, throat and ear**, set off by **swallowing**.
+^ PM 175
+? What sets off the pain of glossopharyngeal neuralgia? = Swallowing.
+
+@ yb1t30
+# From the books: the baby's throat
+- In babies the larynx is **high**: the epiglottis touches the soft palate, so milk passes on both sides while the baby breathes through the nose. It descends in the first **4–5 years**.
+- **Retropharyngeal abscess**: a small child who drools, has fever and holds the neck **stretched back** to breathe.
+^ PR 44,75
+? Why can a baby breathe and swallow at the same time? = The larynx is high and the epiglottis reaches the soft palate.
+
+@ yb1t31
+~ larynx
+# From the books: the child's larynx
+- **Laryngomalacia**: the epiglottis and arytenoids fall inwards on breathing in: **stridor** from birth, gone by about 2 years.
+- **Subglottic stenosis**: after long intubation or from birth. The **cricoid** is a full ring, so it cannot widen.
+- **Croup**: virus infection, 6 months–3 years: barking cough, stridor.
+- **Stridor** (breathing in) = block **outside** the chest; **wheeze** (breathing out) = block **inside** the chest.
+- **Fractured larynx**: blow to the front of the neck: hoarse voice, air under the skin, flat Adam's apple.
+^ PR 42–46; SM 189–191
+? What is the difference between stridor and wheeze? = Stridor is heard on breathing in (upper airway); wheeze on breathing out (airways in the chest).
+? Which laryngeal cartilage is a complete ring? = The cricoid.
+! Stridor of a newborn that disappears by 2 years is most often… = Laryngomalacia | Croup | Subglottic stenosis | Foreign body = Soft epiglottis and arytenoids fall in.
+
+@ yb1t32
+~ larynx
+
+@ yb1t35
+# From the books: the newborn's lungs
+- About **25 million** alveoli at birth and **300 million** by about **8 years**; after that they only grow in size.
+- The tracheal bifurcation is at **T3** in the infant, **T4** at about 8 years, **T5–T6** in the adult (T4–T5 when lying down).
+- The infant's chest is a **cylinder** with **horizontal ribs**, so breathing is done by the **diaphragm**.
+^ PR 41–42
+? At which vertebral level is the tracheal bifurcation in an infant? = About T3.
+? Until what age do new alveoli form? = Until about 8 years.
+
+@ yb1t36
+# From the books: tracheo-oesophageal fistula
+- The common form (**80–90%**): the upper oesophagus ends **blind** and the **lower** part opens into the trachea.
+- Signs: too much saliva, choking at the first feed, the stomach tube will not go down.
+- **Gas in the stomach** on the X-ray = a lower fistula exists. **No gas** = atresia without a lower fistula.
+- **H type** (5–8%): fistula without atresia; found later because of cough with feeding.
+^ PR 121–122
+? What is the commonest form of oesophageal atresia? = A blind upper end with the lower part opening into the trachea.
+! In oesophageal atresia, no gas in the bowel means… = There is no lower fistula | There is a lower fistula | The bowel is malrotated | It is an H-type fistula = Gas can only reach the stomach through a lower fistula.
+
+@ yb1t44
+~ coronary
+
+@ yb1t45
+~ coronary
+
+@ yb1t47
+# From the books: heart pain
+- Pain fibres of the heart go with the **sympathetic** nerves to **T1–T4**, so the pain is felt in the chest, the inner **left arm** and shoulder, sometimes the jaw or epigastrium.
+- The **vagus** carries the reflex signals: slow pulse, nausea.
+^ PM 190–192; SN 16
+? Which spinal segments receive heart pain? = T1–T4 (left arm and chest).
+
+@ yb1t51
+# From the books: parotid surgery
+- The **facial nerve** crosses the parotid gland: always test all five branches (raise eyebrows, close eyes, smile, whistle, tense the neck).
+^ SN 14
+? Which nerve must be tested before parotid surgery? = The facial nerve.
+
+@ yb1t52
+~ ecabranches
+
+@ yb2t01
+# From the books: at the foramen magnum
+- **CN XI** (spinal part) goes **in** through the foramen magnum and **out** through the jugular foramen.
+^ SM 345
+? By which openings does the spinal accessory nerve enter and leave the skull? = It enters by the foramen magnum and leaves by the jugular foramen.
+
+@ yb2t04
+~ skullbase
+
+@ yb2t05
+~ skullbase
+# From the books: through the foramen ovale
+- For trigeminal pain, a needle can reach the **trigeminal ganglion** through the **foramen ovale**. It enters the cheek about 2.5 cm lateral to the mouth and aims at the pupil and at a point 3 cm in front of the ear.
+^ PM 334
+? Through which foramen can the trigeminal ganglion be reached with a needle? = The foramen ovale.
+
+@ yb2t06
+~ skullbase
+
+@ yb2t07
+~ cavsin
+
+@ yb2t09
+# From the books: the mandible
+- **Condylar process**: a blow to the chin breaks the **neck** of the condyle; the lateral pterygoid pulls the head forward and inwards. In children this can stop the growth of the jaw.
+- **Growth**: cartilage of the condyle keeps growing past puberty.
+- **Lingula**: attachment of the sphenomandibular ligament and landmark for the **inferior alveolar nerve** block.
+^ TMJ; SM 189–191
+? Which bony point is the landmark for an inferior alveolar nerve block? = The lingula, at the mandibular foramen.
+
+@ yb2t11
+# From the books: pterygopalatine ganglion block
+- The ganglion lies in the fossa just **behind the middle concha**, under a thin mucosa: a drug on a cotton swab in the nose can reach it. Used for **cluster headache** and facial pain.
+^ PM 367–368
+? Where is the pterygopalatine ganglion in relation to the nasal cavity? = Just behind the middle concha, under the mucosa.
+
+@ yb2t12
+# From the books: nose injuries
+- **Nosebleed**: over 90% from **Kiesselbach's area** at the front of the septum. Press the **soft** part of the nose and lean **forward**.
+- **Septal haematoma**: blood lifts the perichondrium off the cartilage, which then dies: **saddle nose**. It must be drained at once.
+^ SM 189–191
+? Why must a septal haematoma be drained quickly? = The cartilage loses its blood supply and dies (saddle nose).
+! Most nosebleeds come from… = Kiesselbach's area on the front of the septum | The sphenopalatine artery behind | The maxillary sinus | The superior concha = Several small arteries meet there.
+
+@ yb2t14
+# From the books: orbital injury
+- **Blow-out fracture**: the rim holds but the thin **floor** breaks. Double vision when looking up, sunken eye, numb cheek (**infraorbital nerve**).
+^ SM 39; PM 308
+? Which movement causes double vision after a blow-out fracture? = Looking up (the inferior rectus is trapped).
+
+@ yb2t15
+# From the books: the ear in sport
+- **Cauliflower ear**: blood between perichondrium and cartilage; without drainage the cartilage dies and the ear becomes deformed.
+^ SM 189–191
+? What causes a cauliflower ear? = A haematoma under the perichondrium that is not drained.
+
+@ yb2t17
+# From the books: sternocleidomastoid
+- One side: turns the face to the **opposite** side and tilts the head to its **own** side. Both: bend the neck forward.
+- **Congenital torticollis**: tight muscle, sometimes with a soft lump that is largest at about **6 weeks**. The head tilts **to** the tight side and the chin points **away**.
+- Check the **hips**: up to 1 in 5 of these babies also has hip dysplasia. A flat head (**plagiocephaly**) is common. Most get better with stretching.
+^ PG 23–24; PO 50; SN 80
+? In right congenital torticollis, where does the chin point? = To the left (away from the tight muscle).
+? Which other joint must be checked in a baby with torticollis? = The hips (dysplasia).
+! The right sternocleidomastoid turns the face to the… = Left | Right | Same side and up | It does not rotate the head = And it tilts the head to the right.
+
+@ yb2t18
+# From the books: scalene muscles and the outlet
+- The **brachial plexus and subclavian artery** pass **between** the anterior and middle scalenes; the **subclavian vein** and **phrenic nerve** lie **in front** of the anterior scalene.
+- **Thoracic outlet syndrome**: squeezed between the scalenes, between clavicle and 1st rib, or by a **cervical rib**. Tingling in the little finger, weak hand, sometimes a cold or swollen arm, worse with the arm raised.
+- **Interscalene block**: the groove is felt at the level of the **cricoid (C6)**. Expect numbness of the phrenic nerve and often Horner syndrome on that side.
+^ PM 126; SM 346–347; MT 458
+? What passes between the anterior and middle scalene muscles? = The brachial plexus and the subclavian artery.
+! Which structure passes in front of the anterior scalene? = Subclavian vein | Subclavian artery | Lower trunk of the plexus | Upper trunk of the plexus = The phrenic nerve also lies on its front.
+
+@ yb2t19
+# From the books: opening the jaw
+- With the hyoid held still, **digastric, mylohyoid and geniohyoid** pull the jaw **down**: the first, rotating phase of opening.
+- When the jaw is fixed, they lift the **hyoid** in swallowing.
+- **Digastric** has two nerves: front belly **V3**, back belly **VII**.
+^ TMJ
+? What do the suprahyoid muscles do when the hyoid is fixed? = They open the mouth.
+
+@ yb2t22
+# From the books: carotid tubercle
+- The transverse process of **C6** (**Chassaignac tubercle**) lies behind the common carotid artery: here the artery can be pressed, and the needle for a **stellate ganglion block** touches bone.
+^ PM 368
+? What is the Chassaignac tubercle? = The anterior tubercle of the transverse process of C6, behind the common carotid artery.
+
+@ yb2t23
+~ ecabranches
+
+@ yb2t24
+~ ecabranches
+
+@ yb2t30
+# From the books: vessels behind the clavicle
+- A **clavicle fracture** rarely tears the subclavian artery, because the subclavius muscle lies between.
+- **Supraclavicular block**: the plexus lies just above and lateral to the artery on the 1st rib; the pleura is very near (pneumothorax).
+^ WHO 46; PM 126
+? What is the main risk of a supraclavicular block? = Pneumothorax.
+
+@ yb2t31
+# From the books: vertebral artery
+- It enters the transverse foramen of **C6**, not C7.
+- Extreme turning of the neck (injury, manipulation) can tear it: neck pain, dizziness, double vision, trouble speaking.
+^ PM 368; PG 34
+? In which vertebra does the vertebral artery enter the transverse foramen? = C6.
+
+@ yb2t37
+~ cavsin
+
+@ yb2t38
+~ trigem
+# From the books: trigeminal neuralgia
+- Short, electric attacks on **one side**, mostly **V2 and V3**, set off by touch, chewing, brushing teeth or cold wind. Sensation between attacks is normal.
+- Often a **small artery presses on the root** where it enters the pons.
+- If the skin is numb or the patient is young, look for another cause (tumour, multiple sclerosis).
+^ PM 175,326,334
+? What often causes trigeminal neuralgia? = An artery pressing on the nerve root near the pons.
+! Trigeminal neuralgia most often affects… = V2 and V3 | V1 only | All three on both sides | CN VII = Attacks are set off by light touch or chewing.
+
+@ yb2t39
+~ trigem
+
+@ yb2t40
+~ trigem
+# From the books: infraorbital nerve
+- Runs in the **floor of the orbit** and leaves by the infraorbital foramen, about 1 cm below the rim, in line with the pupil. Fractures of the zygoma numb the **cheek, side of nose, upper lip and gum**.
+^ PM 308
+? Which area is numb after an infraorbital nerve injury? = The cheek, side of the nose, upper lip and upper gum.
+
+@ yb2t41
+~ trigem
+# From the books: V3 and the jaw joint
+- **Auriculotemporal nerve** gives most of the sensation of the TMJ; masseteric and deep temporal nerves help. It also serves the ear: so **TMJ pain is felt in the ear**.
+^ TMJ
+? Why is jaw joint pain felt in the ear? = The auriculotemporal nerve supplies both.
+
+@ yb2t42
+# From the books: testing CN VII
+- **Upper or lower lesion?** If the **forehead still moves**, the lesion is in the brain (upper motor neuron). If **half the face** is weak, it is the nerve (**Bell palsy**).
+^ SN 14
+? How do you know that a facial palsy is central? = The forehead still moves.
+
+@ yb2t43
+# From the books: testing CN IX
+- Taste on the back third of the tongue, sensation of the throat, **gag reflex** (IX feels, X moves).
+- **Neuralgia**: pain in the throat, tonsil and ear with swallowing; sometimes a slow pulse or fainting (link to the carotid sinus).
+^ SN 14; PM 175
+? Which nerve is the sensory limb of the gag reflex? = CN IX.
+
+@ yb2t44
+# From the books: testing CN X
+- "Aah": the **uvula moves away** from the weak side. Hoarse voice, nasal speech, choking on liquids.
+^ SN 14
+? In a right vagus lesion, which way does the uvula move? = To the left.
+
+@ yb2t45
+# From the books: CN XI in the neck
+- Surface course: from behind the **upper third of sternocleidomastoid** across the posterior triangle to trapezius, close to lymph nodes.
+- Fibres from **C1–C2** go mainly to sternocleidomastoid, from **C3–C4** mainly to trapezius.
+- **Tests**: turn the head against resistance (muscle of the **opposite** side), lift and abduct the arm above 100° (trapezius).
+^ SM 345; SN 14
+? Which sternocleidomastoid is tested by turning the head to the right? = The left one.
+
+@ yb2t46
+# From the books: testing CN XII
+- The tongue points **towards** the weak side; that half is thin and trembles.
+^ SN 14
+? In a left hypoglossal nerve lesion, where does the tongue point? = To the left.
+! The tongue deviates to the right when put out. The lesion is of the… = Right CN XII | Left CN XII | Right CN IX | Left lingual nerve = The healthy side pushes it over.
+
+@ yb2t48
+# From the books: phrenic nerve
+- **C3, C4, C5** keep the diaphragm alive.
+- Pain from the central diaphragm is felt at the **tip of the shoulder** (C4). Blood under the left dome after a splenic rupture gives **left shoulder pain** (**Kehr sign**).
+- An **interscalene block** almost always paralyses the diaphragm on that side: dangerous if the other side is already weak.
+^ SN 11,16; PM 126
+? Why does irritation of the diaphragm hurt at the shoulder? = The phrenic nerve and the shoulder skin share C3–C5 (mainly C4).
+? What is Kehr's sign? = Left shoulder pain from blood under the diaphragm, typical of a ruptured spleen.
+
+@ yb2t49
+# From the books: stellate ganglion
+- In about **80%** of people the **inferior cervical** and **first thoracic** ganglia join as the **stellate ganglion**, in front of the **neck of the 1st rib**, by the dome of the pleura.
+- **Block** at C6: the carotid is moved aside and the needle touches the transverse process. Success = **Horner syndrome** and a **warm hand** (2–3 °C more).
+- It can also numb the **recurrent laryngeal** (hoarseness) and **phrenic** nerves: never block both sides at once.
+- Some fibres from **T2** (nerve of Kuntz) go round the ganglion to the arm.
+^ PM 368–369
+? Where does the stellate ganglion lie? = In front of the neck of the first rib, by the dome of the pleura.
+? What are the signs of Horner syndrome? = Small pupil, drooping eyelid and dry, warm skin on that side of the face.
+! Why is the stellate ganglion never blocked on both sides at once? = Both recurrent laryngeal or phrenic nerves could be numbed | The heart would stop beating at once | The vertebral arteries would close | Both eyes would go blind = The airway and breathing would be at risk.
+
+@ yb2t50
+~ thyroid
+
+@ yb2t53
+# From the books: trachea and tubes
+- Tip of a **breathing tube** in a newborn: about **T2**, 1–2 cm above the carina. Bending the neck moves it **down**, stretching the neck moves it **up**.
+- Too deep = in the **right** main bronchus: the left lung collapses.
+^ PR 127–128
+? Which lung collapses when the breathing tube goes too deep? = The left lung (the tube enters the right main bronchus).
+
+@ yb3t01
+~ bronchi
+# From the books: swallowed the wrong way
+- In adults and older children, objects fall into the **right** main bronchus: wider, shorter, more vertical. In **infants** the bifurcation is more central, so **both sides** are about equal.
+- Typical age: **9 months–3 years**. Air gets in but not out (ball valve): the lung is **too full of air**, seen best on an X-ray in **expiration**.
+- A pneumonia that will not heal in a small child: think of a foreign body.
+- **Atelectasis**: a block without air: the lobe shrinks and pulls the fissure and mediastinum **towards** it.
+^ PR 57–58
+? Why do foreign bodies usually enter the right main bronchus? = It is wider, shorter and more vertical.
+? To which side does the mediastinum move in lung collapse? = Towards the collapsed lung.
+! In an infant, an inhaled object is found in the main bronchi… = About equally on both sides | Always on the right | Always on the left | Never = The bifurcation is more central before growth.
+
+@ yb3t02
+~ hilum
+
+@ yb3t03
+~ hilum
+
+@ yb3t04
+~ hilum
+
+@ yb3t08
+# From the books: fissures on the X-ray
+- **Right upper lobe collapse**: the horizontal fissure moves **up**. It is the lobe that most often collapses in children.
+- **Right middle lobe**: hides the right border of the heart. **Lower lobe**: hides the diaphragm.
+^ PR 57–58
+? Which way does the horizontal fissure move when the right upper lobe collapses? = Upwards.
+
+@ yb3t12
+# From the books: does the lung hurt?
+- **Lung tissue and visceral pleura** do not feel pain. **Parietal pleura** does.
+- **Trachea and bronchi**: vagus and T2–T7; the pain is felt behind the **sternum**.
+- So lung cancer can grow for a long time without pain, until it reaches the parietal pleura.
+^ PM 190
+? Which pleura is sensitive to pain? = The parietal pleura.
+
+@ yb3t13
+# From the books: pleural pain
+- **Costal pleura**: intercostal nerves: sharp pain in the chest wall, or in the **abdomen** when the lower nerves (T7–T12) are involved.
+- **Diaphragmatic (central) and mediastinal pleura**: **phrenic nerve**: pain at the shoulder and neck.
+- Pain is stabbing and worse with a **deep breath** or cough.
+- **Tension pneumothorax**: air enters and cannot leave: the trachea moves **away**, neck veins swell, blood pressure falls. Needle at once, without waiting for an X-ray.
+- **Drain sites**: 2nd–3rd space in the mid-clavicular line, or 4th–6th space in front of the axillary line.
+^ PM 190; SM 35–36; PR 129
+? Where is pain from the central diaphragmatic pleura felt? = At the shoulder tip and neck (phrenic nerve).
+? To which side does the trachea move in a tension pneumothorax? = Away from the affected side.
+! Pleural pain felt in the upper abdomen is carried by the… = Lower intercostal nerves | Vagus nerve | Phrenic nerve | Splanchnic nerves = T7–T12 also supply the abdominal wall.
+
+@ yb3t15
+# From the books: fluid in the recess
+- Lying on the **affected side** makes a small effusion run along the chest wall, so it can be seen on the X-ray. For a **pneumothorax**, the affected side is placed **uppermost**.
+^ PR 57,70
+? How do you place a patient to show a small pleural effusion? = Lying on the affected side.
+
+@ yb3t16
+~ medias
+
+@ yb3t17
+~ medias
+
+@ yb3t18
+~ medias
+# From the books: thymus
+- Large in the **infant**, so the upper mediastinum looks wide on the X-ray (**"sail sign"**): this is **normal**.
+- It grows until about **puberty** and then turns into fat.
+^ PR 42–43
+? What is the "sail sign"? = The normal shape of a large thymus on an infant's chest X-ray.
+
+@ yb3t19
+~ medias
+
+@ yb3t20
+~ medias
+
+@ yb3t23
+~ coronary
+
+@ yb3t31
+~ valves
+
+@ yb3t32
+~ valves
+
+@ yb3t36
+# From the books: heart size
+- **Cardiothoracic ratio**: widest heart ÷ widest chest on a standing X-ray. Upper limit: **0.5** in adults, about **0.6** in small children, whose heart lies more **horizontally**.
+^ PR 42
+? What is the upper normal cardiothoracic ratio in an adult? = 0.5.
+
+@ yb3t37
+# From the books: pain of pericarditis
+- Sharp pain behind the sternum, worse **lying down** and with deep breaths, better **sitting and leaning forward**. It can be felt at the top of the left shoulder (trapezius edge, **phrenic nerve**).
+^ SN 140
+? Which position eases the pain of pericarditis? = Sitting up and leaning forward.
+! Chest pain that is worse lying down and better leaning forward suggests… = Pericarditis | Angina | Costochondritis | Pneumothorax = The parietal pericardium is supplied by the phrenic nerve.
+
+@ yb3t38
+~ ausc
+
+@ yb3t40
+~ ausc
+
+@ yb3t42
+~ aortarch
+
+@ yb3t44
+# From the books: central lines
+- The tip of a central venous line should lie at the junction of the **superior vena cava and right atrium**.
+- **Umbilical venous** line in newborns: umbilical vein → **ductus venosus** → inferior vena cava → right atrium.
+^ PR 128–129
+? Where should the tip of a central venous catheter lie? = At the junction of the superior vena cava and the right atrium.
+
+@ yb3t46
+# From the books: pain from the oesophagus
+- **Upper** part: T2–T5 and vagus: pain behind the sternum, in the neck and arms.
+- **Lower** part: T5–T8: pain over the heart or epigastrium: it can feel exactly like **angina**.
+- It comes with swallowing and can spread to the back.
+^ PM 192
+? Why can oesophageal pain feel like angina? = Its pain fibres enter the same thoracic segments as those of the heart.
+
+@ yb3t51
+# From the books: splanchnic nerves
+- They run down on the sides of the vertebral bodies and pass the diaphragm to the coeliac plexus.
+- **Greater**: T5–T9 (some books T5–T10), **lesser**: T10–T11, **least**: T12.
+- **Blocking** them at **T12–L1** helps severe pain of the **pancreas**.
+- The fibres for the **head and arm** also leave the cord in the upper thoracic segments: a tumour at the apex (**Pancoast**) can cause Horner syndrome.
+^ PM 368–369; SN 163
+? Which spinal segments form the greater splanchnic nerve? = T5–T9 (sometimes T10).
+
+@ yb3t52
+# From the books: phrenic nerve pain
+- It feels the **pericardium**, the **mediastinal** pleura and the **central** diaphragm: all of them hurt at the shoulder.
+^ PM 190; SN 16,140
+? Which three thoracic structures hurt at the shoulder through the phrenic nerve? = Pericardium, mediastinal pleura and central diaphragm.

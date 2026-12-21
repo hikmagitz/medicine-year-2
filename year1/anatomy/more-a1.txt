@@ -1,0 +1,315 @@
+// Notes added from the medical books (paraphrased). Format: see load_more in tools/mini.py.
+@ ya1t33
+# From the books: congenital spine anomalies
+- **Failure of formation** gives a **hemivertebra**; **failure of segmentation** gives a **block vertebra** or an unsegmented bar.
+- Both make the spine grow unevenly: **congenital scoliosis** (about 10% of all scoliosis).
+- About 70% of scoliosis is **idiopathic**; most of these curves appear in adolescence, usually with the thoracic convexity to the **right**.
+- The curve is measured on the X-ray by the **Cobb angle**.
+^ WHO 208; PO 88
+? What vertebral anomaly results from failure of formation of half a vertebra? = A hemivertebra (it causes congenital scoliosis).
+
+@ ya1t35
+# From the books: limb malformations in practice
+- **Polydactyly** (extra digit) and **syndactyly** (fused digits) are the commonest hand malformations.
+- **Radial club hand**: the radius is absent or short, so the hand deviates to the **radial side**; the thumb is often missing. Look for a blood disease (**Fanconi anaemia**).
+- **Clubfoot** (talipes equinovarus): heel in **equinus** and **varus**, forefoot adducted. **Congenital vertical talus** is the opposite: a rigid "rocker-bottom" flat foot.
+- **Developmental dysplasia of the hip**: shallow acetabulum; on the X-ray the acetabular angle is above about 30° and the femoral head lies outside the lower inner square made by the Hilgenreiner and Perkin lines.
+^ PO 64; PR 187,193; WHO 201
+? What must you look for in a child with an absent radius? = Associated disease, especially Fanconi anaemia (blood).
+! In clubfoot the heel is in… = Equinus and varus | Calcaneus and valgus | Equinus and valgus | Calcaneus and varus = Talipes equinovarus: plantar flexed and turned in.
+
+@ ya1t38
+# From the books: loads on joints
+- Muscles act close to the joint, so they pull with much more force than the load they balance. The joint carries both.
+- Load on the **hip**, compared with body weight: standing on two legs about **0.8**, on one leg about **3**, walking **3–5**, jogging about **5**, stumbling up to **8–9**.
+- Load on the **patella**: about **3 times** body weight on stairs, up to about **7–8 times** in a deep squat.
+- **Static stabilisers**: bone shape, labrum or menisci, capsule, ligaments. **Dynamic stabilisers**: the muscles around the joint.
+- **Laxity** is loose movement without symptoms; **instability** is loose movement with symptoms.
+^ SM 286,287,380,619
+? What is the difference between joint laxity and joint instability? = Laxity is increased movement without symptoms; instability causes symptoms.
+
+@ ya1t39
+# From the books: fractures and instability of C1–C2
+- **Jefferson fracture**: burst of the ring of **C1** by a load on the top of the head.
+- **Hangman's fracture**: both pedicles (pars) of **C2** break in hyperextension; about a quarter of C2 fractures.
+- **Odontoid (dens) fracture**: about half of C2 fractures.
+- **Atlantoaxial instability**: a lax or torn **transverse ligament of the atlas** lets C1 slide forward, and the dens can press on the spinal cord. Think of it in **Down syndrome** and rheumatoid arthritis.
+^ PG 34; WHO 73–81; SM 605
+? What is a Jefferson fracture? = A burst fracture of the ring of C1.
+? Which ligament stops the dens from moving back into the cord? = The transverse ligament of the atlas.
+! A hangman's fracture breaks the… = Pedicles (pars) of C2 | Anterior arch of C1 | Dens of C2 | Spinous process of C7 = It is caused by hyperextension.
+
+@ ya1t40
+~ lumbardisc
+# From the books: discs and facet joints
+- **The disc with age**: the nucleus loses proteoglycan (aggrecan) and water, small vessels and nerves grow into the ring, and clefts appear. The disc gets thinner.
+- **Facet (zygapophyseal) joints** are supplied by the **medial branches of the dorsal rami**, from two neighbouring levels. They are a common source of chronic neck pain, especially after **whiplash**.
+- **Sources of chronic low back pain**: disc about 40%, facet joints about 30%, sacroiliac joint about 15%.
+- **Spinal stenosis**: bulging disc in front, thick folded **ligamentum flavum** behind, and bony spurs of the facet joints at the sides narrow the canal.
+|! Pain | Feels like | Comes from |
+| **Referred** | Dull, deep, hard to locate | Disc, joint, muscle (shared pathway in the cord) |
+| **Radicular** | Electric, in a narrow band down the limb | Irritated nerve root or dorsal root ganglion |
+| **Radiculopathy** | Numbness, weakness, lost reflex | A nerve root that no longer conducts |
+- **Straight leg raise**: leg pain between about **35° and 70°** suggests a root stretched over a disc hernia. Bending forward worsens disc pain; bending back worsens stenosis.
+^ PG 18–20,33,82–106; AS 13–14,25–26,96
+? Which nerves supply the facet joints? = The medial branches of the dorsal rami of two neighbouring levels.
+? What is the difference between radicular pain and radiculopathy? = Radicular pain is electric pain from an irritated root; radiculopathy is loss of function (numbness, weakness, lost reflex).
+! Low back pain that gets worse when bending backwards suggests… = Spinal stenosis or facet joint pain | Disc herniation | Hip arthritis | Muscle strain only = Extension narrows the canal; flexion loads the disc.
+
+@ ya1t41
+~ columns
+# From the books: is this spine stable?
+- Divide the spine into **three columns**: **anterior** (front half of body and disc + anterior longitudinal ligament), **middle** (back half of body and disc + posterior longitudinal ligament), **posterior** (arch, facet joints, posterior ligaments).
+- Damage to **two or more columns = unstable**.
+- About 60% of thoracolumbar fractures lie between **T12 and L2**, where the stiff thoracic spine meets the mobile lumbar spine.
+- **Burst fracture**: the body breaks and can push bone into the canal. **Seat-belt fracture**: a flexion injury that pulls the back of the vertebra apart.
+- **Facet dislocation**: a body that slips forward by half or more means **both** facet joints are dislocated.
+- **Spondylolysis** is a break in the **pars interarticularis**, usually **L5**; **spondylolisthesis** is the forward slip that can follow.
+- On a lateral neck X-ray, check three smooth lines: front of the bodies, back of the bodies, **spinolaminar line**.
+^ WHO 73–81,103
+? When is a spinal fracture unstable? = When two or more of the three columns are damaged.
+? What is spondylolysis? = A defect in the pars interarticularis, usually of L5.
+! Most thoracolumbar fractures occur at… = T12–L2 | T4–T6 | T8–T10 | L4–L5 = It is the change from the stiff thoracic to the mobile lumbar spine.
+
+@ ya1t42
+# From the books: pain from the rib joints
+- **Costochondritis**: tender rib–cartilage junctions without swelling. **Tietze syndrome**: the same area with a firm **swelling**, usually one side, at the **2nd and 3rd** costal cartilages, mostly under 40 years.
+- It can feel like a heart attack, so heart disease must be excluded first. The clue is pain that you can **reproduce by pressing**.
+- **Costovertebral joint pain** is felt beside the spine, often at ribs 6–8, and is worse with deep breaths and twisting.
+^ PM 192; SM 277
+? How do you tell costochondral pain from heart pain? = Pressing on the joint reproduces costochondral pain (but heart disease must still be excluded).
+
+@ ya1t43
+# From the books: injuries of the clavicle and its joints
+- **Clavicle fracture**: about 70% in the **middle third**. The medial piece is pulled **up** by the neck muscles; the lateral piece drops with the weight of the arm. Rarely the subclavian artery is injured.
+- **Acromioclavicular injury**: fall on the point of the shoulder. **Type 1** sprain; **type 2** acromioclavicular ligament torn; **type 3** **coracoclavicular** ligaments also torn, so the clavicle stands up. The normal joint gap is under 5 mm.
+- **Sternoclavicular dislocation** is rare and mostly **anterior**. A **posterior** one is an emergency: it presses on the trachea and great vessels.
+^ WHO 46–47; PR 148
+? Which ligaments must tear for the clavicle to stand up in an acromioclavicular dislocation? = The coracoclavicular ligaments (conoid and trapezoid).
+? Why is a posterior sternoclavicular dislocation dangerous? = The clavicle presses on the trachea and the great vessels.
+! In a midshaft clavicle fracture the medial piece is displaced… = Upwards | Downwards | Backwards | It does not move = The sternocleidomastoid pulls it up.
+
+@ ya1t44
+~ shoulderj
+# From the books: labrum, ligaments and dislocation
+- The **labrum** works like a chock under a wheel: it deepens the glenoid and stops the head from rolling out.
+- The **superior, middle and inferior glenohumeral ligaments** are thick parts of the capsule. They only tighten at the **end** of a movement; in mid-range the **rotator cuff** holds the head.
+- The **rotator interval** is the gap between the supraspinatus and subscapularis tendons; it holds the coracohumeral and superior glenohumeral ligaments and the biceps tendon.
+- The shoulder is the joint that dislocates most often: about **95% anterior** (arm abducted and rotated outwards).
+|! Lesion | What it is |
+| **Bankart** | Anterior-inferior labrum torn off the glenoid |
+| **Hill–Sachs** | Dent in the back of the humeral head |
+| **SLAP** | Tear of the superior labrum at the biceps anchor |
+- **Posterior dislocation** (about 4%): after **seizures** or electric shock. The arm is locked in internal rotation and the head looks like a light bulb on the X-ray; more than half are missed at first.
+- Always test the **axillary nerve** (skin over the lower deltoid).
+^ SM 282,286–287; WHO 47–48; PG 54
+? What is a Bankart lesion? = A tear of the anterior-inferior labrum after an anterior shoulder dislocation.
+? What is a Hill–Sachs lesion? = A compression dent in the back of the humeral head after an anterior dislocation.
+! A patient cannot rotate the arm outwards after an epileptic seizure. Think of… = Posterior shoulder dislocation | Anterior shoulder dislocation | Clavicle fracture | Biceps rupture = Seizures and electric shock push the head backwards.
+
+@ ya1t45
+# From the books: who does what in abduction
+- **Supraspinatus** starts abduction (roughly the first 30°), the **deltoid** continues, and **trapezius** with **serratus anterior** turn the scapula up for the last part.
+- The **rotator cuff** presses the head into the glenoid while the deltoid lifts. If the cuff fails, the head rides up under the acromion: **impingement**.
+- The **long head of biceps** also helps to keep the head down.
+|! Test | How | Checks |
+| **Empty can** | Resist elevation, thumbs down | Supraspinatus |
+| **Drop arm** | Lower the arm slowly from the side | Full cuff tear |
+| **Lift-off (Gerber)** | Lift the hand off the back | Subscapularis |
+| **Neer, Hawkins** | Passive elevation / internal rotation | Impingement |
+| **Speed, Yergason** | Resisted flexion / supination | Long head of biceps |
+| **Apprehension** | Abduction with external rotation | Anterior instability |
+^ PG 40–50; SM 287,307
+? Which muscle does the lift-off test check? = Subscapularis.
+? Which test checks supraspinatus? = The empty can test.
+
+@ ya1t46
+~ elbowlines
+# From the books: ligaments and X-ray of the elbow
+- **Three main restraints**: the close-fitting **humeroulnar joint**, the **anterior band of the medial (ulnar) collateral ligament** (medial epicondyle to coronoid process, stops valgus) and the **lateral ulnar collateral ligament** (lateral epicondyle to supinator crest, stops the forearm from rotating out).
+- **Two lines on the lateral X-ray**: the **anterior humeral line** crosses the **middle third** (or its border with the anterior third) of the capitulum; the **radiocapitellar line** along the radius must always hit the capitulum.
+- **Fat pads**: a visible **posterior** fat pad is always abnormal. It means blood in the joint, often from a hidden fracture.
+- **Ossification order: CRITOL**: **C**apitulum (first months), **R**adial head, **I**nternal (medial) epicondyle, **T**rochlea, **O**lecranon, **L**ateral epicondyle (about 11–12 years). The trochlea always appears **after** the medial epicondyle.
+^ SM 314–315; WHO 51–53; PR 149–151
+? What does a visible posterior elbow fat pad mean? = Fluid (blood) in the joint: suspect a hidden fracture.
+? In which order do the elbow ossification centres appear? = CRITOL: capitulum, radial head, internal epicondyle, trochlea, olecranon, lateral epicondyle.
+! The main ligament that stops valgus at the elbow is the… = Anterior band of the medial collateral ligament | Annular ligament | Lateral ulnar collateral ligament | Quadrate ligament = It runs from the medial epicondyle to the coronoid process.
+
+@ ya1t47
+# From the books: elbow injuries
+- **Supracondylar fracture**: the commonest elbow fracture in **children**. The sharp upper piece can injure the **brachial artery** and median nerve, so check the pulse.
+- **Radial head fracture**: the commonest in **adults** (about a third of elbow fractures); fall on an outstretched hand.
+- **Olecranon fracture**: the **triceps** pulls the piece up, so the patient cannot extend the elbow.
+- **Dislocation**: about 85% **posterior**; about half come with a fracture. The **coronoid process** is the front stop that keeps the ulna in place.
+- **Tennis elbow** (lateral epicondylitis): worn tendon of **extensor carpi radialis brevis**. **Golfer's elbow** (medial): pronator teres and flexor carpi radialis.
+^ WHO 54–57; SM 319–321
+? Which artery is at risk in a supracondylar fracture? = The brachial artery.
+? Which tendon is worn in tennis elbow? = Extensor carpi radialis brevis.
+! The commonest elbow fracture in children is… = Supracondylar fracture of the humerus | Radial head fracture | Olecranon fracture | Coronoid fracture = In adults it is the radial head.
+
+@ ya1t48
+# From the books: when the forearm ring breaks
+- Radius, ulna and the two radioulnar joints form a **ring**. If one bone is broken and shortened, look for a dislocation at a joint.
+- **Monteggia**: fracture of the **ulna** + dislocation of the **radial head** (elbow).
+- **Galeazzi**: fracture of the **radius** + dislocation of the **distal** radioulnar joint (wrist).
+- The **triangular fibrocartilage complex (TFCC)** is the main stabiliser of the distal joint. A tear gives pain on the **ulnar side** of the wrist, worse on turning the forearm.
+- **Ulnar variance**: an ulna longer than the radius wears the TFCC faster.
+^ WHO 58–59; SM 324,334
+? What is a Monteggia fracture? = Fracture of the ulna with dislocation of the radial head.
+? What is a Galeazzi fracture? = Fracture of the radius with dislocation of the distal radioulnar joint.
+! The main stabiliser of the distal radioulnar joint is the… = Triangular fibrocartilage complex | Annular ligament | Quadrate ligament | Radial collateral ligament = A tear causes ulnar-sided wrist pain.
+
+@ ya1t49
+# From the books: fractures of the wrist
+- **Distal radius**: about 1 in 6 of all fractures seen in emergency rooms. **Colles**: the piece moves **dorsally** ("dinner fork"). **Smith**: it moves to the **palm**. **Barton**: only the front or back lip breaks.
+- **Scaphoid**: the carpal bone that breaks most. Tender **anatomical snuffbox**; most breaks are at the **waist**. The first X-ray can be normal: repeat it after about **10 days**.
+- Blood enters the scaphoid from its distal end, so the **proximal pole** can die (avascular necrosis).
+- **Triquetrum**: the second commonest carpal fracture.
+^ WHO 59–66; SM 334; PG 68
+? Why does the proximal pole of the scaphoid die after a fracture? = Its blood comes from the distal end and is cut off by the break.
+? What is the difference between a Colles and a Smith fracture? = Colles moves dorsally; Smith moves towards the palm.
+! Snuffbox tenderness with a normal X-ray: what next? = Immobilise and repeat the X-ray in about 10 days | Send home without follow-up | Inject the joint | Operate at once = Scaphoid fractures are often invisible at first.
+
+@ ya1t50
+# From the books: carpal instability
+- **Scapholunate gap** above about **2 mm** on the X-ray means the scapholunate ligament is torn.
+- **Lunate dislocation**: the lunate tips into the palm ("spilled teacup") and presses on the **median nerve**; the capitate stays in line with the radius.
+- **Perilunate dislocation**: the lunate stays with the radius; the capitate and the rest of the carpus move **dorsally**.
+- **Triangular fibrocartilage**: carries load between the ulna and the carpus.
+- Wrist **extension** is mainly **C6** (radial nerve), wrist **flexion** mainly **C7** (median, FCR) with the ulnar nerve (FCU).
+^ WHO 62–65; SM 324; PG 72–78
+? Which nerve is at risk in a lunate dislocation? = The median nerve.
+
+@ ya1t51
+# From the books: pelvic ring and sacroiliac pain
+- The pelvis is a **ring**: a break with displacement at one place usually means a second break, or an open joint, somewhere else.
+- Fractures of the **front** of the ring can injure the **urethra and bladder**.
+- **Avulsion fractures** in young athletes: **ASIS** (sartorius), **AIIS** (rectus femoris), **ischial tuberosity** (hamstrings), iliac crest (abdominal muscles).
+- The **sacroiliac joint** causes about 15% of chronic low back pain. Tests: **Faber**, thigh thrust, compression, **Gillet (stork)**. One test is not reliable: use at least **three**.
+^ WHO 81–83; PM 361; PG 86–92
+? Which muscle pulls off the anterior inferior iliac spine? = Rectus femoris.
+? Which organs are at risk in an anterior pelvic fracture? = The bladder and urethra.
+! An avulsion fracture of the ischial tuberosity is caused by the… = Hamstrings | Sartorius | Rectus femoris | Iliopsoas = Typical in young sprinters.
+
+@ ya1t52
+~ hipj
+# From the books: the hip on the X-ray and in disease
+- **Shenton line**: a smooth curve from the neck of the femur to the upper border of the obturator foramen. A break means fracture or dislocation.
+- **Fracture of the neck** inside the capsule cuts the retinacular arteries: risk of **avascular necrosis** of the head. Subcapital breaks are about twice as common as intertrochanteric ones.
+- **Dislocation** is usually **posterior** (knee hits the dashboard): limb shortened, flexed, turned **in**; the **sciatic nerve** is at risk.
+|! Child with a limp | Age | Key point |
+| Dysplasia (DDH) | Birth | Shallow acetabulum |
+| **Perthes** | 4–8 years, mostly boys | Head loses its blood supply |
+| **Slipped epiphysis** | Around puberty | Head slips **back and down**; both sides in up to 30% |
+- Avulsion of the **lesser trochanter** in an adult: suspect a **metastasis**.
+- **Bursae**: trochanteric, **iliopsoas** (often joined to the hip joint), ischiogluteal.
+^ WHO 84–86,199; PR 187; SM 363
+? What is Shenton's line? = A smooth curve along the femoral neck and the upper border of the obturator foramen.
+? In which position is the limb after a posterior hip dislocation? = Shortened, flexed, adducted and turned inwards.
+! A 5-year-old boy limps and the femoral head looks flat and dense. Think of… = Perthes disease | Slipped epiphysis | Hip dysplasia | Fracture of the neck = Perthes is loss of blood supply to the head at 4–8 years.
+
+@ ya1t53
+~ hipj
+# From the books: numbers and tests
+- Load on the hip compared with body weight: two legs **0.8**, one leg about **3**, walking **3–5**, jogging about **5**.
+- A stick is held in the hand **opposite** the painful hip: it reduces the pull needed from the abductors.
+|! Test | Checks |
+| **Trendelenburg** | Gluteus medius (pelvis drops on the raised side) |
+| **Thomas** | Hidden flexion contracture (iliopsoas) |
+| **Ober** | Tight iliotibial tract |
+| **Ely** | Tight rectus femoris |
+| **Faber (Patrick)** | Hip or sacroiliac pain |
+- **Snapping hip**: outside, the **iliotibial tract** jumps over the greater trochanter; in front, the **iliopsoas tendon** jumps over the iliopectineal eminence.
+^ SM 363,619; PG 86–103
+? What does the Thomas test show? = A hidden flexion contracture of the hip.
+? In which hand should a patient with a painful right hip hold a stick? = The left hand.
+
+@ ya1t54
+~ kneej
+# From the books: cruciates, menisci, blood supply
+- **ACL**: about 33 mm long, from the **back inner side of the lateral condyle** to the front of the intercondylar area. Two bundles: **anteromedial** (tight in flexion) and **posterolateral** (tight in extension).
+- **PCL**: about 38 mm long and thicker; from the medial condyle to a groove about 1 cm **below** the joint surface at the back of the tibia.
+- Both cruciates are fed by the **middle genicular artery** and supplied by branches of the **tibial nerve**.
+- **Meniscofemoral ligaments** run from the lateral meniscus to the medial condyle: **Humphry** in front of the PCL, **Wrisberg** behind it.
+- **Menisci**: the outer (**red**) part has vessels and can heal; the inner (**white**) part has none and does not.
+- **Medial patellofemoral ligament**: adductor region of the femur to the patella; the main brake against **lateral** patellar dislocation.
+- The patella carries the **thickest hyaline cartilage** in the body (up to about 6.5 mm).
+^ SM 355–356,373–374,379–380
+? Why can a peripheral meniscus tear heal? = The outer third has a blood supply (red zone).
+? Which artery feeds the cruciate ligaments? = The middle genicular artery.
+! The ligament that best resists lateral dislocation of the patella is the… = Medial patellofemoral ligament | Lateral retinaculum | Patellar ligament | Medial collateral ligament = It is torn in patellar dislocation.
+
+@ ya1t55
+# From the books: testing the knee
+|! Test | Position | Positive means |
+| **Lachman** | 20–30° flexion | ACL tear (most sensitive) |
+| **Anterior drawer** | 90° | ACL tear |
+| **Posterior drawer, sag** | 90° | PCL tear |
+| **Valgus stress** | 30° | Medial collateral ligament |
+| **Varus stress** | 30° | Lateral collateral ligament |
+| **McMurray, Apley** | Flexion with rotation | Meniscus tear |
+- Swelling **within hours** = blood: ACL tear in about 70% of cases. Swelling the **next day** = joint fluid: more often a meniscus.
+- **Locked knee**: a "bucket-handle" piece of meniscus blocks full extension.
+- Removing the medial meniscus reduces the contact area by up to 70%, so pressure on the cartilage rises.
+- **Q angle** (ASIS – patella – tibial tuberosity): about 10–15° in men, a little more in women. A large angle pulls the patella outwards.
+- **Knee dislocation**: always check the **popliteal artery**.
+- **Segond fracture**: a small flake off the lateral tibial plateau; a sign of an ACL tear.
+^ SM 355,368–369,374,380; PG 108–121
+? Which is the most sensitive test for an ACL tear? = The Lachman test (knee at 20–30°).
+? What does swelling within a few hours of a knee injury suggest? = Blood in the joint, most often from an ACL tear.
+! The knee cannot be fully extended after a twist. The likely cause is a… = Displaced meniscus tear | Medial collateral sprain | Prepatellar bursitis | Baker's cyst = A bucket-handle tear locks the joint.
+
+@ ya1t56
+# From the books: the syndesmosis
+- The distal tibia and fibula are held by the **anterior** and **posterior tibiofibular**, **transverse** and **interosseous** ligaments.
+- In **dorsiflexion** the wide front of the talus pushes the malleoli apart; the fibula turns outwards and the mortise tightens.
+- **High ankle sprain**: the foot is forced into **external rotation** and these ligaments tear. **Squeeze test**: pressing the calf bones together hurts at the ankle. Healing is slower than in a common sprain.
+^ SM 389,403
+? How is a high ankle sprain caused? = By forced external rotation of the foot, which tears the syndesmosis.
+
+@ ya1t57
+~ anklelat
+# From the books: ankle ligaments
+- **Order of tearing** in an inversion sprain: **anterior talofibular** first, then **calcaneofibular**, and the **posterior talofibular** last.
+- Strength from weakest to strongest: anterior talofibular < calcaneofibular < posterior talofibular < **deltoid**.
+- The **deltoid** is so strong that it rarely tears alone: look for a fracture of the lateral malleolus.
+- The **calcaneofibular** ligament crosses the ankle **and** the subtalar joint.
+- **Anterior drawer** tests the anterior talofibular ligament; **talar tilt** tests the calcaneofibular ligament.
+- **Ottawa rules**: X-ray if there is bony tenderness at the back edge or tip of a malleolus, the navicular or the base of the 5th metatarsal, or if the patient cannot take four steps.
+^ SM 389; PG 126–137
+? Which ankle ligament tears first in a sprain? = The anterior talofibular ligament.
+? Which is the strongest ankle ligament? = The deltoid ligament.
+! The anterior drawer test of the ankle checks the… = Anterior talofibular ligament | Calcaneofibular ligament | Deltoid ligament | Spring ligament = The talus slides forward if it is torn.
+
+@ ya1t58
+# From the books: how the ankle moves
+- The talus is **wider in front**, so the ankle is **stable in dorsiflexion** and loose in plantar flexion. Sprains happen in **plantar flexion + inversion**.
+- The **anterior talofibular** ligament resists inversion in plantar flexion; the **calcaneofibular** in dorsiflexion.
+- Up to **half** of what looks like ankle inversion really happens at the **subtalar** joint.
+^ SM 389
+? Why is the ankle less stable in plantar flexion? = The narrow back part of the talus lies in the mortise.
+
+@ ya1t59
+# From the books: talus, calcaneus and sinus tarsi
+- **Neck of talus fracture**: the vessels enter through the neck, so the body can die (**avascular necrosis**).
+- **Calcaneus fracture**: fall from a height. The **Böhler angle** (normally about 25–40°) becomes smaller. Check the **spine** too: fractures often come together.
+- **Sinus tarsi**: tunnel between talus and calcaneus with fat, vessels, the cervical ligament, the ligament of the tarsal canal and the roots of the inferior extensor retinaculum. Painful after sprains.
+- **Tarsal coalition**: two tarsal bones joined together; a stiff, painful **flat foot** in a teenager, both sides in up to half.
+- **Os trigonum**: a small extra bone behind the talus in about 10% of people; painful in dancers (forced plantar flexion).
+^ WHO 94–97; SM 359,407
+? What must you also examine after a fall on the heels? = The spine (associated vertebral fractures).
+! Avascular necrosis is a typical risk after a fracture of the… = Neck of the talus | Calcaneus | Cuboid | Navicular tuberosity = The blood vessels enter through the neck.
+
+@ ya1t60
+~ archesf
+# From the books: arches and the midfoot
+- The metatarsal bases and cuneiforms are **wedge-shaped** and fit like the stones of a **Roman arch**: this makes the **transverse** arch.
+- The base of the **2nd metatarsal** is locked between the cuneiforms. The **Lisfranc ligament** ties it to the **medial cuneiform**; there is no such ligament between the 1st and 2nd metatarsals.
+- **Lisfranc injury**: tarsometatarsal dislocation, easy to miss. On the X-ray the inner edge of the 2nd metatarsal must line up with the inner edge of the middle cuneiform.
+- **March fracture**: stress fracture, usually of the **2nd** metatarsal.
+- **Base of the 5th metatarsal**: pulled off by **fibularis brevis** in an ankle sprain.
+- **Plantar fasciitis**: heel pain with the **first steps** in the morning.
+^ SM 407–408; WHO 97–100
+? Which bones does the Lisfranc ligament join? = The medial cuneiform and the base of the 2nd metatarsal.
+? Which muscle pulls off the base of the 5th metatarsal? = Fibularis brevis.
+! Heel pain that is worst with the first steps in the morning suggests… = Plantar fasciitis | March fracture | Gout | Tarsal coalition = The plantar aponeurosis is strained at the calcaneus.

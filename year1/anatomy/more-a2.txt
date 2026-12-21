@@ -1,0 +1,379 @@
+// Notes added from the medical books (paraphrased). Format: see load_more in tools/mini.py.
+@ ya2t01
+# From the books: finding the level
+- **C7 or T1?** Put a finger on each spinous process and let the patient extend or turn the head: **C7 moves**, T1 stays still.
+- The line between the **iliac crests** crosses **L4** or the L4–L5 space: the landmark for lumbar puncture.
+- The **posterior superior iliac spines** (skin dimples) lie at **S2**.
+- **Cauda equina syndrome** is an emergency: numbness of the **saddle area**, trouble passing or holding urine and stools, weakness in both legs.
+^ PG 23,82–92; SN 135
+? How do you tell the C7 spinous process from T1? = C7 moves when the head is extended or turned; T1 does not.
+? What are the signs of cauda equina syndrome? = Saddle numbness, bladder and bowel trouble, weakness of both legs.
+
+@ ya2t02
+# From the books: testing trapezius
+- The spinal part of **CN XI** comes from the cord at **C1–C5**, enters the skull through the **foramen magnum** and leaves through the **jugular foramen**.
+- **Test**: resist lateral abduction of the arm above about 100°. Shrugging alone is not enough, because **levator scapulae** can also lift the shoulder.
+- **Lesion**: the shoulder droops, abduction is limited, and the scapula shifts **laterally** (lateral winging). It is mild compared with a long thoracic nerve lesion.
+- **Usual causes**: lymph node biopsy or surgery in the posterior triangle, a blow to the side of the neck.
+^ SM 345; PG 40–44
+? Why is shrugging the shoulders not a pure test of trapezius? = Levator scapulae can also raise the scapula.
+! Lateral winging of the scapula after a neck lymph node biopsy means damage to the… = Accessory nerve | Long thoracic nerve | Dorsal scapular nerve | Suprascapular nerve = The nerve crosses the posterior triangle superficially.
+
+@ ya2t03
+# From the books: testing latissimus dorsi
+- **Nerve**: thoracodorsal, **C6–C8**.
+- **Test**: the arm hangs straight and turned inwards; the patient pulls it back and in against your hand.
+- It is the muscle of climbing, pull-ups and rowing, and helps to push the body up on crutches.
+^ PG 40–44
+? Which movements does latissimus dorsi make? = Extension, adduction and medial rotation of the arm.
+
+@ ya2t04
+# From the books: dorsal scapular nerve
+- **Rhomboids and levator scapulae**: dorsal scapular nerve, mainly **C5**.
+- The nerve pierces the **middle scalene**, so it can be trapped in the neck.
+- **Test**: hand on the lower back; the patient lifts the elbow back while you push it forward.
+- Because these muscles come from **C5**, weak rhomboids point to a lesion **at the root**, before the brachial plexus forms its trunks.
+^ PG 40–44
+? What does weakness of the rhomboids tell you about a C5 lesion? = The lesion is at the root, before the trunks.
+
+@ ya2t07
+# From the books: the back muscles at work
+- Erector spinae is supplied by the **dorsal rami**, one segment after another.
+- In the standing trunk bend the muscle works by **lengthening** (eccentric work) and goes quiet at full flexion, when the ligaments carry the load.
+- **Dorsal rami** give the skin over the back; the skin over the lower buttock and leg belongs to **ventral rami**. That is why facet joint pain is felt in the back and upper buttock, and root pain runs down the leg.
+^ PG 82–86
+? Which rami supply the erector spinae? = The dorsal rami of the spinal nerves.
+
+@ ya2t08
+# From the books: headache from the neck
+- The upper three cervical joints share a pathway in the cord with the **trigeminal nerve**, so neck problems can be felt as **headache** behind the eye.
+- After **whiplash**, the facet joints are the commonest source of long-lasting neck pain (about half of cases).
+- **Greater occipital nerve** (C2, dorsal ramus) comes through semispinalis and trapezius to the back of the scalp: a trapped nerve gives occipital neuralgia.
+^ PG 18–20; PM 175
+? Why can neck joints cause headache? = Upper cervical nerves and the trigeminal nerve share a pathway in the spinal cord.
+
+@ ya2t10
+~ intercost
+# From the books: needles in the intercostal space
+- Order from top to bottom in the costal groove: **vein, artery, nerve (VAN)**. The nerve is the least protected.
+- **Drain or pleural tap**: go in just **above the upper border of the lower rib**.
+- **Chest drain sites**: 2nd–3rd space in the mid-clavicular line, or **4th–6th space just in front of the mid-axillary line**.
+- **Intercostal nerve block**: done under the lower border of the rib, behind the mid-axillary line, so that the lateral branch is numb too. Risk: pneumothorax.
+^ PR 129; PM 299
+? Where do you insert a needle in an intercostal space to drain the pleura? = Just above the upper border of the rib below.
+! The order of structures in the costal groove, from top to bottom, is… = Vein, artery, nerve | Nerve, artery, vein | Artery, vein, nerve | Vein, nerve, artery = VAN.
+
+@ ya2t11
+# From the books: pectoralis major tear
+- Two parts with their own nerves: **clavicular** (lateral pectoral nerve, C5–C7) and **sternocostal** (medial pectoral nerve, C8–T1, plus the lateral).
+- It inserts on the lateral lip of the **bicipital groove**; the **sternocostal** fibres attach deeper and **higher**.
+- **Rupture**: typical in the **bench press**, at the humeral insertion. Weak adduction and medial rotation, bruise, and the **anterior axillary fold disappears**.
+- The **cephalic vein** runs in the groove between it and the deltoid.
+^ SM 309; PG 40–44
+? Which skin fold disappears when pectoralis major ruptures? = The anterior axillary fold.
+! Pectoralis major is typically torn during… = Bench press | Running | Kicking | Cycling = The loaded tendon is stretched while the muscle contracts.
+
+@ ya2t12
+# From the books: long thoracic nerve
+- From **C5, C6, C7**; it crosses the 1st rib, runs behind the plexus and down the **side of the chest wall**, on the surface of the muscle.
+- **At risk**: heavy backpacks, a blow or sudden pull on the shoulder, breast and axillary surgery.
+- **Test**: push against a wall. The medial border and inferior angle stand out: **medial winging**. There is **no** loss of sensation.
+^ SM 347; PG 40–44
+? How do you test serratus anterior? = Ask the patient to push against a wall and look for winging.
+? Which roots form the long thoracic nerve? = C5, C6 and C7.
+! A winged scapula without any numbness means a lesion of the… = Long thoracic nerve | Axillary nerve | Thoracodorsal nerve | Medial pectoral nerve = It is a purely motor nerve.
+
+@ ya2t13
+# From the books: signs of breast cancer
+- **Dimpling** or "orange peel" skin: the suspensory ligaments are pulled in and the lymph vessels are blocked.
+- **Nipple**: newly turned in, bleeding or scaly.
+- Hard, painless, **fixed** lump; most lie in the **upper outer** quadrant.
+- Always feel the **axillary** and **supraclavicular** nodes.
+^ SN 154
+? Why does the skin dimple in breast cancer? = The tumour shortens the suspensory (Cooper) ligaments.
+
+@ ya2t14
+# From the books: after axillary surgery
+- Removing the axillary nodes can cause **lymphoedema**: a swollen, heavy arm.
+- Nerves at risk during clearance: **long thoracic** (winged scapula), **thoracodorsal** (latissimus dorsi), **intercostobrachial** (numb inner arm).
+- A lump in the axilla or above the clavicle can be the first sign of the tumour.
+^ SN 154
+? Which three nerves are at risk in axillary node clearance? = Long thoracic, thoracodorsal and intercostobrachial.
+
+@ ya2t16
+# From the books: what you can feel at the shoulder
+- **Bicipital groove**: with the arm turned outwards it lies just **lateral to the lesser tubercle**.
+- **Coracoid process**: below the outer third of the clavicle, in the deltopectoral groove.
+- **Greater tubercle and cuff**: extend and medially rotate the arm; the cuff insertion and the bursa slide out in front of the acromion.
+- **Radial styloid** lies about 1 cm **lower** than the ulnar styloid; a Colles fracture brings them level.
+^ PG 37,68
+? How do you bring the supraspinatus insertion forward to feel it? = Extend and medially rotate the arm.
+
+@ ya2t17
+# From the books: deltoid and the axillary nerve
+- The deltoid gives about **half of the turning force** of the shoulder.
+- Some patients with a paralysed deltoid still raise the arm using **supraspinatus**. So always test sensation over the **lower outer deltoid** ("regimental badge") and feel the muscle contract.
+- The axillary nerve is the nerve most often injured in shoulder trauma (about 1 in 10 dislocations, more in older people).
+^ SM 287,347
+? Where do you test sensation of the axillary nerve? = Over the lower, outer part of the deltoid.
+
+@ ya2t18
+# From the books: suprascapular nerve traps
+- The nerve (**C5–C6**) leaves the **upper trunk**, passes **under** the superior transverse scapular ligament, supplies **supraspinatus**, then turns round the scapular spine to **infraspinatus**.
+- Trapped at the **suprascapular notch**: **both** muscles are weak.
+- Trapped at the **spinoglenoid notch** (often a ganglion cyst): **only infraspinatus** is weak.
+- Signs: hollow above and below the scapular spine, weak start of abduction, weak lateral rotation.
+^ SM 306; PG 40–44
+? Where is the lesion if only infraspinatus is weak? = At the spinoglenoid notch, after the branch to supraspinatus.
+! A lesion of the suprascapular nerve at the suprascapular notch weakens… = Supraspinatus and infraspinatus | Infraspinatus only | Teres minor and deltoid | Subscapularis = Both branches come after the notch.
+
+@ ya2t19
+# From the books: subscapularis and the biceps tendon
+- **Nerves**: upper and lower subscapular nerves (C5–C6).
+- The upper edge of subscapularis helps to hold the **long head of biceps** in its groove. If the biceps tendon slips **medially**, look for a tear of the upper subscapularis.
+- **Lift-off test**: the patient cannot lift the hand off the lower back. Passive lateral rotation is increased.
+^ SM 291,307; PG 45–50
+? What does a biceps tendon dislocated medially suggest? = A tear of the upper part of subscapularis.
+
+@ ya2t20
+~ quadspace
+# From the books: the quadrangular space
+- **Borders**: teres minor (above), teres major (below), long head of triceps (medial), surgical neck of the humerus (lateral).
+- **Contents**: axillary nerve and posterior circumflex humeral artery.
+- **Quadrangular space syndrome**: in throwers, fibrous bands squeeze both. Dull pain at the back of the shoulder, tingling on the outer arm, weak deltoid; worse in abduction with external rotation.
+^ SM 347; PG 40–44
+? What passes through the quadrangular space? = The axillary nerve and the posterior circumflex humeral vessels.
+! The medial border of the quadrangular space is the… = Long head of triceps | Lateral head of triceps | Surgical neck of the humerus | Teres minor = The humerus is the lateral border.
+
+@ ya2t22
+~ quadspace
+
+@ ya2t24
+# From the books: biceps problems
+- **Long head**: starts at the supraglenoid tubercle and the superior **labrum**, runs through the joint and bends into the groove; it wears where it bends.
+- **Rupture of the long head**: a ball of muscle low in the arm ("**Popeye**" sign). Strength is almost normal, because the short head and brachialis still work.
+- **Rupture at the elbow** (radial tuberosity): much weaker **supination**; usually needs surgery.
+- **Tests**: Speed, Yergason. **Reflex**: biceps, **C5–C6**.
+^ SM 307–308; PG 45–50
+? What is the "Popeye" sign? = A bulge low in the arm after rupture of the long head of biceps.
+! Rupture of the distal biceps tendon mainly weakens… = Supination | Pronation | Extension | Abduction = Biceps is the strongest supinator when the elbow is bent.
+
+@ ya2t25
+# From the books: musculocutaneous nerve in the arm
+- The nerve enters the short head of biceps and **coracobrachialis** a few centimetres below the **coracoid process**. Retractors in shoulder surgery and anterior dislocation can stretch it here.
+- Loss of **elbow flexion** is only partial, because **brachioradialis** (radial nerve) still works.
+^ SM 307
+? Why can the elbow still be bent after a musculocutaneous nerve lesion? = Brachioradialis, supplied by the radial nerve, still works.
+
+@ ya2t26
+# From the books: triceps and the radial nerve
+- **Triceps**: root **C7**, reflex **C7**.
+- **Fracture of the humeral shaft** damages the radial nerve in about 1 in 7 cases: **wrist drop**. Triceps is often **spared**, because its branches leave above the groove.
+- "**Saturday night palsy**": the nerve is pressed against the humerus during a deep sleep. Most recover in some months.
+^ SM 349; WHO 50; PG 28–31
+? Why is triceps often spared in a radial nerve injury at the humeral shaft? = Its branches leave the nerve before the spiral groove.
+
+@ ya2t28
+~ cubfossa
+# From the books: nerve traps at the elbow
+- **Order from medial to lateral**: median **N**erve, brachial **A**rtery, biceps **T**endon, radial nerve.
+- **Pronator syndrome**: the median nerve is squeezed under the **bicipital aponeurosis** or between the heads of **pronator teres**. Forearm pain and tingling, with numbness of the palm too (unlike carpal tunnel).
+- **Ligament of Struthers**: 1–3% of people have a small bony spur above the medial epicondyle with a band that can trap the **median nerve and brachial artery**.
+- **Arcade of Frohse**: the upper edge of **supinator**, where the deep radial nerve is trapped. Weak finger extension, **no** numbness.
+^ SM 349
+? Where is the deep branch of the radial nerve usually trapped? = At the arcade of Frohse, the upper edge of supinator.
+! Which structure lies most medial in the cubital fossa? = Median nerve | Brachial artery | Biceps tendon | Radial nerve = From medial to lateral: nerve, artery, tendon.
+
+@ ya2t29
+# From the books: testing the front of the forearm
+- **FDS** bends the **PIP** joint: hold the other fingers straight and ask to bend one. **FDP** bends the **DIP** joint: hold the middle phalanx.
+- **FDP** has two nerves: median (index, middle) and ulnar (ring, little).
+- **"OK" sign**: touch thumb tip to index tip. A flat pinch means a lesion of the **anterior interosseous nerve** (FPL, FDP to the index, pronator quadratus).
+- **Golfer's elbow**: common flexor origin at the medial epicondyle (pronator teres, FCR).
+- **Jersey finger**: the FDP tendon is torn off the distal phalanx, usually of the **ring** finger.
+^ PG 56–64,72–78; SM 320–321
+? How do you test flexor digitorum superficialis alone? = Hold the other fingers straight and ask the patient to bend the free one at the PIP joint.
+? What does a flat "OK" sign show? = A lesion of the anterior interosseous nerve.
+
+@ ya2t30
+# From the books: tennis elbow
+- The worn tendon is **extensor carpi radialis brevis**. It is degeneration rather than inflammation.
+- **Cozen test**: extending the wrist against resistance, fist closed, hurts at the lateral epicondyle.
+- **Radial tunnel**: pain a few centimetres **below** the epicondyle, over supinator; it can be confused with tennis elbow.
+^ SM 320–321,349; PG 56–64
+? What is Cozen's test? = Resisted wrist extension that hurts at the lateral epicondyle: a sign of tennis elbow.
+
+@ ya2t31
+# From the books: extensor injuries
+- **De Quervain**: the sheath of **abductor pollicis longus** and **extensor pollicis brevis** is thickened. **Finkelstein test**: thumb in the fist, bend the wrist to the ulnar side: sharp pain at the radial styloid.
+- **Mallet finger**: the extensor tendon is torn off the **distal** phalanx; the tip drops. Splint it straight for at least **6 weeks**.
+- **Boutonnière**: the **central slip** is torn at the middle phalanx; PIP bent, DIP extended.
+- The end of the **posterior interosseous nerve** lies on the floor of the **4th** extensor compartment.
+^ PG 68–81; SM 325,331
+? Which tendons are affected in de Quervain disease? = Abductor pollicis longus and extensor pollicis brevis.
+! A ball hits the fingertip and the last joint droops. This is a… = Mallet finger | Boutonnière deformity | Jersey finger | Trigger finger = The extensor insertion on the distal phalanx is torn.
+
+@ ya2t32
+# From the books: snuffbox
+- **Floor**: **scaphoid** and trapezium. Tenderness here after a fall = scaphoid fracture until proven otherwise.
+- **Superficial radial nerve** comes out between the tendons of **brachioradialis** and **extensor carpi radialis longus**. A tight watch or handcuffs press on it (**Wartenberg syndrome**): numb back of the thumb, no weakness.
+^ PG 68; SM 325
+? What does tenderness of the anatomical snuffbox suggest? = A scaphoid fracture.
+
+@ ya2t33
+~ carpaltun
+# From the books: carpal tunnel syndrome
+- Three sides are bone; the roof is the **transverse carpal ligament**. The tunnel cannot stretch.
+- **Symptoms**: tingling in the thumb, index, middle and half the ring finger, **worst at night**; the patient shakes the hand. Later, thenar wasting.
+- The skin of the **palm** stays normal, because the **palmar cutaneous branch** passes above the ligament.
+- **Tests**: **Phalen** (wrists bent for 60 seconds), **Tinel** (tap: most specific), **direct pressure** (most sensitive).
+- Can appear with a distal radius fracture (up to 15%).
+^ PG 72–81; SM 324–325,334
+? Why is the skin of the palm normal in carpal tunnel syndrome? = The palmar cutaneous branch leaves above the tunnel and runs over the ligament.
+? What is Phalen's test? = Wrists held in full flexion for 60 seconds; tingling means median nerve compression.
+! Which structure passes through the carpal tunnel? = Flexor pollicis longus tendon | Ulnar nerve | Palmaris longus tendon | Radial artery = With the 8 finger flexor tendons and the median nerve.
+
+@ ya2t34
+# From the books: trigger finger
+- The **A1 pulley** at the metacarpal head is thick; a nodule on the tendon catches and then jumps: **trigger finger**.
+- **Infection of a sheath** spreads along it: the little finger's sheath joins the ulnar bursa, the thumb's joins the radial bursa.
+- **Kanavel signs** of an infected sheath: finger held bent, swollen all round, tender along the sheath, painful when straightened.
+^ SM 331–333
+? Which pulley is involved in trigger finger? = The A1 pulley.
+
+@ ya2t35
+# From the books: the thumb
+- **Skier's (gamekeeper's) thumb**: the thumb is pulled out and the **ulnar collateral ligament** of the MCP joint tears. Weak pinch.
+- **Stener lesion**: the torn end lies on top of the **adductor pollicis** aponeurosis, so it cannot heal by itself: surgery.
+- **Bennett fracture**: break through the base of the 1st metacarpal into the joint; **abductor pollicis longus** pulls the shaft away.
+- **Thenar wasting** = median nerve (recurrent branch).
+^ SM 331; WHO 67–71; PG 72–81
+? What is a Stener lesion? = The torn ulnar collateral ligament of the thumb lies on top of the adductor aponeurosis and cannot heal.
+! Skier's thumb is a tear of the… = Ulnar collateral ligament of the MCP joint | Radial collateral ligament of the MCP joint | A1 pulley | Flexor pollicis longus tendon = The thumb is forced into abduction.
+
+@ ya2t36
+# From the books: palm in practice
+- The **interossei** are tested by spreading the fingers (dorsal, **DAB**) and holding a paper between them (palmar, **PAD**): ulnar nerve, **T1**.
+- **Boxer's fracture**: neck of the **5th** metacarpal.
+- **Palmar plate injury**: a finger bent backwards at the PIP joint; a small flake breaks from the base of the middle phalanx.
+^ PG 72–81; WHO 67–71
+? Which root mainly supplies the interossei? = T1, through the ulnar nerve.
+
+@ ya2t37
+# From the books: Guyon's canal
+- **Walls**: pisiform (medial) and hook of hamate (lateral); **ulnar nerve and artery** pass through, **outside** the carpal tunnel.
+- **Cyclists** press here on the handlebar: numb little finger and weak hand muscles. The **back** of the hand is normal, because the dorsal branch leaves above the wrist.
+- **Hook of hamate fracture**: golf, tennis, baseball; seen best on CT.
+- **Hypothenar hammer syndrome**: repeated blows damage the **ulnar artery**; cold ring and little fingers.
+^ SM 325,332–333; PG 68–72
+? What passes through Guyon's canal? = The ulnar nerve and ulnar artery.
+? Why is the back of the hand normal in a lesion at Guyon's canal? = The dorsal cutaneous branch leaves the ulnar nerve above the wrist.
+! A cyclist has a numb little finger and weak interossei. The lesion is at… = Guyon's canal | The carpal tunnel | The arcade of Frohse | The quadrangular space = The handlebar presses on the ulnar nerve.
+
+@ ya2t39
+# From the books: pulses after an injury
+- Always feel the pulse **before and after** moving a fracture or dislocation.
+- **Supracondylar fracture**: brachial and radial pulse. **Shoulder dislocation**: axillary artery, mainly in older people.
+- **Cervical rib or tight scalene space**: the radial pulse can fade when the arm is raised and turned out.
+^ WHO 47–54; SM 346–347
+? Which pulse do you check after a supracondylar fracture? = The radial (and brachial) pulse.
+
+@ ya2t41
+# From the books: arteries around the surgical neck
+- The **posterior circumflex humeral artery** goes with the **axillary nerve** through the quadrangular space. In throwers it can be squeezed in abduction with external rotation.
+^ SM 347
+? Which artery accompanies the axillary nerve? = The posterior circumflex humeral artery.
+
+@ ya2t42
+# From the books: brachial artery at risk
+- **Supracondylar fracture**: the artery is stretched over the upper piece. Warning signs: strong **pain when the fingers are straightened**, pale cold hand, no pulse. Without treatment, the forearm muscles shrink (**Volkmann contracture**).
+^ WHO 54; SM 319
+? What is Volkmann contracture? = Shortening and scarring of the forearm flexors after loss of blood supply.
+
+@ ya2t50
+~ brachplex
+# From the books: reading the plexus from the roots
+|! Root | Movement | Skin | Reflex |
+| **C5** | Shoulder abduction | Outer arm / elbow | Biceps |
+| **C6** | Elbow flexion, wrist extension | Thumb | Brachioradialis |
+| **C7** | Elbow extension | Middle finger | Triceps |
+| **C8** | Finger flexion | Little finger | – |
+| **T1** | Finger spreading | Inner elbow | – |
+- **Spurling test**: the head is bent back and to the painful side and pressed down; pain down the arm means a trapped root. **Pulling** the head up relieves it.
+^ PG 28–31
+? Which root gives finger flexion and the skin of the little finger? = C8.
+? What does a positive Spurling test mean? = A cervical nerve root is compressed in its foramen.
+! Weak triceps, numb middle finger and no triceps reflex point to… = C7 | C5 | C6 | T1 = Typical of a C6–C7 disc hernia.
+
+@ ya2t51
+~ brachplex
+# From the books: where the plexus is squeezed or numbed
+- **Thoracic outlet syndrome**: three narrow places: between the **anterior and middle scalenes**, between **clavicle and 1st rib**, and under **pectoralis minor**. A **cervical rib** makes it worse. Mainly **C8–T1**: inner forearm and little finger.
+- **Interscalene block** (level C6): for the shoulder; it misses the **ulnar** side. It almost always numbs the **phrenic nerve** on the same side, and may cause **Horner syndrome**.
+- **Supraclavicular block**: whole arm; risk of **pneumothorax**.
+- **Axillary block**: for the hand and forearm; the **musculocutaneous** nerve can be missed.
+- **Pancoast tumour** at the lung apex: C8–T1 pain, wasted hand, Horner syndrome.
+^ PM 126; SM 346–347; MT 458; SN 163
+? Which nerve is nearly always numbed by an interscalene block? = The phrenic nerve of the same side.
+? What are the signs of a Pancoast tumour? = C8–T1 pain, wasting of the hand and Horner syndrome.
+! Which part of the plexus is usually missed by an interscalene block? = The ulnar side (C8–T1) | The upper trunk | The axillary nerve | The suprascapular nerve = So it is good for the shoulder, not for the hand.
+
+@ ya2t52
+~ brachplex
+# From the books: plexus injuries
+- **Erb palsy (C5–C6)**: arm hangs **adducted, turned in, elbow straight, forearm pronated**. In the newborn the **Moro** reflex is absent on that side but the **grasp** is present.
+- **Klumpke palsy (C8–T1)**: weak hand, **claw** fingers, sometimes Horner; the grasp is absent.
+- **"Stinger"**: short electric pain down one arm after a tackle: upper trunk (C5–C6).
+^ PO 52; MT 415; SM 345–346
+? Which reflex is lost and which is kept in Erb palsy of the newborn? = Moro is lost on that side; grasp is kept.
+! A newborn's arm hangs adducted, turned in and pronated. The lesion is at… = C5–C6 | C8–T1 | C7 only | T2 = Erb palsy, after a difficult shoulder delivery.
+
+@ ya2t53
+~ handskin
+# From the books: five traps of the median nerve
+- From above down: **ligament of Struthers**, **bicipital aponeurosis**, **pronator teres**, arch of **FDS**, **carpal tunnel**.
+- Numb **palm** too = above the wrist (pronator syndrome). Palm normal = carpal tunnel.
+- **Anterior interosseous nerve**: pure motor; loss of the "OK" sign, no numbness.
+^ SM 349; PG 72–81
+? How do you separate pronator syndrome from carpal tunnel syndrome? = In pronator syndrome the skin of the palm is also numb.
+
+@ ya2t56
+~ handskin
+# From the books: ulnar nerve traps
+- **Cubital tunnel** (behind the medial epicondyle) is the commonest: tingling when the elbow stays bent. **Elbow flexion test**: full bend for 60 seconds.
+- **Tinel** at the elbow is positive in about **1 in 4 healthy people**, so do not rely on it alone.
+- **Wartenberg sign**: the little finger stays apart from the others.
+- **Elbow or wrist?** If the **back** of the hand is numb, the lesion is at or above the elbow or forearm; if it is normal, it is at **Guyon's canal**.
+^ PG 56–64; SM 325
+? What is the commonest place of ulnar nerve compression? = The cubital tunnel, behind the medial epicondyle.
+? What is Wartenberg's sign? = The little finger stays abducted because the palmar interosseous is weak.
+
+@ ya2t57
+~ handskin
+# From the books: level of a radial nerve lesion
+|! Level | Cause | Triceps | Wrist | Skin |
+| **Axilla** | Crutches | Weak | Drops | Numb |
+| **Spiral groove** | Humeral fracture, deep sleep | Normal | Drops | Numb |
+| **Supinator** | Arcade of Frohse | Normal | Extends, to the radial side | **Normal**; fingers drop |
+| **Wrist** | Tight strap, handcuffs | Normal | Normal | Numb only |
+^ SM 325,349
+? What is found when the posterior interosseous nerve is trapped? = The fingers cannot be extended, the wrist deviates to the radial side, and sensation is normal.
+! Wrist drop with a normal triceps suggests a lesion at the… = Spiral groove of the humerus | Axilla | Supinator | Wrist = Branches to triceps leave above the groove.
+
+@ ya2t58
+~ quadspace
+# From the books: axillary nerve
+- Branches: **anterior** (front and middle deltoid) and **posterior** (**teres minor**, back of deltoid, then the skin branch).
+- **Risk**: shoulder dislocation, fracture of the surgical neck, quadrangular space syndrome.
+- The front branch runs round the humerus about **5–7 cm below the acromion**: deep injections and surgery must stay above it.
+^ SM 287,347
+? Which two muscles does the axillary nerve supply? = Deltoid and teres minor.
+
+@ ya2t60
+~ handskin
+# From the books: quick skin test
+- One point for each nerve: **median** = tip of the **index**; **ulnar** = tip of the **little finger**; **radial** = back of the **first web space**; **axillary** = lower outer deltoid; **musculocutaneous** = outer forearm.
+- One point for each root: **C5** outer elbow side, **C6** thumb, **C7** middle finger, **C8** little finger, **T1** inner elbow.
+^ PG 28–31,51,68–81
+? Where do you test radial nerve sensation in the hand? = On the back of the first web space.
+? Where do you test median nerve sensation? = On the tip of the index finger.
