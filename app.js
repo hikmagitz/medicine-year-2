@@ -3,17 +3,17 @@
   const byId = id => L.find(l => l.id === id);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const SUB = window.SUBJECTS, BACT = 'Bacteriology'; // Bacteriology has no lessons: it holds the reader's own cards
+  const SUB = window.SUBJECTS;
   // Years and semesters, newest first; each lists its subjects in menu and home page order.
   const TERMS = { y2s1: 'Year 2 · Semester 1', y1s2: 'Year 1 · Semester 2', y1s1: 'Year 1 · Semester 1' };
   const ORDER = {
-    y2s1: ['anatomy', 'bacteriology', 'behaviour', 'deontology', 'health', 'histology', 'phc', 'physiology', 'sleepcourse'],
+    y2s1: ['anatomy', 'behaviour', 'deontology', 'health', 'histology', 'phc', 'physiology', 'sleepcourse'],
     y1s2: ['anat2', 'biochem2', 'biophys', 'firstaid', 'history', 'medcomm', 'physio1'],
     y1s1: ['anat1', 'biochem1', 'cellbio', 'genetics', 'stats']
   };
-  for (const t in ORDER) ORDER[t] = ORDER[t].filter(s => s === 'bacteriology' || SUB[s]); // a subject appears once its lessons are added
-  const names = Object.values(ORDER).flat().filter(s => s !== 'bacteriology');
-  const termOf = s => s === 'bacteriology' || s === BACT ? 'y2s1' : SUB[s] ? SUB[s].term : TERMS[s] ? s : null;
+  for (const t in ORDER) ORDER[t] = ORDER[t].filter(s => SUB[s]); // a subject appears once its lessons are added
+  const names = Object.values(ORDER).flat();
+  const termOf = s => SUB[s] ? SUB[s].term : TERMS[s] ? s : null;
   const tag = s => TERMS[termOf(s)].replace('Year ', 'Y').replace(' · Semester ', ' S');
   for (const n of names) SUB[n].full = `${SUB[n].name} (${tag(n)})`; // the name with its year, where subjects of several years are mixed
   for (const n of names) SUB[n].list = Object.keys(SUB[n].groups).flatMap(g => L.filter(l => l.system === g).map(l => Object.assign(l, { subject: n })));
@@ -53,7 +53,7 @@
   const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
   const isOwn = id => id === 'own' || !!id && id.startsWith('own/');
   const ownLink = t => `#cards-${encodeURIComponent(`own/${t}`).replace(/-/g, '%2D')}`;
-  const inTopic = (c, t) => c.s === t || c.s.startsWith(`${t}: `); // "Bacteriology" also covers "Bacteriology: Chapter 1"
+  const inTopic = (c, t) => c.s === t || c.s.startsWith(`${t}: `); // "Histology" also covers "Histology: Chapter 1"
   const ownCards = id => own.get().filter(c => !id || id === 'own' || inTopic(c, id.slice(4))).map(c => ({ key: `own:${c.id}`, l: { title: esc(c.s), system: '' }, q: esc(c.q), a: esc(c.a) }));
 
   // Flashcards move up a box when known; each box waits longer.
@@ -80,7 +80,7 @@
     here = cur;
     const a = (h, t) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}</a>`;
     const top = (h, t, n) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}${n ? ` <b class="count">${n}</b>` : ''}</a>`, n = due().length;
-    $('#nav').innerHTML = top('', 'Home') + Object.entries(TERMS).map(([k, name]) => `<details class="term" ${k === term ? 'open' : ''}><summary>${name}</summary>${ORDER[k].map(n => n === 'bacteriology' ? `<div class="cat">${a('bacteriology', BACT)}</div>` : `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, `${SUB[n].name} overview`)}${Object.entries(SUB[n].groups).map(([s, t]) => { const ls = of(n).filter(l => l.system === s), links = ls.map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join(''); return ls.length > 12 ? `<div data-system="${s}"><details class="sub" ${ls.some(l => cur === `lesson-${l.id}`) ? 'open' : ''}><summary>${t} (${ls.length})</summary>${links}</details></div>` : `<div data-system="${s}"><h2>${t}</h2>${links}</div>`; }).join('')}</details>`).join('')}</details>`).join('') + `<div class="tools">` +
+    $('#nav').innerHTML = top('', 'Home') + Object.entries(TERMS).map(([k, name]) => `<details class="term" ${k === term ? 'open' : ''}><summary>${name}</summary>${ORDER[k].map(n => `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, `${SUB[n].name} overview`)}${Object.entries(SUB[n].groups).map(([s, t]) => { const ls = of(n).filter(l => l.system === s), links = ls.map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join(''); return ls.length > 12 ? `<div data-system="${s}"><details class="sub" ${ls.some(l => cur === `lesson-${l.id}`) ? 'open' : ''}><summary>${t} (${ls.length})</summary>${links}</details></div>` : `<div data-system="${s}"><h2>${t}</h2>${links}</div>`; }).join('')}</details>`).join('')}</details>`).join('') + `<div class="tools">` +
       top('cards', 'Flashcards', n) + top('words', 'Key words') + top('own', 'My own cards') + top('quiz', 'Mixed quiz') + top('atlas', 'Pictures') + top('checks', 'Ask your lecturer') + '</div>';
     document.querySelectorAll('#tabs a').forEach(x => x.toggleAttribute('aria-current', x.hash === (cur === '' ? '#home' : `#${cur}`)));
     const on = $('#nav').querySelector('[aria-current]'); if (on) $('#nav').scrollTop += on.getBoundingClientRect().top - $('#nav').getBoundingClientRect().top - innerHeight / 3;
@@ -111,14 +111,13 @@
   }
   function home() {
     const l = last.get() || of(ORDER[term].find(s => SUB[s]))[0], d = due(term).length, miss = allQ(term).filter(q => S.missed[q.key]).length, next = of(l.subject)[of(l.subject).indexOf(l) + 1];
-    const go = mastered(l) && next ? next : l, bact = allCards(`own/${BACT}`).length;
+    const go = mastered(l) && next ? next : l;
     main.innerHTML = `<h1>${last.get() ? 'Welcome back' : 'Your lectures, ready to revise'}</h1>
       <div class="pick terms" role="group" aria-label="Year and semester">${Object.entries(TERMS).map(([k, n]) => `<button data-term="${k}" ${k === term ? 'aria-pressed="true"' : 'aria-pressed="false"'}>${n}</button>`).join('')}</div>
       <div class="today"><a class="go" data-system="${go.system}" href="#lesson-${go.id}"><span>${last.get() ? go === l ? 'Continue reading' : 'Next lesson' : 'Start here'}</span><b>${go.title}</b><em>${SUB[go.subject].full}</em></a>
         <a href="#cards-${term}"><span>Flashcards</span><b>${d} due</b><em>${d ? 'About 20 cards per session' : 'Nothing to review now'}</em></a>
         <a href="#quiz-${term}"><span>Quiz</span><b>${miss ? `${miss} missed` : 'Mixed quiz'}</b><em>${miss ? 'Retry the ones you missed' : `Questions from ${TERMS[term]}`}</em></a></div>` +
-      `<h2>Subjects</h2><div class="subjects">${ORDER[term].map(s => s === 'bacteriology' ? `<section class="subject"><h2><a href="#bacteriology">${BACT}</a></h2><p class="note" style="margin-top:12px">${bact ? `${bact} of your own cards, ${due(`own/${BACT}`).length} due` : 'No ready-made lessons. Add questions from your slides.'}</p>${bact ? `<div class="links"><a href="${ownLink(BACT)}">Review cards</a></div>` : ''}</section>` :
-        `<section class="subject"><h2><a href="#${s}">${SUB[s].name}</a></h2>${bar(s)}<p class="note">${count(s)} lessons mastered</p><div class="links"><a href="#cards-${s}">Cards</a><a href="#quiz-${s}">Quiz</a><a href="#sheet-${s}">Revision sheet</a></div></section>`).join('')}</div>` +
+      `<h2>Subjects</h2><div class="subjects">${ORDER[term].map(s => `<section class="subject"><h2><a href="#${s}">${SUB[s].name}</a></h2>${bar(s)}<p class="note">${count(s)} lessons mastered</p><div class="links"><a href="#cards-${s}">Cards</a><a href="#quiz-${s}">Quiz</a><a href="#sheet-${s}">Revision sheet</a></div></section>`).join('')}</div>` +
       `<section class="group"><h2>Pictures</h2><p class="note">Labelled drawings. Open one and hide its labels to test yourself.</p><div class="strip">${drawIds.filter(d => SUB[DR[d].l.subject].term === term).filter((_, i, a) => i % Math.ceil(a.length / 8) === 0).map(tile).join('')}</div><p><a href="#atlas">See all ${drawIds.length} drawings</a></p></section>
       <section class="group"><h2>My own cards</h2><p class="note">Write or paste questions from any course. They are reviewed together with the other flashcards.</p><a class="btn" href="#own">Open my cards</a></section>
       <div class="row" style="margin-top:40px"><button id="reset" class="quiet">Reset all progress</button></div><p class="note" id="sync"></p>`;
@@ -266,9 +265,9 @@
       nav(id ? null : 'cards');
       if (!deck.length) {
         keys = null;
-        const left = due(id).length, mine = isOwn(id) && inTopic({ s: id.slice(4) }, BACT);
+        const left = due(id).length;
         main.innerHTML = `<div class="practice"><h1>${total ? 'Session finished' : 'Nothing due'}</h1><p class="lead">${total ? `You reviewed ${total} cards. ` : ''}${left ? `${left} more are due.` : 'The next cards will appear when they are due.'}</p>
-          <div class="row">${left ? '<button class="primary" id="more">Keep going</button>' : ''}<button id="all">Review all cards anyway</button><a class="btn" href="#${mine ? BACT.toLowerCase() : isOwn(id) ? 'own' : 'home'}">${mine ? BACT : isOwn(id) ? 'My own cards' : 'Overview'}</a></div></div>`;
+          <div class="row">${left ? '<button class="primary" id="more">Keep going</button>' : ''}<button id="all">Review all cards anyway</button><a class="btn" href="#${isOwn(id) ? 'own' : 'home'}">${isOwn(id) ? 'My own cards' : 'Overview'}</a></div></div>`;
         if ($('#more')) $('#more').onclick = () => cards(id); $('#all').onclick = () => cards(id, true); return;
       }
       const c = deck[0];
@@ -310,16 +309,16 @@
     }
     return { good, bad };
   }
-  let topic = '', filter = '', scope = ''; // scope: the category page being shown, or '' for all own cards
+  let topic = '', filter = '';
   function ownPage(say = '', undo) {
-    const all = own.get().filter(c => !scope || inTopic(c, scope)), here = scope ? `own/${scope}` : 'own', topics = [...new Set(all.map(c => c.s))].sort((a, b) => a.localeCompare(b)), n = due(here).length;
+    const all = own.get(), topics = [...new Set(all.map(c => c.s))].sort((a, b) => a.localeCompare(b)), n = due('own').length;
     if (!topics.includes(filter)) filter = '';
     const many = k => `${k} card${k === 1 ? '' : 's'}`, shown = all.filter(c => !filter || c.s === filter).reverse();
-    main.innerHTML = `<div class="own"><h1>${scope || 'My own cards'}</h1><p class="lead">${scope ? 'This category has no ready-made lessons. Build it from your lecture slides: add your own questions and review them here.' : 'Add questions from any course. They come back for review just before you forget them.'}</p>
-      ${all.length ? `<div class="row"><a class="btn primary" href="${scope ? ownLink(scope) : '#cards-own'}">Review my cards (${n} due)</a></div>` : ''}
+    main.innerHTML = `<div class="own"><h1>My own cards</h1><p class="lead">Add questions from any course. They come back for review just before you forget them.</p>
+      ${all.length ? `<div class="row"><a class="btn primary" href="#cards-own">Review my cards (${n} due)</a></div>` : ''}
       <p id="say" role="status">${say}</p>${undo ? '<button id="undo">Undo</button>' : ''}
       <section class="panel"><h2>Add cards</h2>
-        <label>${scope ? 'Chapter (optional)' : 'Subject or topic'}<input id="topic" list="topics" maxlength="60" autocomplete="off" value="${esc(topic)}"></label><datalist id="topics">${topics.map(t => scope ? t.slice(scope.length + 2) : t).filter(Boolean).map(t => `<option value="${esc(t)}">`).join('')}</datalist>
+        <label>Subject or topic<input id="topic" list="topics" maxlength="60" autocomplete="off" value="${esc(topic)}"></label><datalist id="topics">${topics.map(t => `<option value="${esc(t)}">`).join('')}</datalist>
         <form id="one"><label>Question<textarea id="q" rows="2"></textarea></label><label>Answer<textarea id="a" rows="3"></textarea></label><button class="primary">Add card</button></form>
         <details id="paste"><summary>Paste many cards at once</summary>
           <p>Put one card on each line: the question, then <b>::</b>, then the answer. You can also copy a two-column table from Word or Excel.</p>
@@ -329,8 +328,8 @@
         <ul class="mine">${shown.map(c => `<li data-id="${esc(c.id)}"><div><b>${esc(c.q)}</b><p>${esc(c.a)}</p><span class="note">${esc(c.s)}</span></div><div class="row"><button data-edit>Edit</button><button data-del>Delete</button></div></li>`).join('')}</ul></section>` : '<p class="note">You have no cards yet.</p>'}
       <section class="panel"><h2>Backup and other devices</h2><p>Your cards are saved only in this browser. They are not published on the website, and clearing your browser data deletes them. Save a backup file, then open it on your phone or another computer.</p>
         <div class="row"><button id="export" ${own.get().length ? '' : 'disabled'}>Save backup file</button><label class="btn">Open backup file<input id="import" type="file" accept=".json,application/json"></label></div></section></div>`;
-    const commit = (v, text, back) => { const ok = own.put(v); ownPage(ok ? text : 'This browser could not save the change. Its storage may be full or blocked.', ok && back); nav(scope ? scope.toLowerCase() : 'own'); return ok; };
-    const named = () => scope ? scope + (topic.trim() ? `: ${topic.trim()}` : '') : topic.trim() || 'My cards';
+    const commit = (v, text, back) => { const ok = own.put(v); ownPage(ok ? text : 'This browser could not save the change. Its storage may be full or blocked.', ok && back); nav('own'); return ok; };
+    const named = () => topic.trim() || 'My cards';
     $('#topic').oninput = e => { topic = e.target.value; };
     $('#one').onsubmit = e => {
       e.preventDefault(); const q = $('#q').value.trim(), a = $('#a').value.trim();
@@ -488,10 +487,10 @@
     const l = byId(id);
     main.removeAttribute('data-system'); if (l) main.dataset.system = l.system;
     subject = l ? l.subject : SUB[id] ? id : SUB[p] ? p : null;
-    setTerm(termOf(subject || (TERMS[id] ? id : p === 'bacteriology' ? p : '')));
+    setTerm(termOf(subject || (TERMS[id] ? id : '')));
     nav(p === 'lesson' ? `lesson-${id}` : p === 'atlas' || p === 'words' ? p : id ? null : p || ''); scrollTo(0, 0);
-    document.title = `${p === 'words' ? 'Key words' : p === 'sheet' ? `Revision sheet: ${SUB[id] ? SUB[id].full : ''}` : p === 'atlas' ? 'Pictures' : p === 'bacteriology' ? BACT : p === 'own' || isOwn(id) ? 'My own cards' : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].full : TERMS[id] ? TERMS[id] : 'Medicine: years 1 and 2'}`;
-    if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id] || TERMS[id]) && id); else if (p === 'cards') cards((l || SUB[id] || TERMS[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own' || p === 'bacteriology') { const s = p === 'own' ? '' : BACT; if (s !== scope) topic = filter = ''; scope = s; ownPage(); } else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
+    document.title = `${p === 'words' ? 'Key words' : p === 'sheet' ? `Revision sheet: ${SUB[id] ? SUB[id].full : ''}` : p === 'atlas' ? 'Pictures' : p === 'own' || isOwn(id) ? 'My own cards' : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].full : TERMS[id] ? TERMS[id] : 'Medicine: years 1 and 2'}`;
+    if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id] || TERMS[id]) && id); else if (p === 'cards') cards((l || SUB[id] || TERMS[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own') ownPage(); else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
   }
   addEventListener('hashchange', () => { $('#search').value = ''; route(); });
   $('.skip').onclick = e => { e.preventDefault(); main.focus(); };

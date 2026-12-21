@@ -2,7 +2,7 @@
 
 One study site for the first and second years of medicine, sorted by year and semester (Year 2 · Semester 1, Year 1 · Semester 2, Year 1 · Semester 1).
 
-Year 2 · Semester 1 covers anatomy, behavioural science, deontology, health promotion, histology, primary health care, physiology and sleep physiology: lessons, interactive tools, quizzes, spaced flashcards, a key-word glossary and printable revision sheets. Bacteriology holds only the reader's own cards.
+Year 2 · Semester 1 covers anatomy, behavioural science, deontology, health promotion, histology, primary health care, physiology and sleep physiology: lessons, interactive tools, quizzes, spaced flashcards, a key-word glossary and printable revision sheets.
 
 Year 1 covers biochemistry, cell and molecular biology, genetics and medical statistics (semester 1), and physiology, biochemistry, biophysics, first aid, medical communication and history of medicine (semester 2).
 
