@@ -192,3 +192,5 @@ nav details.term>summary::before{content:"▸";display:inline-block;width:16px;c
 [data-theme=dark] figure img,[data-theme=dark] .thumb img{filter:brightness(.9)}
 .quiet{border:0;background:none;color:var(--soft);padding-left:0;text-decoration:underline}
 @media(max-width:860px){.pick.terms{display:flex}.pick.terms button{flex:1;padding:6px 4px;font-size:15px}.topicgroup>summary{display:grid;grid-template-columns:10px 1fr 18px;gap:2px 12px}.topicgroup .note{grid-area:2/2}.topicgroup>summary::after{grid-area:1/3}.topics{columns:1}}
+/* My notes */
+.own.reader{display:block;max-width:1100px}.own.reader .row{align-items:flex-end;flex-wrap:wrap;margin:12px 0}.own.reader label{margin:0}#nfile{display:block;margin-top:8px;max-width:100%}.reader .pick{flex:1 1 280px;max-width:560px;min-width:0}.reader .pick select{width:100%}.reader .npage{flex:0 0 130px}.reader #nframe{height:82vh;min-height:480px;margin-top:14px}.reader iframe{width:100%;height:100%;border:1px solid var(--line);border-radius:10px;background:var(--panel)}

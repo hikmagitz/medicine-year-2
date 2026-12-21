@@ -75,13 +75,13 @@
   }
 
   /* ---------- Navigation ---------- */
-  let here = '', subject = null;
+  let here = '', subject = null, notes = []; // notes: the reader's own PDFs, see notes.js
   function nav(cur) {
     here = cur;
     const a = (h, t) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}</a>`;
     const top = (h, t, n) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}${n ? ` <b class="count">${n}</b>` : ''}</a>`, n = due().length;
     $('#nav').innerHTML = top('', 'Home') + Object.entries(TERMS).map(([k, name]) => `<details class="term" ${k === term ? 'open' : ''}><summary>${name}</summary>${ORDER[k].map(n => `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, `${SUB[n].name} overview`)}${Object.entries(SUB[n].groups).map(([s, t]) => { const ls = of(n).filter(l => l.system === s), links = ls.map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join(''); return ls.length > 12 ? `<div data-system="${s}"><details class="sub" ${ls.some(l => cur === `lesson-${l.id}`) ? 'open' : ''}><summary>${t} (${ls.length})</summary>${links}</details></div>` : `<div data-system="${s}"><h2>${t}</h2>${links}</div>`; }).join('')}</details>`).join('')}</details>`).join('') + `<div class="tools">` +
-      top('cards', 'Flashcards', n) + top('words', 'Key words') + top('own', 'My own cards') + top('quiz', 'Mixed quiz') + top('atlas', 'Pictures') + top('checks', 'Ask your lecturer') + '</div>';
+      top('cards', 'Flashcards', n) + top('words', 'Key words') + top('own', 'My own cards') + top('notes', 'My notes') + notes.map(x => a(`notes-${x.id}`, esc(x.name))).join('') + top('quiz', 'Mixed quiz') + top('atlas', 'Pictures') + top('checks', 'Ask your lecturer') + '</div>';
     document.querySelectorAll('#tabs a').forEach(x => x.toggleAttribute('aria-current', x.hash === (cur === '' ? '#home' : `#${cur}`)));
     const on = $('#nav').querySelector('[aria-current]'); if (on) $('#nav').scrollTop += on.getBoundingClientRect().top - $('#nav').getBoundingClientRect().top - innerHeight / 3;
     $('#tabs .count').textContent = n > 99 ? '99+' : n || '';
@@ -120,6 +120,7 @@
       `<h2>Subjects</h2><div class="subjects">${ORDER[term].map(s => `<section class="subject"><h2><a href="#${s}">${SUB[s].name}</a></h2>${bar(s)}<p class="note">${count(s)} lessons mastered</p><div class="links"><a href="#cards-${s}">Cards</a><a href="#quiz-${s}">Quiz</a><a href="#sheet-${s}">Revision sheet</a></div></section>`).join('')}</div>` +
       `<section class="group"><h2>Pictures</h2><p class="note">Labelled drawings. Open one and hide its labels to test yourself.</p><div class="strip">${drawIds.filter(d => SUB[DR[d].l.subject].term === term).filter((_, i, a) => i % Math.ceil(a.length / 8) === 0).map(tile).join('')}</div><p><a href="#atlas">See all ${drawIds.length} drawings</a></p></section>
       <section class="group"><h2>My own cards</h2><p class="note">Write or paste questions from any course. They are reviewed together with the other flashcards.</p><a class="btn" href="#own">Open my cards</a></section>
+      <section class="group"><h2>My notes</h2><p class="note">Read your own PDF notes here. They stay on this device.</p><div class="row">${notes.map(x => `<a class="btn" href="#notes-${x.id}">${esc(x.name)}</a>`).join('')}<a class="btn" href="#notes">${notes.length ? 'Add or remove notes' : 'Add my notes'}</a></div></section>
       <div class="row" style="margin-top:40px"><button id="reset" class="quiet">Reset all progress</button></div><p class="note" id="sync"></p>`;
     syncNote();
     main.querySelectorAll('[data-term]').forEach(b => b.onclick = () => { setTerm(b.dataset.term); nav(here); home(); });
@@ -480,6 +481,52 @@
     main.querySelectorAll('.qa dd').forEach(d => d.onclick = d.onkeydown = e => { if (e.type === 'click' || e.key === 'Enter' || e.key === ' ') { e.preventDefault?.(); d.classList.toggle('show'); } });
   }
 
+  /* ---------- My notes: the reader's own PDFs ---------- */
+  const loadNotes = () => NOTES.list().then(v => { notes = v; }, () => { notes = []; });
+  function notesPage(say = '') {
+    main.innerHTML = `<div class="own"><h1>My notes</h1><p class="lead">Read your own PDF notes here, next to your lessons.</p><p id="say" role="status">${say}</p>
+      ${notes.length ? `<ul class="mine">${notes.map(x => `<li data-id="${x.id}"><div><b><a href="#notes-${x.id}">${esc(x.name)}</a></b><p>${[x.pages && `${x.pages} pages`, x.marks.length && `${x.marks.length} lectures`].filter(Boolean).join(', ')}</p></div><div class="row"><button data-del>Remove</button></div></li>`).join('')}</ul>` : ''}
+      <form class="panel" id="addnote"><h2>Add notes</h2><label>Course name<input id="nname" maxlength="60" autocomplete="off" placeholder="My course"></label><label>PDF file<input id="nfile" type="file" accept=".pdf,application/pdf"></label><button class="primary">Add</button>
+        <p class="note">The file is saved only in this browser. It is not uploaded and other visitors cannot see it. Clearing your browser data removes it from here, so keep the original. Add it once on each device.</p></form></div>`;
+    $('#addnote').onsubmit = async e => {
+      e.preventDefault(); const f = $('#nfile').files[0], b = e.target.querySelector('button');
+      if (!f) { $('#say').textContent = 'Choose a PDF file first.'; $('#nfile').focus(); return; }
+      b.disabled = true; $('#say').textContent = 'Adding your notes…';
+      try { const x = await NOTES.add(f, $('#nname').value.trim() || f.name.replace(/\.pdf$/i, '')); await loadNotes(); location.hash = `notes-${x.id}`; }
+      catch (err) { b.disabled = false; $('#say').textContent = err.message === 'not a PDF' ? 'This file is not a PDF. Save it as a PDF first.' : 'This browser could not save the file. Its storage may be full or blocked (private window).'; }
+    };
+    main.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => {
+      const x = notes.find(n => n.id === b.closest('li').dataset.id);
+      if (!confirm(`Remove "${x.name}" from this browser? Your original file is not changed.`)) return;
+      await NOTES.remove(x.id); await loadNotes(); nav('notes'); notesPage(`${esc(x.name)} was removed.`);
+    });
+  }
+  let noteUrl = '';
+  async function noteReader(id) {
+    const x = notes.find(n => n.id === id), hash = location.hash; if (!x) { notesPage('These notes are not on this device. Add the PDF below.'); return; }
+    main.innerHTML = '<p class="note">Opening your notes…</p>';
+    const blob = await NOTES.file(id).catch(() => null); if (location.hash !== hash) return;
+    if (!blob) { notesPage('The file could not be opened. Remove it and add it again.'); return; }
+    URL.revokeObjectURL(noteUrl); noteUrl = URL.createObjectURL(blob);
+    const touch = matchMedia('(pointer:coarse)').matches || navigator.pdfViewerEnabled === false; // phones show only the first page, or nothing, inside a web page
+    const marks = x.marks, cur = () => { let i = -1; marks.forEach((m, k) => { if (m.p <= x.page) i = k; }); return i; };
+    main.innerHTML = `<div class="own reader"><h1>${esc(x.name)}</h1>
+      <div class="row">${marks.length ? `<label class="pick">Lecture<select id="nlec">${marks[0].p > 1 ? '<option value="-1">Start</option>' : ''}${marks.map((m, i) => `<option value="${i}">${i + 1}. ${esc(m.t)}</option>`).join('')}</select></label>` : ''}<label class="npage">Page${x.pages ? ` of ${x.pages}` : ''}<input id="npage" type="number" inputmode="numeric" min="1" ${x.pages ? `max="${x.pages}"` : ''}></label></div>
+      <div class="row">${marks.length ? '<button id="nprev">Previous lecture</button><button id="nnext">Next lecture</button>' : ''}<a class="btn ${touch ? 'primary' : ''}" id="nopen" target="_blank" rel="noopener">${touch ? 'Open the PDF' : 'Open in a new tab'}</a><button id="ncard">Write a card</button></div>
+      ${touch ? '<p class="note">On a phone or tablet the PDF opens in its own viewer. If it starts at page 1, go to the page number shown above.</p>' : '<div id="nframe"></div>'}</div>`;
+    const go = (p, keep) => {
+      x.page = Math.max(1, Math.min(x.pages || 1e6, Math.round(+p) || 1)); const i = cur();
+      $('#npage').value = x.page; $('#nopen').href = `${noteUrl}#page=${x.page}`;
+      if (marks.length) { $('#nlec').value = i; $('#nprev').disabled = i < 1; $('#nnext').disabled = i >= marks.length - 1; }
+      if (!touch) { const f = document.createElement('iframe'); f.title = x.name; f.src = `${noteUrl}#page=${x.page}&navpanes=0&view=FitH`; $('#nframe').replaceChildren(f); }
+      if (!keep) NOTES.save(x).catch(() => { });
+    };
+    $('#npage').onchange = e => go(e.target.value);
+    if (marks.length) { $('#nlec').onchange = e => go(marks[e.target.value]?.p || 1); $('#nprev').onclick = () => go(marks[cur() - 1].p); $('#nnext').onclick = () => go(marks[cur() + 1].p); }
+    $('#ncard').onclick = () => { const m = marks[cur()]; topic = `${x.name}${m ? `: ${m.t}` : ''}`.slice(0, 60); location.hash = 'own'; };
+    go(x.page, true);
+  }
+
   /* ---------- Router ---------- */
   function route() {
     keys = null; onscroll = null; $('#readbar').style.width = 0; main.classList.remove('noanswers');
@@ -488,13 +535,14 @@
     main.removeAttribute('data-system'); if (l) main.dataset.system = l.system;
     subject = l ? l.subject : SUB[id] ? id : SUB[p] ? p : null;
     setTerm(termOf(subject || (TERMS[id] ? id : '')));
-    nav(p === 'lesson' ? `lesson-${id}` : p === 'atlas' || p === 'words' ? p : id ? null : p || ''); scrollTo(0, 0);
-    document.title = `${p === 'words' ? 'Key words' : p === 'sheet' ? `Revision sheet: ${SUB[id] ? SUB[id].full : ''}` : p === 'atlas' ? 'Pictures' : p === 'own' || isOwn(id) ? 'My own cards' : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].full : TERMS[id] ? TERMS[id] : 'Medicine: years 1 and 2'}`;
-    if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id] || TERMS[id]) && id); else if (p === 'cards') cards((l || SUB[id] || TERMS[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own') ownPage(); else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
+    nav(p === 'notes' && id ? `notes-${id}` : p === 'lesson' ? `lesson-${id}` : p === 'atlas' || p === 'words' ? p : id ? null : p || ''); scrollTo(0, 0);
+    document.title = `${p === 'words' ? 'Key words' : p === 'sheet' ? `Revision sheet: ${SUB[id] ? SUB[id].full : ''}` : p === 'atlas' ? 'Pictures' : p === 'own' || isOwn(id) ? 'My own cards' : p === 'notes' ? 'My notes' : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].full : TERMS[id] ? TERMS[id] : 'Medicine: years 1 and 2'}`;
+    if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id] || TERMS[id]) && id); else if (p === 'cards') cards((l || SUB[id] || TERMS[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own') ownPage(); else if (p === 'notes') id ? noteReader(id) : notesPage(); else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
   }
   addEventListener('hashchange', () => { $('#search').value = ''; route(); });
   $('.skip').onclick = e => { e.preventDefault(); main.focus(); };
   route();
+  loadNotes().then(() => { if (!notes.length) return; if (/^#notes/.test(location.hash) || here === '' && !$('#search').value) route(); else nav(here); });
   SYNC.connect({
     get: () => S,
     put: p => { S = { ...p, theme: S.theme }; store(); if (here === '' && !$('#search').value) { const y = scrollY; home(); scrollTo(0, y); } nav(here); },

@@ -19,6 +19,7 @@ Open `index.html` in a browser. No installation is needed.
 - `styles.css` has one accent colour for the whole site (`--accent`); lesson groups only have a small marker colour (`--tone`).
 - `widgets-2.js` holds the tools of the primary health care and behavioural science lessons.
 - Search covers lessons, sections, flashcards and key words. Key words are the terms in bold in each lesson.
+- `notes.js` lets a reader open their own PDF notes. The file is kept in the browser (IndexedDB) and is never uploaded.
 - `drawings.js`, `drawings-2.js` (anatomy exam topics) and `drawings-3.js` (redrawn from the class boards) hold the labelled drawings, made for this site, and `tools.js` the interactive tools shared by the newer lessons (`content-2.js`).
 - "My own cards" keeps the cards a reader writes in their own browser only; they can be moved with a backup file.
 - Progress is saved in each visitor's own browser.
