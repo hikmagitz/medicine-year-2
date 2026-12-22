@@ -1,1 +1,1387 @@
-// French lessons: bacteriology. Format: see fr/build.py.
+@ bachist | Histoire de la microbiologie médicale
+> Nommer les théories de la maladie avant la microbiologie, et ce qu'ont apporté Pasteur, Koch, Babeș et Cantacuzino.
+= Cours 1 : Histoire de la microbiologie médicale
+# Avant la découverte des microbes
+- **Hippocrate** : la maladie vient de facteurs **intrinsèques** (constitution et état propres du patient) et de facteurs **extrinsèques** (influences nocives de l'environnement).
+- **Théorie des miasmes** (grec <i>miasma</i>, « souillure, mauvais air ») : la maladie vient de vapeurs nauséabondes qui s'élèvent de la matière organique en décomposition.
+- **Génération spontanée** : les êtres vivants, microbes compris, naissent de la matière non vivante.
+# Louis Pasteur (1822–1895)
+- **Théorie des germes** (germ theory) : les micro-organismes peuvent causer des maladies infectieuses.
+- Les micro-organismes sont des êtres vivants qui ne proviennent que de **micro-organismes préexistants** : la fin de la génération spontanée.
+- **Vaccinologie** : la pathogénicité et la virulence d'un micro-organisme peuvent être modifiées in vitro (vaccins atténués).
+# Robert Koch (1843–1910)
+- Fondateur de la bactériologie médicale aux côtés de Pasteur : il a relié des bactéries précises à des maladies précises.
+# Les fondateurs de la microbiologie roumaine
+|! Savant | Principales contributions |
+| **Victor Babeș** (1854–1926), fondateur de la microbiologie roumaine | A étudié la rage, la lèpre et la diphtérie ; a décrit les **corps de Babeș–Ernst** et les inclusions rabiques appelées plus tard **corps de Negri** ; le genre **Babesia** porte son nom ; a décrit l'**antibiose** en **1884** (l'idée à la base des antibiotiques) ; a écrit avec Victor André Cornil l'un des premiers traités de bactériologie, <i>Les bactéries…</i> (**1885**, prix Montyon de l'Académie des sciences de Paris) ; a introduit la **sérovaccination** en **1895** (immunisation passive plus active) ; a lancé la sérothérapie antidiphtérique |
+| **Ioan Cantacuzino** (1863–1934), fondateur de l'école roumaine de microbiologie et de l'**Institut des sérums et vaccins**, Bucarest | A étudié la pathogénie et l'immunologie de la tuberculose, du choléra, de la scarlatine, des oreillons, de la lèpre, de la typhoïde et des paratyphoïdes ; vaccins et immunisation contre la **typhoïde** et le **choléra** ; a bâti la médecine préventive et la production de vaccins en Roumanie |
+# Étapes ultérieures
+- **Microscope à immersion** (immersion dans l'huile), puis **microscope électronique** (Ernst Ruska).
+- **1982** : Stanley B. Prusiner décrit les **prions**.
+- **1983** : la **réaction de polymérisation en chaîne** (PCR).
+% Babeș décrit l'antibiose | 1884
+% Traité de bactériologie de Babeș et Cornil | 1885
+% Sérovaccination (Babeș) | 1895
+% Prions (Prusiner) | 1982
+% PCR | 1983
+$ Qui soutenait la théorie de la génération spontanée | une diapositive associe Hippocrate à la génération spontanée et aux vapeurs nauséabondes | Les vapeurs nauséabondes relèvent de la théorie des miasmes, associée à Hippocrate. La génération spontanée remonte à Aristote ; Pasteur l'a réfutée avec ses flacons à col de cygne. Vérifiez comment l'enseignant veut que ce soit formulé.
+? Quels sont les deux groupes de causes de maladie selon Hippocrate ? = Les facteurs intrinsèques (constitution et état propres du patient) et extrinsèques (influences nocives de l'environnement).
+? Que dit la théorie des miasmes ? = La maladie vient de vapeurs nauséabondes (« mauvais air ») qui s'élèvent de la matière organique en décomposition.
+? Qu'a établi la théorie des germes de Pasteur ? = Les micro-organismes peuvent causer des maladies infectieuses, et ils ne proviennent que de micro-organismes préexistants.
+? Quel est le principe de la vaccinologie, tel que Pasteur l'a montré ? = La pathogénicité et la virulence d'un micro-organisme peuvent être modifiées in vitro.
+? Quel phénomène Victor Babeș a-t-il décrit en 1884 ? = L'antibiose : un microbe en inhibe un autre, l'idée à la base de l'antibiothérapie.
+? Quel institut Ioan Cantacuzino a-t-il fondé ? = L'Institut des sérums et vaccins de Bucarest.
+? Qu'est-ce que la sérovaccination (Babeș, 1895) ? = L'association de l'immunisation passive (sérum) et de l'immunisation active (vaccin).
+? Quel genre de parasites porte le nom de Babeș ? = Babesia.
+! Qui est le fondateur de la microbiologie roumaine ? = Victor Babeș | Ioan Cantacuzino | Robert Koch | Louis Pasteur = Babeș a fondé la microbiologie roumaine ; Cantacuzino a fondé l'école roumaine de microbiologie et l'Institut des sérums et vaccins.
+! Quelle théorie disait que la maladie vient du mauvais air qui s'élève de la matière en décomposition ? = La théorie des miasmes | La théorie des germes | La génération spontanée | L'antibiose = Miasme signifie souillure ou mauvais air.
+! En quelle année Prusiner a-t-il décrit les prions ? = 1982 | 1983 | 1895 | 1953 = La PCR a suivi en 1983.
+! Quelles inclusions de la rage sont associées à Babeș ? = Les corps de Negri | Les corps de Döhle | Les corps de Councilman | Les corps de Russell = Babeș a étudié les inclusions rabiques connues plus tard comme corps de Negri (et a décrit les corps de Babeș–Ernst).
+
+@ bacmorph | Morphologie et structure bactériennes
+> Décrire les formes et les groupements des bactéries, les parties de la cellule, et ce qui distingue les parois Gram positif et Gram négatif.
+= Cours 1 : Morphologie et structure bactériennes
+# Ce que montre chaque microscope
+- **Microscope optique** : forme, taille, mobilité, groupements typiques, capsule, spore.
+- **Microscope électronique** : structure fine.
+- Toutes les bactéries, pathogènes ou saprophytes, sont **unicellulaires** et se reproduisent par **scissiparité** (fission binaire).
+# Les formes
+- **Coques** (cocci, sphériques) : Staphylococcus, Streptococcus.
+- **Bacilles** (bâtonnets) : Bacillus et Clostridium ; longs filaments ramifiés chez Actinomyces ; **coccobacilles** très courts.
+- **En virgule** : Vibrio.
+- **Spiralées** : spirilles et spirochètes (Treponema pallidum).
+- Les coques peuvent être isolées (Micrococcus), en **paires** (diplocoques : Neisseria en grain de café), en **chaînettes** (streptocoques) ou en **amas** (staphylocoques) ; aussi en tétrades et en sarcines.
+|! Caractère | Coques | Bacilles |
+| Forme | Sphérique, ovale | Bâtonnet, incurvé, filamenteux, fusiforme |
+| Taille | Habituellement 0,5–2 µm de diamètre | Habituellement 1–4 µm de long |
+| Groupement | Isolées, paires, chaînettes, amas, tétrades, sarcines | Surtout isolés ou en chaînettes |
+| Spores | En général aucune | Bacillus et Clostridium forment des spores |
+| Oxygène | Plusieurs sont anaérobies | La plupart sont aérobies ou facultatifs |
+# Les quatre parties principales de la cellule
+- **Nucléoïde** : pas de membrane nucléaire ; un chromosome **circulaire** d'environ **1 mm** de long (masse moléculaire d'environ 3 × 10⁹) ; **pas d'histones** (les polyamines et le Mg²⁺ jouent un rôle semblable).
+- **Cytoplasme** : rempli de **ribosomes 70S** ; granules de réserve (poly-β-hydroxybutyrate, polysaccharide, polymétaphosphate, **granules métachromatiques**).
+- **Membrane plasmique** : rapport protéines/phospholipides d'environ **3:1** ; transport actif, **chaîne respiratoire** et production d'énergie, synthèse des phospholipides, du peptidoglycane, du LPS et de la capsule.
+- **Paroi** : le **peptidoglycane** donne sa forme à la cellule.
+# Parois Gram positif et Gram négatif
+|!  | Gram positif | Gram négatif |
+| Peptidoglycane | Couche **épaisse** | Couche **mince** |
+| Couches | Simple : une paroi épaisse à l'extérieur de la membrane | Trois couches : membrane interne, peptidoglycane mince, **membrane externe** |
+| Molécules particulières | **Acides teichoïques** (fortement antigéniques) ; **acides lipoteichoïques** (antigéniques, cytotoxiques, adhésines chez S. pyogenes) | **Lipopolysaccharide (LPS)** = endotoxine ; donne la spécificité sérologique |
+- **Formes sans paroi** : **Mycoplasma** (seulement une membrane de surface) et **formes L** (cellules Gram positif ou Gram négatif qui ont perdu la capacité de fabriquer le peptidoglycane).
+# Les endospores
+- **Cellules au repos** déshydratées et résistantes à la chaleur, formées à l'intérieur de la cellule, avec un génome, toute la machinerie essentielle et une **tunique sporale** complexe.
+- Produites par **Bacillus** et **Clostridium**.
+# Les structures de surface
+- **Flagelles** : filaments protéiques hélicoïdaux qui tournent pour assurer la mobilité.
+|! Disposition | Flagelles |
+| Monotriche | Un seul à un pôle |
+| Amphitriche | Un à chaque pôle |
+| Lophotriche | Une touffe à un pôle |
+| Péritriche | Sur toute la surface |
+- **Fimbriae** : poils courts et nombreux. **Pili** : plus longs et moins nombreux.
+- **Capsule** : une couche organisée de polysaccharide (un glycocalyx) ; voir la coloration de la capsule de Pseudomonas aeruginosa.
+% Longueur du chromosome bactérien | environ 1 mm
+% Ribosomes | 70S
+% Protéines : phospholipides de la membrane | environ 3 : 1
+% Taille habituelle des coques | 0,5–2 µm
+? Citez les quatre parties principales d'une cellule bactérienne. = Le nucléoïde, le cytoplasme, la membrane cytoplasmique et la paroi.
+? En quoi le nucléoïde bactérien diffère-t-il d'un noyau eucaryote ? = Pas de membrane nucléaire, un seul chromosome circulaire, pas d'histones (les polyamines et le Mg²⁺ jouent un rôle semblable).
+? Quel type de ribosomes ont les bactéries ? = Des ribosomes 70S.
+? Quels sont les deux genres qui forment des endospores ? = Bacillus et Clostridium.
+? Quelle molécule de la membrane externe des Gram négatif est l'endotoxine ? = Le lipopolysaccharide (LPS).
+? Quelles molécules de la paroi des Gram positif sont fortement antigéniques ? = Les acides teichoïques (et les acides lipoteichoïques, qui sont aussi cytotoxiques et servent d'adhésines).
+? Que sont les formes L ? = Des bactéries Gram positif ou Gram négatif qui ont perdu la capacité de fabriquer le peptidoglycane.
+? Qu'est-ce qu'une bactérie lophotriche ? = Une bactérie avec une touffe de flagelles à un pôle.
+? Quel composant donne sa forme à la cellule bactérienne ? = Le peptidoglycane de la paroi.
+? En quoi les fimbriae diffèrent-elles des pili ? = Les fimbriae sont courtes et nombreuses ; les pili sont plus longs et moins nombreux.
+! Quelle bactérie n'a naturellement pas de paroi ? = Mycoplasma | Staphylococcus | Clostridium | Treponema = Mycoplasma n'a qu'une membrane de surface.
+! Une cellule avec des flagelles sur toute sa surface est : = Péritriche | Monotriche | Amphitriche | Lophotriche = Péri- signifie autour.
+! Quelle paroi a trois couches, avec une membrane externe contenant du LPS ? = Gram négatif | Gram positif | Mycoplasma | Mycobactérienne = Membrane interne, peptidoglycane mince, membrane externe.
+! Quel genre est en forme de virgule ? = Vibrio | Treponema | Neisseria | Actinomyces = Vibrio cholerae est le bâtonnet en virgule classique.
+! Des diplocoques en grain de café évoquent : = Neisseria | Staphylococcus | Streptococcus | Micrococcus = Les paires de Neisseria ont des faces adjacentes aplaties.
+
+@ bactax | Taxonomie et classification bactériennes
+> Définir la taxonomie, énumérer les niveaux et les caractères qui servent à identifier les bactéries, et situer les genres d'importance médicale.
+= Cours 2 : Taxonomie bactérienne
+# Définitions
+- **Taxonomie** (grec <i>taxis</i>, arrangement ; <i>nomos</i>, loi) : classification, nomenclature et identification des organismes.
+- **Nomenclature** : les règles pour nommer les organismes.
+- **Classification** : le rangement des bactéries en groupes (**taxons**) selon leurs caractères communs et leur évolution.
+- **Identification** : reconnaître un micro-organisme donné à partir de ses caractères (le côté pratique).
+# Histoire de la classification
+- **XVIIᵉ–XVIIIᵉ siècle**, Carl von Linné : deux règnes, végétal et animal.
+- **XIXᵉ siècle** : Ernst Haeckel ajoute les **Protista** (classe des Monera) ; Ferdinand Cohn classe les bactéries en genres et espèces selon la morphologie.
+- **1938** : Herbert Copeland fait des **Monera** un règne.
+- **1990** : Carl Woese, **trois domaines** : Bacteria, Archaea, Eukarya.
+- **1998** : Thomas Cavalier-Smith, **6 règnes** : Bacteria, Protozoa, Chromista, Plantae, Fungi, Animalia.
+- **2015** : Cavalier-Smith, **7 règnes** : ajoute les Archaea.
+# En dessous et au-dessus de l'espèce
+- **Culture pure** : toutes les cellules viennent d'un seul organisme.
+- **Souche** : cultures pures d'une source commune, considérées comme de même lignée.
+- **Espèce** : un groupe de souches étroitement apparentées.
+- **Biotype** : propriétés biochimiques. **Sérotype** : antigènes. **Lysotype** (phage type) : sensibilité aux bactériophages. **Colicinotype** : production de bactériocines.
+- Niveaux, du plus petit au plus grand : espèce, genre, famille, ordre, classe, embranchement (phylum), règne, **domaine**.
+# Caractères utilisés pour identifier les bactéries
+- **Morphologie** (niveau du genre) : réaction de Gram, forme, spores, capsule, mobilité, flagelles, colonies, pigment.
+- **Croissance** : besoins en oxygène, température, pH, nutriments, résistance aux antibiotiques.
+- **Antigènes** (de l'espèce au sérotype) : antigènes de paroi, flagellaires et capsulaires. **Lysotypie** (phage typing) pour l'épidémiologie.
+- **Biochimie** : oxydase, enzymes des acides aminés, réduction des nitrates, fermentation des sucres ; **coagulase** pour les staphylocoques.
+# Genres d'importance médicale
+|! Groupe | Genres |
+| Spirochètes (souples, endoflagelles) | Treponema, Borrelia, Leptospira |
+| Mycéliens (filamenteux) | Mycobacterium, Actinomyces, Nocardia, Streptomyces |
+| Intracellulaires obligatoires | Rickettsia, Coxiella, Chlamydia |
+| Coques Gram positif | Streptococcus, Staphylococcus |
+| Bacilles Gram positif non sporulés | Corynebacterium, Listeria |
+| Bacilles Gram positif sporulés | Bacillus (aérobie), Clostridium (anaérobie) |
+| Coques Gram négatif | Neisseria |
+| Bacilles Gram négatif non entériques | Spirillum (spiralé) ; Pasteurella, Brucella, Yersinia, Francisella, Haemophilus, Bordetella, Legionella (droits) |
+| Bacilles Gram négatif entériques | Escherichia, Salmonella, Shigella, Klebsiella, Proteus, Vibrio |
+| Gram négatif aérobie strict | Pseudomonas |
+| Gram négatif anaérobies stricts | Bacteroides, Fusobacterium |
+| Sans paroi | Mycoplasma |
+? Quelles sont les trois choses que couvre la taxonomie ? = La classification, la nomenclature et l'identification.
+? Qui a proposé les trois domaines, et lesquels sont-ils ? = Carl Woese (1990) : Bacteria, Archaea et Eukarya.
+? Qu'est-ce qu'une souche ? = Un groupe de cultures pures d'une source commune, considérées comme de même lignée.
+? Qu'est-ce qu'un sérotype ? = Un groupe au sein d'une espèce défini par ses antigènes.
+? Qu'est-ce que la lysotypie (phage typing) ? = Le typage d'un isolat selon son profil de sensibilité à une série de bactériophages ; utilisé en épidémiologie.
+? Quel test sert à identifier les staphylocoques au niveau de l'espèce ? = Le test de la coagulase.
+? Citez trois bactéries intracellulaires obligatoires. = Rickettsia, Coxiella et Chlamydia.
+? Citez trois spirochètes. = Treponema, Borrelia et Leptospira.
+! Quel est le plus haut niveau de classification ? = Le domaine | Le règne | L'embranchement | L'ordre = Espèce, genre, famille, ordre, classe, embranchement, règne, domaine.
+! Quel genre est un bacille Gram positif anaérobie sporulé ? = Clostridium | Bacillus | Listeria | Corynebacterium = Bacillus est le sporulé aérobie.
+! Quel règne Cavalier-Smith a-t-il ajouté en 2015 pour arriver à sept ? = Archaea | Chromista | Protozoa | Fungi = 1998 : six règnes ; 2015 : ajout des Archaea.
+! Les caractères morphologiques identifient habituellement les bactéries jusqu'à quel niveau ? = Le genre | Le sérotype | La souche | Le domaine = Les antigènes identifient l'espèce et le sérotype.
+
+@ bacgrowth | Croissance, nutrition et métabolisme
+> Expliquer ce dont les bactéries ont besoin pour croître, comment on les classe selon la température, le pH et l'oxygène, la courbe de croissance et les principales voies énergétiques.
+= Cours 2 : Croissance et nutrition microbiennes ; métabolisme bactérien
+# La nutrition
+- **Carbone** (constituants cellulaires), **azote** (protéines, acides nucléiques), **énergie** (ATP), **phosphore** (acides nucléiques, ATP, phospholipides), **soufre** (acides aminés), minéraux et ions (Na⁺, K⁺, Mg²⁺, Ca²⁺, Fe²⁺) pour les enzymes et l'équilibre osmotique.
+- Les **autotrophes** utilisent le CO₂ comme source de carbone, avec l'énergie de la lumière ou de réactions chimiques.
+- Les **hétérotrophes** utilisent des composés organiques. Les bactéries du corps humain sont des hétérotrophes.
+# Facteurs de l'environnement
+|! Facteur | Groupes |
+| pH | **Neutrophiles** 6,5–7,5 ; **acidophiles** sous 5,5 ; **alcalophiles** au-dessus de 8,5 |
+| Température | **Psychrophiles** ≤ 15 °C ; **psychrotrophes** 15–30 °C ; **mésophiles** 20–45 °C ; **thermophiles** 45–80 °C ; **hyperthermophiles** ≥ 80 °C |
+| Oxygène | Aérobies stricts ; microaérophiles (peu d'O₂) ; anaérobies stricts ; anaérobies aérotolérants (n'utilisent pas l'O₂ mais le tolèrent) ; anaérobies facultatifs (avec ou sans O₂) |
+| Pression osmotique | Beaucoup de sel ou de sucre inhibe la croissance |
+* La plupart des pathogènes humains sont des **mésophiles** qui poussent le mieux vers **37 °C**.
+# La croissance
+- **Scissiparité** (fission binaire) : une cellule donne deux cellules filles génétiquement identiques.
+- **Temps de génération** (de doublement) : habituellement **20–60 minutes** pour les bactéries courantes.
+- **Courbe de croissance** : phase de **latence** (adaptation), phase **exponentielle** (log), phase **stationnaire**, phase de **déclin** (mort).
+# Les voies énergétiques
+- **Respiration** : ATP issu de l'oxydation des nutriments, avec l'**oxygène** (aérobie) ou un autre accepteur final d'électrons (respiration anaérobie : NO₃⁻, SO₄²⁻, fumarate).
+- **Fermentation** : une molécule **organique** est l'accepteur final d'électrons ; moins d'ATP ; permet la croissance anaérobie.
+- **Cycle de Krebs** : oxyde l'acétyl-CoA en CO₂ et produit du NADH et du FADH₂, qui portent les électrons à la chaîne respiratoire.
+- **Cycle du glyoxylate** : un cycle de Krebs modifié chez certaines bactéries ; construit des constituants cellulaires à partir de l'acétyl-CoA issu des acides gras ou de l'acétate.
+- **Transport d'électrons et phosphorylation oxydative** dans la membrane cytoplasmique (flavines, cytochromes, fer non héminique).
+- **Théorie chimiosmotique de Mitchell** : le pompage d'H⁺ à travers la membrane crée une **force proton-motrice** ; l'ATP synthase l'utilise pour fabriquer de l'ATP.
+- **Photosynthèse** : oxygénique ou anoxygénique ; carbone tiré du CO₂ ou de composés organiques.
+- **Chimiolithotrophie** : énergie tirée de l'oxydation de composés inorganiques (NH₃, NO₂⁻, S, Fe²⁺) sans lumière.
+- **Cycle de l'azote** : ammonification (une forme de minéralisation), nitrification, dénitrification, fixation de l'azote : surtout réalisés par des bactéries.
+- La **méthanogenèse** est le fait surtout des **Archaea**, pas des bactéries.
+% Neutrophiles | pH 6,5–7,5
+% Mésophiles | 20–45 °C, pathogènes au mieux à 37 °C
+% Temps de génération | habituellement 20–60 minutes
+? Quelle est la différence entre autotrophes et hétérotrophes ? = Les autotrophes tirent leur carbone du CO₂ ; les hétérotrophes ont besoin de composés organiques. Les bactéries associées à l'homme sont hétérotrophes.
+? Citez les quatre phases de la courbe de croissance bactérienne. = Latence, exponentielle (log), stationnaire et déclin.
+? Qu'est-ce que le temps de génération ? = Le temps nécessaire au doublement d'une population : habituellement 20–60 minutes.
+? Quel est l'accepteur final d'électrons dans la fermentation ? = Une molécule organique ; aucun accepteur externe n'est utilisé, donc moins d'ATP est produit.
+? Que dit la théorie chimiosmotique de Mitchell ? = La chaîne respiratoire pompe des protons à travers la membrane ; la force proton-motrice actionne l'ATP synthase.
+? Qu'est-ce qu'un anaérobie aérotolérant ? = Une bactérie qui n'utilise pas l'oxygène mais survit en sa présence.
+? À quoi servent le NADH et le FADH₂ ? = Ils portent les électrons et leur énergie du cycle de Krebs à la chaîne respiratoire.
+! La plupart des pathogènes humains sont : = Mésophiles | Psychrophiles | Thermophiles | Hyperthermophiles = Ils poussent le mieux vers 37 °C.
+! Dans quelle phase de la courbe de croissance les cellules se divisent-elles le plus vite ? = La phase exponentielle | La phase de latence | La phase stationnaire | La phase de déclin = Les cellules s'adaptent en phase de latence et se divisent à un rythme rapide et constant en phase log.
+! Les bactéries qui ont besoin de faibles concentrations d'oxygène sont : = Microaérophiles | Aérobies strictes | Anaérobies facultatives | Anaérobies aérotolérantes = Campylobacter et Helicobacter en sont des exemples.
+! La méthanogenèse est réalisée surtout par : = Les Archaea | Les entérobactéries | Les clostridies | Les cyanobactéries = Le cours le corrige : la production de méthane appartient aux Archaea.
+
+@ bacgenet | Génétique bactérienne
+> Décrire la structure et la réplication de l'ADN chez les bactéries, les trois façons dont les bactéries échangent des gènes, les plasmides, les transposons et les mutations.
+= Cours 3 : Génétique bactérienne
+# ADN et ARN
+- Nucléotide : **phosphate**, **pentose** (désoxyribose dans l'ADN, ribose dans l'ARN) et une **base**.
+- ADN : purines **A** et **G**, pyrimidines **C** et **T** ; double hélice ; **A–T (2 liaisons hydrogène)**, **G–C (3 liaisons hydrogène)**.
+- ARN : **uracile** au lieu de la thymine ; habituellement simple brin.
+- Les **liaisons phosphodiester** relient le 3′-OH d'un nucléotide au 5′-phosphate du suivant. Les brins sont **antiparallèles**.
+- Watson et Crick ont proposé la double hélice en **1953**. La taille du génome bactérien est habituellement donnée en millions de paires de bases (Mpb).
+# La réplication
+- **Semi-conservative** : chaque molécule fille garde un brin parental et un brin nouveau.
+- Elle commence à l'**origine de réplication (oriC)** et se fait de façon **bidirectionnelle** (deux fourches de réplication).
+- **Initiation** : l'**hélicase** déroule l'hélice en utilisant l'ATP. **Élongation** : l'**ADN polymérase** synthétise de 5′ → 3′ ; brin **direct** (leading) continu, brin **retardé** (lagging) en **fragments d'Okazaki**. **Terminaison** : les fourches se rejoignent.
+- La fidélité vient de l'appariement des bases, de la **relecture** (proofreading) par l'ADN polymérase et de la réparation de l'ADN. Les erreurs qui échappent deviennent des mutations.
+- Après la réplication, les chromosomes se séparent dans les deux cellules filles (**scissiparité**) : des **clones**, sans recombinaison.
+# Le transfert horizontal de gènes
+|! Mécanisme | Comment l'ADN passe |
+| **Transformation** | Captage d'**ADN libre** dans l'environnement |
+| **Transduction** | Transporté par un **bactériophage** |
+| **Conjugaison** | **Contact direct de cellule à cellule** par un pilus |
+- Il propage la **résistance aux antibiotiques** et la **virulence**.
+- **Transduction** : un phage injecte son ADN ; l'ADN bactérien est découpé et l'ADN du phage copié ; certains nouveaux phages emballent par erreur de l'ADN bactérien ; ils l'injectent dans un nouvel hôte, où il peut s'intégrer au chromosome par **recombinaison homologue**.
+- **Conjugaison** : un donneur **F⁺** (avec le plasmide F et un pilus) s'attache à un receveur **F⁻** ; un brin du plasmide F passe ; les deux cellules deviennent F⁺.
+# Plasmides et transposons
+- **Plasmides** : ADN extrachromosomique qui **se réplique de façon autonome** ; habituellement ADN double brin circulaire, mais **linéaire** chez Borrelia et Streptomyces ; portent des gènes de résistance, de virulence ou métaboliques ; certains passent par conjugaison.
+- **Transposons** (« gènes sauteurs ») : se déplacent dans l'ADN, par **couper-coller** ou **copier-coller** ; peuvent faire passer des gènes de résistance du chromosome à un plasmide.
+# Les mutations
+|! Type | Effet |
+| Silencieuse | Même acide aminé |
+| Faux-sens (missense) | Un acide aminé changé |
+| Non-sens (nonsense) | **Codon stop** prématuré : protéine raccourcie |
+| Insertion / délétion | Nucléotides ajoutés ou perdus |
+| **Décalage du cadre de lecture** (frameshift) | Insertion ou délétion d'un nombre **non divisible par 3** : le cadre de lecture se décale |
+| À grande échelle | De grands segments (inversions, délétions) touchant un ou plusieurs gènes |
+% Appariement A–T | 2 liaisons hydrogène
+% Appariement G–C | 3 liaisons hydrogène
+% Modèle de la double hélice | Watson et Crick, 1953
+? Pourquoi la réplication de l'ADN est-elle dite semi-conservative ? = Chaque nouvelle molécule d'ADN garde un brin parental et un brin nouvellement synthétisé.
+? Où commence la réplication du chromosome bactérien ? = À l'origine de réplication, oriC, puis elle progresse dans les deux sens.
+? Pourquoi le brin retardé est-il fabriqué en fragments d'Okazaki ? = L'ADN polymérase ne synthétise que de 5′ → 3′ : le brin orienté dans l'autre sens est fait par petits morceaux.
+? Citez les trois mécanismes de transfert horizontal de gènes. = Transformation (ADN libre), transduction (par phage) et conjugaison (contact cellulaire par un pilus).
+? Que devient une cellule F⁻ après conjugaison avec une cellule F⁺ ? = Elle reçoit une copie du plasmide F et devient F⁺ (un nouveau donneur).
+? Qu'est-ce qu'un plasmide ? = De l'ADN extrachromosomique qui se réplique de façon autonome, portant souvent des gènes de résistance ou de virulence.
+? Qu'est-ce qu'une mutation par décalage du cadre de lecture ? = Une insertion ou une délétion d'un nombre de nucléotides non divisible par trois, qui décale le cadre de lecture.
+? Que fait une mutation non-sens ? = Elle crée un codon stop prématuré, donnant une protéine raccourcie.
+? Quelles bactéries ont des plasmides linéaires ? = Borrelia et Streptomyces.
+! Le transfert d'ADN bactérien par un bactériophage est : = La transduction | La transformation | La conjugaison | La transposition = Les phages qui emballent par erreur de l'ADN bactérien le portent à un nouvel hôte.
+! Quelle enzyme déroule la double hélice pendant la réplication ? = L'hélicase | L'ADN polymérase | La ligase | La primase = L'hélicase rompt les liaisons hydrogène en utilisant l'ATP.
+! Une mutation ponctuelle qui change un acide aminé est : = Faux-sens | Silencieuse | Non-sens | Décalage du cadre = La silencieuse garde l'acide aminé ; la non-sens crée un codon stop.
+! Combien de liaisons hydrogène unissent la guanine et la cytosine ? = 3 | 2 | 1 | 4 = Les paires A–T en ont 2.
+
+@ bacsteril | Nettoyage, désinfection et stérilisation
+> Distinguer nettoyage, désinfection et stérilisation, classer les instruments selon le risque infectieux, et énumérer les méthodes de stérilisation et leur contrôle.
+= Cours 4 : Désinfection et stérilisation
+# Définitions
+|! Procédé | Ce qu'il fait |
+| **Nettoyage** | Élimine la saleté, la matière organique et les microbes (eau et détergent ou nettoyant enzymatique). Toujours **en premier** |
+| **Désinfection** | Tue la plupart des pathogènes mais **pas forcément les spores** |
+| **Stérilisation** | Tue **toute** vie microbienne, **spores comprises** |
+- Désinfectants : alcools, dérivés chlorés, peroxyde d'hydrogène, ammoniums quaternaires (aussi aldéhydes, iodophores, acide peracétique, phénoliques).
+- **Temps de contact** : le temps minimal pendant lequel un désinfectant doit rester sur une surface pour agir.
+- Les agents **-cides** tuent (bactéricide, sporicide, tuberculocide, virucide) ; les agents **-statiques** arrêtent seulement la croissance (bactériostatique, fongistatique).
+# Surfaces et instruments
+- **Nettoyer d'abord, puis désinfecter**, respecter le temps de contact, laisser sécher. Surfaces de contact clinique : désinfectant de bas niveau ou de niveau intermédiaire.
+- Les objets piquants ou tranchants vont directement dans des **collecteurs résistants à la perforation** ; manipuler les instruments contaminés avec des gants.
+- Les objets **à usage unique** ne sont jamais réutilisés.
+- Instruments réutilisables : **nettoyer** (laveur-désinfecteur, bac à ultrasons, ou à la main avec des brosses à long manche), **conditionner** (sachets, champs, cassettes que l'agent stérilisant peut pénétrer), **stériliser**.
+- Projections de sang : suivre le protocole d'hygiène de l'établissement.
+# Classification des instruments du CDC (Spaulding)
+|! Catégorie | Contact | Traitement minimal | Exemples |
+| **Critique** | Tissus stériles ou vaisseaux sanguins | **Stérilisation** | Instruments chirurgicaux, implants, cathéters intravasculaires |
+| **Semi-critique** | Muqueuses ou peau lésée | **Désinfection de haut niveau** | Certains endoscopes, lames de laryngoscope, matériel respiratoire |
+| **Non critique** | Peau intacte seulement | **Désinfection de bas niveau** | Brassards de tensiomètre, stéthoscopes, bassins, béquilles |
+# Méthodes de stérilisation
+|! Méthode | Détails |
+| **Vapeur (autoclave)** | Vapeur saturée sous pression, **121 °C ou 134 °C** ; tue les spores |
+| Vapeur chimique | Vapeur chimique chauffée (contenant du formaldéhyde) |
+| **Chaleur sèche** | Air chaud **160–180 °C** ; temps plus longs ; pour les objets résistants à la chaleur et sensibles à l'humidité |
+| **Oxyde d'éthylène** gazeux | Basse température, pour les dispositifs sensibles à la chaleur et à l'humidité ; nécessite une **désorption** (aération ; résidus toxiques) |
+| Stérilisants chimiques liquides | Immersion complète pendant le temps validé, puis rinçage (eau stérile) |
+# Bonnes pratiques et contrôle
+- Ne pas surcharger ; laisser circuler l'agent stérilisant ; respecter temps, température et pression ; les paquets doivent sortir **secs et intacts** (les paquets mouillés peuvent aspirer des bactéries).
+- Causes d'échec : **surcharge**, température ou pression trop basses, temps trop court, cycle interrompu, appareil défectueux.
+- Les objets stériles le restent tant que l'emballage est intact, propre et sec ; les emballages abîmés, mouillés ou ouverts sont retraités.
+- **Indicateurs biologiques** : des **spores non pathogènes** très résistantes passent dans la charge, puis sont incubées : absence de croissance = réussite. La méthode de référence.
+- Les **indicateurs chimiques** changent de couleur dans les bonnes conditions : à l'extérieur de chaque paquet et à l'intérieur ; ils révèlent les erreurs mais **ne prouvent pas la stérilité**.
+% Températures d'autoclave | 121 °C ou 134 °C
+% Chaleur sèche | 160–180 °C
+? Quelle est la différence entre désinfection et stérilisation ? = La désinfection tue la plupart des pathogènes mais pas forcément les spores ; la stérilisation tue toute vie microbienne, spores comprises.
+? Que faut-il toujours faire avant la désinfection ou la stérilisation ? = Le nettoyage, pour éliminer la saleté et la matière organique.
+? Qu'est-ce que le temps de contact ? = Le temps minimal pendant lequel un désinfectant doit rester au contact d'une surface pour inactiver les micro-organismes.
+? Que signifie -statique, comme dans bactériostatique ? = Arrêter la croissance ou la multiplication sans forcément tuer.
+? Quel niveau de traitement exigent les objets critiques, et donnez des exemples. = La stérilisation : instruments chirurgicaux, implants, cathéters intravasculaires.
+? Quel niveau de traitement exigent les objets semi-critiques ? = Au moins une désinfection de haut niveau (ils touchent les muqueuses ou la peau lésée).
+? Quelle méthode de stérilisation convient aux dispositifs sensibles à la chaleur et à l'humidité, et que faut-il ensuite ? = L'oxyde d'éthylène gazeux ; une désorption contrôlée pour éliminer les résidus toxiques.
+? Comment fonctionne le contrôle biologique d'un stérilisateur ? = Des spores non pathogènes résistantes passent par le cycle puis sont incubées ; l'absence de croissance signifie que la stérilisation a réussi.
+? Les indicateurs chimiques prouvent-ils la stérilité ? = Non : ils détectent les erreurs de traitement mais ne garantissent pas la stérilité.
+? Citez quatre causes d'échec de la stérilisation. = Surcharge, température ou pression inadéquates, exposition trop courte, cycle interrompu (ou panne de l'appareil).
+! Un stéthoscope est classé : = Non critique | Critique | Semi-critique | À usage unique = Il ne touche que la peau intacte : désinfection de bas niveau.
+! Une lame de laryngoscope est : = Semi-critique | Critique | Non critique | Sporicide = Elle touche les muqueuses : au moins une désinfection de haut niveau.
+! Quelle est la méthode de référence pour contrôler un stérilisateur ? = Les indicateurs biologiques à spores | Les rubans indicateurs externes | Vérifier que les paquets sont secs | Lire le manomètre = Les indicateurs chimiques aident mais ne prouvent pas la stérilité.
+! Quel procédé tue les spores bactériennes ? = La stérilisation | La désinfection | Le nettoyage | L'antisepsie = La désinfection ne tue pas les spores de façon fiable.
+! Les températures habituelles d'autoclave sont : = 121 ou 134 °C | 100 ou 110 °C | 160 ou 180 °C | 37 ou 56 °C = 160–180 °C correspond à la chaleur sèche.
+
+@ bacabx | Antibiotiques : sites d'action
+> Nommer les cibles des antimicrobiens et donner les médicaments qui agissent sur chacune.
+= Cours 4 : Sites d'action des agents antimicrobiens
+# Les cinq cibles
+|! Cible | Médicaments |
+| **Synthèse de la paroi** | β-lactamines, vancomycine |
+| **Membrane cellulaire** | Polymyxines, daptomycine (antifongiques : polyènes, azolés) |
+| **Synthèse des acides nucléiques** | Quinolones, rifampicine |
+| **Synthèse des protéines** (ribosome) | Aminosides, tétracyclines (30S) ; macrolides, chloramphénicol, linézolide (50S) |
+| **Voies métaboliques** | Sulfamides, triméthoprime (folates) ; isoniazide (acide mycolique) |
+# La paroi
+- Les **β-lactamines** (pénicillines, céphalosporines) se fixent sur les **protéines de liaison à la pénicilline (PLP ; PBPs)** et bloquent la **réticulation** du peptidoglycane.
+- La **vancomycine** se fixe sur les **précurseurs** du peptidoglycane, qui ne peuvent plus être ajoutés à la paroi.
+- Une paroi affaiblie entraîne la lyse et la mort.
+# Les membranes
+- Les **polymyxines** (polymyxine B, **colistine**) rendent la membrane perméable.
+- La **daptomycine** perturbe la membrane des bactéries Gram positif.
+- Champignons : les **polyènes** (amphotéricine B) se fixent sur l'**ergostérol** ; les **azolés** (fluconazole) bloquent la synthèse de l'ergostérol.
+# Acides nucléiques et folates
+- Les **quinolones** (ciprofloxacine) inhibent l'**ADN gyrase** et la **topoisomérase IV** : la réplication s'arrête.
+- La **rifampicine** inhibe l'**ARN polymérase ADN-dépendante** : la transcription s'arrête.
+- Les **sulfamides** bloquent la synthèse de l'acide folique ; le **triméthoprime** bloque une étape ultérieure de la même voie.
+# La synthèse des protéines
+|! Médicament | Sous-unité | Action |
+| **Aminosides** (gentamicine, streptomycine, amikacine) | **30S** | Erreurs de lecture de l'ARNm : protéines anormales |
+| **Tétracyclines** | 30S | Bloquent la fixation de l'aminoacyl-ARNt |
+| **Chloramphénicol** | **50S** | Bloque la formation de la liaison peptidique (peptidyltransférase) |
+| **Macrolides** (érythromycine, azithromycine, clarithromycine) | 50S | Bloquent l'élongation de la chaîne peptidique |
+| **Linézolide** | 50S | Bloque le complexe d'initiation |
+? Comment les β-lactamines tuent-elles les bactéries ? = Elles se fixent sur les protéines de liaison à la pénicilline et bloquent la réticulation du peptidoglycane ; la paroi affaiblie se lyse.
+? Comment agit la vancomycine ? = Elle se fixe sur les précurseurs du peptidoglycane, qui ne peuvent plus être intégrés à la paroi.
+? Quelle est la cible des quinolones ? = L'ADN gyrase et la topoisomérase IV.
+? Quelle est la cible de la rifampicine ? = L'ARN polymérase ADN-dépendante (transcription).
+? Quels antibiotiques provoquent des erreurs de lecture de l'ARNm ? = Les aminosides, qui se fixent sur la sous-unité 30S.
+? Comment les sulfamides et le triméthoprime agissent-ils ensemble ? = Tous deux bloquent la synthèse des folates, à deux étapes successives de la voie.
+? Sur quelle sous-unité ribosomique se fixent les macrolides et le chloramphénicol ? = La sous-unité 50S.
+? Sur quoi se fixent les polyènes comme l'amphotéricine B ? = Sur l'ergostérol des membranes fongiques.
+! Quel antibiotique lèse la membrane cellulaire des bactéries Gram négatif ? = La colistine | La vancomycine | La rifampicine | La gentamicine = Les polymyxines rendent la membrane perméable.
+! Quel médicament agit sur la sous-unité 30S ? = La gentamicine | L'érythromycine | Le chloramphénicol | Le linézolide = Les aminosides et les tétracyclines se fixent sur la 30S.
+! L'isoniazide bloque la synthèse : = De l'acide mycolique | Du peptidoglycane | Des folates | De l'ergostérol = L'acide mycolique se trouve dans la paroi des mycobactéries.
+! Les protéines de liaison à la pénicilline sont la cible : = Des β-lactamines | Des quinolones | Des macrolides | Des sulfamides = Les PLP réticulent le peptidoglycane.
+
+@ bacflora | Le microbiote normal du corps humain
+> Décrire le microbiote normal, où il vit et ce qu'il contient, et distinguer les organismes commensaux, opportunistes et pathogènes.
+= Cours 5 : La flore bactérienne normale du corps humain
+# Ce que c'est
+- Les micro-organismes qui vivent normalement sur la **peau** et les **muqueuses** : bouche, conjonctive, voies respiratoires, digestives et urogénitales.
+- Bactéries et archées, champignons (levures), virus (surtout des **bactériophages**), quelques protozoaires.
+- Assez stable mais change avec l'âge ; la plupart des membres sont inoffensifs ou utiles ; certains peuvent devenir des pathogènes opportunistes.
+- Façonné par des facteurs **physiques et chimiques** (pH, température, humidité, nutriments, oxygène) et des facteurs de l'**hôte** (péristaltisme, salive, lysozyme, immunoglobulines).
+# Relations avec l'hôte
+|! Terme | Sens |
+| **Saprophytes** | Se nourrissent de matière morte et en décomposition grâce à des enzymes extracellulaires ; recyclent la matière organique |
+| **Commensaux** | Profitent de l'hôte sans lui nuire (« manger à la même table ») |
+| **Opportunistes** | Inoffensifs chez les personnes en bonne santé ; causent une infection quand les défenses sont affaiblies (immunosuppresseurs, déficits immunitaires génétiques, infections des cellules immunitaires) |
+| **Pathogènes** | Causent une maladie |
+- **Virulence** : le degré de pathogénicité (la gravité de la maladie).
+- **Pathogénie** : la façon dont une infection se développe et cause la maladie.
+# Le tube digestif
+|! Site | Microbiote |
+| Œsophage | Peu de résidents ; surtout des organismes de passage venant de la bouche |
+| Estomac | Peu, à cause de l'**acidité** et des enzymes : streptocoques, lactobacilles, **Helicobacter pylori** chez certaines personnes |
+| Intestin grêle | Les effectifs augmentent du duodénum à l'**iléon** : entérocoques, lactobacilles, streptocoques, Bacteroides, Prevotella |
+| Côlon | Les effectifs **les plus élevés**, environ **10¹⁰–10¹¹ UFC/g** de selles ; les **anaérobies stricts** dominent : Bifidobacterium, Bacteroides, Eubacterium, Fusobacterium, Clostridium ; aussi lactobacilles, entérocoques, Enterobacteriaceae |
+# L'appareil urogénital
+- **Femme** : le microbiote vaginal change avec l'âge et les **œstrogènes**. Pendant la vie génitale, les œstrogènes font stocker du **glycogène** dans l'épithélium, qui nourrit les **lactobacilles** ; leur **acide lactique** garde un pH acide et protecteur. Autres : staphylocoques à coagulase négative, S. agalactiae, Gardnerella vaginalis, Mycoplasma, Ureaplasma, Mobiluncus, entérocoques.
+- Avant la ménarche et après la ménopause : moins de lactobacilles ; staphylocoques, streptocoques, entérocoques, Enterobacteriaceae.
+- **Homme** : les voies urinaires sont stériles sauf les **1–2 cm** distaux de l'urètre antérieur (staphylocoques à coagulase négative, streptocoques, lactobacilles).
+% Côlon | 10¹⁰–10¹¹ UFC par gramme de selles
+% Partie colonisée de l'urètre masculin | 1–2 cm distaux
+? Qu'est-ce que le microbiote normal ? = Les micro-organismes qui vivent normalement sur la peau et les muqueuses du corps.
+? Qu'est-ce qu'un commensal ? = Un organisme qui profite de la vie sur l'hôte sans lui nuire (« manger à la même table »).
+? Qu'est-ce qu'un micro-organisme opportuniste ? = Un organisme inoffensif chez les personnes en bonne santé mais qui cause une infection quand les défenses de l'hôte sont affaiblies.
+? Quelle est la différence entre virulence et pathogénie ? = La virulence est le degré de pathogénicité ; la pathogénie est la façon dont l'infection se développe et cause la maladie.
+? Pourquoi l'estomac contient-il peu de bactéries ? = L'acidité gastrique et les enzymes digestives.
+? Quelles bactéries dominent dans le côlon ? = Les anaérobies stricts (Bacteroides, Bifidobacterium, Eubacterium, Fusobacterium, Clostridium).
+? Comment les lactobacilles protègent-ils le vagin ? = Le glycogène produit sous l'effet des œstrogènes les nourrit ; ils fabriquent de l'acide lactique qui garde le pH acide.
+? Quelle partie des voies urinaires masculines a un microbiote normal ? = Seulement les 1–2 cm distaux de l'urètre antérieur.
+! Quelle partie du tube digestif contient le plus de bactéries ? = Le côlon | L'estomac | Le duodénum | L'œsophage = Environ 10¹⁰–10¹¹ UFC/g de selles.
+! Les organismes qui se nourrissent de matière morte et en décomposition sont : = Des saprophytes | Des commensaux | Des opportunistes | Des parasites = Ils recyclent la matière organique grâce à des enzymes extracellulaires.
+! Quelle hormone favorise les lactobacilles dans le vagin ? = Les œstrogènes | La progestérone | La prolactine | La testostérone = Elle fait stocker du glycogène aux cellules épithéliales.
+! Quelle bactérie peut se trouver dans l'estomac de certaines personnes et cause des maladies gastriques ? = Helicobacter pylori | Bacteroides fragilis | Enterococcus faecalis | Bifidobacterium = Elle tolère l'acidité gastrique.
+
+@ bacvir | Facteurs de virulence et toxines bactériennes
+> Énumérer les types de facteurs de virulence, comparer bactéries invasives et toxinogènes, et comparer exotoxines et endotoxines.
+= Cours 5 : Facteurs de virulence et toxines bactériennes
+# Les facteurs de virulence
+- Des structures ou des produits qui aident les bactéries à **adhérer**, **envahir** et **échapper** aux défenses de l'hôte.
+|! Catégorie | Exemples |
+| **Toxines** | Exotoxines et endotoxines |
+| Facteurs d'**adhésion** : pili (fimbriae), adhésines | Vibrio cholerae, E. coli, N. gonorrhoeae, N. meningitidis, S. pyogenes, Salmonella |
+| Facteurs d'**invasion** | Intracellulaires obligatoires : Rickettsia, Chlamydia. Intracellulaires facultatives : Salmonella, Shigella, Yersinia |
+# Bactéries invasives et toxinogènes
+- **Invasives** : pénètrent dans les tissus et se multiplient hors des cellules ou à l'intérieur ; lésions par les enzymes, l'agression directe et la réponse immunitaire (inflammation, cytokines). Salmonella enterica, Shigella, Listeria monocytogenes.
+- **Toxinogènes** : lèsent par leurs **toxines**, souvent avec peu d'invasion ; les toxines peuvent agir loin du foyer infectieux. Corynebacterium diphtheriae, Vibrio cholerae.
+- Beaucoup d'exotoxines sont des **toxines A–B** : la sous-unité **B** se **fixe** aux récepteurs ; la sous-unité **A** est l'**enzyme active** à l'intérieur de la cellule.
+# Exotoxines et endotoxines
+|!  | Exotoxines | Endotoxines |
+| Nature | **Protéines** sécrétées ou libérées à la lyse | **LPS ou LOS** de la **membrane externe** des Gram négatif |
+| Partie toxique | Activité enzymatique ou de liaison spécifique | **Lipide A** |
+| Libération | Sécrétion ou lyse | Division, lyse et vésicules membranaires |
+| Effet | Lésion spécifique des cellules | Inflammation, fièvre, choc |
+# Exotoxines particulières
+- **Entérotoxines thermostables** : petits peptides de certains E. coli (**STa** des **ECET** ; ETEC) ; sécrétion d'eau et de sel : diarrhée aqueuse.
+- **Toxines formant des pores** : s'insèrent dans les membranes et y font des pores : hémolysines, leucocidines.
+- **Superantigènes** : activation non spécifique de nombreux **lymphocytes T** : tempête cytokinique, **choc toxique**. S. aureus et S. pyogenes.
+? Citez les trois choses que les facteurs de virulence aident les bactéries à faire. = Adhérer à l'hôte et le coloniser, envahir les tissus, et échapper aux défenses de l'hôte.
+? Quelles sont les deux sous-unités d'une toxine A–B ? = B se fixe sur un récepteur de la cellule hôte ; A est l'enzyme qui agit dans la cellule.
+? Quelle partie du LPS est responsable de la toxicité de l'endotoxine ? = Le lipide A.
+? Quelle est la nature chimique des exotoxines ? = Des protéines, sécrétées ou libérées quand la cellule se lyse.
+? Que fait un superantigène ? = Il active un grand nombre de lymphocytes T de façon non spécifique, provoquant une libération massive de cytokines et parfois un choc toxique.
+? Donnez deux exemples de bactéries toxinogènes. = Corynebacterium diphtheriae et Vibrio cholerae.
+? Citez trois bactéries intracellulaires facultatives. = Salmonella, Shigella et Yersinia.
+! L'endotoxine se trouve dans : = La membrane externe des bactéries Gram négatif | La paroi des bactéries Gram positif | La capsule | Les spores bactériennes = C'est le LPS (ou LOS).
+! Les hémolysines et les leucocidines sont : = Des toxines formant des pores | Des superantigènes | Des endotoxines | Des entérotoxines thermostables = Elles font des pores dans les membranes de l'hôte.
+! Laquelle est une bactérie intracellulaire obligatoire ? = Chlamydia | Salmonella | Shigella | Listeria = Rickettsia et Chlamydia ne se multiplient qu'à l'intérieur des cellules.
+! La toxine thermostable STa est produite par : = E. coli entérotoxinogène | Vibrio cholerae | Staphylococcus aureus | Shigella dysenteriae = Elle cause une diarrhée aqueuse.
+
+@ bacinnate | L'immunité innée
+> Décrire les barrières, la phagocytose, le complément, l'inflammation et les cytokines de l'immunité innée, et l'origine des cellules immunitaires.
+= Cours 5–6 : L'immunité
+# Les deux bras de l'immunité
+- **Innée** : présente dès la naissance, **rapide**, reconnaît des motifs microbiens communs sans exposition préalable. Barrières, phagocytose, complément, inflammation.
+- **Adaptative** : **spécifique** d'un antigène, assurée par les lymphocytes B et T, crée une **mémoire**. Les deux travaillent ensemble.
+# Les barrières
+- **Peau** : couche cornée, pH acide, sébum, sueur, molécules antimicrobiennes, desquamation.
+- **Voies respiratoires** : mucus, **cils**, toux, macrophages alvéolaires.
+- **Voies digestives et urogénitales** : acidité gastrique, enzymes, sécrétions et microbiote résident. La **fièvre** aide la défense systémique.
+# La reconnaissance
+- Le système inné reconnaît les protéines de surface microbiennes, les glycolipides et le **LPS**.
+- Les **cellules sentinelles** (monocytes, macrophages, cellules dendritiques) portent des **récepteurs de reconnaissance de motifs (PRR)** comme les **récepteurs Toll-like (TLR)**.
+# La phagocytose
+- Cellules : **neutrophiles**, **monocytes**, **macrophages** (et cellules dendritiques, qui présentent aussi l'antigène).
+- Étapes : **chimiotactisme** → **opsonisation** (les IgG ou le **C3b** recouvrent le microbe) → **ingestion** par des pseudopodes (**phagosome**) → fusion avec les lysosomes (**phagolysosome**) → destruction par les enzymes et les espèces réactives de l'oxygène. Certains pathogènes bloquent ces étapes.
+# Le complément
+- Protéines plasmatiques activées en **cascades protéolytiques**.
+|! Voie | Déclenchée par |
+| **Classique** | Un anticorps (IgG ou IgM) fixé sur un microbe |
+| **Des lectines** | La lectine liant le mannose qui reconnaît des sucres microbiens |
+| **Alterne** | Les surfaces microbiennes directement, sans anticorps |
+- Effets : opsonisation par le **C3b** ; inflammation et chimiotactisme par le **C3a et le C5a** ; le **complexe d'attaque membranaire C5b–C9** lyse les microbes.
+# L'inflammation
+- Signes : rougeur, chaleur, tuméfaction, douleur, perte de fonction.
+- Phases : **vasculaire** (vasodilatation, perméabilité) → **cellulaire** (les leucocytes adhèrent, migrent, phagocytent) → **résolution** et réparation. Agression persistante : inflammation chronique.
+# Les cytokines
+- **Interleukines** (entre cellules immunitaires), **interférons** (antiviraux), **TNF et IL-1** (inflammation et fièvre), **chimiokines** (guident la migration).
+# Origine des cellules immunitaires
+- Toutes viennent des **cellules souches hématopoïétiques** de la moelle osseuse.
+- Lignée **myéloïde** : hématies, plaquettes, monocytes, macrophages, neutrophiles, éosinophiles, basophiles.
+- Lignée **lymphoïde** : lymphocytes B, lymphocytes T (adaptatifs) et **cellules NK** (innées).
+? En quoi l'immunité innée diffère-t-elle de l'immunité adaptative ? = L'innée est présente dès la naissance, rapide et non spécifique, sans mémoire ; l'adaptative est spécifique de l'antigène, plus lente au début, et possède une mémoire.
+? Quels récepteurs permettent aux cellules sentinelles de reconnaître les microbes ? = Les récepteurs de reconnaissance de motifs, comme les récepteurs Toll-like.
+? Énumérez les étapes de la phagocytose. = Chimiotactisme, opsonisation, ingestion (phagosome), fusion avec les lysosomes (phagolysosome), destruction.
+? Quelles sont les deux principales opsonines ? = Les IgG et le fragment du complément C3b.
+? Qu'est-ce qui déclenche chaque voie du complément ? = Classique : anticorps fixé sur l'antigène ; lectines : lectine liant le mannose sur des sucres microbiens ; alterne : surfaces microbiennes directement.
+? Qu'est-ce que le complexe d'attaque membranaire ? = Le C5b–C9, qui forme un pore lysant les microbes sensibles.
+? Quelles cytokines causent la fièvre et l'inflammation ? = Le TNF et l'IL-1.
+? À quelle lignée appartiennent les cellules NK, et à quel bras de l'immunité ? = À la lignée lymphoïde, mais à l'immunité innée.
+! Le C3a et le C5a causent surtout : = L'inflammation et le chimiotactisme | L'opsonisation | La lyse cellulaire | La production d'anticorps = Le C3b opsonise ; le C5b–C9 lyse.
+! Quelle voie du complément ne nécessite ni anticorps ni lectine ? = Alterne | Classique | Des lectines | Terminale = Elle démarre sur les surfaces microbiennes.
+! Les neutrophiles viennent de la : = Lignée myéloïde | Lignée lymphoïde | Thymus | Rate = Les cellules lymphoïdes sont les lymphocytes B, T et les NK.
+! La première phase de l'inflammation aiguë est : = Vasculaire | Cellulaire | La résolution | Chronique = La vasodilatation et l'augmentation de la perméabilité viennent d'abord.
+
+@ bacadapt | Antigènes, lymphocytes et anticorps
+> Définir l'antigénicité et l'immunogénicité, expliquer comment les lymphocytes B et T reconnaissent l'antigène, et donner la structure, les classes et les fonctions des anticorps.
+= Cours 6 : L'immunité
+# Les antigènes
+- **Antigène** : reconnu spécifiquement par les anticorps, les BCR ou les TCR.
+- **Antigénicité** = être **reconnu**. **Immunogénicité** = pouvoir **induire une réponse**.
+- L'immunogénicité dépend de la taille, de la complexité chimique, du **caractère étranger**, de la dose, de la voie et de l'hôte. Les **protéines** sont les plus immunogènes.
+- **Épitope** : la partie de l'antigène reconnue ; linéaire ou conformationnelle.
+- **Haptènes** : petites molécules qui se fixent à l'anticorps mais ont besoin d'une **protéine porteuse** pour induire une réponse (certains médicaments).
+- Les antigènes peuvent être exogènes ou endogènes, **T-dépendants** ou **T-indépendants**, ou des autoantigènes.
+# Les antigènes bactériens
+|! Antigène | Structure |
+| **O** | LPS |
+| **H** | Flagelles |
+| **K** | Capsule |
+- Servent au **sérotypage** et à l'épidémiologie.
+- Les **superantigènes** activent de nombreux lymphocytes T hors de la spécificité normale : choc toxique staphylococcique et streptococcique.
+# Immunité humorale et cellulaire
+- **Humorale** : lymphocytes B → plasmocytes → anticorps. Contre les pathogènes **extracellulaires** et les toxines.
+- **Cellulaire** : lymphocytes T. Contre les pathogènes **intracellulaires**, les cellules infectées par un virus, les cellules tumorales.
+- Le **BCR** fixe l'antigène **natif**. Le **TCR** voit des **peptides apprêtés présentés par le CMH** (MHC).
+|! Lymphocyte T | Voit le peptide sur | Le peptide vient | Rôle |
+| **CD4⁺ auxiliaire** | **CMH II** (sur les cellules présentatrices d'antigène) | De l'extérieur de la cellule | Les Th1 activent les macrophages ; les Th2 aident les réponses anticorps ; les Th17 recrutent les neutrophiles |
+| **CD8⁺ cytotoxique** | **CMH I** (sur la plupart des cellules nucléées) | De l'intérieur de la cellule | Tuent les cellules infectées |
+- Les **lymphocytes T régulateurs** arrêtent les réponses excessives.
+- **Cellules présentatrices d'antigène** : cellules dendritiques (les principales activatrices des lymphocytes T naïfs), macrophages, lymphocytes B.
+- Thymus : maturation des lymphocytes T (organe primaire). Rate : réponses aux antigènes circulant dans le sang (organe secondaire).
+# L'activation des lymphocytes B
+- L'antigène se fixe sur le BCR ; dans les réponses T-dépendantes, les lymphocytes T auxiliaires donnent des signaux → **expansion clonale**, **commutation de classe**, **maturation d'affinité**.
+- Résultat : **plasmocytes** (sécrètent les anticorps) et **lymphocytes B mémoire**.
+- La réponse **primaire** commence par les **IgM** ; la réponse **secondaire** est plus rapide, avec des anticorps de plus forte affinité et de classe commutée (IgG).
+# La structure des anticorps
+- Glycoprotéine en forme de Y : **deux chaînes lourdes identiques** et **deux chaînes légères identiques** unies par des **ponts disulfure**.
+- Les régions **variables** forment le site de liaison à l'antigène (**paratope**) sur le **Fab** ; le **Fc** se fixe aux récepteurs Fc et au complément. La chaîne lourde détermine la classe.
+# Les classes d'anticorps
+|! Classe | Rôle principal |
+| **IgG** | Principal anticorps sérique ; neutralise, opsonise, **traverse le placenta**, active un peu le complément |
+| **IgM** | **Premier** dans la réponse primaire ; forte agglutination et activation du complément |
+| **IgA** | Sécrétions **muqueuses** |
+| **IgE** | Hypersensibilité immédiate (allergie), helminthes |
+| **IgD** | Récepteur des lymphocytes B naïfs |
+# Ce que font les anticorps
+- **Neutralisation** des toxines et des pathogènes ; **opsonisation** ; **activation du complément** (IgG, IgM) ; **agglutination** des particules ; précipitation de l'antigène soluble ; **ADCC** (les cellules NK tuent les cellules recouvertes d'anticorps).
+? Quelle est la différence entre antigénicité et immunogénicité ? = L'antigénicité est le fait d'être reconnu par des anticorps ou des récepteurs ; l'immunogénicité est la capacité à déclencher une réponse immunitaire.
+? Qu'est-ce qu'un haptène ? = Une petite molécule qui se fixe à l'anticorps mais a besoin d'une protéine porteuse pour induire une réponse.
+? À quoi correspondent les antigènes O, H et K ? = O : LPS ; H : flagelles ; K : capsule.
+? Quelle classe de CMH présente aux lymphocytes T CD8⁺ ? = Le CMH de classe I, sur la plupart des cellules nucléées, présentant des peptides venant de l'intérieur de la cellule.
+? Quelles cellules présentent l'antigène aux lymphocytes T CD4⁺ ? = Les cellules présentatrices d'antigène professionnelles (cellules dendritiques, macrophages, lymphocytes B), sur le CMH II.
+? Quel anticorps apparaît en premier dans une réponse primaire ? = Les IgM.
+? Quel anticorps traverse le placenta ? = Les IgG.
+? À quoi sert la région Fc ? = À se fixer aux récepteurs Fc des cellules (opsonisation, ADCC) et, pour certaines classes, au complément.
+? Qu'est-ce que l'ADCC ? = La cytotoxicité cellulaire dépendante des anticorps : les cellules NK tuent les cellules recouvertes d'anticorps.
+? Quel est le rôle principal des Th1, Th2 et Th17 ? = Les Th1 activent les macrophages ; les Th2 aident les réponses anticorps ; les Th17 recrutent les neutrophiles.
+! Quel anticorps protège les surfaces muqueuses ? = Les IgA | Les IgE | Les IgD | Les IgM = Les IgA sécrétoires sont dans les sécrétions muqueuses.
+! Le site de liaison à l'antigène d'un anticorps est le : = Paratope | Épitope | Région Fc | Charnière = L'épitope est la partie de l'antigène qu'il fixe.
+! Quelle cellule est la plus importante pour activer les lymphocytes T naïfs ? = La cellule dendritique | Le neutrophile | Le plasmocyte | La cellule NK = Les cellules dendritiques font le lien entre immunité innée et adaptative.
+! Un TCR reconnaît : = Un peptide présenté par le CMH | Une protéine native en solution | Le LPS directement | Des haptènes libres = Les BCR fixent l'antigène natif.
+! Quelle classe est responsable de l'allergie et de la défense contre les helminthes ? = Les IgE | Les IgG | Les IgA | Les IgM = Les IgE se fixent sur les mastocytes.
+
+@ bacsero | Réactions antigène–anticorps en diagnostic
+> Expliquer les principes de la liaison antigène–anticorps et les tests sérologiques classiques et modernes.
+= Cours 6 : Réactions antigène–anticorps
+# Principes
+- La liaison dépend de l'ajustement entre **épitope** et **paratope**.
+- Elle est **non covalente** et **réversible** ; elle dépend de l'**affinité** (un site), de l'**avidité** (tous les sites ensemble), de la concentration et des conditions.
+- Un résultat d'anticorps positif peut signifier une infection **actuelle** ou **ancienne**, ou une **vaccination** : toujours interpréter avec le tableau clinique.
+# Réactions classiques
+|! Réaction | Principe |
+| **Précipitation** | Antigène **soluble** + anticorps → complexes insolubles (immunodiffusion) |
+| **Agglutination** | Des **particules** (bactéries, hématies, billes de latex) s'agglomèrent visiblement |
+| **Neutralisation** | L'anticorps bloque une toxine ou un virus |
+| **Fixation du complément** | Les complexes antigène–anticorps consomment le complément : les hématies indicatrices ne sont **pas** lysées (pas d'hémolyse = positif) |
+# Méthodes modernes
+- **Immunofluorescence** : anticorps marqués par un fluorochrome.
+- **ELISA** : détection par marquage enzymatique d'antigènes microbiens ou d'anticorps de l'hôte.
+- **Immunoblot** (western blot) : détecte des protéines précises avec des anticorps.
+- **Tests rapides immunochromatographiques**.
+- Immunodosages par **chimiluminescence** : lumière issue d'une réaction chimique.
+- Les performances du test, le moment du prélèvement et le contexte épidémiologique influencent l'interprétation.
+? Quel type de liaisons unit l'antigène et l'anticorps ? = Des liaisons non covalentes et réversibles.
+? Quelle est la différence entre affinité et avidité ? = L'affinité est la force d'un seul site de liaison ; l'avidité est la force globale de tous les sites ensemble.
+? Quelle est la différence entre précipitation et agglutination ? = La précipitation concerne des antigènes solubles ; l'agglutination concerne des particules (bactéries, hématies, latex).
+? Dans la fixation du complément, que signifie l'absence d'hémolyse ? = Le complément a été consommé par les complexes antigène–anticorps : un résultat positif.
+? Que signifie un test d'anticorps positif ? = Une infection actuelle ou ancienne, ou une vaccination : à interpréter avec le tableau clinique.
+? Qu'utilise l'ELISA pour la détection ? = Un réactif marqué par une enzyme qui donne un changement de couleur mesurable.
+! L'agglomération de billes de latex est un exemple : = D'agglutination | De précipitation | De neutralisation | De fixation du complément = Les particules s'agglutinent ; les antigènes solubles précipitent.
+! L'immunodiffusion est un type : = De précipitation | D'agglutination | De neutralisation | D'ELISA = Antigènes et anticorps solubles se rencontrent dans un gel.
+! Les anticorps marqués par un fluorochrome servent en : = Immunofluorescence | Chimiluminescence | Fixation du complément | Agglutination = La cible brille sous lumière UV.
+
+@ bacstaph | Les staphylocoques
+> Décrire les staphylocoques, les facteurs de virulence et les maladies de S. aureus, les espèces à coagulase négative, et la prise en charge du SASM et du SARM.
+= Cours 7 : Coques Gram positif (Staphylococcus)
+# Coques Gram positif : premiers indices
+- Coques Gram positif, **non sporulées**, **immobiles**.
+- **Staphylocoques** : **amas** en grappe de raisin ; **catalase positive**.
+- **Streptocoques et entérocoques** : en paires ou en **chaînettes** ; **catalase négative**.
+- La morphologie seule ne pose jamais le diagnostic : l'espèce exige d'autres tests.
+# Habitat et espèces
+- Vivent sur la **peau et les muqueuses** ; le **portage nasal** de S. aureus est souvent asymptomatique.
+- **S. aureus** : infections suppurées (formant du pus), infections invasives, syndromes toxiniques.
+- **S. epidermidis** et autres **staphylocoques à coagulase négative (SCN ; CoNS)** : infections sur **dispositifs** (matériel).
+- **S. saprophyticus** : **cystite** de la jeune femme.
+# S. aureus : virulence
+- **Adhésines** : fixation aux tissus et aux dispositifs.
+- La **capsule** et la **protéine A** (qui fixe le **Fc des IgG**) échappent à l'immunité.
+- **Coagulase** : forme de la **fibrine** ; d'autres enzymes aident l'infection à diffuser.
+- **Biofilm** : protège la communauté, augmente la tolérance aux antibiotiques.
+|! Toxine | Effet |
+| **Toxine α** | Lèse les membranes cellulaires, détruit les tissus |
+| **Toxines exfoliatives** | Clivent l'épiderme superficiel : **impétigo bulleux**, **syndrome d'épidermolyse staphylococcique** (scalded skin) |
+| **Entérotoxines** (préformées dans l'aliment) | **Intoxication alimentaire** : début rapide, vomissements |
+| **TSST-1** et certaines entérotoxines | **Superantigènes** : syndrome de choc toxique (suivi d'une desquamation des mains et des pieds) |
+# Infections de la peau et des tissus mous
+- **Folliculite** : un follicule pileux. **Furoncle** : plus profond, avec un abcès. **Anthrax** (carbuncle) : plusieurs furoncles confluents.
+- **Impétigo** : S. aureus et/ou S. pyogenes ; la forme **bulleuse** vient des toxines staphylococciques.
+- Le pus doit souvent être **drainé** ; les antibiotiques dépendent de la gravité et du patient.
+# Infections invasives
+- **Bactériémie, endocardite, pneumonie, ostéomyélite, arthrite septique**.
+- Porte d'entrée cutanée, **cathéter** ou autre dispositif.
+- S. aureus dans une **hémoculture** exige toujours un bilan rapide : hémocultures répétées, **échocardiographie**, recherche de foyers à distance.
+# Diagnostic
+- Prélever le foyer : pus ou tissu, hémocultures, liquides stériles, prélèvements respiratoires.
+- Coloration de Gram et **catalase** d'abord ; **coagulase positive** oriente vers **S. aureus** ; confirmer par des méthodes validées comme le **MALDI-TOF**.
+- L'**antibiogramme** guide le traitement ; la résistance à la méticilline est dépistée avec la **céfoxitine** ; les tests de la **PLP2a** (PBP2a) ou du gène **mec** la confirment.
+# SASM et SARM
+- **SASM** (MSSA, sensible à la méticilline) : **oxacilline** ou **céfazoline** en cas d'infection invasive.
+- **SARM** (MRSA) : une **protéine de liaison à la pénicilline modifiée (PLP2a)** rend inutiles la plupart des β-lactamines ; le médicament dépend du site (bactériémie ou pneumonie) et de la sensibilité.
+- Toujours : **contrôle de la source**, surveillance, adaptation.
+# Les staphylocoques à coagulase négative
+- **S. epidermidis, S. haemolyticus** : cathéters, prothèses, implants.
+- **S. lugdunensis** : infections agressives, **endocardite**, bien qu'à coagulase négative.
+- **S. saprophyticus** : infections urinaires de la jeune femme.
+- Un isolat peut être un **contaminant** ou une vraie infection.
+? Quel test enzymatique sépare les staphylocoques des streptocoques ? = La catalase : positive chez les staphylocoques, négative chez les streptocoques et les entérocoques.
+? Quel test identifie S. aureus parmi les staphylocoques ? = La coagulase (positive chez S. aureus).
+? Comment la protéine A protège-t-elle S. aureus ? = Elle fixe la région Fc des IgG, bloquant l'opsonisation.
+? Quelle toxine cause le syndrome d'épidermolyse staphylococcique ? = Les toxines exfoliatives, qui clivent l'épiderme superficiel.
+? Pourquoi l'intoxication alimentaire staphylococcique commence-t-elle si vite ? = L'entérotoxine est déjà formée dans l'aliment.
+? Qu'est-ce qu'un anthrax staphylococcique (carbuncle) ? = Plusieurs furoncles reliés entre eux, avec une atteinte tissulaire plus étendue.
+? Que doit-il suivre une hémoculture positive à S. aureus ? = Un bilan rapide : hémocultures répétées, échocardiographie et recherche de la source et de foyers à distance.
+? Qu'est-ce qui cause la résistance à la méticilline du SARM ? = Une protéine de liaison à la pénicilline modifiée (PLP2a, codée par le gène mec).
+? Quel disque d'antibiotique sert à dépister la résistance à la méticilline ? = La céfoxitine.
+? Quel staphylocoque à coagulase négative cause des endocardites agressives ? = S. lugdunensis.
+? Quel staphylocoque cause la cystite de la jeune femme ? = S. saprophyticus.
+! La toxine du syndrome de choc toxique (TSST-1) agit comme : = Un superantigène | Une toxine formant des pores | Une toxine exfoliative | Une endotoxine = Elle active de nombreux lymphocytes T de façon non spécifique.
+! Les infections à S. epidermidis sont typiquement liées : = Aux cathéters et aux implants | Aux aliments | Aux rapports sexuels | Aux morsures d'animaux = Le biofilm sur les dispositifs est le facteur clé.
+! Quel médicament est souvent utilisé pour une infection invasive à SASM ? = La céfazoline | La vancomycine seule | La colistine | Le métronidazole = L'oxacilline ou la céfazoline, quand elles conviennent au patient.
+! Un furoncle est : = Une infection profonde du follicule avec un abcès | Une infection superficielle du follicule | Plusieurs abcès confluents | Une infection cutanée bulleuse = La folliculite est superficielle ; l'anthrax réunit plusieurs furoncles.
+! La coagulase favorise : = La formation de fibrine | La lyse des hématies | Le clivage des IgA | La sporulation = La fibrine circonscrit l'infection.
+
+@ bacstrep | Streptocoques et pneumocoque
+> Classer les streptocoques selon l'hémolyse et le groupe de Lancefield, et décrire S. pyogenes, S. agalactiae, le groupe viridans et S. pneumoniae.
+= Cours 7 : Coques Gram positif (Streptococcus)
+# Classification
+- Coques Gram positif, **catalase négative**, en paires ou en chaînettes.
+- L'**hémolyse** sur gélose au sang (blood agar) donne le premier indice.
+- Groupes de **Lancefield** : antigènes de groupe de la paroi. **Groupe A** = S. pyogenes ; **groupe B** = S. agalactiae. Les pneumocoques et les streptocoques viridans sont habituellement hors groupe.
+|! Hémolyse | Aspect | Exemples |
+| **α** | Zone **verte** (hémoglobine modifiée) | S. pneumoniae, la plupart des streptocoques viridans |
+| **β** | Zone **claire** (hématies lysées) | S. pyogenes, S. agalactiae |
+| **γ** (aucune) | Milieu inchangé | Certains streptocoques, entérocoques |
+# S. pyogenes (groupe A) : virulence
+- Habituellement **β-hémolytique**. La **protéine M** et la **capsule** résistent à la phagocytose.
+- Les **streptolysines O et S** lèsent les cellules ; des anticorps **antistreptolysine O (ASLO)** suivent.
+- Les **exotoxines pyrogènes** sont des **superantigènes** : **scarlatine** et **choc toxique streptococcique**.
+- Les **DNases** et la **streptokinase** aident la diffusion.
+# S. pyogenes : maladies
+- **Pharyngite** (angine) : mal de gorge, fièvre, amygdales inflammatoires, adénopathies cervicales. Les symptômes seuls ne prouvent pas la cause.
+- **Scarlatine** : éruption (toxines érythrogènes), **langue framboisée** (strawberry tongue).
+- **Peau** : impétigo (pyodermite), **érysipèle**, cellulite.
+- **Invasives** : **fasciite nécrosante**, bactériémie, choc toxique.
+- Diagnostic de la pharyngite : **test antigénique rapide**, culture et/ou test moléculaire. Chez l'enfant de **3 ans ou plus**, le CDC conseille de confirmer un test rapide **négatif** par une **culture**.
+- Les **ASLO** et les **anti-DNase B** montrent une infection passée quand on suspecte des complications.
+- La **pénicilline** reste le traitement de première intention de la pharyngite confirmée.
+# S. agalactiae (groupe B, SGB ; GBS)
+- Colonise l'intestin et l'appareil génital sans symptômes ; passe au bébé lors de l'accouchement.
+- Nouveau-nés : **sepsis, pneumonie, méningite**. Aussi les adultes fragiles.
+- **Dépistage** : prélèvement vaginal et rectal ; en **Roumanie à 34 à 37+6 semaines** de grossesse.
+- **Antibioprophylaxie per-partum** quand elle est indiquée.
+# Streptocoques viridans et autres
+|! Groupe | Vit dans | Intérêt clinique |
+| **Mitis et sanguinis** | Bouche | Bactériémie, **endocardite** |
+| **Mutans** | Biofilm dentaire | **Caries** |
+| **Anginosus** | Bouche et muqueuses | **Abcès**, infections profondes |
+| **S. gallolyticus** | Intestin | Bactériémie, endocardite : explorer le **côlon** (bilan colorectal) |
+# Streptococcus pneumoniae
+- **Diplocoques Gram positif lancéolés**, **α-hémolytiques** ; colonise le **rhinopharynx**.
+- **Capsule** = principal facteur de virulence (nombreux sérotypes) ; la **pneumolysine** lèse les cellules ; l'**IgA protéase** aide la colonisation.
+- **Pneumonie, otite, sinusite**, bactériémie, **méningite**.
+- Diagnostic : culture, tests moléculaires et antigéniques. La sensibilité aux β-lactamines se lit sur la **CMI** (MIC), avec des critères distincts pour la **méningite**.
+- Les vaccins **conjugués** et **polysaccharidiques** protègent contre les sérotypes qu'ils contiennent.
+? Quel streptocoque est du groupe A, et lequel du groupe B ? = Groupe A : S. pyogenes ; groupe B : S. agalactiae.
+? À quoi ressemble l'hémolyse α ? = Une zone verte autour des colonies, due à l'hémoglobine modifiée.
+? Quelles protéines de S. pyogenes résistent à la phagocytose ? = La protéine M (et la capsule).
+? Quels anticorps montrent une infection passée à S. pyogenes ? = Les antistreptolysines O (ASLO) et les anti-DNase B.
+? Qu'est-ce qui cause l'éruption de la scarlatine ? = Les exotoxines pyrogènes (érythrogènes), qui sont des superantigènes.
+? Quand faut-il confirmer par culture un test rapide streptococcique négatif ? = Chez l'enfant symptomatique de 3 ans ou plus (CDC).
+? Quelles infections le streptocoque du groupe B cause-t-il chez le nouveau-né ? = Sepsis, pneumonie et méningite.
+? Quand dépiste-t-on le SGB chez la femme enceinte en Roumanie ? = À 34 à 37+6 semaines, par un prélèvement vaginal et rectal.
+? Pourquoi faut-il explorer le côlon d'un patient avec une bactériémie à S. gallolyticus ? = Elle est associée aux maladies colorectales (tumeurs).
+? Quel est le principal facteur de virulence de S. pneumoniae ? = Sa capsule polysaccharidique.
+? Que cause le groupe mutans ? = Les caries dentaires.
+! Une zone claire d'hémolyse autour des colonies est : = Une hémolyse β | Une hémolyse α | Une hémolyse γ | Une hémolyse à double zone = S. pyogenes et S. agalactiae sont β-hémolytiques.
+! Des diplocoques lancéolés α-hémolytiques évoquent : = S. pneumoniae | S. pyogenes | S. aureus | Neisseria meningitidis = Les pneumocoques colonisent le rhinopharynx.
+! La fasciite nécrosante est classiquement causée par : = S. pyogenes | S. agalactiae | S. mutans | S. epidermidis = C'est une maladie invasive du groupe A.
+! Le groupe anginosus est connu pour : = Les abcès | Les caries | La méningite néonatale | La scarlatine = Infections profondes et abcès.
+! Traitement de première intention de la pharyngite streptococcique confirmée : = Pénicilline | Vancomycine | Gentamicine | Colistine = S. pyogenes reste sensible à la pénicilline.
+
+@ bacentero | Entérocoques et comparaison des coques Gram positif
+> Décrire les entérocoques et leur résistance, et comparer les groupes de coques Gram positif.
+= Cours 7 : Coques Gram positif (Enterococcus)
+# Enterococcus faecalis et E. faecium
+- Un genre distinct de Streptococcus ; fait partie du microbiote **intestinal**.
+- Infections **urinaires** et **intra-abdominales**, bactériémie, **endocardite**, souvent **associées aux soins**.
+- **Résistance naturelle aux céphalosporines**.
+- **E. faecium** est habituellement plus résistant ; il existe des **ERV** (VRE, entérocoques résistants à la vancomycine).
+# Traitement
+- Traiter l'infection, pas la **colonisation**.
+- **Endocardite à E. faecalis** : **ampicilline + ceftriaxone** en synergie (pas pour E. faecium, ni pour toutes les infections).
+- La **résistance de haut niveau aux aminosides** supprime la synergie. Les ERV demandent un avis spécialisé.
+# Comparaison
+|! Groupe | Premiers tests | Problème principal |
+| Staphylococcus | **Catalase +** ; coagulase, espèce | Abcès, infection invasive, dispositifs |
+| Streptococcus | **Catalase −** ; hémolyse, tests spécifiques | Pharyngite, infection invasive, séquelles immunitaires |
+| S. pneumoniae | **Hémolyse α** ; identification de confirmation | Infection respiratoire, méningite |
+| Enterococcus | Habituellement catalase − ; identification et antibiogramme | Infection hospitalière, résistance |
+# Prévention et usage des antibiotiques
+- **Hygiène des mains**, soins des plaies, **technique aseptique**.
+- Justifier et entretenir les **dispositifs invasifs** ; drainer les foyers et retirer les biofilms (**contrôle de la source**).
+- **Dépistage ciblé du SARM** et décolonisation ; **prophylaxie du SGB** ; **vaccination antipneumococcique**.
+- Choisir l'antibiotique selon le syndrome et le patient, puis l'adapter à l'identification et à l'antibiogramme.
+? À quelle classe d'antibiotiques les entérocoques sont-ils naturellement résistants ? = Les céphalosporines.
+? Quelle espèce d'entérocoque a habituellement le profil de résistance le plus difficile ? = E. faecium (des ERV peuvent apparaître).
+? Quelle association est synergique dans l'endocardite à E. faecalis ? = Ampicilline plus ceftriaxone.
+? Qu'est-ce qui supprime la synergie des aminosides contre les entérocoques ? = La résistance de haut niveau aux aminosides.
+? Faut-il traiter des entérocoques isolés sans signe d'infection ? = Non : la colonisation seule ne demande pas d'antibiotiques.
+! Que signifie ERV (VRE) ? = Entérocoques résistants à la vancomycine | Enzyme à résistance variable | Escherichia très résistant | Entérocoques résistants aux viridans = Vus surtout avec E. faecium.
+! La synergie ampicilline plus ceftriaxone agit contre : = E. faecalis | E. faecium | Le SARM | S. pneumoniae = Elle n'est pas efficace contre E. faecium.
+! Où vivent normalement les entérocoques ? = Dans l'intestin | Sur la peau | Dans le rhinopharynx | Dans le vagin seulement = Ils font partie du microbiote intestinal.
+
+@ bacenterob | Enterobacteriaceae et E. coli
+> Donner les caractères généraux et la taxonomie des Enterobacterales, leurs facteurs de virulence et leurs maladies, et les pathovars d'E. coli.
+= Cours : Enterobacteriaceae
+# Caractères généraux
+- **Bacilles Gram négatif**, non sporulés, surtout **anaérobies facultatifs**.
+- **Fermentent le glucose**, **réduisent** habituellement **les nitrates** en nitrites, surtout **oxydase négative**.
+- La fermentation du lactose, la mobilité et d'autres tests séparent genres et espèces.
+# Habitat et transmission
+- Intestin de l'homme et des animaux, souvent inoffensifs ; aussi eau, sol, plantes, aliments et **surfaces humides de l'hôpital**.
+- Les pathogènes entériques se transmettent par voie **féco-orale** ; les infections opportunistes viennent souvent de la flore **propre** du patient.
+# Taxonomie (ordre des Enterobacterales)
+|! Famille | Genres |
+| **Enterobacteriaceae** | Escherichia, Salmonella, Shigella, Klebsiella, Enterobacter, Citrobacter |
+| **Yersiniaceae** | Yersinia, Serratia |
+| **Morganellaceae** | Proteus, Morganella, Providencia |
+- **Aeromonas** appartient aux **Aeromonadaceae**, hors des Enterobacterales.
+# Facteurs de virulence
+- **Adhésines et fimbriae** ; certaines envahissent les cellules intestinales.
+- Les **capsules** résistent aux défenses de l'hôte ; les **sidérophores** captent le fer.
+- **Entérotoxines**, **toxines de Shiga** (selon la souche) ; le **lipide A** du LPS entraîne l'inflammation.
+# Maladies
+- **Intestinales** : diarrhée aqueuse, diarrhée inflammatoire, **dysenterie**, **fièvre entérique**.
+- **Extra-intestinales** : **infection urinaire**, pneumonie, infection intra-abdominale et de plaie, bactériémie, sepsis.
+- Un isolat d'un site non stérile peut être une **colonisation** : juger ensemble le prélèvement, les symptômes et les résultats.
+# Escherichia coli
+- **Commensal** intestinal courant ; habituellement **lactose positif**, **indole positif**, oxydase négative.
+- Extra-intestinal : souches **uropathogènes** (infection urinaire), bactériémie, **méningite néonatale** (souches **K1**).
+- Les **pathovars** diarrhéiques demandent des tests spécifiques de virulence.
+|! Pathovar | Mécanisme | Maladie |
+| **EPEC** (entéropathogène) | **Intimine** : lésions d'attachement-effacement, **perte des microvillosités** ; l'EPEC typique a des pili en faisceaux | Diarrhée aqueuse du **nourrisson** |
+| **ETEC** (entérotoxinogène) | Facteurs de colonisation ; **toxine thermolabile ↑ AMPc**, **toxine thermostable ↑ GMPc** ; pas d'invasion | **Diarrhée du voyageur**, enfants en zone d'endémie |
+| **EAEC** (entéroagrégatif) | Adhésion agrégative : aspect en **briques empilées** ; biofilm, toxines | Diarrhée aqueuse aiguë ou **persistante** |
+| **STEC / EHEC** (producteur de shigatoxine) | Les **toxines de Shiga Stx1, Stx2** lèsent l'endothélium | **Diarrhée sanglante**, crampes, **syndrome hémolytique et urémique (SHU ; HUS)** ; O157:H7 et non-O157 |
+| **EIEC** (entéroinvasif) | **Envahit les cellules coliques**, comme Shigella | Diarrhée inflammatoire, parfois sanglante, fièvre |
+| **DAEC** (à adhésion diffuse) | Adhésion diffuse | Diarrhée aqueuse de l'enfant |
+- Diagnostic des STEC : détecter la **toxine de Shiga** ou les **gènes stx**, pas seulement O157.
+- EIEC et Shigella sont difficiles à distinguer par la biochimie de routine.
+? Citez les quatre caractères biochimiques généraux des Enterobacteriaceae. = Fermentent le glucose, réduisent les nitrates en nitrites, surtout oxydase négative, anaérobies facultatifs.
+? À quelle famille appartiennent Proteus, Morganella et Providencia ? = Aux Morganellaceae.
+? À quelle famille appartiennent Yersinia et Serratia ? = Aux Yersiniaceae.
+? Aeromonas fait-il partie des Enterobacterales ? = Non : il appartient aux Aeromonadaceae.
+? Quelles souches d'E. coli causent la méningite néonatale ? = Les souches K1.
+? Comment les toxines des ETEC causent-elles la diarrhée ? = La toxine thermolabile augmente l'AMPc, la thermostable augmente le GMPc : sécrétion d'eau et de sel sans invasion.
+? Quelle lésion fait l'EPEC ? = Des lésions d'attachement-effacement par l'intimine, avec perte des microvillosités.
+? Quel pathovar donne un aspect en briques empilées ? = E. coli entéroagrégatif (EAEC).
+? Quelle complication rend les STEC/EHEC dangereux ? = Le syndrome hémolytique et urémique (SHU).
+? Comment détecte-t-on les STEC au laboratoire ? = En détectant la toxine de Shiga ou les gènes stx (sérotypes O157:H7 et non-O157).
+? Quel pathovar d'E. coli se comporte comme Shigella ? = E. coli entéroinvasif (EIEC).
+! La diarrhée du voyageur est classiquement causée par : = Les ETEC | Les EHEC | Les EIEC | Les EPEC = Leurs toxines causent une diarrhée aqueuse.
+! Une diarrhée sanglante suivie d'un syndrome hémolytique et urémique évoque : = E. coli producteur de shigatoxine | E. coli entéropathogène | E. coli entéroagrégatif | E. coli à adhésion diffuse = Les toxines de Shiga lèsent l'endothélium.
+! La plupart des Enterobacteriaceae sont : = Oxydase négative | Oxydase positive | Aérobies strictes | Sporulées = Des bacilles Gram négatif oxydase positive évoquent Pseudomonas, Vibrio ou Aeromonas.
+! Les pathogènes entériques se transmettent surtout par : = La voie féco-orale | La voie respiratoire | La voie sexuelle | La voie sanguine = Aliments et eau contaminés, ou de personne à personne.
+
+@ bacsalm | Salmonella, Shigella et Yersinia
+> Décrire les caractères, les maladies et le diagnostic de Salmonella, Shigella et des Yersinia entériques.
+= Cours : Enterobacteriaceae
+# Salmonella
+- Bacilles Gram négatif ; la plupart sont **mobiles**, **lactose négatif** et **producteurs d'H₂S**.
+- Sérovars **non typhiques** (**Enteritidis**, **Typhimurium**) : réservoir **animal** et aliments contaminés.
+- Sérovars **typhiques** (**Typhi**, **Paratyphi**) : réservoir **humain** ; fièvre entérique.
+# Salmonellose non typhique
+- Aliments, eau, contact avec des animaux, transmission féco-orale.
+- **Diarrhée** aiguë, fièvre, crampes, nausées ; habituellement **spontanément résolutive**.
+- Coproculture ou test moléculaire ; **hémoculture** si une forme invasive est suspectée. La culture permet l'antibiogramme et le typage.
+# Fièvres typhoïde et paratyphoïdes
+- Transmission féco-orale par les aliments et l'eau.
+- **Fièvre prolongée**, céphalées, signes abdominaux ; formes graves : **hémorragie ou perforation intestinale**.
+- L'**hémoculture** est le principal test diagnostique. La **réaction de Widal** n'est pas assez spécifique pour une confirmation de routine.
+# Shigella
+- Bacilles Gram négatif **immobiles** ; **lactose négatif**, **H₂S négatif** (S. sonnei peut fermenter le lactose tardivement).
+- Espèces : **S. dysenteriae, S. flexneri, S. boydii, S. sonnei**.
+- Réservoir **humain** et **dose infectante très faible** : transmission interhumaine facile.
+- **Shigellose** : diarrhée aqueuse ou sanglante, crampes, fièvre, **ténesme** ; invasion et inflammation du **côlon**. S. dysenteriae type 1 produit la **toxine de Shiga**.
+- Coproculture et/ou tests moléculaires ; conserver l'isolat pour l'antibiogramme et la santé publique.
+# Yersinia enterocolitica et Y. pseudotuberculosis
+- **Coccobacilles** Gram négatif, **uréase positive** ; réservoirs animaux, **porc**.
+- Entérocolite, fièvre, douleur abdominale ; l'**adénite mésentérique peut simuler une appendicite**.
+- Prévenir le laboratoire ; **gélose CIN**, culture, tests moléculaires.
+|!  | Salmonella | Shigella |
+| Mobilité | **Mobile** | **Immobile** |
+| H₂S | **Positif** | **Négatif** |
+| Lactose | Négatif | Négatif (S. sonnei tardivement) |
+| Réservoir | Animaux (non typhiques) ; homme (Typhi) | Homme |
+| Dose infectante | Plus élevée | **Très faible** |
+$ Diagnostic de la fièvre typhoïde | la réaction de Widal manque de spécificité et n'est pas recommandée pour la confirmation de routine | Conforme aux recommandations actuelles : l'hémoculture (et la culture de moelle osseuse) confirment la typhoïde. Des manuels plus anciens décrivent encore le Widal.
+? Quels sérovars de Salmonella causent la fièvre entérique ? = Typhi et Paratyphi (réservoir humain).
+? Quel est le principal test de la fièvre typhoïde ? = L'hémoculture.
+? Pourquoi la réaction de Widal n'est-elle pas recommandée ? = Elle manque de spécificité.
+? Citez deux complications graves de la fièvre typhoïde. = L'hémorragie et la perforation intestinales.
+? Citez les quatre espèces de Shigella. = S. dysenteriae, S. flexneri, S. boydii et S. sonnei.
+? Pourquoi Shigella se transmet-elle si facilement entre personnes ? = Réservoir humain et dose infectante très faible.
+? Quelle Shigella produit la toxine de Shiga ? = S. dysenteriae type 1.
+? Quelle infection à Yersinia peut simuler une appendicite ? = L'adénite mésentérique due à Y. enterocolitica ou Y. pseudotuberculosis.
+? Quel milieu utilise-t-on pour Yersinia ? = La gélose CIN.
+! Un bacille mobile, H₂S positif, lactose négatif isolé des selles est très probablement : = Salmonella | Shigella | E. coli | Klebsiella = Shigella est immobile et H₂S négatif.
+! Un ténesme et une diarrhée sanglante par invasion colique évoquent : = Une shigellose | Le choléra | La fièvre typhoïde | Une intoxication alimentaire staphylococcique = Shigella envahit le côlon.
+! Quel aliment est une source reconnue de Yersinia entériques ? = Le porc | Le riz | Seulement les œufs | Seulement les fruits de mer = Réservoirs animaux, notamment le porc.
+! Salmonella Enteritidis est un : = Sérovar non typhique | Sérovar typhique | Espèce de Shigella | Espèce de Yersinia = Enteritidis et Typhimurium sont des sérovars alimentaires courants.
+
+@ backlebs | Klebsiella, Enterobacter, Proteus et autres opportunistes
+> Décrire les Enterobacterales opportunistes et Aeromonas, leurs mécanismes de résistance (BLSE, carbapénémases, AmpC) et la prévention des infections hospitalières.
+= Cours : Enterobacteriaceae
+# Enterobacterales associées aux soins
+- **Klebsiella, Enterobacter, E. coli, Serratia, Citrobacter**.
+- Risques : **dispositifs**, soins intensifs, antibiotiques antérieurs, immunosuppression, séjour prolongé.
+- Pneumonie, infection urinaire, infection du site opératoire, bactériémie ; les souches résistantes causent des **épidémies**.
+# Klebsiella
+- Bacilles Gram négatif **capsulés, immobiles** ; K. pneumoniae et K. oxytoca fermentent le **lactose**.
+- Grandes colonies **muqueuses**.
+- Colonise l'intestin et parfois les voies aériennes supérieures.
+- **K. pneumoniae** : pneumonie, infection urinaire, bactériémie, infection de plaie, infection néonatale. Des **crachats épais et sanglants (« gelée de groseille »)** peuvent survenir mais ne sont ni fréquents ni diagnostiques.
+- Souches **hypervirulentes** : **abcès du foie** et infection métastatique ; peuvent aussi être résistantes.
+# La résistance
+- **BLSE** (ESBL, β-lactamases à spectre étendu) : détruisent de nombreuses pénicillines et les **céphalosporines à spectre étendu**.
+- **Carbapénémases** : **KPC, NDM, VIM, IMP, de type OXA-48** ; d'autres mécanismes causent aussi une résistance aux carbapénèmes.
+- Antibiogramme standardisé ; caractériser les producteurs suspects de carbapénémase ; hygiène hospitalière.
+- **AmpC inductible** : **complexe Enterobacter cloacae**, **Klebsiella aerogenes** (anciennement Enterobacter aerogenes), **Citrobacter freundii** : la résistance peut **apparaître pendant le traitement** même si le premier résultat était sensible.
+# Enterobacter
+- Bacilles **mobiles** ; fermentation du lactose variable.
+- Infection urinaire, infection respiratoire, bactériémie, infections hospitalières ; la colonisation intestinale et hospitalière précède l'infection.
+# Citrobacter
+- **Complexe C. freundii** : infections urinaires, intra-abdominales, du sang ; risque d'**AmpC** ; peut produire de l'**H₂S**.
+- **C. koseri** : **méningite et abcès cérébral du nouveau-né** ; habituellement pas d'H₂S.
+- Fermentation du lactose **retardée** ou variable ; l'utilisation du **citrate** aide.
+# Serratia marcescens
+- **Mobile** ; fermentation du lactose absente ou tardive.
+- Certaines souches font le pigment rouge **prodigiosine** (mieux à basse température) ; beaucoup de souches cliniques sont incolores.
+- Eau et lieux humides, matériel hospitalier contaminé.
+- Infection urinaire, pneumonie, bactériémie, **sepsis néonatal**, rarement endocardite ; nouveau-nés, immunodéprimés, cathéters. Résistance naturelle et acquise.
+# Proteus, Morganella, Providencia
+- **Proteus** : mobile, **uréase positive**, lactose négatif ; **envahissement en nappe** (swarming) sur gélose non sélective. **P. mirabilis indole négatif**, **P. vulgaris indole positif**. L'uréase **alcalinise l'urine** : **calculs de struvite**, incrustation des sondes ; infection urinaire compliquée.
+- **Morganella morganii** : mobile, indole positif, uréase positive, ne fermente pas le lactose ; infections urinaires, de plaies et du sang.
+- **Providencia** (P. stuartii, P. rettgeri) : **sondes urinaires au long cours**, biofilm, multirésistance.
+# Aeromonas
+- **Aeromonadaceae**, pas Enterobacterales ; **eau douce**.
+- Bacilles **oxydase positive**, fermentant le glucose, surtout mobiles : A. hydrophila, A. caviae, A. veronii.
+- Diarrhée ; **infection de plaie après exposition à l'eau** ; bactériémie en cas de maladie du foie ou d'immunosuppression.
+# Prévenir l'infection hospitalière
+- Transmission par les **mains**, le matériel et l'environnement ; cathéters et ventilateurs augmentent le risque.
+- **Hygiène des mains**, ensembles de mesures pour les dispositifs (bundles), nettoyage, hygiène hospitalière.
+- **Bon usage des antibiotiques** (stewardship) : distinguer colonisation et infection avant de traiter.
+? À quoi ressemblent les colonies de Klebsiella, et pourquoi ? = Grandes et muqueuses, à cause de l'épaisse capsule polysaccharidique.
+? Quelle infection est typique de K. pneumoniae hypervirulent ? = L'abcès du foie avec dissémination métastatique.
+? Que détruisent les BLSE ? = De nombreuses pénicillines et les céphalosporines à spectre étendu.
+? Citez les principales familles de carbapénémases. = KPC, NDM, VIM, IMP et de type OXA-48.
+? Quelles bactéries portent une AmpC inductible, et pourquoi est-ce important ? = Le complexe Enterobacter cloacae, Klebsiella aerogenes, Citrobacter freundii : une résistance peut émerger pendant un traitement par β-lactamine.
+? Comment s'appelait autrefois Klebsiella aerogenes ? = Enterobacter aerogenes.
+? Quel Citrobacter cause la méningite et l'abcès cérébral du nouveau-né ? = C. koseri.
+? Quel pigment Serratia marcescens peut-elle produire ? = La prodigiosine, un pigment rouge.
+? Comment Proteus cause-t-il des calculs rénaux ? = Son uréase transforme l'urée en ammoniac, alcalinisant l'urine : des calculs de struvite se forment.
+? En quoi P. mirabilis et P. vulgaris diffèrent-ils au test de l'indole ? = P. mirabilis est indole négatif ; P. vulgaris est indole positif.
+? Quelles infections à Providencia sont typiques ? = Les infections urinaires compliquées chez les patients porteurs d'une sonde urinaire au long cours.
+? En quoi Aeromonas diffère-t-il des Enterobacterales au test de l'oxydase ? = Aeromonas est oxydase positive.
+! L'envahissement en nappe sur gélose est typique de : = Proteus | Klebsiella | Shigella | Serratia = Proteus s'étend par vagues sur la gélose non sélective.
+! Un bacille capsulé, immobile, lactose positif, à colonies muqueuses est : = Klebsiella pneumoniae | Proteus mirabilis | Serratia marcescens | Salmonella Typhi = La capsule rend les colonies muqueuses.
+! Quelle famille d'enzymes peut faire apparaître une résistance pendant un traitement par certaines β-lactamines ? = L'AmpC inductible | Les BLSE | Les KPC | La pénicillinase de S. aureus = Enterobacter cloacae et K. aerogenes la portent.
+! Une infection grave de plaie après une blessure en eau douce évoque : = Aeromonas | Shigella | Yersinia | Morganella = Aeromonas vit en eau douce.
+! Quel genre est associé aux calculs de struvite ? = Proteus | Klebsiella | Citrobacter | Serratia = L'uréase alcalinise l'urine.
+
+@ bacgono | Neisseria gonorrhoeae
+> Décrire le gonocoque, ses facteurs de virulence, la maladie chez l'homme, la femme et le nouveau-né, son épidémiologie et son traitement.
+= Cours : Le genre Neisseria
+# Le genre
+- **Neisseria gonorrhoeae** et **N. meningitidis** ; genres apparentés Moraxella, Kingella, Acinetobacter.
+- **Diplocoques Gram négatif** (en grain de café), **oxydase positive**, aérobies, exigeants.
+# Transmission
+- Contact **sexuel**.
+- **Nouveau-nés** lors de l'accouchement : **ophtalmie néonatale** (conjonctivite purulente).
+# Facteurs de virulence
+- **Pili** : fixation aux cellules muqueuses et résistance à la phagocytose. Les souches piliées sont virulentes ; les non piliées ne le sont pas.
+- **Lipooligosaccharide (LOS)** : activité d'endotoxine.
+- **Protéines de la membrane externe** : la **porine** (Por) aide à envahir les cellules épithéliales ; protéines **Opa**.
+- **IgA protéase** : clive les IgA sécrétoires, qui bloqueraient la fixation.
+- Résistance : **β-lactamase plasmidique** ; modifications **chromosomiques** de la perméabilité (pénicillines, tétracycline, érythromycine, aminosides).
+# La maladie chez la femme et chez l'homme
+|!  | Femme | Homme |
+| Risque après une exposition | **50–60 %** | **35 %** |
+| Symptômes | Souvent **asymptomatique** ou atypique | Le plus souvent **symptomatique** (95 % aigu) |
+| Site principal | **Col utérin** (cervicite) ; vagin, urètre, rectum | **Urètre** : écoulement purulent, **dysurie** après **2–5 jours** |
+| Complications | Infection ascendante dans **10–20 %** : salpingite, abcès tubo-ovarien, **MIP** (PID, maladie inflammatoire pelvienne) → infertilité, grossesse extra-utérine | Rares : épididymite, prostatite, abcès périurétral |
+| Dissémination | Plus fréquente (**1–3 %**) | Très rare |
+- Les **femmes asymptomatiques** sont le principal **réservoir**.
+- **Infection gonococcique disséminée (IGD ; DGI)** : bactériémie avec pétéchies, **pustules sur les membres**, arthralgies, **ténosynovite**, **arthrite septique** ; rarement hépatite, endocardite, méningite.
+- Chez l'homme, les principales causes d'urétrite sont **N. gonorrhoeae** et **Chlamydia trachomatis**.
+# Épidémiologie
+- Fortement **sous-déclarée** ; **homme seulement**.
+- **Pas d'immunité durable** : les réinfections sont fréquentes (variation antigénique).
+- Le **déficit en fractions terminales du complément** augmente le risque de forme disséminée.
+# Traitement et prévention
+- **La pénicilline n'est plus utilisée** : CMI en hausse, β-lactamase plasmidique, résistance chromosomique.
+- Infection non compliquée (cours) : **ceftriaxone**, céfixime ou une fluoroquinolone, plus doxycycline ou érythromycine pour une possible **Chlamydia**.
+- Nouveau-nés : prophylaxie oculaire (nitrate d'argent 1 %, tétracycline 1 %, pommade d'érythromycine 0,5 %) ; l'ophtalmie néonatale se traite par **ceftriaxone**.
+- Éducation, détection précoce, **dépistage des partenaires**, **préservatifs**.
+% Risque d'infection après une exposition | femme 50–60 %, homme 35 %
+% Incubation chez l'homme | 2–5 jours
+% Infection ascendante chez la femme | 10–20 %
+% Infection disséminée | 1–3 %
+$ Traitement de la gonococcie non compliquée | ceftriaxone, céfixime ou une fluoroquinolone, avec doxycycline ou érythromycine pour Chlamydia | Recommandations actuelles du CDC et européennes : une dose unique de ceftriaxone ; les fluoroquinolones ne sont plus recommandées car la résistance est répandue, et le céfixime seulement en alternative. Vérifiez quelle réponse l'examen attend.
+$ Prophylaxie oculaire du nouveau-né | nitrate d'argent 1 %, tétracycline 1 % ou érythromycine 0,5 % | Le nitrate d'argent est largement abandonné (conjonctivite chimique) ; la pommade d'érythromycine est le choix habituel.
+? Comment le nouveau-né acquiert-il N. gonorrhoeae, et quelle maladie suit ? = Lors du passage dans la filière génitale ; l'ophtalmie néonatale (conjonctivite purulente).
+? Quel est le rôle des pili du gonocoque ? = La fixation aux cellules muqueuses et la résistance à la phagocytose ; les souches non piliées ne sont pas virulentes.
+? Que fait l'IgA protéase du gonocoque ? = Elle clive les IgA sécrétoires, qui bloqueraient sinon la fixation à la muqueuse.
+? Pourquoi la gonococcie passe-t-elle souvent inaperçue chez la femme ? = L'infection est souvent asymptomatique ou atypique.
+? Quel est le principal réservoir de la gonococcie ? = Le portage asymptomatique chez la femme.
+? Citez les complications de l'infection gonococcique ascendante chez la femme. = Salpingite, abcès tubo-ovarien et maladie inflammatoire pelvienne, menant à l'infertilité ou à la grossesse extra-utérine.
+? Quels sont les signes de l'infection gonococcique disséminée ? = Pétéchies, pustules sur les membres, arthralgies, ténosynovite et arthrite septique.
+? Pourquoi n'y a-t-il pas d'immunité protectrice après une gonococcie ? = La variation antigénique des souches.
+? Quel déficit immunitaire augmente le risque d'infection neisserienne disséminée ? = Le déficit en fractions terminales du complément.
+? Pourquoi la pénicilline n'est-elle plus utilisée pour la gonococcie ? = CMI en hausse, β-lactamase plasmidique et résistance chromosomique.
+! Quelles sont les deux principales bactéries responsables d'urétrite chez l'homme ? = N. gonorrhoeae et Chlamydia trachomatis | N. gonorrhoeae et E. coli | Chlamydia et S. aureus | Treponema et Mycoplasma = Le traitement couvre aussi Chlamydia.
+! Incubation typique de l'urétrite gonococcique chez l'homme : = 2–5 jours | 2–5 heures | 2–3 semaines | 2–3 mois = Écoulement purulent et dysurie suivent.
+! Le composant du gonocoque à activité d'endotoxine est : = Le lipooligosaccharide | Les pili | Les protéines Opa | La capsule = Les Neisseria ont un LOS plutôt qu'un LPS.
+! L'ophtalmie néonatale se traite par : = Ceftriaxone | Pénicilline G | Nitrate d'argent | Vancomycine = Le nitrate d'argent et les pommades servent à la prévention.
+
+@ bacmening | Neisseria meningitidis
+> Décrire le méningocoque, comment il cause la maladie, son épidémiologie, ses caractères au laboratoire, son traitement et sa prévention.
+= Cours : Le genre Neisseria
+# Vue d'ensemble
+- Petits diplocoques Gram négatif **capsulés** ; **fermentent le glucose et le maltose** ; pas de β-lactamase ; des vaccins existent.
+- Avec S. pneumoniae, la cause la plus fréquente de **méningite communautaire** chez l'adulte sain ; la maladie peut évoluer très vite.
+- Virulence : **IgA1 protéase**, **capsule polysaccharidique**, **adhésines**, endotoxine **LOS** (induit le **TNF-α et l'IL-1**).
+# Pathogénie
+- Transmis par les **sécrétions respiratoires et pharyngées** lors de contacts étroits.
+- Les **pili** se fixent aux **cellules non ciliées du rhinopharynx** ; il peut y rester comme commensal.
+- Il traverse l'épithélium jusqu'au **sang** et s'y multiplie : **sepsis** ; le passage de la **barrière hémato-encéphalique** donne la **méningite**.
+- La **capsule** résiste à la phagocytose ; la toxicité vient de l'**excès de LOS**.
+- Les sérogroupes **A, B, C, Y, W135** causent environ **90 %** des infections.
+# Les maladies
+- **Méningite** ; **méningococcémie** avec ou sans méningite ; méningo-encéphalite ; pneumonie ; arthrite ; urétrite.
+- Sepsis grave : les **pétéchies** confluent en bulles hémorragiques : **purpura fulminans** avec **CIVD** (DIC).
+# Épidémiologie
+- **Homme seulement** ; transmission par aérosols dans les lieux **surpeuplés** : familles, crèches, casernes, prisons.
+- Incidence maximale chez l'enfant de **moins de 5 ans**, surtout de **moins de 1 an** (baisse des anticorps maternels).
+- Portage maximal chez les enfants d'âge scolaire, les jeunes adultes et les groupes défavorisés.
+- Incidence : moins de 1 pour 100 000 par an en Europe et en Amérique du Nord ; jusqu'à environ **1000 pour 100 000** dans la **ceinture africaine de la méningite** (de l'Éthiopie au Sénégal), épidémies tous les **5–10 ans**.
+- Mortalité : **70–90 %** avant les traitements ; **10–15 %** aujourd'hui. Épidémie africaine de 1996–1997 : 300 000 cas (sérogroupe A), 30 000 morts.
+# Immunité
+- Après la colonisation rhinopharyngée, des **anticorps** se forment contre le même sérogroupe.
+- L'**activité bactéricide du complément** est nécessaire pour l'éliminer.
+- Une protection croisée vient de souches apparentées et d'autres genres de la flore.
+# Laboratoire
+- **LCS** : très nombreux (plus de 10⁷ par ml) diplocoques Gram négatif capsulés (faces aplaties) avec des **neutrophiles**.
+- **Gélose chocolat**, **37 °C**, **5 % de CO₂** : colonies lisses, rondes, humides, grises et brillantes ; **oxydase positive** ; acidification du **glucose et du maltose** seulement.
+# Traitement et prévention
+- Cours : **pénicilline** avec traitement de soutien ; la hausse des CMI par modification des PLP est surveillée ; **chloramphénicol** ou **céphalosporines** en alternative.
+- **Chimioprophylaxie** des sujets contacts : **rifampicine** (ou sulfadiazine si sensible).
+- **Vaccin polyvalent A, C, Y, W135**, efficace après 2 ans, en complément de la chimioprophylaxie.
+- Le sérogroupe **B** est peu immunogène (cours : la protection vient naturellement d'antigènes à réaction croisée).
+% Sérogroupes causant environ 90 % des cas | A, B, C, Y, W135
+% Mortalité sans traitement | 70–90 %
+% Mortalité aujourd'hui | 10–15 %
+% Incidence dans la ceinture de la méningite | jusqu'à environ 1000 pour 100 000 par an
+% Bactéries dans le LCS | plus de 10⁷ par ml
+$ Vaccin contre le sérogroupe B | le sérogroupe B est faiblement immunogène ; la protection est acquise naturellement | Des vaccins MenB protéiques (4CMenB, MenB-FHbp) sont autorisés depuis 2013–2014. Les vaccins conjugués MenACWY protègent aussi l'enfant de moins de 2 ans, contrairement à l'ancien vaccin polysaccharidique.
+$ Traitement de première intention de l'infection méningococcique | pénicilline, avec chloramphénicol ou céphalosporines en alternative | Le traitement probabiliste de la méningite est la ceftriaxone ou le céfotaxime ; la pénicilline n'est utilisée qu'une fois la souche reconnue sensible.
+$ Chimioprophylaxie des sujets contacts | rifampicine ou sulfadiazine | Rifampicine, ciprofloxacine (dose unique) ou ceftriaxone (injection unique) ; la sulfadiazine est rarement utilisée à cause des résistances.
+? Quels sucres N. meningitidis fermente-t-il ? = Le glucose et le maltose.
+? Comment le méningocoque se transmet-il ? = Par les sécrétions respiratoires et pharyngées lors de contacts étroits, surtout dans les lieux surpeuplés.
+? Qu'est-ce qui permet au méningocoque de diffuser dans le sang ? = Sa capsule polysaccharidique antiphagocytaire.
+? Quels sérogroupes causent environ 90 % des infections méningococciques ? = A, B, C, Y et W135.
+? Qu'est-ce que le purpura fulminans ? = Des pétéchies confluant en bulles hémorragiques dans le sepsis méningococcique grave, reflet des lésions vasculaires et de la CIVD.
+? Quel groupe d'âge a l'incidence la plus élevée d'infection méningococcique ? = Les enfants de moins de 5 ans, surtout de moins de 1 an.
+? Qu'est-ce que la ceinture africaine de la méningite ? = La zone de l'Éthiopie au Sénégal où le risque est le plus élevé, avec des épidémies tous les 5–10 ans.
+? Que montre la coloration de Gram du LCS dans la méningite à méningocoque ? = De nombreux diplocoques Gram négatif aux faces adjacentes aplaties, avec des neutrophiles.
+? Sur quel milieu et dans quelle atmosphère cultive-t-on N. meningitidis ? = Gélose chocolat à 37 °C sous 5 % de CO₂.
+? Quel médicament sert à la chimioprophylaxie des sujets contacts ? = La rifampicine (la sulfadiazine si sensible, selon le cours).
+! Quel mécanisme immunitaire est nécessaire pour éliminer les méningocoques ? = L'activité bactéricide du complément | Les IgE | Les cellules NK | Les éosinophiles = Le déficit en fractions terminales du complément prédispose aux infections neisseriennes.
+! Le méningocoque se fixe d'abord : = Aux cellules non ciliées du rhinopharynx | À l'épithélium urétral | Aux macrophages alvéolaires | À la muqueuse gastrique = Les pili assurent une colonisation spécifique de récepteurs.
+! La mortalité de l'infection méningococcique systémique est aujourd'hui d'environ : = 10–15 % | 70–90 % | 1 % | 40–50 % = Elle était de 70–90 % avant les traitements.
+! Quel sérogroupe est peu immunogène sous forme polysaccharidique ? = B | A | C | Y = Sa capsule ressemble à des molécules de l'hôte.
+
+@ bacspecimen | Le prélèvement des échantillons
+> Prélever, étiqueter, conserver et transporter correctement les échantillons de microbiologie, site par site.
+= Travaux pratiques : Prélèvement des échantillons pour le laboratoire
+# Éviter les erreurs
+- Les erreurs à chaque étape mènent au **rejet**, à des résultats faux ou à un traitement retardé.
+- Vérifier l'identité du patient avec **au moins deux identifiants**.
+- **Étiqueter immédiatement**, devant le patient : nom complet et numéro d'identification, **date et heure**, type et site du prélèvement, préleveur. Les **codes-barres** réduisent les erreurs.
+# Matériel et volume
+- Vérifier la **date de péremption**, la stérilité et l'intégrité des récipients et des milieux de transport.
+- Microbiologie : récipients **stériles**, milieu de transport si nécessaire. Selles : **Cary-Blair** pour la culture bactérienne, **SAF** pour les parasites. Urine : récipient stérile.
+- Ne pas transvaser les échantillons d'un récipient à l'autre.
+- Prélever le **volume recommandé** (surtout pour les hémocultures).
+# Transport et conservation
+- Fermer hermétiquement ; emballage secondaire étanche ; **UN3373** (Matière biologique, catégorie B) pour l'expédition.
+- **2–8 °C** pour de nombreux échantillons d'urine et de selles si l'analyse est retardée.
+- **Température ambiante** pour les **flacons d'hémoculture**. Ne pas congeler sauf demande.
+- Livrer **dans les 2 heures** idéalement.
+- Consigner chaque étape ; signaler les non-conformités ; norme de qualité **ISO 15189**.
+# Prélèvements respiratoires
+- **Écouvillon de gorge** : amygdales et paroi pharyngée postérieure, en évitant la langue, les dents et les joues.
+- **Écouvillon nasal** : narines antérieures ; sert à dépister le **portage de S. aureus**.
+- **Écouvillon nasopharyngé** : écouvillon souple le long du plancher nasal, **parallèle au palais**, jusqu'au rhinopharynx postérieur ; tourner doucement, retirer.
+- **Crachat** : **toux profonde**, pas de salive ; le **matin** après rinçage de la bouche à l'eau ; envoyer dans les 1–2 heures ou réfrigérer ; peut être **induit** par nébulisation de sérum salé hypertonique.
+- **Liquide pleural** : par thoracentèse, de façon aseptique ; envoyer immédiatement.
+# Œil, oreille et LCS
+- **Œil** : un écouvillon distinct pour **chaque œil** et chaque site ; abaisser la paupière inférieure et écouvillonner la conjonctive, en évitant la cornée et les cils.
+- **Oreille** : écoulement du conduit auditif externe.
+- **LCS** : **ponction lombaire**, aseptique, dans des tubes stériles ; envoyer **immédiatement**.
+# Urine et selles
+- **Urine** : **milieu de jet après toilette** (clean-catch midstream) dans un récipient stérile ; envoyer dans les 1–2 heures ou réfrigérer à 2–8 °C.
+- **Selles** : dans un récipient propre et sec, sans contact avec l'urine ou l'eau des toilettes ; transférer une portion dans le pot.
+# Prélèvements génitaux
+|! Site | Indications | Prélèvement |
+| **Écouvillon vaginal** | Vaginose bactérienne, candidose, trichomonose, certaines IST | Sécrétions des parois vaginales |
+| **Urétral** | Gonococcie et autres urétrites | Écoulement visible sur écouvillon ; le **premier jet d'urine** est préféré pour les tests moléculaires de chlamydia et de gonococcie chez l'homme |
+# Hémoculture
+- En cas de suspicion de **bactériémie, sepsis, endocardite**.
+- Désinfecter la peau et les bouchons des flacons ; **ponction veineuse périphérique**, **avant les antibiotiques** ; adulte : **au moins deux paires** (flacons aérobie et anaérobie).
+- Résultats positifs : distinguer une vraie infection d'une **contamination**.
+# Plaies et abcès
+- **Plaies superficielles** : nettoyer au sérum physiologique stérile, puis écouvillonner le tissu atteint, pas la peau autour.
+- **Plaies profondes et abcès** : le **pus aspiré ou le tissu** vaut mieux qu'un écouvillon.
+% Délai de transport idéal | dans les 2 heures
+% Conservation réfrigérée | 2–8 °C
+% Hémocultures chez l'adulte | au moins deux paires
+? Combien d'identifiants faut-il pour identifier le patient ? = Au moins deux.
+? Quel milieu de transport sert à la culture bactérienne des selles ? = Le Cary-Blair.
+? À quelle température garde-t-on les flacons d'hémoculture avant l'analyse ? = À température ambiante.
+? Comment obtient-on un bon échantillon de crachat ? = Un crachat de toux profonde le matin après rinçage de la bouche à l'eau, pas de la salive.
+? Quel prélèvement sert à dépister le portage de S. aureus ? = Un écouvillon nasal des narines antérieures.
+? Comment introduit-on un écouvillon nasopharyngé ? = Le long du plancher nasal, parallèle au palais, jusqu'au rhinopharynx postérieur.
+? Pourquoi utiliser un écouvillon distinct pour chaque œil ? = Pour ne pas porter l'infection d'un œil à l'autre et pour distinguer les sites.
+? Quand faut-il prélever les hémocultures, et combien de paires ? = Avant les antibiotiques ; au moins deux paires (aérobie et anaérobie) chez l'adulte.
+? Quel prélèvement préfère-t-on pour un abcès ? = Le pus aspiré ou le tissu, pas un écouvillon superficiel.
+? Quel prélèvement préfère-t-on chez l'homme pour les tests moléculaires de gonococcie et de chlamydia ? = Le premier jet d'urine.
+! L'urine pour culture doit être recueillie : = En milieu de jet après toilette | Avec les premières gouttes | Sur 24 heures | Dans la cuvette des toilettes = La première portion évacue la flore urétrale.
+! Quel prélèvement doit être envoyé immédiatement au laboratoire ? = Le LCS | Des selles en Cary-Blair | Une urine réfrigérée | Un écouvillon nasal en milieu de transport = Le LCS est précieux et ses germes sont fragiles.
+! Les échantillons d'urine et de selles dont l'analyse est retardée sont gardés à : = 2–8 °C | Température ambiante | −20 °C | 37 °C = On évite la congélation sauf indication.
+! Un écouvillon de gorge doit toucher : = Les amygdales et la paroi pharyngée postérieure | La langue et les joues | Les dents et les gencives | Les narines antérieures = Éviter la flore propre de la bouche.
+
+@ bacstain | Techniques de coloration
+> Réaliser et lire les colorations de Gram, de la capsule, des spores et de Ziehl–Neelsen.
+= Travaux pratiques : Techniques de coloration différentielle
+# La coloration de Gram
+|! Étape | Réactif | Gram positif | Gram négatif |
+| 1. Coloration primaire | **Violet de gentiane** (cristal violet) | Violet | Violet |
+| 2. Mordant | **Lugol** (complexe violet de gentiane–iode) | Violet | Violet |
+| 3. Décoloration | **Alcool** et/ou **acétone**, rapidement | Reste violet (peptidoglycane épais) | Perd sa couleur (peptidoglycane mince, membrane externe) |
+| 4. Contre-coloration | **Safranine** (ou fuchsine) | Violet | **Rose-rouge** |
+- Lire la **forme** et le **groupement** : isolés, diplocoques, tétrades, **amas** (Staphylococcus), **chaînettes** (Streptococcus) ; bacilles épais ou fins, courts ou longs, incurvés, avec des **spores terminales, subterminales ou centrales** (Bacillus, Clostridium).
+- Tous les organismes ne se colorent pas : **Mycobacterium, Mycoplasma, Chlamydia**.
+* La coloration de Gram est un test de **dépistage** rapide : confirmer par culture ou par tests moléculaires.
+# Coloration de la capsule (rouge Congo)
+- Mélanger la culture à une goutte de **rouge Congo**, étaler finement, **sécher à l'air**. **Pas de fixation à la chaleur** : elle détruit la capsule.
+- Fixer à l'**alcool-acide** environ 15 secondes, rincer ; la **fuchsine acide** 1–5 minutes colore les cellules ; rincer, sécher ; immersion à l'huile.
+- **Capsules = halos clairs** autour des cellules colorées sur un fond coloré.
+- Utilisée pour **Klebsiella pneumoniae, Streptococcus pneumoniae, Cryptococcus neoformans**.
+# Coloration des spores (Schaeffer–Fulton, vert de malachite)
+- Le **vert de malachite à chaud** fait pénétrer le colorant dans la tunique de la spore.
+- Un rinçage à l'**eau** l'enlève des cellules végétatives ; les spores le gardent.
+- Contre-coloration à la **safranine** : **cellules végétatives rose-rouge, spores vertes**.
+- Pour **Bacillus** et **Clostridium**.
+# Coloration de Ziehl–Neelsen (acido-alcoolo-résistance)
+- Pour les bactéries que le Gram ne colore pas : **Mycobacterium, Nocardia**, à paroi cireuse riche en **acide mycolique**.
+- **Fuchsine phéniquée + chaleur** → l'**alcool-acide** décolore seulement les cellules non acido-résistantes → contre-coloration au **bleu de méthylène**.
+- **Acido-alcoolo-résistantes** (BAAR) : **rouge/rose**. Les autres : **bleu**.
+? Énumérez les quatre étapes de la coloration de Gram avec leurs réactifs. = Violet de gentiane (coloration primaire), Lugol (mordant), alcool/acétone (décoloration), safranine (contre-coloration).
+? Pourquoi les bactéries Gram négatif perdent-elles le violet de gentiane ? = Leur peptidoglycane est mince et la membrane externe est dissoute par le décolorant : le complexe colorant est éliminé.
+? De quelle couleur sont les bactéries Gram positif et Gram négatif ? = Gram positif violettes ; Gram négatif rose-rouge.
+? Citez trois organismes que la coloration de Gram évalue mal. = Mycobacterium, Mycoplasma et Chlamydia.
+? Pourquoi le frottis pour la capsule n'est-il pas fixé à la chaleur ? = La chaleur déforme ou détruit la capsule.
+? Comment les capsules apparaissent-elles à la coloration au rouge Congo ? = Comme des halos clairs, non colorés, autour des cellules colorées.
+? À la coloration de Schaeffer–Fulton, de quelle couleur sont les spores et les cellules végétatives ? = Spores vertes, cellules végétatives rose-rouge.
+? Quelles bactéries sont acido-alcoolo-résistantes ? = Mycobacterium et Nocardia (parois riches en acide mycolique).
+? De quelle couleur sont les bactéries acido-alcoolo-résistantes au Ziehl–Neelsen ? = Rouge-rose ; les cellules non résistantes sont bleues.
+! Le mordant de la coloration de Gram est : = Le Lugol | Le violet de gentiane | La safranine | L'acétone = Il fixe le violet de gentiane sous forme de complexe.
+! Le vert de malachite sert à colorer : = Les endospores | Les capsules | Les flagelles | Les bacilles acido-alcoolo-résistants = Méthode de Schaeffer–Fulton.
+! Dans la coloration de Ziehl–Neelsen, la contre-coloration est : = Le bleu de méthylène | La safranine | Le vert de malachite | Le violet de gentiane = Les bactéries acido-résistantes restent rouges avec la fuchsine phéniquée.
+! Quel organisme montre-t-on par une coloration de la capsule ? = Klebsiella pneumoniae | Mycobacterium tuberculosis | Clostridium tetani | Treponema pallidum = Aussi S. pneumoniae et Cryptococcus.
+
+@ bacmedia | Milieux et méthodes de culture
+> Expliquer pourquoi on cultive les bactéries, ce dont elles ont besoin, comment ensemencer pour isoler et à quoi sert chaque méthode de culture.
+= Travaux pratiques : Milieux de culture, méthodes de culture
+# Pourquoi cultiver les bactéries
+- **Identification** définitive et caractérisation.
+- Faire pousser tous les organismes présents ; décider lequel est la **cause** et lequel est un contaminant ou un colonisant.
+- Obtenir assez de culture pour l'**antibiogramme**, le suivi, le typage et la conservation des souches (vaccins).
+# Besoins de croissance
+- **Physiques** : température, pH, pression osmotique, humidité.
+- **Chimiques** : carbone, azote, soufre, phosphore, oxygène.
+# Méthodes de culture
+|! Méthode | Sert à |
+| Ensemencement **en stries** | **Isoler** une culture pure à partir d'un prélèvement |
+| Ensemencement **en nappe** | Antibiogramme par **diffusion en disques**, lysotypie |
+| Culture en milieu liquide | Faire pousser les organismes en bouillon |
+| Ensemencement **en strie unique** (pente) | Culture pure pour l'agglutination sur lame et les tests biochimiques |
+| Ensemencement **par piqûre** | Garder des **souches de collection** |
+| Culture **en masse** (pour-plate) | **Compter** les bactéries dans les liquides, l'urine |
+# Cultures pures
+- En théorie chaque **colonie** (environ 10⁷ bactéries) vient d'**une** bactérie : un **clone** pur.
+- On les obtient le mieux sur milieux **solides**.
+# Ensemencer une boîte (isolement en quatre quadrants)
+- Stériliser l'anse à la flamme ; prélever l'inoculum ; ne soulever le couvercle que légèrement.
+- Tracer une ligne, puis faire des **zigzags** sur le premier tiers ; garder l'anse à plat et **ne pas creuser** la gélose.
+- **Flamber et refroidir** l'anse ; tourner la boîte de **90°** ; tirer depuis la première zone dans la deuxième ; recommencer pour la troisième.
+- Fermer, **retourner** la boîte, incuber.
+- Résultat : culture le long des stries et **colonies isolées** dans la dernière zone.
+# Milieux courants (d'après les cours)
+- **Gélose au sang** (blood agar) : hémolyse. **Gélose chocolat** : Neisseria, Haemophilus. **MacConkey** : fermentation du lactose. **Mueller–Hinton** : antibiogramme. **Thayer–Martin**, **TCBS**, **CIN**, **XLD**, **SS** : milieux sélectifs (voir les travaux pratiques de diagnostic).
+% Bactéries dans une colonie | environ 10⁷
+? Pourquoi ensemence-t-on une boîte en quadrants ? = Pour diluer l'inoculum afin que des colonies isolées, chacune issue d'une seule cellule, poussent dans la dernière zone.
+? Pourquoi flambe-t-on l'anse entre les quadrants ? = Pour tuer les bactéries restantes, afin que chaque zone contienne moins de cellules.
+? Pourquoi incube-t-on les boîtes à l'envers ? = Pour que la condensation ne goutte pas sur la surface de la gélose.
+? À quoi sert l'ensemencement en nappe ? = À l'antibiogramme par diffusion en disques et à la lysotypie.
+? À quoi sert la culture en masse (pour-plate) ? = À compter les bactéries dans des liquides comme l'urine.
+? À quoi sert l'ensemencement par piqûre ? = À garder des souches de collection.
+? Que représente une colonie ? = Un clone pur, en théorie issu d'une seule bactérie (environ 10⁷ cellules).
+! Quelle méthode isole une culture pure à partir d'un prélèvement clinique ? = L'ensemencement en stries | L'ensemencement par piqûre | L'ensemencement en nappe | La culture en milieu liquide = Les stries séparent les cellules.
+! On obtient le mieux des cultures pures sur : = Milieux solides | Milieux liquides | Milieux semi-solides | Milieux de transport = Les cultures liquides ne peuvent pas séparer les colonies.
+! Pendant l'ensemencement, l'anse doit : = Rester à plat sur la surface | Creuser la gélose | Toucher le couvercle | Rester chaude = Creuser abîme la gélose et gâche l'isolement.
+
+@ bacgpcdx | Diagnostic des staphylocoques et des streptocoques
+> Identifier au laboratoire les staphylocoques et les streptocoques par la catalase, la coagulase, l'hémolyse, le groupage, la bacitracine, le CAMP et l'optochine.
+= Travaux pratiques : Diagnostic microbiologique des staphylocoques et des streptocoques
+# Les staphylocoques
+- **Coloration de Gram** : coques Gram positif de 0,5–1,5 µm, en **amas en grappe de raisin** (aussi isolées, en paires, en courtes chaînettes).
+- Incubation **18–24 h à 37 °C**.
+- **Gélose nutritive** : colonies **jaune doré**, opaques, lisses, brillantes, rondes, bombées de 2–4 mm (pigment doré non diffusible).
+- **Gélose au sang** : colonies rondes, bombées, opaques de 1–2 mm, typiquement **β-hémolytiques**.
+- **Bouillon** : trouble homogène.
+- **MacConkey** (cours) : petites colonies roses par fermentation du lactose.
+# Tests clés
+|! Test | Principe | Résultat |
+| **Catalase** | Bulles avec le **peroxyde d'hydrogène** (eau oxygénée) | **Staphylocoques positifs**, streptocoques négatifs |
+| **Coagulase sur lame** | Détecte la coagulase **liée** (**clumping factor**) | Agglutination = S. aureus |
+| **Coagulase en tube** | Détecte la coagulase **libre** | Caillot dans le plasma = S. aureus |
+| **Test au latex** (Staphyloslide) | Le latex détecte le clumping factor et la **protéine A** | Agglutination = S. aureus |
+# Les streptocoques : l'hémolyse
+- **β** : lyse complète, zone claire (plus nette en incubation anaérobie).
+- **α** : partielle, zone **verte** (hémoglobine oxydée en **méthémoglobine**).
+- **γ** : pas d'hémolyse.
+# Groupage et tests des streptocoques
+- **Groupage au latex** : billes de latex portant des anticorps contre les groupes **A, B, C, D, F, G** ; l'agglutination identifie le groupe.
+|! Test | Méthode | Identifie |
+| **Bacitracine** (disque A) | Disque sur gélose au sang, 18–24 h à 35 °C ; chercher une zone | **S. pyogenes** (groupe A) est **sensible** |
+| **CAMP** | Strie à angle droit d'une strie de S. aureus β-hémolytique ; 35 °C, 18–24 h | **S. agalactiae** (groupe B) : **hémolyse renforcée en pointe de flèche** là où le facteur CAMP rencontre la β-hémolysine staphylococcique |
+| **Optochine** | Disque sur gélose au sang | **S. pneumoniae** : zone **≥ 14 mm** avec un disque de 6 mm |
+- Démarche d'identification : coques Gram positif → **catalase** → hémolyse → **bacitracine** ou **optochine**.
+$ Staphylocoques sur gélose MacConkey | petites colonies roses par fermentation du lactose | Le MacConkey au cristal violet inhibe la plupart des bactéries Gram positif ; S. aureus y pousse mal ou pas du tout. Vérifiez ce que l'examen pratique attend.
+? Quel test sépare les staphylocoques des streptocoques ? = La catalase : bulles avec le peroxyde d'hydrogène chez les staphylocoques.
+? Que détecte le test de la coagulase sur lame ? = La coagulase liée (clumping factor).
+? Que détecte le test de la coagulase en tube ? = La coagulase libre.
+? Que détecte le test au latex Staphyloslide ? = Le clumping factor et la protéine A de S. aureus.
+? À quoi ressemblent les colonies de S. aureus sur gélose nutritive ? = Jaune doré, opaques, lisses, brillantes, rondes, bombées, de 2–4 mm.
+? Pourquoi l'hémolyse α est-elle verte ? = L'hémoglobine est oxydée en méthémoglobine.
+? Quel streptocoque est sensible à la bacitracine ? = S. pyogenes (groupe A).
+? Qu'est-ce qu'un test CAMP positif, et quel organisme le donne ? = Une hémolyse renforcée en pointe de flèche là où la strie rencontre celle de S. aureus ; S. agalactiae (groupe B).
+? Quelle zone d'optochine identifie S. pneumoniae ? = 14 mm ou plus autour d'un disque de 6 mm.
+? Quels groupes de Lancefield le test au latex identifie-t-il ? = A, B, C, D, F et G.
+! Une coque Gram positif catalase positive en amas qui coagule le plasma est : = S. aureus | S. epidermidis | S. pyogenes | E. faecalis = Coagulase positive.
+! Un streptocoque β-hémolytique avec un test CAMP positif est : = S. agalactiae | S. pyogenes | S. pneumoniae | E. faecium = Facteur CAMP du groupe B.
+! Un streptocoque α-hémolytique avec une zone d'optochine de 18 mm est : = S. pneumoniae | S. mitis | S. pyogenes | S. agalactiae = Les streptocoques viridans sont résistants à l'optochine.
+! Quel test identifie les streptocoques du groupe A ? = La sensibilité à la bacitracine | L'optochine | La coagulase | Le CAMP = S. pyogenes est inhibé par la bacitracine.
+
+@ bacast | L'antibiogramme
+> Décrire la diffusion en disques, la CMI et la CMB par dilution, l'E-test et les systèmes automatisés, et interpréter le rapport CMB/CMI.
+= Travaux pratiques : Tests de sensibilité aux antibiotiques
+# Diffusion en disques de Kirby–Bauer
+- **Gélose Mueller–Hinton**, inoculum standardisé à **0,5 McFarland**, étalé en nappe.
+- Disques d'antibiotiques ; après incubation, chacun donne une **zone d'inhibition**.
+- Les diamètres des zones sont comparés aux standards : **sensible, intermédiaire, résistant**.
+- Simple, reproductible, de routine.
+# CMI et CMB par dilution en bouillon
+- L'isolat pousse dans des concentrations **décroissantes** d'antibiotique ; la microdilution utilise des puits de 0,05–0,1 ml en plaques de microtitration.
+- **CMI** (MIC, concentration minimale inhibitrice) : la **plus faible concentration sans croissance visible**.
+- **CMB** (MBC, concentration minimale bactéricide) : la plus faible concentration qui **tue 99,9 %** : repiquer les puits clairs sur gélose au sang 24 h à 35–37 °C ; CMB = la plus faible sans colonies.
+- La CMB compte dans les infections **graves** : **endocardite**, **ostéomyélite**, patients immunodéprimés.
+|! Rapport | Sens | Exemples |
+| **CMB ≤ 4 × CMI** | **Bactéricide** | β-lactamines |
+| **CMB > 4 × CMI** | **Bactériostatique** | Macrolides, tétracyclines |
+# L'E-test
+- Bandelette portant un **gradient** continu d'antibiotique sur Mueller–Hinton (0,5 McFarland).
+- Après 18–24 h, une zone **elliptique** se forme ; la **CMI** se lit là où l'ellipse croise l'échelle.
+- Pour les bactéries **exigeantes**, les champignons ou les médicaments que la diffusion en disques ne peut tester ; précision proche de la microdilution en bouillon.
+# Systèmes automatisés
+- **VITEK 2, Phoenix, MicroScan**, miniApi : plaques avec plusieurs concentrations ; lecture du trouble, de la couleur ou de la fluorescence.
+- CMI pour **15–20 antibiotiques en 6–12 heures** ; rapides, standardisés, traçables, reliés au système informatique du laboratoire.
+- Moins fiables pour certains mécanismes (carbapénémases) ; plus chers. Les phénotypes **BLSE, AmpC, MBL** demandent une **confirmation manuelle**.
+% Standard d'inoculum | 0,5 McFarland
+% La CMB tue | 99,9 % de l'inoculum
+% Bactéricide | CMB ≤ 4 × CMI
+% Systèmes automatisés | 15–20 antibiotiques en 6–12 heures
+? Quel milieu et quel inoculum utilise-t-on pour la diffusion en disques ? = La gélose Mueller–Hinton avec une suspension à 0,5 McFarland.
+? Qu'est-ce que la CMI ? = La plus faible concentration d'antibiotique qui empêche une croissance visible.
+? Qu'est-ce que la CMB ? = La plus faible concentration qui tue 99,9 % de l'inoculum.
+? Comment trouve-t-on la CMB après la CMI ? = On repique les puits clairs sur gélose au sang ; la CMB est la plus faible concentration sans colonies.
+? Quand un antibiotique est-il considéré comme bactéricide d'après le rapport CMB/CMI ? = Quand la CMB vaut au plus 4 fois la CMI.
+? Dans quelles infections la CMB compte-t-elle le plus ? = Les infections graves comme l'endocardite et l'ostéomyélite, et chez les patients immunodéprimés.
+? Comment lit-on la CMI sur un E-test ? = Là où le bord de la zone d'inhibition elliptique croise l'échelle imprimée.
+? Quels phénotypes de résistance demandent une confirmation manuelle après un test automatisé ? = BLSE, AmpC et MBL (métallo-β-lactamase).
+! Un antibiotique de CMI 1 mg/L et de CMB 32 mg/L est : = Bactériostatique | Bactéricide | Inactif | Synergique = 32 dépasse 4 × CMI.
+! L'E-test donne : = Une CMI quantitative | Seulement sensible ou résistant | La CMB directement | Le sérotype = Il utilise un gradient d'antibiotique.
+! Lequel est un système automatisé d'antibiogramme ? = VITEK 2 | MALDI-TOF | ELISA | Ziehl–Neelsen = Aussi Phoenix et MicroScan.
+! Les résultats de Kirby–Bauer sont donnés en : = Sensible, intermédiaire ou résistant | CMI en mg/L | Rapport CMB/CMI | Nombre de colonies = Les diamètres des zones sont lus par rapport aux standards.
+
+@ bacgpbdx | Corynebacterium, Bacillus et Clostridium
+> Identifier au laboratoire Corynebacterium diphtheriae, Bacillus et les clostridies d'importance clinique.
+= Travaux pratiques : Diagnostic microbiologique de Corynebacterium, Bacillus, Clostridium
+# Corynebacterium diphtheriae
+|! Milieu | Colonies |
+| Gélose au sang | Petites, gris-blanc ; hémolyse variable |
+| Gélose au sang au **tellurite** | **Grises à noires** (tellurite réduit) |
+| Milieu de **Tinsdale** | Colonies foncées avec un **halo brun-noir** (cystinase) |
+- Anciens **biovars** : **gravis, mitis, intermedius** ; le biovar ne prédit **pas** la production de toxine.
+- **Microscopie** : bacilles Gram positif pléomorphes **en massue**, en **palissades** ou en **V et L** (« lettres chinoises ») ; **granules métachromatiques** avec des colorations spéciales.
+- Identifier par MALDI-TOF ou méthodes validées ; la **PCR du gène tox** montre le potentiel de toxinogenèse ; le **test d'Elek** confirme que la toxine est produite.
+# Bacillus
+- **Grands** bacilles Gram positif ou Gram variable ; **endospores** ; aérobies ou facultatifs.
+- **B. anthracis** : charbon (anthrax ; envoyer aussitôt à un **laboratoire de référence**). **B. cereus** : intoxication alimentaire. **B. subtilis** : environnemental.
+# Clostridium perfringens
+- **Grands** bacilles Gram positif **rectangulaires** à bouts carrés, **immobiles** ; spores rarement vues dans les frottis.
+- Anaérobie ; **gangrène gazeuse** (myonécrose), infection des tissus mous, intoxication alimentaire.
+- **Double zone d'hémolyse** sur gélose au sang : zone interne complète (**perfringolysine O**, toxine thêta), zone externe incomplète (**toxine alpha**).
+- **Réaction de Nagler** : la **lécithinase** (toxine alpha, phospholipase C) rend **opaque** le milieu au jaune d'œuf ; une **antitoxine** spécifique la **bloque** sur la moitié de la boîte.
+- Recherche d'**entérotoxine** dans les selles lors des épidémies alimentaires.
+# Clostridium tetani
+- Bacilles Gram positif fins (Gram variable dans les vieilles cultures) avec des spores **terminales** rondes : aspect en **baguette de tambour** ou en raquette.
+- **Tétanospasmine** : rigidité, **trismus**, spasmes douloureux.
+- **Le tétanos est un diagnostic clinique** : la microscopie et la culture ne peuvent ni le confirmer ni l'exclure.
+# Clostridium botulinum
+- Bacilles anaérobies sporulés, spores habituellement **ovales, subterminales**.
+- **Neurotoxine botulique** : **paralysie flasque descendante**, commençant par les nerfs crâniens.
+- Les laboratoires de référence détectent la toxine ou les organismes toxinogènes ; **ne jamais retarder le traitement**.
+# Clostridioides difficile
+- Bacilles anaérobies Gram positif à spores ovales subterminales (anciennement Clostridium difficile).
+- Tester seulement les **selles non moulées** de patients **symptomatiques** : immunodosages **GDH** et **toxines A/B**, avec un **TAAN** (NAAT) si besoin ; interpréter avec le tableau clinique.
+? Quels milieux utilise-t-on pour C. diphtheriae, et à quoi ressemblent les colonies ? = Gélose au sang au tellurite (colonies gris-noir) et milieu de Tinsdale (colonies foncées avec un halo brun-noir).
+? À quoi ressemble C. diphtheriae au microscope ? = Bacilles Gram positif pléomorphes en massue, en palissades ou en V, avec des granules métachromatiques.
+? Quel test confirme que C. diphtheriae produit la toxine ? = Le test d'Elek (la PCR du gène tox montre seulement le potentiel).
+? Le biovar prédit-il la production de toxine ? = Non : la toxinogénicité doit être testée.
+? Qu'est-ce qui cause la double zone d'hémolyse de C. perfringens ? = Zone interne complète : perfringolysine O (toxine thêta) ; zone externe incomplète : toxine alpha.
+? Que détecte la réaction de Nagler ? = La lécithinase (toxine alpha) de C. perfringens : opacité dans le milieu au jaune d'œuf, bloquée par l'antitoxine spécifique.
+? À quoi ressemblent les spores de C. tetani ? = Des spores terminales rondes donnant un aspect en baguette de tambour ou en raquette.
+? Comment diagnostique-t-on le tétanos ? = Cliniquement : la microscopie et la culture ne peuvent ni le confirmer ni l'exclure.
+? Quelle paralysie la toxine botulique cause-t-elle ? = Une paralysie flasque descendante, commençant par les nerfs crâniens.
+? Quels échantillons de selles teste-t-on pour C. difficile ? = Les selles non moulées de patients symptomatiques.
+! Des bacilles Gram positif en baguette de tambour évoquent : = Clostridium tetani | Clostridium perfringens | Bacillus cereus | Corynebacterium diphtheriae = Spores terminales rondes.
+! Grands bacilles Gram positif rectangulaires immobiles d'une gangrène gazeuse : = Clostridium perfringens | Clostridium botulinum | Clostridioides difficile | Bacillus subtilis = La double zone d'hémolyse l'appuie.
+! L'intoxication alimentaire par un Bacillus est habituellement due à : = B. cereus | B. anthracis | B. subtilis | B. megaterium = B. subtilis est environnemental.
+! Les tests de C. difficile comprennent : = Les immunodosages GDH et toxines A/B | La réaction de Nagler | Le test d'Elek | Le test CAMP = On ajoute un TAAN si besoin.
+
+@ bacgnrdx | Haemophilus, Pseudomonas, Vibrio, Campylobacter et Helicobacter
+> Identifier au laboratoire Haemophilus, Pseudomonas, Vibrio, Campylobacter et Helicobacter.
+= Travaux pratiques : Diagnostic microbiologique de Haemophilus, Pseudomonas, Vibrio, Campylobacter, Helicobacter
+# Haemophilus
+- La méningite ne se distingue ni cliniquement ni par les anomalies habituelles du LCS (neutrophiles, **glucose bas, protéines élevées**).
+- **Gram du LCS** : petits **coccobacilles Gram négatif pléomorphes**, parfois dans les neutrophiles.
+- **Hémocultures** souvent positives dans les formes invasives (méningite, **épiglottite**, sepsis).
+- **Gélose chocolat** ; a besoin du **facteur X (hémine)** et du **facteur V (NAD)** ; 35–37 °C sous **CO₂**.
+- **Phénomène de satellitisme** : pousse autour de **S. aureus** sur gélose au sang (qui fournit le facteur V).
+- Détection de l'**antigène capsulaire** dans le LCS (latex, contre-immunoélectrophorèse), utile après antibiotiques.
+- Les souches capsulées de **type b** causent les formes invasives graves.
+# Pseudomonas aeruginosa
+- **Opportuniste** : infection hospitalière, **pneumonie acquise sous ventilation**, bactériémie, infection urinaire, **brûlures** et plaies ; réanimation, immunodéprimés, **mucoviscidose**, dispositifs.
+- Bacilles Gram négatif fins.
+- Gélose au sang et **MacConkey** (**lactose négatif**) : colonies plates à **reflet métallique**, **pigment bleu-vert (pyocyanine)**, **odeur fruitée de raisin** (seringa).
+- **Oxydase positive**, **aérobie strict**, **non fermentant** ; biofilm ; **multirésistance naturelle**.
+# Vibrio cholerae
+- Diarrhée aqueuse profuse (**selles « eau de riz »**), déshydratation rapide, choc.
+- Selles fraîches ou écouvillon rectal.
+- **Bacilles Gram négatif incurvés (en virgule)** ; **fond noir** : mobilité rapide en **« étoile filante »**.
+- **Gélose TCBS** (thiosulfate–citrate–sels biliaires–saccharose) : colonies **jaunes** (saccharose fermenté).
+- **Oxydase positive**, **test du fil (string test) positif** ; agglutination avec les antisérums **O1** et **O139**.
+- Identification rapide pour le contrôle des épidémies.
+# Campylobacter
+- Forme en **ailes de mouette** à la coloration de Gram ; leucocytes fécaux fréquents.
+- Pousse à 25, 37 ou **42–43 °C** ; **hydrolyse de l'hippurate** positive chez **C. jejuni** ; sensibilité à l'acide nalidixique et à la céfalotine.
+# Helicobacter pylori
+- **Biopsie gastrique** (gastroscopie) pour l'**histologie** (gastrite ; les colorations spéciales montrent des organismes incurvés) et la **culture**.
+- **Test rapide à l'uréase** : biopsie dans un milieu à l'urée avec indicateur ; l'uréase élève le pH et change la couleur.
+- **Test respiratoire à l'urée** (urée ¹³C ou ¹⁴C) : CO₂ marqué dans l'air expiré ; positif seulement en cas d'infection **actuelle** ; sensibilité et spécificité **94–98 %**.
+- **Antigène dans les selles** : montre une infection active ; sa disparition confirme la **guérison**.
+- **Sérologie** : limitée, les anticorps **persistent après l'éradication**.
+% Précision du test respiratoire à l'urée | 94–98 %
+% Sérogroupes de Vibrio testés | O1 et O139
+? De quels facteurs de croissance Haemophilus a-t-il besoin ? = Du facteur X (hémine) et du facteur V (NAD).
+? Qu'est-ce que le phénomène de satellitisme ? = Haemophilus pousse autour des colonies de S. aureus sur gélose au sang, qui libèrent le facteur V.
+? Que montre le Gram du LCS dans la méningite à Haemophilus ? = De petits coccobacilles Gram négatif pléomorphes, parfois dans les neutrophiles.
+? À quoi ressemblent et que sentent les colonies de Pseudomonas aeruginosa ? = Plates à reflet métallique, pigment bleu-vert (pyocyanine), odeur fruitée de raisin.
+? Quels sont les caractères biochimiques clés de Pseudomonas ? = Oxydase positive, aérobie strict, non fermentant.
+? Quel milieu utilise-t-on pour Vibrio, et de quelle couleur sont les colonies de V. cholerae ? = La gélose TCBS ; colonies jaunes (fermentation du saccharose).
+? Quelle mobilité montre Vibrio au microscope à fond noir ? = Une mobilité rapide en « étoile filante ».
+? Quelle forme a Campylobacter à la coloration de Gram ? = Des bacilles incurvés en ailes de mouette.
+? Quel test sépare C. jejuni des autres Campylobacter ? = L'hydrolyse de l'hippurate (positive).
+? Comment fonctionne le test respiratoire à l'urée ? = On avale de l'urée marquée ; l'uréase d'H. pylori libère du CO₂ marqué, détecté dans l'air expiré.
+? Quel test confirme la guérison d'H. pylori ? = La négativation de l'antigène dans les selles (ou du test respiratoire) ; la sérologie reste positive.
+! Des selles « eau de riz » et des bacilles en virgule évoquent : = Vibrio cholerae | Shigella | Campylobacter | Pseudomonas = Confirmer sur TCBS et avec les antisérums O1/O139.
+! Pourquoi la sérologie est-elle peu utile pour le suivi d'H. pylori ? = Les anticorps persistent après l'éradication | Elle est trop chère | Elle exige une biopsie | Elle ne détecte que l'uréase = Utiliser le test respiratoire ou l'antigène dans les selles.
+! Un pigment bleu-vert sur gélose évoque : = Pseudomonas aeruginosa | Serratia marcescens | Staphylococcus aureus | Klebsiella pneumoniae = La pyocyanine ; Serratia est rouge.
+! Haemophilus pousse sur gélose chocolat parce qu'elle fournit : = Les facteurs X et V | Des sels biliaires | Du saccharose | Du tellurite = Le sang lysé libère l'hémine et le NAD.
+
+@ bacentdx | Identifier les Enterobacteriaceae : milieux et tests biochimiques
+> Lire le MacConkey et les milieux entériques sélectifs, le TSI, le MIU, la lysine décarboxylase, le citrate et l'IMViC, et identifier les principaux genres entériques.
+= Travaux pratiques et cours : diagnostic de laboratoire des Enterobacteriaceae
+# Prélèvements et étapes
+- Urine, selles, sang, prélèvements respiratoires ou de plaie, choisis selon le syndrome.
+- Les colonies donnent des indices ; confirmer l'espèce par la biochimie ou le **MALDI-TOF** ; tests moléculaires si besoin ; sérotypage ou gènes de virulence quand c'est indiqué ; **antibiogramme** pour les isolats significatifs ; déclaration à la santé publique quand elle est requise.
+# MacConkey et milieux sélectifs
+- **MacConkey** : les **sels biliaires et le cristal violet** inhibent les Gram positif ; les fermenteurs du lactose produisent de l'acide et deviennent **rose-rouge** (indicateur **rouge neutre**) ; les non-fermenteurs sont pâles.
+- Géloses **XLD** et **SS** : reconnaître les **Salmonella et Shigella** suspectes ; l'**H₂S** donne des **centres noirs**.
+- Géloses au **sulfite de bismuth** et au **vert brillant** : milieux spéciaux pour Salmonella.
+- **EMB** : E. coli a un **reflet vert métallique**.
+- L'aspect des colonies ne prouve jamais l'espèce, le sérovar ou la pathogénicité.
+# Gélose TSI (triple sugar iron)
+- **0,1 % de glucose**, **1 % de lactose**, **1 % de saccharose** ; **rouge de phénol** (jaune acide, rouge alcalin) ; sels de fer et **thiosulfate** pour l'H₂S (**FeS** noir).
+- Incuber 18–24 h à 35–37 °C.
+|! Résultat | Sens |
+| **K/K** ou K/NC (rouge/rouge) | Aucun sucre fermenté |
+| **K/A** (pente rouge, culot jaune) | **Glucose seulement** |
+| **A/A** (jaune/jaune) | Glucose plus lactose et/ou saccharose |
+| Fissures, bulles, gélose soulevée | **Gaz** |
+| Culot noir | **H₂S** ; un culot noir compte comme acide |
+# Milieu MIU (mobilité–indole–urée)
+- **Uréase** : urée → ammoniac → **rose** (rouge de phénol). Sépare **Proteus** des autres non-fermenteurs du lactose.
+- **Mobilité** : croissance diffuse à distance de la piqûre.
+- **Indole** : tryptophanase ; le **réactif de Kovacs** donne un **anneau rouge**.
+# Lysine décarboxylase et citrate
+- **LDC** : la fermentation du glucose rend d'abord le milieu **jaune** ; lysine → **cadavérine** (alcaline) le ramène au **violet**. **Violet = positif** (la plupart des Salmonella) ; **jaune = négatif** (Shigella).
+- **Citrate de Simmons** : citrate comme seule source de carbone ; le **bleu de bromothymol** passe du **vert → bleu** ; la croissance seule compte aussi comme positive. Positifs : Klebsiella pneumoniae, la plupart des Salmonella. Négatifs : E. coli, Shigella.
+# Les principaux genres
+|! Genre | Lactose | Caractères clés |
+| **E. coli** | + | Indole +, **IMViC + + − −** ; reflet vert sur EMB |
+| **Klebsiella** | + (muqueuse) | Immobile, capsule, **uréase +**, indole − (K. pneumoniae), citrate + ; dépister BLSE et carbapénémases |
+| **Enterobacter** | + (rose pâle) | Mobile ; **IMViC − − + +** ; AmpC |
+| **Citrobacter** | **Tardif** | H₂S + (C. freundii), citrate + ; AmpC |
+| **Proteus** | − | **Envahissement**, **uréase fortement +**, H₂S + |
+| **Salmonella** | − | **H₂S +**, **mobile**, LDC + ; sérotypage par les antigènes O et H |
+| **Shigella** | − | **Immobile**, **H₂S −**, LDC − ; dose infectante très faible |
+| **Serratia** | − | **Prodigiosine** rouge (certaines), **DNase +**, mobile |
+| **Yersinia** | − | Coloration **bipolaire** (« épingle à nourrice »), pousse à **25–28 °C**, colonies **en œil de bœuf** sur gélose **CIN** ; porc, lait cru |
+? Qu'est-ce qui rend la gélose MacConkey sélective et qu'est-ce qui la rend différentielle ? = Sélective : les sels biliaires et le cristal violet inhibent les Gram positif. Différentielle : les fermenteurs du lactose deviennent roses avec le rouge neutre.
+? Que signifie une réaction K/A sur TSI ? = Pente rouge, culot jaune : seul le glucose a été fermenté.
+? Que signifie A/A sur TSI ? = Pente et culot jaunes : glucose plus lactose et/ou saccharose fermentés.
+? Que signifie un culot noir sur TSI ? = Une production d'H₂S (sulfure de fer) ; le culot est compté comme acide.
+? Comment détecte-t-on l'indole dans le MIU ? = Le réactif de Kovacs donne un anneau rouge en surface.
+? Pourquoi le milieu LDC devient-il d'abord jaune, puis violet ? = La fermentation du glucose l'acidifie (jaune) ; la décarboxylation de la lysine produit de la cadavérine alcaline (violet).
+? Laquelle, de Salmonella ou de Shigella, est LDC positive ? = Salmonella (violet) ; Shigella est négative (jaune).
+? Quel est le profil IMViC d'E. coli ? = Indole +, rouge de méthyle +, Voges–Proskauer −, citrate −.
+? Quel est le profil IMViC d'Enterobacter ? = Indole −, rouge de méthyle −, Voges–Proskauer +, citrate +.
+? À quoi ressemble Yersinia sur gélose CIN ? = Des colonies en œil de bœuf.
+? Quelle couleur prend le citrate de Simmons quand il est positif ? = Bleu (à partir du vert).
+? Quel genre est DNase positif et peut produire un pigment rouge ? = Serratia.
+! Non-fermenteur du lactose, uréase fortement positive, envahissant : = Proteus | Shigella | Salmonella | Yersinia = L'uréase est le critère de tri rapide.
+! Non-fermenteur du lactose immobile, H₂S négatif, LDC négatif : = Shigella | Salmonella | Proteus | Citrobacter = Salmonella est mobile et H₂S positive.
+! Un reflet vert métallique sur gélose EMB est typique : = D'E. coli | De Klebsiella | De Proteus | De Salmonella = Forte fermentation du lactose.
+! Pente rouge, culot rouge sur TSI signifie : = Aucun sucre fermenté | Glucose seulement | Tous les sucres fermentés | H₂S produit = K/K : alcalin partout.
+! Une coloration bipolaire en épingle à nourrice et une croissance à 25–28 °C évoquent : = Yersinia | Klebsiella | Enterobacter | Serratia = Utiliser la gélose CIN.
+
+@ bacneisdx | Identifier les Neisseria
+> Identifier N. gonorrhoeae et N. meningitidis à partir des prélèvements, et connaître la composition du milieu de Thayer–Martin.
+= Travaux pratiques : Diagnostic microbiologique de Neisseria meningitidis et N. gonorrhoeae
+# Le genre
+- **Diplocoques Gram négatif** aux faces adjacentes concaves (**en grain de café**) ; immobiles, non sporulés, **aérobies stricts**, **exigeants**.
+# Étapes
+- **Gram direct** : des diplocoques Gram négatif **dans les neutrophiles** donnent un diagnostic présomptif rapide, surtout pour **N. gonorrhoeae dans le pus urétral ou cervical**.
+- **Culture** sur milieux sélectifs et/ou non sélectifs, **24–48 h** à **35–37 °C** sous **3–5 % de CO₂**.
+- Colonies typiques → Gram → **oxydase positive**, **catalase positive** (présomptif).
+- **Définitif** : tests biochimiques (sucres), sérologiques, chromogéniques ou d'**acides nucléiques**. Les résultats non concluants sont retestés par une autre méthode.
+# Milieu de Thayer–Martin modifié
+- **Gélose chocolat sélective** pour **N. gonorrhoeae** à partir de sites porteurs d'une flore commensale.
+|! Antibiotique | Inhibe |
+| **Vancomycine** | Les bactéries Gram positif |
+| **Colistine** | La plupart des bacilles Gram négatif |
+| **Triméthoprime** | Proteus (envahissement) |
+| **Nystatine** | Les champignons |
+- Le gonocoque est très sensible aux variations de **température et de pH** : traiter rapidement.
+# Les distinguer
+|!  | N. gonorrhoeae | N. meningitidis |
+| Sucres | **Glucose** seulement | **Glucose et maltose** |
+| Vaccin | Aucun | Oui : sérogroupes A, C, Y, W135 (capsule polysaccharidique) |
+| Prélèvement typique | Urétral, cervical, oculaire | LCS, sang |
+? Quel est le résultat présomptif du Gram dans la gonococcie ? = Des diplocoques Gram négatif dans les neutrophiles des sécrétions urétrales ou cervicales.
+? Quelle atmosphère et quel temps faut-il aux Neisseria ? = 3–5 % de CO₂ à 35–37 °C pendant 24–48 heures.
+? Quels sont les deux tests rapides qui appuient une identification présomptive de Neisseria ? = Oxydase positive et catalase positive.
+? Qu'est-ce que le milieu de Thayer–Martin modifié ? = Une gélose chocolat sélective pour N. gonorrhoeae à partir de prélèvements porteurs d'une flore commensale.
+? Qu'inhibent les quatre antimicrobiens du Thayer–Martin ? = Vancomycine : Gram positif ; colistine : bacilles Gram négatif ; triméthoprime : Proteus ; nystatine : champignons.
+? En quoi les réactions aux sucres des deux Neisseria pathogènes diffèrent-elles ? = Gonocoque : glucose seulement ; méningocoque : glucose et maltose.
+! Quel agent du milieu de Thayer–Martin inhibe les champignons ? = La nystatine | La colistine | La vancomycine | Le triméthoprime = La nystatine est un antifongique.
+! Les Neisseria sont : = Aérobies strictes | Anaérobies strictes | Microaérophiles | Anaérobies aérotolérantes = Elles poussent mieux avec du CO₂ ajouté.
+! Un diplocoque Gram négatif qui fermente le glucose et le maltose est : = N. meningitidis | N. gonorrhoeae | Moraxella | Acinetobacter = Le gonocoque ne fermente que le glucose.
