@@ -29,7 +29,7 @@ About 200 classmates use the site. Progress (lessons read, quiz bests, flashcard
 - Top bar: "Sign in" button → dialog: Continue with Google; email + password (sign in / create account); forgot password. When signed in the button shows the user's initial/name and opens Settings.
 - Storage: one Firestore document per user, `progress/{uid}`, holding the same fields `SYNC` uses (`reset, read, best, cards, missed, t`).
 - `src/sync.js`: keep `merge`, `text`, `blank`; replace the `window.claude` backend with Firebase. On sign-in: subscribe with `onSnapshot`, merge, write back if different.
-- Writes throttled: at most once per 15 s, plus immediately on `visibilitychange` → hidden / `pagehide`.
+- Writes throttled: at most once per 60 s (was 15 s; raised after review for the 20k/day quota), plus immediately on `visibilitychange` → hidden / `pagehide`.
 - Settings page: "Signed in as … · progress synced / not syncing", Sign out. Signing out keeps the local copy.
 - Security rules (`firestore.rules` in the repo): `progress/{uid}` read/write only if `request.auth.uid == uid`; document size capped; everything else denied.
 - Setup steps for the owner (create project, enable Google + Email providers, add the GitHub Pages domain to authorised domains, paste config, publish rules) in the README.

@@ -95,7 +95,7 @@ export async function startAccounts({ get, put, status, onUser }) {
   return {
     changed: () => sync.changed(),
     open: () => show('signin'),
-    // Saves the last changes first; progress stays on this device after signing out.
-    signOut: async () => { await sync.flush(); await account.signOut(); }
+    // Saves the last changes first (waiting 3 s at most, in case the device is offline); progress stays on this device after signing out.
+    signOut: async () => { await Promise.race([sync.flush(), new Promise(r => setTimeout(r, 3000))]); await account.signOut(); }
   };
 }

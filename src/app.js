@@ -283,7 +283,7 @@ import { LANG, FR, T, setLang } from './lang.js';
     const end = () => {
       keys = null;
       const pc = Math.round(score / qs.length * 100);
-      if (id) { S.best[id] = Math.max(S.best[id] || 0, pc); save(); }
+      if (id) { S.best[id] = Math.max(S.best[id] || 0, pc); S.t[`best:${id}`] = Date.now(); save(); }
       main.innerHTML = `<div class="practice"><div class="ring" style="--p:${pc}"><b>${pc} %</b></div><h1>${T(`${score} of ${qs.length} correct`, `${score} sur ${qs.length} justes`)}</h1><p class="lead">${pc >= 80 ? T('Solid. Come back in a few days to check it stays.', 'Solide. Revenez dans quelques jours pour vérifier que c’est acquis.') : T('Reread the sections below, then try again.', 'Relisez les sections ci-dessous, puis réessayez.')}</p>
         ${wrong.length ? `<h2>${T('To review', 'À revoir')}</h2><ul class="hits">${wrong.map(q => `<li>${q.q}<br><b>${q.o[0]}</b><br><a href="#lesson-${q.l.id}">${q.l.title}</a></li>`).join('')}</ul>` : ''}
         <div class="row"><button class="primary" id="again">${T('Try again', 'Recommencer')}</button>${wrong.length ? `<button id="redo">${T('Only the missed ones', 'Seulement les manquées')}</button>` : ''}<a class="btn" href="#home">${T('Overview', 'Accueil')}</a></div></div>`;

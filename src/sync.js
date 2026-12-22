@@ -7,10 +7,19 @@ export const SYNC = (() => {
   const text = s => JSON.stringify(sorted(Object.fromEntries(FIELDS.map(f => [f, s[f] ?? blank()[f]]))));
 
   // Combines two devices. The newest change to each item wins; the best quiz score is always kept.
+  // After "Reset all progress" (reset = its time), only what a device did after that time is kept from it.
   function merge(a, b) {
     a = { ...blank(), ...a }; b = { ...blank(), ...b };
-    if (a.reset !== b.reset) return a.reset > b.reset ? a : b;
-    const m = { ...blank(), reset: a.reset };
+    const R = Math.max(a.reset, b.reset);
+    const since = x => {
+      if (x.reset === R) return x;
+      const y = { ...blank(), reset: R }, newer = k => (x.t[k] || 0) > R;
+      for (const f of ['read', 'missed', 'best']) for (const k of Object.keys(x[f])) if (newer(`${f}:${k}`)) { y[f][k] = x[f][k]; y.t[`${f}:${k}`] = x.t[`${f}:${k}`]; }
+      for (const k of Object.keys(x.cards)) if ((x.cards[k]?.t || 0) > R) y.cards[k] = x.cards[k];
+      return y;
+    };
+    a = since(a); b = since(b);
+    const m = { ...blank(), reset: R };
     const keys = (x, y) => new Set([...Object.keys(x), ...Object.keys(y)]);
     const pick = (x, y, tx, ty) => x === undefined ? y : y === undefined ? x : tx !== ty ? (tx > ty ? x : y) : JSON.stringify(x) > JSON.stringify(y) ? x : y;
     for (const f of ['read', 'missed']) for (const k of keys(a[f], b[f])) m[f][k] = pick(a[f][k], b[f][k], a.t[`${f}:${k}`] || 0, b.t[`${f}:${k}`] || 0);
@@ -22,14 +31,20 @@ export const SYNC = (() => {
 
   // Saves at most once every `wait` ms, so 200 students stay inside the free daily quota.
   // changed() asks for a save; flush() saves now (when the page is hidden or closed); stop() forgets.
-  function saver({ write, status, wait = 15000, timers = globalThis }) {
+  // A save that takes longer than `limit` ms (offline) counts as failed; it is tried again later.
+  function saver({ write, status, wait = 60000, limit = 20000, timers = globalThis }) {
     let pending = false, timer = 0, busy = false, stopped = false;
     const arm = () => { if (!timer && !stopped) timer = timers.setTimeout(run, wait); };
     async function run() {
       timer = 0;
       if (!pending || busy || stopped) return;
       pending = false; busy = true;
-      try { await write(); status('on'); } catch { pending = true; status('error'); }
+      let late = 0;
+      try {
+        await Promise.race([write(), new Promise((_, no) => { late = timers.setTimeout(() => no(new Error('timeout')), limit); })]);
+        status('on');
+      } catch { pending = true; status('error'); }
+      timers.clearTimeout(late);
       busy = false;
       if (pending) arm();
     }
@@ -55,7 +70,7 @@ export const SYNC = (() => {
       const s = current = saver({
         status, wait,
         write: async () => {
-          if (remote === null) return; // not read yet: the first reading decides what to send
+          if (remote === null) throw new Error('not read yet'); // the first reading decides what to send
           const now = text(get());
           if (now === remote) return;
           await account.save(user.uid, JSON.parse(now));
@@ -63,7 +78,8 @@ export const SYNC = (() => {
         }
       });
       let first = true;
-      unwatch = account.watch(user.uid, (data, fromCache) => {
+      // Firestore stops listening after an error: listen again a little later.
+      const listen = () => account.watch(user.uid, (data, fromCache) => {
         if (fromCache || current !== s) return; // a cached copy may be older than what another device saved
         const theirs = data ? JSON.parse(JSON.stringify(data)) : blank();
         remote = data ? text(theirs) : '';
@@ -72,7 +88,8 @@ export const SYNC = (() => {
         status('on');
         if (text(both) !== remote) { s.changed(); if (first) s.flush(); }
         first = false;
-      }, () => status('error'));
+      }, () => { status('error'); setTimeout(() => { if (current === s) unwatch = listen(); }, wait ?? 60000); });
+      unwatch = listen();
     });
     return { changed: () => current && current.changed(), flush: () => current && current.flush() };
   }
