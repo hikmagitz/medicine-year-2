@@ -1,1 +1,245 @@
-// French lessons: deontology. Format: see fr/build.py.
+@ consent | Consentement éclairé et éthique de la recherche
+> Connaître les trois textes fondateurs de l'éthique de la recherche et les conditions d'un consentement valable.
+= Cours 1 : le consentement éclairé
+%% Dates et âges
+# Pourquoi le consentement existe
+Un médicament n'arrive sur le marché qu'après des **essais cliniques** (clinical trials) qui prouvent son innocuité et son efficacité. Un essai clinique est toute recherche dont les sujets sont des êtres humains.
+Le **consentement éclairé** (informed consent) est une exigence à la fois éthique et légale. Le participant apprend tout ce qui compte pour sa décision, puis confirme **librement** qu'il veut participer.
+* Le consentement est un processus, pas une signature : d'abord l'information, puis la compréhension, puis une décision libre.
+# Trois textes fondateurs
+|! Année | Texte | Apport |
+| 1947 | **Code de Nuremberg** (Nuremberg Code) | Rédigé après les procès des médecins nazis. Premier grand guide international : le consentement doit être **volontaire** ; réduire les risques au minimum ; le sujet peut **se retirer à tout moment**. |
+| 1964 | **Déclaration d'Helsinki** (Association médicale mondiale, World Medical Association) | 12 principes ; distingue les soins qui bénéficient au patient de la recherche qui peut ne pas lui bénéficier. Révisée en 1975, 1983, 1989, 2000, 2008. |
+| 1979 | **Rapport Belmont** (Belmont Report) | Trois principes : respect des personnes, bienfaisance, justice. |
+Le consentement n'est volontaire que si la personne est **capable** de consentir, **libre de toute contrainte** et **comprend** les risques et les bénéfices.
+# Les principes du rapport Belmont
+- **Respect des personnes** (respect for persons) : autonomie et dignité ; protection renforcée des personnes à l'autonomie réduite (enfants, personnes âgées, personnes handicapées). Le consentement éclairé découle de ce principe.
+- **Bienfaisance** (beneficence) : protéger du mal, maximiser les bénéfices, minimiser les risques.
+- **Justice** : répartir équitablement les bénéfices et les charges de la recherche.
+# Ce que le participant doit savoir
+- Ses **droits**, dont celui d'arrêter
+- Le **but** de l'étude et ses **procédures**
+- Les **risques et bénéfices** possibles
+- La **durée** prévue
+- Dans quelle mesure son identité et ses données restent **confidentielles**, et qui peut consulter le dossier
+# Règles pour l'obtenir
+1. L'investigateur, ou une personne qu'il désigne, l'obtient.
+2. Il est recueilli **avant** tout examen non habituel ou tout changement de traitement lié à l'essai.
+3. Personne ne peut être forcé à signer, à participer ou à rester.
+4. Le sujet (ou son représentant légal) et la personne qui recueille le consentement **signent et datent** tous deux le formulaire.
+5. Une copie du formulaire signé reste sur le site de l'étude.
+# Les enfants
+|! Âge | Nécessaire |
+| Moins de 18 ans | **Autorisation parentale** (parfois d'un parent, parfois des deux ; rarement levée) |
+| 7 à 17 ans | Autorisation parentale **et assentiment de l'enfant** |
+| 18 ans et capable | Le consentement de la personne elle-même |
+L'**assentiment** (assent) est l'accord propre de l'enfant. Le formulaire est rédigé au niveau de lecture du plus jeune enfant de la tranche d'âge. Le cas difficile : les parents acceptent, l'enfant refuse.
+# Types de consentement
+|! Type | Sens |
+| **Implicite** (implied) | Déduit des actes ou des circonstances ; parfois du silence |
+| **Exprès** (express) | Exprimé ouvertement : à l'oral, par un geste ou par écrit |
+| **Unanime** (unanimous, général) | Toutes les parties sont d'accord |
+| **Éclairé** (informed) | Donné en comprenant clairement les faits et les conséquences |
+| **Verbal** | Tous les éléments du consentement écrit sont lus à voix haute et acceptés à voix haute |
+% Code de Nuremberg | 1947
+% Déclaration d'Helsinki | 1964
+% Rapport Belmont | 1979
+% Assentiment exigé dès | 7 ans
+% Consentement adulte dès | 18 ans
+? Citez les trois textes fondateurs de l'éthique de la recherche, avec leurs dates. = Code de Nuremberg 1947, Déclaration d'Helsinki 1964, Rapport Belmont 1979.
+? Quels sont les trois principes du rapport Belmont ? = Respect des personnes, bienfaisance, justice.
+? De quel principe de Belmont découle le consentement éclairé ? = Du respect des personnes.
+? Quand le consentement est-il volontaire selon le Code de Nuremberg ? = La personne est capable de consentir, libre de toute contrainte, et comprend les risques et les bénéfices.
+? À partir de quel âge l'enfant doit-il donner son assentiment ? = Dès 7 ans (7 à 17 ans), en plus de l'autorisation parentale.
+? Qu'est-ce que le consentement implicite ? = Un consentement déduit des actes de la personne ou des circonstances, parfois de son silence.
+? Quand faut-il obtenir le consentement dans un essai ? = Avant tout examen non habituel ou tout changement de traitement lié à l'essai.
+! Quel texte a été le premier grand guide international d'éthique de la recherche ? = Le Code de Nuremberg | La Déclaration d'Helsinki | Le Rapport Belmont | La Déclaration de Genève = Il a été rédigé en 1947 après les procès des médecins nazis.
+! On propose à un enfant de 12 ans de participer à un essai. Que faut-il ? = L'autorisation parentale et l'assentiment de l'enfant | L'autorisation parentale seule | L'assentiment de l'enfant seul | L'accord de l'investigateur seul = De 7 à 17 ans, l'assentiment est exigé en plus de l'autorisation parentale.
+! Lequel n'est PAS un principe du rapport Belmont ? = La confidentialité | La justice | La bienfaisance | Le respect des personnes = La confidentialité compte, mais les trois principes sont le respect des personnes, la bienfaisance et la justice.
+! Qui signe et date le formulaire de consentement ? = Le sujet et la personne qui recueille le consentement | Le sujet seul | L'investigateur seul | Le directeur de l'hôpital = Les deux signent personnellement ; une copie reste sur le site.
+! La répartition équitable des bénéfices et des charges de la recherche, c'est… = La justice | La bienfaisance | L'autonomie | L'assentiment = C'est le principe de justice du rapport Belmont.
+! Qu'est-ce que souligne la Déclaration d'Helsinki ? = La différence entre les soins qui bénéficient au patient et la recherche qui peut ne pas lui bénéficier | Que les essais n'exigent pas de consentement en urgence | Qu'on ne peut pas étudier les enfants | Que le consentement peut être implicite = Elle a été adoptée par l'Association médicale mondiale en 1964.
+
+@ euthanasia | Euthanasie et suicide assisté
+> Définir précisément l'euthanasie, classer les quatre types d'action et argumenter les deux positions.
+= Cours 2 : l'euthanasie
+%% Points clés
+# Définition
+**Euthanasie** : provoquer la mort d'un patient **capable** (competent) qui demande au médecin, **librement, de façon répétée et explicite**, de mettre fin à sa vie, en raison de souffrances insupportables au stade terminal d'une maladie mortelle sans espoir de guérison.
+L'**Association européenne de soins palliatifs** (European Association for Palliative Care, EAPC) précise :
+- L'euthanasie est toujours **active** : le patient meurt par l'acte du médecin.
+- Elle est toujours **volontaire**. Mettre fin à une vie sans la demande du patient est un **meurtre**.
+# Position de l'Association médicale mondiale
+- L'**euthanasie**, qui met fin délibérément à la vie d'un patient, même à sa demande ou à celle de ses proches, est **contraire à l'éthique**.
+- Le **suicide médicalement assisté** (physician-assisted suicide) est aussi contraire à l'éthique et doit être condamné.
+- Mais refuser un traitement est un **droit fondamental**. Le médecin qui respecte ce refus agit de façon éthique même si le patient meurt, et peut laisser le processus naturel de la mort suivre son cours.
+* Arrêter ou ne pas commencer un traitement à la demande du patient n'est pas une euthanasie.
+# Quatre types d'action
+|!  | Contre la volonté du patient | Selon la volonté du patient |
+| **Active** (le médecin tue) | a. Active involontaire | b. Active volontaire |
+| **Passive** (le médecin laisse mourir) | c. Passive involontaire | d. Passive volontaire : arrêt d'un traitement inutile |
+L'éthique médicale n'a traditionnellement accepté que le **d** : c'est la maladie, et non le médecin, qui cause la mort, et un traitement qui apporte plus de mal que de bien est inutile. L'Association médicale américaine (American Medical Association) juge l'euthanasie incompatible avec le rôle de soignant du médecin, difficile à contrôler et dangereuse pour la société.
+# Arguments contre
+- **Religieux** : la vie est un don divin.
+- **Philosophiques** : la vie humaine n'a pas de prix (Kant) ; le suicide est mauvais en soi.
+- Incompatible avec le but curatif de la médecine ; de bons **soins palliatifs** la rendent inutile.
+- Les demandes de mort viennent souvent de soins insuffisants ou de besoins psychologiques non reconnus.
+- Elle désensibilise les médecins.
+- **Juridique** : le droit à la vie est fondamental et universel, présent dès la naissance. Un « droit à la mort » n'existe pas dès la naissance : il lui est donc inférieur. Il obligerait aussi les médecins à servir de bourreaux pour quelques-uns.
+# Arguments pour
+- **Pitié et compassion** face à une souffrance sans espoir. <i>Contre-argument</i> : les médecins sont là pour sauver la vie, pas pour être les bourreaux de la société.
+- Vision **utilitariste** de la valeur de la vie. <i>Contre-argument</i> : la santé du patient est la première préoccupation du médecin (Déclaration de Genève).
+- **Autonomie** et autodétermination : la vie est un droit, pas une obligation ; droit à une mort digne.
+- Protège contre une agonie douloureuse, le paternalisme et les traitements non désirés ; respecte la diversité sociale.
+Aucun défenseur sérieux ne dit que les médecins doivent y participer : un médecin peut refuser pour des raisons morales ou religieuses. Certains estiment qu'il doit alors **adresser** le patient à un confrère.
+# Où elle est légale (liste du cours)
+Le cours cite le suicide médicalement assisté comme légal aux **Pays-Bas, au Luxembourg, en Belgique, en Suisse** et dans les États américains de **Washington, de l'Oregon et du Montana**.
+# Pour la dissertation d'examen
+L'examen demande **votre propre position argumentée** sur un sujet, en 30 à 45 minutes. Choisissez un camp, donnez vos arguments, répondez au contre-argument le plus fort, et dites comment le contexte (pays, guerre, capacité du patient) modifie votre avis.
+% Type accepté par l'éthique médicale | Passive volontaire
+% Déclaration de Genève | 1947 (selon le cours)
+% Dissertation d'examen | 30–45 minutes, un sujet
+$ Pays où l'aide à mourir est légale | cite les Pays-Bas, le Luxembourg, la Belgique, la Suisse et Washington, l'Oregon, le Montana. | la liste s'est allongée depuis : le Canada, l'Espagne, l'Autriche, la Nouvelle-Zélande, des États australiens et d'autres États américains autorisent désormais une forme d'aide à mourir. Vérifiez quelle liste l'examen attend.
+$ Déclaration de Genève | donne 1947. | l'Association médicale mondiale l'a adoptée en **1948**.
+? Définissez l'euthanasie. = Provoquer la mort d'un patient capable qui la demande librement, de façon répétée et explicite, en raison de souffrances insupportables dans une maladie terminale et incurable.
+? Pourquoi l'« euthanasie involontaire » est-elle un meurtre ? = L'euthanasie exige la demande du patient lui-même ; sans elle, tuer est un meurtre.
+? Que dit l'AMM sur le refus de traitement ? = C'est un droit fondamental ; le respecter est éthique même si le patient meurt.
+? Lequel des quatre types d'action l'éthique médicale accepte-t-elle ? = Le passif volontaire : arrêter un traitement inutile selon la volonté du patient.
+? Donnez l'argument juridique contre un droit à la mort. = Le droit à la vie est fondamental et présent dès la naissance ; un droit à la mort ne l'est pas, il est donc inférieur et ferait des médecins des bourreaux.
+? Donnez deux arguments pour l'euthanasie. = La pitié face à une souffrance sans espoir ; l'autonomie et l'autodétermination du patient.
+? Un médecin doit-il participer au suicide assisté là où il est légal ? = Non. Il peut refuser ; certains estiment qu'il doit adresser le patient.
+! Arrêter un traitement inutile à la demande d'un patient capable, c'est… = Passif volontaire, accepté par l'éthique médicale | Une euthanasie active volontaire | Passif involontaire | Un meurtre = La maladie cause la mort, et le patient l'a demandé.
+! Selon l'EAPC, l'euthanasie est toujours… = Active et volontaire | Passive et volontaire | Active ou passive | Décidée par les proches = Sans la demande du patient, c'est un meurtre, et le médecin cause activement la mort.
+! L'AMM considère le suicide médicalement assisté comme… = Contraire à l'éthique | Éthique si le patient est capable | Éthique en phase terminale | Une question laissée à chaque hôpital = Il est condamné comme l'euthanasie.
+! Lequel est un argument contre l'euthanasie ? = De bons soins palliatifs la rendent inutile | Elle respecte l'autonomie | Elle protège du paternalisme | La vie est un droit, pas une obligation = Les trois autres sont des arguments pour.
+! Un médecin laisse mourir un patient contre sa volonté. C'est… = Passif involontaire | Passif volontaire | Actif involontaire | Actif volontaire = Laisser mourir est passif ; contre la volonté est involontaire.
+
+@ beginning | Bioéthique du début de la vie
+> Connaître les droits reproductifs, le statut de l'embryon et la conduite face aux conflits mère–fœtus.
+= Bioéthique du début de la vie
+%% Dates et stades
+# Droits reproductifs
+Droits et libertés légaux liés à la reproduction et à la santé reproductive (reproductive rights).
+- La **Proclamation de Téhéran** a reconnu la première que les parents peuvent décider librement du nombre de leurs enfants et de l'espacement des naissances.
+- Le seul traité qui reconnaisse les droits reproductifs des femmes est la **CEDAW** (Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes), **1979**.
+Ils comprennent : l'avortement sans risque ; la contraception ; l'accès aux soins de santé reproductive, dont les **techniques de procréation assistée** (assisted reproductive technologies, procréation médicalement assistée) en cas d'infertilité ; le dépistage prénatal ; l'information sur les choix et les infections sexuellement transmissibles ; et la protection contre la stérilisation, l'avortement ou la contraception forcés et contre des pratiques comme les mutilations génitales féminines.
+# L'avortement : deux balances
+|!  | D'un côté | De l'autre |
+| **Éthique** | Loyauté envers la mère comme patiente | Non-malfaisance envers l'enfant à naître |
+| **Juridique** | Liberté et autonomie | Le droit à la vie |
+# Statut de l'embryon
+En embryologie, l'embryon devient un **fœtus 8 à 12 semaines** après la conception. Les avis divergent sur le moment où l'être humain acquiert un statut moral (**animation**, ensoulment) :
+- À la conception
+- Au stade 8 cellules (jour 3), en raison de la compétence de développement
+- À 21 jours, quand le cœur commence à battre
+- À la naissance (40 semaines)
+- Après la naissance, une fois le nourrisson indépendant de sa mère
+Certaines positions religieuses tiennent que détruire un embryon est toujours mal, quel que soit le bénéfice.
+# Conflit mère–fœtus
+En général il n'y en a pas. Quand il y en a un :
+- **Sur le plan éthique**, le médecin a une **double loyauté** : fidélité envers la mère qui lui fait confiance, et non-malfaisance envers le fœtus.
+- **Sur le plan juridique**, l'autonomie et les droits de la mère s'opposent aux intérêts du fœtus.
+La thérapie fœtale comporte toujours un risque pour la mère sans bénéfice direct pour elle : elle ne doit donc pas être présentée comme indiquée pour les deux. La plupart des femmes l'acceptent ; si l'une refuse, respectez son **autonomie** et ne nuisez pas.
+**Viabilité** (viability) : la capacité physique de vivre sans le corps de la mère.
+# Après la naissance : l'enfant
+Les parents ne peuvent pas refuser à un enfant des soins qui préviendraient probablement un préjudice important. Si nécessaire, le médecin demande une **décision de justice** (court order) ou saisit les services de protection de l'enfance. L'enfant est sous une double autorité : le parent légal et l'**État**, car toute personne née vivante est un citoyen. Respectez néanmoins les convictions de la famille.
+% CEDAW | 1979
+% L'embryon devient fœtus | 8–12 semaines
+% Début des battements cardiaques | vers 21 jours
+% Stade 8 cellules | jour 3
+? Quel est le seul traité qui reconnaisse les droits reproductifs des femmes ? = La CEDAW, 1979.
+? Qu'a reconnu en premier la Proclamation de Téhéran ? = Le droit des parents à décider librement du nombre de leurs enfants et de l'espacement des naissances.
+? Énoncez la balance éthique dans l'avortement. = Loyauté envers la mère comme patiente contre non-malfaisance envers l'enfant à naître.
+? Quelle est la « double loyauté » du médecin pendant la grossesse ? = Fidélité envers la mère et non-malfaisance envers le fœtus.
+? Définissez la viabilité. = La capacité physique de vivre sans le soutien corporel de la mère.
+? Des parents refusent des soins vitaux pour leur enfant. Que fait le médecin ? = Il demande une décision de justice ou saisit la protection de l'enfance, tout en respectant les convictions de la famille.
+! Une femme enceinte refuse une thérapie fœtale. Le médecin doit… = Respecter son autonomie et éviter de nuire | Traiter quand même, puisque le fœtus en bénéficie | Demander le consentement du père | Obtenir immédiatement une décision de justice = La thérapie fœtale comporte un risque pour elle sans bénéfice direct : son refus prévaut.
+! Quand l'embryon devient-il un fœtus ? = 8–12 semaines après la conception | Au jour 3 | À 21 jours | À la viabilité = C'est la définition embryologique utilisée dans le cours.
+! Lequel n'est PAS cité comme droit reproductif ? = Le droit de choisir le sexe de chaque enfant | L'accès à la procréation assistée | La protection contre la stérilisation forcée | Le dépistage prénatal = Les autres figurent dans la liste du cours.
+! Pourquoi l'État partage-t-il l'autorité sur un enfant né ? = Toute personne née vivante est un citoyen | Les parents perdent leurs droits à la naissance | Les hôpitaux appartiennent à l'État | Seulement en urgence = L'enfant est sous la double autorité du parent et de l'État.
+
+@ rights | Droits du patient et relation médecin–patient
+> Lister les droits de la Déclaration de l'AMM sur les droits du patient et leurs limites.
+= Cours 3 : relation médecin–patient. Valeurs juridiques
+%% Points clés
+# Droits fondamentaux
+Ils fixent des normes minimales pour que chaque personne soit traitée avec dignité. Un droit fondamental est :
+- **Naturel** : existe avant notre naissance
+- **Égal** : le même pour tout être humain
+- **Inaliénable** : sa valeur ne change pas au cours de la vie
+- **Universel** : valable partout
+# Des soins de qualité
+- Des soins appropriés pour tous, sans discrimination.
+- Un médecin libre de juger cliniquement et éthiquement sans ingérence extérieure.
+- Un traitement dans l'intérêt du patient, selon des principes reconnus ; les médecins veillent à la qualité.
+- Traitement rare : une **sélection équitable** fondée uniquement sur des critères médicaux.
+- **Continuité** : le médecin ne peut pas arrêter un traitement nécessaire sans aider le patient à trouver d'autres soins.
+# Libre choix et autodétermination
+- Choisir et changer de médecin et d'hôpital, public ou privé ; demander un **deuxième avis** (second opinion) à tout moment.
+- Un adulte mentalement capable peut donner ou **refuser son consentement** à tout examen ou traitement, après en avoir appris le but, la signification et les conséquences d'un refus.
+- Peut refuser de participer à la recherche ou à l'enseignement.
+# Information
+- Accès à son propre dossier et information complète sur sa santé.
+- L'information concernant un **tiers** n'est pas communiquée sans le consentement de celui-ci.
+- Exceptionnellement retenue si elle mettait gravement en danger la vie ou la santé du patient.
+- Donnée d'une manière adaptée à la culture et à la compréhension du patient.
+- Le **droit de ne pas savoir**, sur demande explicite, sauf si la vie d'une autre personne doit être protégée.
+- Le patient choisit qui d'autre est informé.
+# Autres droits
+- **Confidentialité**
+- **Éducation pour la santé** : modes de vie sains, prévention et dépistage précoce ; responsabilité personnelle ; les médecins y participent activement.
+- **Dignité** : intimité, culture et valeurs respectées ; soulagement de la souffrance ; soins de fin de vie humains.
+- **Assistance religieuse** : recevoir ou refuser un réconfort spirituel, y compris d'un ministre de son culte.
+% Qualités d'un droit fondamental | 4 : naturel, égal, inaliénable, universel
+% Source | Déclaration de l'AMM sur les droits du patient
+? Citez les quatre qualités d'un droit fondamental. = Naturel, égal, inaliénable, universel.
+? Quand peut-on cacher une information à un patient ? = Exceptionnellement, quand elle mettrait gravement en danger sa vie ou sa santé.
+? Un patient peut-il refuser d'être informé ? = Oui, sur demande explicite, sauf si la vie d'une autre personne doit être protégée.
+? Comment attribuer un traitement rare ? = Par une procédure équitable fondée sur des critères médicaux, sans discrimination.
+? Un médecin peut-il simplement arrêter de soigner un patient ? = Pas tant que le traitement est indiqué, sauf si le patient reçoit de l'aide et du temps pour trouver d'autres soins.
+? Un patient peut-il refuser de participer à l'enseignement ? = Oui.
+! Un patient demande à ne pas connaître son diagnostic. Le médecin… = Respecte sa demande, sauf si la vie d'une autre personne est en jeu | Doit le lui dire quand même | Informe la famille à la place sans demander | Adresse le patient ailleurs = Le droit de ne pas savoir figure dans la déclaration de l'AMM.
+! « Inaliénable » signifie qu'un droit… = Ne change pas au cours de la vie | Existe avant la naissance | Est le même pour tous | S'applique partout = Naturel = avant la naissance, égal = pour tous, universel = partout.
+! Un dossier contient des informations sur le frère du patient. Elles sont… = Non communiquées sans le consentement du frère | Toujours communiquées | Communiquées seulement au médecin traitant | Détruites = L'information sur un tiers exige le consentement de celui-ci.
+! Quel droit permet au patient de demander l'avis d'un autre médecin à tout moment ? = Le libre choix | L'autodétermination | La dignité | L'éducation pour la santé = Le libre choix comprend le deuxième avis.
+
+@ abuse | Négligence et maltraitance
+> Distinguer négligence et faute professionnelle, et savoir quand la maltraitance doit être signalée.
+= Maltraitance
+%% Points clés
+# Négligence
+Un acte ou une omission d'un médecin ou d'un soignant qui s'écarte de la **norme de soins reconnue** (accepted standard of care).
+|! Intention | Terme du cours |
+| Intentionnelle | Faute professionnelle (malpractice) |
+| Non intentionnelle | Négligence médicale (medical negligence) |
+# Le collègue en difficulté
+Un soignant qui met les patients en danger doit être écarté de leur contact. Les risques comprennent une maladie infectieuse, une consommation de substances, une dépression ou une autre maladie mentale, et l'incompétence. Insistez pour qu'il prenne un congé ; informez ses supérieurs si nécessaire.
+* Le patient passe avant la solidarité professionnelle.
+# Maltraitance
+Lésions corporelles, négligence, exploitation sexuelle et cruauté mentale (abuse).
+|!  | Enfant | Personne âgée | Conjugale (partenaire) |
+| La plus fréquente | Physique, négligence | Négligence ; psychologique, financière | Physique |
+| Auteur | Souvent une femme | Le soignant ou l'aidant | Le plus souvent un homme |
+| **Signalement obligatoire** | **Oui** | **Oui** | Non |
+| Médecin | Protéger, puis signaler | Protéger, puis signaler | Conseiller et informer sur les foyers d'accueil |
+Les partenaires maltraités s'identifient souvent à l'agresseur et se sentent coupables.
+# Maltraitance de l'enfant
+- Le signalement est **obligatoire jusqu'à 18 ans** ; ne pas signaler est une infraction pénale.
+- Un signalement fait de bonne foi qui se révèle faux n'engage pas la responsabilité du médecin.
+- **D'abord séparer** l'enfant des parents, puis signaler.
+- La plupart des violences physiques se voient sous forme d'ecchymoses, de brûlures et de coupures ; parfois il n'y a aucun signe.
+- Signes d'alerte : fractures pendant la première année de vie, infections sexuellement transmissibles, lésions dont l'explication ne colle pas, lésions dans des zones protégées des membres ou du tronc.
+- **Abus sexuel sur enfant** (child sexual abuse) : contact sexuel entre un mineur (moins de 18 ans) et une personne d'au moins 5 ans de plus.
+% Signalement de la maltraitance de l'enfant jusqu'à | 18 ans
+% Écart d'âge définissant l'abus sexuel sur enfant | 5 ans ou plus
+? Définissez la négligence. = Un acte ou une omission qui s'écarte de la norme de soins reconnue.
+? Négligence intentionnelle ou non intentionnelle ? = Intentionnelle = faute professionnelle (malpractice) ; non intentionnelle = négligence médicale.
+? Quelle maltraitance n'est PAS à signalement obligatoire ? = La violence conjugale (partenaire) : conseiller et informer sur les foyers d'accueil.
+? Quelle est la première étape devant une suspicion de maltraitance d'enfant ? = Séparer et protéger l'enfant, puis signaler.
+? Le médecin est-il responsable si un signalement se révèle faux ? = Non, il est protégé.
+? Qui maltraite le plus souvent les personnes âgées ? = Le soignant ou l'aidant.
+? Un collègue travaille alors qu'il n'est pas en état. Qu'est-ce qui passe en premier ? = Le patient : écarter le collègue du contact avec les patients.
+! Un nourrisson de 4 mois a une fracture dont l'explication ne colle pas. Première étape ? = Protéger l'enfant, puis signaler | En parler d'abord aux parents | Attendre une deuxième lésion | Ne signaler qu'en cas de certitude = Le signalement est obligatoire et un signalement de bonne foi est protégé.
+! Une femme signale des violences de son mari. Le médecin doit… = L'informer sur les foyers d'accueil et l'accompagnement | Signaler à la police sans son accord | Contacter le mari | Ne rien faire = La violence conjugale envers un adulte n'est pas à signalement obligatoire.
+! L'écart intentionnel à la norme de soins s'appelle… = Faute professionnelle | Négligence médicale | Maltraitance | Omission = Dans ce cours, l'écart non intentionnel est la « négligence médicale ».
+! Qui est le maltraitant habituel d'une personne âgée ? = Le soignant ou l'aidant | Un inconnu | Un médecin | Un voisin = Négligence, maltraitance psychologique et financière sont fréquentes.

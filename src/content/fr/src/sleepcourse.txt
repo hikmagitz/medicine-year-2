@@ -1,1 +1,586 @@
-// French lessons: sleepcourse. Format: see fr/build.py.
+@ sleep | Troubles respiratoires du sommeil
+> Reconnaître l'apnée obstructive et l'apnée centrale, grader la sévérité et relier l'apnée au cœur.
+= Troubles respiratoires du sommeil (respiratory sleep disturbances), C4
+# Définitions
+|! Événement | Sens |
+| **Apnée** | Absence de débit aérien pendant au moins 10 secondes |
+| **Hypopnée** | Débit aérien réduit pendant au moins 10 secondes, avec désaturation ou micro-éveil |
+| **RERA** (éveil lié à l'effort respiratoire) | Un effort respiratoire qui provoque un micro-éveil sans remplir les critères ci-dessus |
+La différence entre les types, c'est l'**effort** :
+- **Obstructive :** pas de débit aérien, mais le thorax continue d'essayer.
+- **Centrale :** ni débit aérien ni effort.
+- **Mixte :** commence centrale, finit obstructive.
++ Débit aérien et effort dans l'apnée centrale et obstructive
+# Le cycle obstructif
+1. Le sommeil diminue le tonus des muscles du pharynx.
+2. La langue et le voile du palais basculent en arrière et les voies aériennes se ferment.
+3. L'O₂ baisse, le CO₂ monte et l'effort augmente.
+4. Un **micro-éveil** (microarousal) rétablit le tonus musculaire et les voies aériennes s'ouvrent.
+5. L'hyperventilation corrige les gaz du sang, le sommeil revient, et le cycle recommence.
+* Le patient peut ne pas se souvenir de ses réveils, mais son sommeil est fragmenté et le sommeil profond est perdu.
++ Cycle physiopathologique de l'apnée obstructive
++ Voies aériennes supérieures fermées pendant l'apnée
+# Qui est à risque
+- **Obésité :** le facteur le plus fréquent, avec un risque multiplié par 10 à 14.
+- **Tour de cou :** plus de 43 cm chez l'homme, 37 cm chez la femme.
+- Sexe masculin et âge croissant.
+- Mâchoire petite ou en retrait (rétrognathie), grosse langue.
+- Hypothyroïdie, sédatifs, sommeil sur le dos.
+# Pourquoi l'organisme en souffre
+|! Mécanisme | Conséquence |
+| Tonus vagal au début de l'apnée | Bradycardie, troubles du rythme |
+| Décharge sympathique à la fin | Tachycardie, hypertension, ischémie cardiaque |
+| Hypoxie répétée | Polyglobulie, hypertension pulmonaire, cœur pulmonaire |
+| Effets métaboliques | Insulinorésistance, diabète, dyslipidémie |
+| Fragmentation du sommeil | Somnolence, troubles de la mémoire, accidents de la route |
++ De l'apnée à l'arythmie
+# Symptômes
+**La nuit :** ronflement, apnées constatées par l'entourage, réveils avec essoufflement, nycturie. **Le jour :** somnolence, céphalées matinales, troubles de la concentration, humeur basse.
+Retenez les **4 S** (en anglais) : **S**noring (ronflement), **S**leepy (somnolent), **S**top breathing (arrêts respiratoires), **S**econdary complications (complications secondaires).
+L'**échelle d'Epworth** (Epworth scale) note 8 situations de 0 à 3 (maximum 24). Au-dessus de 10, on considère habituellement la somnolence comme excessive.
++ Échelle de somnolence d'Epworth
+# Diagnostic et sévérité
+|!  | Polygraphie | Polysomnographie |
+| Où | À domicile | Laboratoire du sommeil |
+| Enregistre | Débit aérien, effort, SpO₂, pouls, position, ronflement | Tout cela plus l'EEG, l'EOG et l'EMG |
+| Idéale pour | Cas évidents et suivi | Cas complexes et autres troubles du sommeil |
+L'**index d'apnées–hypopnées** (IAH, apnea–hypopnea index, AHI) est le nombre d'événements par heure de sommeil :
+|! Normal | Léger | Modéré | Sévère |
+| < 5 | 5–15 | 15–30 | > 30 |
+# Traitement de l'apnée obstructive
+La **PPC** (pression positive continue, CPAP) est le traitement principal des formes modérées à sévères. La pression de l'air maintient les voies aériennes ouvertes. Autres : perte de poids, sommeil sur le côté, orthèses d'avancée mandibulaire et, chez certains patients, chirurgie.
+Exemple du cours, un homme avec un IMC proche de 41 :
+|!  | Avant | PPC à 12 cmH₂O |
+| IAH | 82,9/h | 4,7/h |
+| Sommeil profond (N3) | 1,4 % | 22,4 % |
+| Sommeil paradoxal (REM) | 7,4 % | 26,6 % |
+| SaO₂ moyenne (NREM) | 82 % | 96 % |
+# L'apnée centrale
+Les voies aériennes sont ouvertes, mais le cerveau n'envoie pas de signal. Il y a deux mécanismes :
+- **Contrôle instable.** Dans l'insuffisance cardiaque, la circulation lente retarde le signal du CO₂. La ventilation dépasse sa cible, le CO₂ passe sous le **seuil d'apnée**, et la respiration s'arrête. C'est la **respiration de Cheyne–Stokes**, surtout en sommeil NREM léger.
+- **Centres déprimés.** Les opioïdes agissent sur les récepteurs µ du bulbe.
+**Traitement :** traiter d'abord l'insuffisance cardiaque. Les options sont ensuite l'oxygène, l'acétazolamide et la pression positive chez certains patients.
+% Apnée | ≥ 10 s
+% IAH normal | < 5/h
+% IAH sévère | > 30/h
+% Tour de cou, homme / femme | > 43 / 37 cm
+% Maximum d'Epworth | 24
+% Obésité | risque ×10–14
+$ Diapositive 11 | Hypopnée : débit aérien diminué de plus de 49 %, ou SaO₂ diminuée de plus de 4 %. | Règle actuelle de l'AASM : débit aérien diminué d'au moins 30 % pendant au moins 10 s, avec une désaturation de 3 % ou un micro-éveil. Apprenez la valeur de la diapositive si elle est demandée.
+$ Diapositive 37 | La normale est écrite « = 5 » événements par heure. | La normale est inférieure à 5 par heure.
+$ Diapositive 87 | La pression positive est citée de façon générale pour la respiration de Cheyne–Stokes. | Une de ses formes, la servo-ventilation auto-adaptative, a augmenté la mortalité cardiovasculaire chez les patients à fraction d'éjection réduite (SERVE-HF, 2015) : on l'évite donc dans ce groupe.
+? Comment distinguer apnée obstructive et apnée centrale ? = Par l'effort. Présent dans l'obstructive, absent dans la centrale.
+? Définissez l'apnée. = Absence de débit aérien pendant au moins 10 secondes.
+? Qu'est-ce qui met fin à une apnée obstructive ? = Un micro-éveil qui rétablit le tonus des muscles du pharynx.
+? Gradez les valeurs de l'IAH. = Normal < 5, léger 5–15, modéré 15–30, sévère > 30 par heure.
+? Facteur de risque le plus fréquent du SAOS (OSA) ? = L'obésité.
+? Seuils du tour de cou ? = Plus de 43 cm chez l'homme et 37 cm chez la femme.
+? Comment fonctionne la PPC ? = La pression de l'air maintient ouvertes les voies aériennes supérieures, comme une attelle.
+? Pourquoi l'insuffisance cardiaque cause-t-elle une apnée centrale ? = Le retard circulatoire fait dépasser la cible ventilatoire et le CO₂ passe sous le seuil d'apnée.
+? Qu'ajoute la polysomnographie à la polygraphie ? = L'EEG, l'EOG et l'EMG, qui permettent de coder les stades de sommeil.
+? Comment le SAOS augmente-t-il la tension artérielle ? = Par des décharges sympathiques répétées, déclenchées par l'hypoxie et les micro-éveils.
+? Les 4 S de l'apnée du sommeil ? = Snoring (ronflement), Sleepy (somnolence), Stop breathing (arrêts respiratoires), Secondary complications (complications secondaires).
+! L'enregistrement montre une absence de débit aérien pendant 15 s alors que le thorax et l'abdomen continuent de bouger. C'est : = Une apnée obstructive | Une apnée centrale | Une hypopnée | Une respiration normale = Un effort sans débit aérien signifie que les voies aériennes sont obstruées.
+! Un patient a 90 apnées et 60 hypopnées en 5 heures de sommeil. Sévérité ? = Limite modéré–sévère (IAH 30) | Léger (IAH 12) | Sévère (IAH 150) | Normal = 150 événements / 5 h = 30 par heure, à la limite entre modéré et sévère.
+! Quelle maladie est classiquement liée à la respiration de Cheyne–Stokes ? = L'insuffisance cardiaque | L'asthme | L'hypothyroïdie | L'anémie = La circulation lente retarde le rétrocontrôle des chémorécepteurs.
+! Pourquoi les patients atteints de SAOS sont-ils somnolents le jour ? = Des micro-éveils répétés fragmentent leur sommeil | Ils dorment trop profondément | Leur CO₂ reste bas toute la journée | Leur métabolisme est lent = Chaque apnée se termine par un micro-éveil : le sommeil profond et paradoxal est perdu.
+! Quel signal trouve-t-on en polysomnographie mais pas en polygraphie standard ? = L'EEG | La SpO₂ | Le débit aérien | La position du corps = L'EEG est nécessaire pour coder les stades de sommeil.
+! Traitement de première intention d'un SAOS sévère symptomatique ? = La PPC | Les opioïdes | L'acétazolamide | La transplantation cardiaque = La PPC garde les voies aériennes ouvertes. Les opioïdes aggraveraient la respiration.
+! À la fin d'une apnée obstructive, la fréquence cardiaque habituellement : = Augmente par décharge sympathique | Diminue par tonus vagal | S'arrête | Ne change pas = La bradycardie vagale est typique au début, la tachycardie sympathique suit à la fin.
+! Les opioïdes provoquent une apnée centrale en agissant sur : = Les récepteurs µ du bulbe | Les récepteurs β1 du cœur | Les récepteurs M2 du nœud sinusal | Les récepteurs d'étirement du poumon = Ils dépriment les centres respiratoires.
+
+@ rhythm | Pourquoi on dort : pression, horloge et mélatonine
+> Expliquer ce qui nous fait nous endormir et ce qui nous réveille.
+= Physiologie du sommeil C1 et biologie du sommeil C2
+# Combien de sommeil
+Les nouveau-nés ont besoin de 14–17 heures, les adultes de 7–8 ; les personnes âgées dorment moins et de façon fragmentée. Le sommeil soutient la mémoire, la concentration, l'humeur, l'immunité et les hormones. L'information passe de la mémoire à court terme à la mémoire à long terme pendant le sommeil.
+# Deux processus
+|!  | Processus S | Processus C |
+| Nom | Pression de sommeil (homéostatique) | Rythme circadien |
+| Dépend de | Durée d'éveil | L'horloge, environ 24 h |
+| Signal | **Adénosine** issue de l'ATP consommé | Noyau suprachiasmatique |
+| Au plus bas | Après une bonne nuit | Pendant la nuit biologique |
+La caféine nous garde éveillés parce qu'elle **bloque les récepteurs de l'adénosine**.
+* On s'endort quand la pression de sommeil est élevée et que le signal d'éveil de l'horloge baisse.
+# L'horloge
+Le **noyau suprachiasmatique** (NSC, SCN) de l'hypothalamus a son propre rythme. La lumière sur la rétine le recale chaque jour. Un rythme circadien se répète chaque jour, persiste sans signaux extérieurs, peut être décalé par la lumière, et garde sa période quand la température change.
+# L'interrupteur du sommeil
+|! Côté éveil | Côté sommeil |
+| Noyau tubéromamillaire (histamine) et autres noyaux d'éveil | Noyau préoptique ventrolatéral (VLPO) |
+| Soutenu par l'**orexine (hypocrétine)** | Activé par l'adénosine |
+| Inhibe le VLPO | Inhibe les centres d'éveil par le **GABA** et la galanine |
+Les deux côtés s'inhibent mutuellement : le cerveau est donc soit éveillé, soit endormi, et rarement entre les deux. La perte des neurones à orexine cause la **narcolepsie**.
+# La mélatonine
+Trajet : rétine → NSC → moelle épinière → **ganglion cervical supérieur** → noradrénaline → **glande pinéale** (épiphyse).
+Tryptophane → sérotonine → (N-acétyltransférase) → **mélatonine**. La lumière arrête cette enzyme. La sécrétion commence au crépuscule, culmine au milieu de la nuit et baisse le matin.
+- Récepteurs **MT1** (sommeil) et **MT2** (décalage de l'horloge) ; tous deux couplés aux protéines G.
+- C'est aussi un antioxydant, et elle freine la GnRH : elle baisse avant la puberté.
+- Maximale dans l'enfance, basse après 60 ans ; la glande pinéale se calcifie avec l'âge.
++ De la lumière sur la rétine à la mélatonine de la glande pinéale
++ La mélatonine au cours d'une nuit
+# Quand le rythme et la vie ne s'accordent pas
+Le décalage horaire (jet lag), le travail posté et le vieillissement désynchronisent l'horloge et la journée. Un désalignement prolongé augmente le risque de troubles du sommeil, de l'humeur et métaboliques. Les accidents de la route dus à la somnolence se concentrent vers **2–3 h du matin** et vers **15 h**.
+% Besoin de sommeil de l'adulte | 7–8 h
+% Besoin de sommeil du nouveau-né | 14–17 h
+% Période circadienne | environ 24 h
+% Poids de la glande pinéale | environ 150 mg
+$ Signal d'éveil du noyau tubéromamillaire | dit qu'il produit du GABA et inhibe le VLPO. | son transmetteur principal est l'histamine (il contient aussi du GABA).
+$ NSC et VLPO | dit que le NSC inhibe directement le VLPO. | l'effet est surtout indirect, par d'autres noyaux hypothalamiques.
+? Quelle molécule crée la pression de sommeil ? = L'adénosine.
+? Comment la caféine nous garde-t-elle éveillés ? = Elle bloque les récepteurs de l'adénosine.
+? Où se trouve l'horloge principale ? = Dans le noyau suprachiasmatique de l'hypothalamus.
+? Quel noyau favorise le sommeil, et avec quel transmetteur ? = Le noyau préoptique ventrolatéral, avec le GABA.
+? La perte de quels neurones cause la narcolepsie ? = Les neurones à orexine (hypocrétine).
+? Comment la lumière arrête-t-elle la mélatonine ? = Elle arrête la N-acétyltransférase de la glande pinéale, par l'intermédiaire du NSC.
+? Quel ganglion commande la glande pinéale ? = Le ganglion cervical supérieur.
+! Vous restez éveillé 30 heures. Qu'est-ce qui a augmenté ? = L'adénosine | L'orexine | Seulement le cortisol | Le GABA de la rétine = Elle provient de la dégradation de l'ATP.
+! La lumière du téléphone tard le soir retarde le sommeil surtout parce qu'elle : = Supprime la mélatonine | Augmente l'adénosine | Détruit l'orexine | Active le VLPO = Les cellules à mélanopsine répondent surtout à la lumière bleue.
+! Que fait l'orexine ? = Stabilise l'éveil | Déclenche le sommeil profond | Produit la mélatonine | Relâche les muscles en sommeil paradoxal = Sans elle, l'interrupteur devient instable.
+! La mélatonine est fabriquée à partir : = Du tryptophane | De la tyrosine | De l'arginine | Du cholestérol = La sérotonine est l'étape intermédiaire.
+! Dans l'obscurité constante, un rythme circadien va : = Continuer à environ 24 h | S'arrêter aussitôt | Passer à 12 h | Ne suivre que les repas = Il est généré à l'intérieur du NSC.
+
+@ stages | Stades du sommeil et polysomnographie
+> Reconnaître chaque stade par ses signaux EEG, oculaires et musculaires.
+= Méthodes d'évaluation diagnostique C3 et biologie du sommeil C2
+# La nuit
+Quatre à cinq cycles de **90–100 minutes**. Le sommeil profond occupe la première partie de la nuit, le sommeil paradoxal (REM) la dernière. C'est pourquoi on se réveille souvent pendant un rêve.
+|! Stade | Part de la nuit |
+| N1 + N2 | 50–60 % |
+| N3 (profond) | 15–25 % |
+| Paradoxal (REM) | 15–25 % |
+# Lire les signaux
+|! Onde | Fréquence | Observée en |
+| Bêta | Plus de 13 Hz | Éveil actif |
+| Alpha | 8–13 Hz | Détendu, yeux fermés |
+| Thêta | 4–7 Hz | N1, sommeil paradoxal |
+| Delta | 0,5–4 Hz | N3 |
++ EEG de chaque stade
+# Ce qu'enregistre la polysomnographie
+|! Signal | Indique |
+| EEG (C3, C4, O1, O2, F3, F4) | Le stade de sommeil |
+| EOG | Les mouvements oculaires ; la cornée est positive, la rétine négative |
+| EMG du menton | Le tonus musculaire, minimal en sommeil paradoxal |
+| EMG des jambes | Les mouvements des jambes, impatiences |
+| Débit aérien nasal et buccal | Apnée ou hypopnée |
+| Sangles thoracique et abdominale | L'effort : central ou obstructif |
+| Oxymètre de doigt | La désaturation |
+| ECG, ronflement, position, vidéo | Le contexte |
+Le sommeil est codé par **époques de 30 secondes**.
+# Le système 10–20
+Les électrodes sont placées par pas de 10 % et 20 % entre le nasion, l'inion et les deux points préauriculaires. Les lettres désignent le lobe ; **les numéros impairs sont à gauche, les pairs à droite**. Les mastoïdes (A1, A2) servent de référence. Le contact électrode–peau est le maillon faible : nettoyez bien la peau.
++ Positions des électrodes vues d'en haut
+# Le sommeil au cours de la vie
+Avec l'âge : endormissement plus long, plus de réveils, plus de N1–N2, moins de sommeil profond et de sommeil paradoxal, plus de siestes.
++ Temps passé dans chaque stade de l'enfance à la vieillesse
+% Cycle de sommeil | 90–100 min
+% Cycles par nuit | 4–5
+% Part du N3 | 15–25 %
+% Part du sommeil paradoxal | 15–25 %
+% Une époque | 30 s
+$ Sommeil lent | range N1 et N2 dans le « sommeil à ondes lentes » (slow wave sleep). | le sommeil à ondes lentes désigne le N3. N1 et N2 sont du sommeil léger.
+$ Stades 3 et 4 | montre encore un stade 4. | depuis 2007, les deux sont codés ensemble en N3.
+$ Où naît le sommeil paradoxal | dit que l'ablation du locus coeruleus abolit le sommeil paradoxal. | il est commandé par des cellules cholinergiques et glutamatergiques du pont ; le locus coeruleus est silencieux en sommeil paradoxal.
+? Quelles ondes définissent le sommeil profond ? = Les ondes delta, 0,5–4 Hz.
+? Quels deux signes marquent le N2 ? = Les fuseaux du sommeil et les complexes K.
+? Comment reconnaître le sommeil paradoxal ? = EEG de faible amplitude et mixte, mouvements oculaires rapides, tonus musculaire presque nul.
+? À quel moment de la nuit le sommeil profond est-il le plus fréquent ? = Dans le premier tiers.
+? Que signifient les numéros impairs des électrodes EEG ? = Le côté gauche.
+? Quels trois signaux faut-il pour coder les stades de sommeil ? = EEG, EOG et EMG du menton.
+! EEG rapide, mouvements oculaires rapides, EMG du menton plat. Quel stade ? = Sommeil paradoxal | N1 | N3 | Éveil = L'éveil a un tonus musculaire.
+! Le débit aérien s'arrête mais les sangles thoracique et abdominale continuent de bouger. C'est : = Une apnée obstructive | Une apnée centrale | Un sommeil paradoxal normal | Une électrode décollée = L'effort continue contre des voies aériennes fermées.
+! Quel stade diminue le plus avec l'âge ? = N3 | N1 | Éveil | N2 = Les personnes âgées se réveillent aussi plus souvent.
+! Des fuseaux de 12–14 Hz apparaissent en : = N2 | Sommeil paradoxal | Éveil | N3 seulement = Avec les complexes K, ils définissent le N2.
+! Pourquoi l'EOG fonctionne-t-il ? = La cornée est positive par rapport à la rétine | Les muscles oculaires produisent de la chaleur | Le cristallin change de forme | Les paupières produisent un courant = Chaque mouvement de l'œil fait tourner cette petite pile.
+
+@ parasomnia | Parasomnies
+> Distinguer les parasomnies du sommeil lent (NREM), le trouble du comportement en sommeil paradoxal, les cauchemars et l'épilepsie.
+= Parasomnies
+# Deux mécanismes
+Les parasomnies sont des événements indésirables pendant le sommeil. Les états de veille et de sommeil se mélangent.
+|!  | Troubles de l'éveil en NREM | Liées au sommeil paradoxal |
+| Mécanisme | Éveil partiel à partir du N3 | L'atonie musculaire est perdue, ou se prolonge dans l'éveil |
+| Moment | Premier tiers de la nuit | Plus tard dans la nuit |
+| Ensuite | Confus, peu de souvenirs | Alerte, se souvient d'un rêve |
+| Exemples | Éveil confusionnel, somnambulisme, terreur nocturne, troubles alimentaires liés au sommeil | Trouble du comportement en sommeil paradoxal, cauchemars, paralysie du sommeil |
+* Posez trois questions : à quel moment de la nuit, quel degré d'éveil ensuite, et un rêve est-il remémoré ?
+# Les troubles du sommeil lent (NREM)
+- **Éveil confusionnel** (confusional arousal) : s'assoit, marmonne, désorienté.
+- **Somnambulisme** (sleepwalking) : actions complexes, les yeux peuvent être ouverts. La sécurité d'abord.
+- **Terreur nocturne** (sleep terror) : cri soudain, cœur rapide, sueurs ; fréquente chez l'enfant.
+- **Trouble alimentaire lié au sommeil** : vérifier les médicaments.
+**Les trois P :** <i>prédisposants</i> (antécédents familiaux), <i>préparants</i> (priming : privation de sommeil, apnée, fièvre, stress), <i>précipitants</i> (bruit, contact, alcool).
+# Trouble du comportement en sommeil paradoxal
+La personne vit ses rêves : coups de poing, coups de pied, cris. Le diagnostic exige des rêves mis en acte **plus un sommeil paradoxal sans atonie** en vidéo-polysomnographie.
+Ce peut être le premier signe d'une maladie de Parkinson, d'une démence à corps de Lewy ou d'une atrophie multisystématisée. Dans une grande cohorte sélectionnée, l'estimation à 12 ans était de **73,5 %**. Ce n'est pas une prédiction pour une personne donnée.
+# Cauchemar ou terreur ?
+|!  | Cauchemar | Terreur nocturne |
+| Stade | Paradoxal (REM) | N3 |
+| Moment | Tard | Tôt |
+| Au réveil | Alerte | Confus, difficile à réveiller |
+| Souvenir | Rêve détaillé | Peu ou pas |
+| Signes végétatifs | Variables | Intenses |
+# Entre sommeil et éveil
+**Paralysie du sommeil :** éveillé, mais l'atonie du sommeil paradoxal persiste. **Hallucinations** à l'endormissement ou au réveil. **Syndrome de la tête qui explose** (exploding head syndrome) : un bruit violent et indolore.
+# Est-ce une épilepsie ?
+Les crises sont **brèves, très stéréotypées, en salves, à tout moment de la nuit**. Utilisez la vidéo-EEG ou une polysomnographie avec plus de voies EEG. Début à l'âge adulte, blessures, événements très fréquents ou atypiques sont des signes d'alerte.
+# Prise en charge
+|! Problème | Étapes |
+| Tous | Sécuriser la chambre ; sommeil régulier et suffisant ; traiter l'apnée ; éviter l'alcool et les médicaments déclencheurs |
+| Trouble du comportement en sommeil paradoxal | Mélatonine ou clonazépam sont des options ; surveiller les signes neurologiques |
+| Cauchemars récurrents | **Thérapie par répétition d'imagerie mentale** (imagery rehearsal therapy) : réécrire le rêve et répéter la nouvelle fin |
+% Parasomnies du sommeil lent | premier tiers de la nuit
+% Estimation de conversion du TCSP (RBD) | 73,5 % à 12 ans
+? De quel stade naissent le somnambulisme et les terreurs nocturnes ? = Du N3.
+? Qu'est-ce qui manque dans le trouble du comportement en sommeil paradoxal ? = L'atonie musculaire normale du sommeil paradoxal.
+? Quelles maladies peuvent suivre un trouble du comportement en sommeil paradoxal ? = Maladie de Parkinson, démence à corps de Lewy, atrophie multisystématisée.
+? Qu'est-ce que la paralysie du sommeil ? = Un réveil alors que l'atonie du sommeil paradoxal persiste.
+? Qu'est-ce qui évoque une épilepsie nocturne ? = Des événements brefs, stéréotypés, en salves, à tout moment de la nuit.
+? Quelle thérapie recommande-t-on pour des cauchemars récurrents ? = La thérapie par répétition d'imagerie mentale.
+! Un enfant hurle une heure après s'être endormi, transpire, ne peut être consolé et ne se souvient de rien. C'est : = Une terreur nocturne | Un cauchemar | Une paralysie du sommeil | Un trouble du comportement en sommeil paradoxal = Début de nuit, confusion et absence de souvenir orientent vers le N3.
+! Un homme de 65 ans donne des coups de pied à 5 h du matin et décrit une bagarre dans son rêve. L'examen clé est : = La vidéo-polysomnographie | Le scanner cérébral | La ponction lombaire | Le Holter ECG = Elle montre un sommeil paradoxal sans atonie.
+! Quelle est la première mesure dans le somnambulisme ? = Sécuriser l'environnement | Débuter le clonazépam | Réveiller la personne à chaque fois | Demander une imagerie cérébrale = Les blessures sont le principal danger.
+! Quel facteur est « préparant » (priming) ? = La privation de sommeil | Un bruit fort | Les antécédents familiaux | Un contact = Elle approfondit le N3 et rend l'éveil moins complet.
+! Un souvenir détaillé de rêve au réveil évoque : = Un phénomène du sommeil paradoxal | Un éveil à partir du N3 | Une crise d'épilepsie | Un éveil confusionnel = Les événements du sommeil lent laissent peu de souvenirs.
+
+@ smoking | Tabac et sommeil
+> Expliquer comment le tabagisme actif et passif perturbe le sommeil, surtout chez l'enfant.
+= Tabac et troubles du sommeil C6
+# Le tabagisme est une maladie
+La dépendance à la nicotine est une maladie qui se traite. La fumée contient plus de 4000 substances, dont plus de 40 cancérogènes.
+|! Fumée | Ce que c'est |
+| Primaire (principale) | Inhalée par le fumeur |
+| Secondaire (second-hand) | Respirée par les personnes proches |
+| Tertiaire (third-hand) | Résidus sur les vêtements, les cheveux, les canapés et dans les voitures ; persiste longtemps après l'aération |
+Après une cigarette en intérieur, l'air a besoin d'environ **2 heures** pour redevenir acceptable. Dans une voiture, la fumée persiste jusqu'à 4 heures.
+# Tabagisme actif et sommeil
+Les troubles du sommeil sont environ **deux fois plus fréquents** chez les fumeurs.
+|! Mécanisme | Résultat |
+| La nicotine libère dopamine, noradrénaline, acétylcholine | Éveil : endormissement difficile |
+| Le manque pendant la nuit | Sommeil fragmenté |
+| Voies aériennes supérieures enflammées et œdématiées | Ronflement, apnée obstructive |
+| Asthme, BPCO, cancer | Toux, dyspnée, hypoxie |
+Sur les diapositives, 35 % des fumeurs et 18 % des non-fumeurs avaient une apnée du sommeil. L'insomnie de la première semaine de sevrage est une cause fréquente de rechute : prévenez le patient. BPCO et apnée réunies forment le **syndrome de chevauchement** (overlap syndrome) : hypoxémie nocturne plus profonde et hypertension pulmonaire.
+# Avant la naissance
+- Le **monoxyde de carbone** prend la place de l'oxygène sur l'hémoglobine.
+- La **nicotine** traverse le placenta et resserre les vaisseaux utérins.
+- Résultat : hypoxie fœtale chronique, petit poids de naissance, développement pulmonaire altéré.
+|! La mère fume | Perte de poids de naissance |
+| Tabagisme passif | Moins de 100 g |
+| Moins de 5 par jour | Environ 100 g |
+| Modérément | 150–300 g |
+| Plus de 20 par jour | Plus de 450 g |
+# Les enfants
+Le tabagisme passif est associé à des difficultés d'endormissement, au ronflement, à l'apnée, aux crises d'asthme, aux parasomnies, au bruxisme et à la somnolence diurne. Le bébé se réveille moins facilement quand le CO₂ monte ou que l'O₂ baisse, une des raisons de la **mort subite du nourrisson**. Les bébés doivent dormir sur le dos dans un logement sans tabac.
+|! Parent fumeur | Risque de ronflement, 5–7 ans |
+| Père | 1,8 fois |
+| Mère | 2,9 fois |
+| Les deux | 4,4 fois |
+* Fumer dehors diminue l'exposition de l'enfant mais ne la supprime pas.
+% Substances dans la fumée | plus de 4000
+% Retour à un air acceptable en intérieur | environ 2 h
+% Troubles du sommeil chez les fumeurs | environ 2 fois
+% Risque de ronflement, deux parents | 4,35 fois
+$ Très petit poids de naissance | écrit « moins de 1500 mg ». | 1500 g.
+$ Bruxisme chez l'enfant | donne une prévalence de 88 % puis de 38 %. | les estimations varient beaucoup, souvent entre environ 5 % et 50 %.
+? Qu'est-ce que la fumée tertiaire ? = Les résidus sur les surfaces, les vêtements et les cheveux qui persistent après avoir fumé.
+? Pourquoi une cigarette le soir retarde-t-elle le sommeil ? = La nicotine stimule l'attention par la dopamine et la noradrénaline.
+? Comment le tabac favorise-t-il l'apnée du sommeil ? = Les voies aériennes supérieures sont enflammées et œdématiées : elles s'affaissent plus facilement.
+? Qu'est-ce que le syndrome de chevauchement ? = L'association d'une BPCO et d'une apnée obstructive du sommeil.
+? Comment le monoxyde de carbone nuit-il au fœtus ? = Il diminue le transport de l'oxygène à travers le placenta.
+? Quel biomarqueur révèle le tabagisme passif ? = La cotinine.
+! Un patient arrête de fumer et ne dort plus depuis une semaine. Que lui dites-vous ? = L'insomnie de sevrage est attendue et passe | Recommencez à fumer | Cela prouve une apnée du sommeil | C'est sans rapport = Elle est maximale la première semaine et cause des rechutes.
+! Pourquoi les bébés exposés au tabac ont-ils un risque plus élevé de mort subite ? = Ils se réveillent moins facilement quand l'oxygène baisse | Ils dorment trop peu | Ils ont plus de sommeil paradoxal | Leur métabolisme est rapide = Le seuil d'éveil est élevé.
+! Fumer seulement sur le balcon : = Diminue l'exposition sans la supprimer | Supprime toute exposition | Augmente l'exposition | Ne concerne que le fumeur = Les résidus tertiaires reviennent à l'intérieur.
+! Quel effet de la nicotine diminue le débit sanguin placentaire ? = La vasoconstriction | La vasodilatation | L'hémolyse | La bradycardie = Elle resserre les vaisseaux utérins.
+
+@ eye | L'œil : optique et réflexes
+> Suivre la lumière à travers l'œil et corriger chaque trouble de la réfraction.
+= L'œil
+# Trois tuniques et un système optique
+|! Tunique | Parties |
+| Externe | Sclère, cornée |
+| Moyenne | Choroïde, corps ciliaire, iris |
+| Interne | Rétine |
+L'œil mesure environ 2,5 cm. L'**humeur aqueuse** est produite par les procès ciliaires, passe par la pupille et sort par le **canal de Schlemm**. Si elle ne peut pas sortir, la pression monte : **glaucome**. La pression normale est d'environ 15 mmHg. Les **larmes** humidifient, nettoient et défendent la cornée (lysozyme, anticorps).
+# La réfraction
+La puissance totale est d'environ **59 dioptries** : deux tiers par la cornée, un tiers par le cristallin. La cornée est fixe ; seul le cristallin peut s'ajuster. L'image est **réelle, inversée et plus petite**.
+# L'accommodation
+Pour un objet proche :
+1. Le muscle ciliaire se **contracte** (parasympathique, NC III).
+2. Les fibres zonulaires se **relâchent**.
+3. Le cristallin se **bombe** et sa puissance augmente.
+4. Les pupilles se resserrent et les yeux convergent.
+Au-delà d'environ 6 m, aucune accommodation n'est nécessaire. Avec l'âge, le cristallin se rigidifie : 2 dioptries à 40–50 ans, aucune à 70. C'est la **presbytie**.
+* Vision de près : muscle contracté, ligaments relâchés, cristallin bombé.
+# Les troubles de la réfraction
+|! Trouble | L'image se forme | Correction |
+| Myopie (œil long) | En avant de la rétine | Lentille concave, divergente |
+| Hypermétropie (œil court) | En arrière de la rétine | Lentille convexe, convergente |
+| Astigmatisme | Dans des plans différents | Lentille cylindrique |
+# Les réflexes pupillaires
+**Lumière :** rétine → nerf optique → noyau prétectal → les <i>deux</i> noyaux d'Edinger–Westphal → NC III → ganglion ciliaire → sphincter. La lumière dans un œil contracte donc les deux pupilles : réflexe **direct** et **consensuel**.
+**Dilatation :** hypothalamus → moelle épinière T1 → ganglion cervical supérieur → le long de l'artère carotide → muscle dilatateur.
+**Syndrome de Claude Bernard-Horner** (Horner syndrome ; atteinte sympathique, par exemple une tumeur de l'apex pulmonaire) : ptosis, myosis et peau sèche du même côté.
+# Les mouvements oculaires
+|! Nerf | Muscles |
+| III | Droits supérieur, inférieur et médial, oblique inférieur |
+| IV | Oblique supérieur |
+| VI | Droit latéral |
+Quand les deux images ne fusionnent pas, il en résulte un **strabisme**. Chez l'enfant, cacher l'œil fort entraîne l'œil faible ; chez l'adulte, il est trop tard.
+% Réfraction totale | 59 dioptries
+% Part de la cornée | deux tiers
+% Pression oculaire | environ 15 mmHg
+% Longueur axiale | 24 mm
+% Accommodation à 70 ans | 0 dioptrie
+$ Forme du cristallin | qualifie le cristallin de « biconcave ». | il est biconvexe, il fait donc converger la lumière.
+$ Myopie et hypermétropie | appelle l'hypermétropie un défaut de loin et la myopie un défaut de près. | dans la myopie, c'est la vision de <i>loin</i> qui est floue ; dans l'hypermétropie, c'est la vision de <i>près</i> qui souffre en premier.
+$ Trajet du réflexe photomoteur | fait passer les fibres par le corps géniculé latéral. | elles quittent la bandelette optique avant lui et vont directement au noyau prétectal.
+? Que fait le muscle ciliaire en vision de près ? = Il se contracte, les fibres zonulaires se relâchent et le cristallin se bombe.
+? Quelle lentille corrige la myopie ? = Une lentille concave (divergente).
+? Quelle lentille corrige l'hypermétropie ? = Une lentille convexe (convergente).
+? Quelle partie de l'œil réfracte le plus ? = La face antérieure de la cornée.
+? Par où l'humeur aqueuse sort-elle de l'œil ? = Par le canal de Schlemm.
+? Quel nerf innerve le droit latéral ? = Le NC VI, le nerf abducens.
+? Quels sont les signes du syndrome de Claude Bernard-Horner ? = Ptosis, myosis, anhidrose, avec un œil qui paraît enfoncé.
+! Vous éclairez l'œil droit. Seule la pupille gauche se contracte. La lésion siège sur : = Le nerf oculomoteur droit | Le nerf optique droit | Le nerf optique gauche | Le nerf oculomoteur gauche = La lumière a été perçue, puisque la pupille gauche a réagi : c'est la voie motrice droite qui fait défaut.
+! La presbytie est due à : = Un cristallin rigide | Un globe oculaire long | Une cornée opaque | Une pression élevée = Le cristallin ne se bombe plus.
+! Quelle action médicamenteuse dilaterait la pupille et brouillerait la vision de près ? = Le blocage des récepteurs muscariniques | La stimulation des récepteurs muscariniques | Le blocage des récepteurs alpha | Le blocage de l'histamine = L'atropine paralyse le sphincter et le muscle ciliaire.
+! Dans un globe oculaire long, l'image se forme : = En avant de la rétine | En arrière de la rétine | Sur la tache aveugle | Sur la cornée = C'est la myopie.
+! Un patient ne peut pas tourner l'œil gauche vers l'extérieur. Quel nerf ? = Le VI gauche | Le III gauche | Le IV gauche | Le VI droit = Le droit latéral met l'œil en abduction.
+
+@ retina | La rétine et les voies visuelles
+> Expliquer la phototransduction et localiser une lésion d'après le champ visuel.
+= L'œil
+# Bâtonnets et cônes
+|!  | Bâtonnets | Cônes |
+| Lumière | Faible (scotopique) | Vive (photopique) |
+| Couleur | Non | Oui : bleu, vert, rouge |
+| Détails | Médiocres | Nets |
+| Siège | Périphérie | Fovéa |
+| Câblage | Beaucoup de bâtonnets pour une cellule ganglionnaire | Un cône pour une cellule ganglionnaire |
+| Pigment | Rhodopsine | Photopsines |
+La **fovéa** ne contient que des cônes. La **tache aveugle**, où sort le nerf optique, n'a pas de récepteurs.
++ Structure d'un bâtonnet et d'un cône
+# Les couches
+La lumière traverse toute la rétine avant d'atteindre les récepteurs. Signal : récepteur → cellule bipolaire → cellule ganglionnaire → nerf optique. Les cellules **horizontales** (GABA) et **amacrines** modulent le signal latéralement.
++ Convergence des récepteurs sur les cellules ganglionnaires
+# La phototransduction
+* Les récepteurs sont dépolarisés dans l'obscurité et hyperpolarisés par la lumière.
+1. La lumière fait passer le rétinal de la forme <i>cis</i> à la forme <i>trans</i>.
+2. La rhodopsine active la **transducine**.
+3. La transducine active la **phosphodiestérase**.
+4. Le **GMPc baisse**, donc les canaux sodium et calcium se ferment.
+5. La cellule s'hyperpolarise et libère **moins de glutamate**.
+6. Les cellules bipolaires ON se dépolarisent et la cellule ganglionnaire décharge.
++ La membrane du bâtonnet dans l'obscurité et à la lumière
+# L'adaptation
+|!  | À la lumière | À l'obscurité |
+| Durée | 5–10 min | 20–30 min (cônes environ 10, bâtonnets 30) |
+| Pupille | Se contracte | Se dilate |
+| Rhodopsine | Décolorée | Reconstituée à partir de la vitamine A |
+| Cellules actives | Cônes | Bâtonnets |
+Le manque de **vitamine A** cause la cécité nocturne (héméralopie).
+# La vision des couleurs
+Les trois types de cônes sont comparés (théorie trichromatique), puis par paires : rouge–vert, bleu–jaune, blanc–noir. Le daltonisme rouge–vert est **récessif lié à l'X**, donc surtout masculin. Protanopie : pas de cônes rouges. Deutéranopie : pas de verts. Tritanopie : pas de bleus, très rare.
++ Absorption des trois types de cônes
+# Les cellules ganglionnaires
+Cellules **X** (55 %) : détails et couleur. Cellules **Y** (5 %) : rapides, mouvement. Cellules **W** (40 %) : lentes, reliées aux bâtonnets. Quelques-unes contiennent de la **mélanopsine** : elles répondent elles-mêmes à la lumière bleue et commandent l'horloge, la pupille et l'arrêt de la mélatonine.
+# Voies et lésions
+Les fibres nasales croisent dans le **chiasma optique**. Le champ visuel gauche arrive donc au cerveau **droit**. Étapes : nerf optique → chiasma → bandelette optique → **corps géniculé latéral** → radiations optiques → cortex occipital. Dans le corps géniculé, les couches 1, 4, 6 reçoivent les fibres croisées ; 2, 3, 5 les fibres directes.
++ Des champs visuels au cortex visuel
+% Adaptation à la lumière | 5–10 min
+% Adaptation à l'obscurité | 20–30 min
+% Cellules X, Y, W | 55 %, 5 %, 40 %
+% Couches croisées du corps géniculé | 1, 4, 6
+$ Phosphodiestérase | dit qu'elle « convertit le GTP en GMPc ». | c'est la guanylate cyclase qui le fait. La phosphodiestérase dégrade le GMPc en GMP.
+$ Fréquence du daltonisme | dit 10 % des hommes. | environ 8 % des hommes d'origine européenne et 0,5 % des femmes.
+? Que fait la lumière à un photorécepteur ? = Elle l'hyperpolarise, et la libération de glutamate baisse.
+? Quelle enzyme la transducine active-t-elle ? = La phosphodiestérase, qui dégrade le GMPc.
+? Qu'a de particulier la fovéa ? = Seulement des cônes, un cône par cellule ganglionnaire, la vision la plus nette.
+? Qu'est-ce qui cause la tache aveugle ? = Le nerf optique sort à cet endroit ; pas de récepteurs.
+? Quel déficit du champ visuel vient du chiasma optique ? = L'hémianopsie bitemporale.
+? Quelle vitamine est nécessaire à la rhodopsine ? = La vitamine A.
+? Que contrôlent les cellules ganglionnaires à mélanopsine ? = L'horloge circadienne, la pupille et la mélatonine.
+! Une tumeur hypophysaire comprime le chiasma. Le patient perd : = Les deux champs temporaux | Les deux champs nasaux | Tout le champ gauche | Un œil = Les fibres nasales qui croisent portent les champs temporaux.
+! Une lésion de la bandelette optique droite cause : = Une hémianopsie latérale homonyme gauche | Une hémianopsie latérale homonyme droite | Un œil droit aveugle | Une hémianopsie bitemporale = La bandelette droite porte le champ gauche des deux yeux.
+! À la lumière, le GMPc du bâtonnet : = Baisse et les canaux se ferment | Monte et les canaux s'ouvrent | Ne change pas | Devient de l'ATP = La phosphodiestérase le dégrade.
+! Un homme confond le rouge et le vert. Son trouble est habituellement transmis sur le mode : = Récessif lié à l'X | Autosomique dominant | Autosomique récessif | Mitochondrial = Les hommes n'ont qu'un X.
+! Une atteinte des fibres inférieures des radiations optiques (lobe temporal) fait perdre : = Le quadrant supérieur du champ opposé | Le quadrant inférieur du champ opposé | Tout le champ d'un œil | Seulement la vision centrale = La rétine inférieure voit le champ supérieur.
+! Une épargne maculaire avec hémianopsie latérale homonyme évoque une atteinte : = Du cortex occipital | Du nerf optique | Du chiasma | De la rétine = La macula a une grande surface corticale et une double vascularisation.
+
+@ hearing | L'audition
+> Suivre un son du pavillon jusqu'au cortex et distinguer les types de surdité.
+= Analyseurs acoustique et vestibulaire
+# Oreille externe et moyenne
+|! Partie | Rôle |
+| Pavillon et conduit | Recueillir et guider le son |
+| Tympan (pars tensa, pars flaccida) | Transformer le son en vibration |
+| Marteau, enclume, étrier | La transmettre à la fenêtre ovale |
+| Trompe d'Eustache | Équilibrer la pression avec le pharynx |
++ Le tympan vu de l'extérieur
+# Pourquoi il faut des osselets
+Le son passe mal de l'air au liquide. Le tympan est environ **17 fois** plus grand que la fenêtre ovale et les osselets forment un levier (**1,3**) : 17 × 1,3 ≈ **22 fois** plus de pression.
+**Réflexe d'atténuation** (réflexe stapédien) : un son fort fait contracter le **muscle stapédien** (NC VII) et le **muscle tenseur du tympan** (NC V). La chaîne se rigidifie et protège l'oreille interne, surtout des sons graves. Il est trop lent pour un coup de feu. La paralysie du stapédien rend les sons douloureusement forts : **hyperacousie**.
+# La cochlée
+Le canal fait environ 2,5 tours et contient trois espaces.
+|! Espace | Liquide | Riche en |
+| Rampe vestibulaire | Périlymphe | Sodium |
+| Canal cochléaire (scala media) | Endolymphe | **Potassium** |
+| Rampe tympanique | Périlymphe | Sodium |
+L'**organe de Corti** repose sur la membrane basilaire, sous la membrane tectoriale. Les cellules ciliées internes transmettent le signal ; les cellules ciliées externes l'amplifient.
+# De la vibration au signal nerveux
+1. L'étrier pousse la fenêtre ovale ; la périlymphe se déplace.
+2. La membrane basilaire vibre.
+3. Les stéréocils s'inclinent contre la membrane tectoriale et les liens apicaux (tip links) ouvrent des canaux.
+4. Le **potassium entre** et la cellule ciliée se dépolarise.
+5. Le calcium entre et du glutamate est libéré sur le nerf cochléaire.
+* Dans les cellules ciliées, le potassium <i>entre</i>, car l'endolymphe en est riche.
+# Hauteur et intensité
+**Codage de place** (tonotopie) : les sons aigus font vibrer la **base**, les sons graves l'**apex**. L'intensité dépend du nombre de fibres qui déchargent et de leur fréquence de décharge. L'oreille entend de 20 à 20 000 Hz. Deux indices localisent un son : la différence de **temps** (sons graves) et d'**intensité** (sons aigus).
+# Les voies
+Ganglion spiral → noyaux cochléaires → olive supérieure → lemnisque latéral → colliculus inférieur → corps géniculé médial → cortex temporal. Au-dessus des noyaux cochléaires, les signaux cheminent des deux côtés : une lésion d'un hémisphère ne rend donc pas sourd d'une oreille.
+# Les surdités
+|!  | De transmission | De perception (neurosensorielle) |
+| Siège | Oreille externe ou moyenne | Cochlée ou nerf |
+| Exemples | Bouchon de cérumen, otite, otosclérose | Bruit, âge, médicaments ototoxiques |
+| Rinne | Os meilleur que l'air | Air meilleur que l'os |
+| Weber | Plus fort dans la **mauvaise** oreille | Plus fort dans la **bonne** oreille |
++ Test de Weber : diapason sur la ligne médiane
++ Test de Rinne : os, puis air
+% Gain de pression | environ 22 fois
+% Tours de la cochlée | environ 2,5
+% Champ auditif | 20–20 000 Hz
+$ Ce qui dépolarise la cellule ciliée | cite des canaux calciques. | le potassium entre d'abord par les canaux des liens apicaux ; le calcium déclenche ensuite la libération du transmetteur.
+$ Hélicotrème | dit que périlymphe et endolymphe s'y rejoignent. | ce sont la rampe vestibulaire et la rampe tympanique qui s'y rejoignent, toutes deux remplies de périlymphe. L'endolymphe reste séparée.
+$ Axe de la cochlée | l'appelle « columelle ». | modiolus.
+? Quel liquide est riche en potassium ? = L'endolymphe, dans le canal cochléaire.
+? Quel ion dépolarise la cellule ciliée ? = Le potassium, qui entre.
+? Où les sons aigus sont-ils détectés ? = À la base de la cochlée.
+? Quel nerf innerve le muscle stapédien ? = Le NC VII, le nerf facial.
+? Quel relais de l'audition se trouve dans le thalamus ? = Le corps géniculé médial.
+? Weber plus fort dans la mauvaise oreille signifie quoi ? = Une surdité de transmission de ce côté.
+? De combien les osselets et le tympan augmentent-ils la pression ? = Environ 22 fois.
+! Une paralysie faciale avec des sons forts douloureux est due à la perte : = Du muscle stapédien | Du tenseur du tympan | Du releveur du voile du palais | Des cellules ciliées externes = L'étrier n'est plus retenu.
+! Un ouvrier perd d'abord les sons aigus. L'atteinte siège : = À la base de la cochlée | À l'apex de la cochlée | Au tympan | À la trompe d'Eustache = Le bruit et l'âge abîment d'abord la base.
+! Oreille droite : os meilleur que l'air. Le Weber latéralise à droite. Diagnostic : = Surdité de transmission droite | Surdité de perception droite | Surdité de transmission gauche | Audition normale = Les deux tests concordent.
+! Quelle structure équilibre la pression de l'oreille moyenne ? = La trompe d'Eustache | La fenêtre ronde | L'hélicotrème | Un canal semi-circulaire = Elle s'ouvre quand on avale.
+! Une lésion du cortex auditif gauche cause : = Aucune surdité d'une oreille | Une oreille gauche sourde | Une oreille droite sourde | Une surdité totale = Chaque cortex reçoit les deux oreilles.
+
+@ balance | L'équilibre
+> Expliquer quel organe perçoit chaque mouvement de la tête, et reconnaître le nystagmus et le vertige.
+= Analyseurs acoustique et vestibulaire
+# Cinq capteurs dans chaque oreille
+|! Organe | Perçoit | Structure |
+| Utricule | Accélération linéaire horizontale, inclinaison de la tête | Macule avec otolithes |
+| Saccule | Accélération linéaire verticale | Macule avec otolithes |
+| Trois canaux semi-circulaires | Rotation dans les trois plans | Crête ampullaire avec cupule |
+* Otolithes : lignes droites et gravité. Canaux : rotation.
++ Les macules sont dans deux plans
+# La cellule ciliée a une direction
+- Vers le **kinocil** : dépolarisation, décharge plus forte.
+- À l'opposé : hyperpolarisation, décharge plus faible.
+Au repos, chaque cellule décharge à un rythme régulier : elle peut donc signaler les deux directions.
++ Inclinaison vers le kinocil ou à l'opposé
+# Tourner la tête
+Quand la tête tourne, l'endolymphe prend du retard par inertie et incline la cupule. Après quelques secondes de rotation régulière, le liquide rattrape son retard et la sensation disparaît. À l'arrêt, le liquide continue de bouger et on a l'impression de tourner dans l'autre sens.
+Quand un côté est excité, le canal correspondant de l'autre côté est inhibé. Le cerveau compare les deux.
+# Les voies
+Ganglion vestibulaire (de Scarpa) → noyaux vestibulaires → cinq cibles :
+|! Cible | Rôle |
+| Cervelet | Coordination |
+| Moelle épinière | Posture |
+| Noyaux du III, du IV, du VI | **Réflexe vestibulo-oculaire** : les yeux restent sur la cible pendant que la tête bouge |
+| Thalamus et cortex | Conscience de la position |
+| Formation réticulée | Nausées, sueurs |
+# Nystagmus et vertige
+**Nystagmus :** dérive lente des yeux, puis retour rapide. On le nomme d'après sa phase **rapide**. Le **vertige** est une fausse sensation de rotation.
+|!  | Périphérique (oreille ou nerf) | Central (tronc cérébral, cervelet) |
+| Vertige | Intense, brutal | Plus modéré, plus long |
+| Surdité, acouphènes | Souvent | Rares |
+| Autres signes neurologiques | Non | Souvent |
+L'équilibre utilise trois entrées : vestibulaire, visuelle et proprioceptive. **Test de Romberg :** debout pieds joints, le patient ferme les yeux. Une chute signifie que l'entrée vestibulaire ou proprioceptive est déficiente.
+% Canaux semi-circulaires | 3 par oreille
+% Organes otolithiques | 2 par oreille
+$ Test de Romberg | décrit le patient assis. | le test classique se fait debout, pieds joints.
+? Quel organe perçoit la rotation ? = Les canaux semi-circulaires.
+? Quel organe perçoit l'accélération verticale ? = Le saccule.
+? Dans quel sens les stéréocils doivent-ils s'incliner pour exciter la cellule ? = Vers le kinocil.
+? À quoi sert le réflexe vestibulo-oculaire ? = Il garde l'image immobile pendant que la tête bouge.
+? Comment nomme-t-on un nystagmus ? = D'après sa phase rapide.
+? Où se trouve le ganglion de Scarpa ? = Sur le nerf vestibulaire, dans le méat acoustique interne.
+! Un ascenseur commence à monter. Quel organe le perçoit le mieux ? = Le saccule | L'utricule | Le canal horizontal | La cochlée = Sa macule est verticale.
+! Une chaise tournante s'arrête brusquement. Vous ressentez : = Une rotation dans le sens opposé | Une rotation dans le même sens | Rien | Une chute en avant = L'endolymphe continue de bouger et incline la cupule dans l'autre sens.
+! Le patient tombe seulement quand il ferme les yeux. Cela évoque un problème : = De proprioception ou du système vestibulaire | De vision | Du cortex moteur | D'audition = La vision compensait.
+! Un vertige intense et brutal avec acouphènes et surdité oriente vers : = Une cause périphérique | Une cause cérébelleuse | Une cause corticale | Une cause médullaire = L'audition et l'équilibre partagent l'oreille interne.
+! Les otolithes rendent la macule sensible : = À la gravité | Au son | À la température | À la rotation = Ils sont plus lourds que l'endolymphe.
+
+@ insomnia | L'insomnie
+> Définir et classer l'insomnie, l'expliquer par le modèle des 3 P et donner les règles d'hygiène du sommeil.
+= Physiologie du sommeil, cours 5 : l'insomnie
+%% Chiffres à connaître
+# Définition
+Une difficulté à dormir la nuit **et** une altération du fonctionnement dans la journée :
+- Difficulté à **s'endormir**
+- Difficulté à **rester endormi**
+- Réveil **précoce** le matin
+- Sommeil **non réparateur**
+Durée d'au moins 1 mois = **chronique** (définition du cours).
+# Types
+|! Type | Sens |
+| **Comorbide** (secondaire) | Une affection médicale ou psychiatrique coexiste |
+| Due à un **trouble primaire du sommeil** | Impatiences des membres inférieurs, mouvements périodiques des jambes, apnée obstructive ou centrale, respiration de Cheyne–Stokes, narcolepsie, retard de phase, travail posté |
+| **Primaire** | Aucun trouble associé |
+**Causes comorbides** : insuffisance cardiaque, AVC, asthme, **BPCO**, ulcère et reflux, diabète, insuffisance rénale, maladies d'Alzheimer et de Parkinson, douleur (arthrite, fibromyalgie), nycturie, ménopause, cancer ; anxiété, dépression, schizophrénie, alcool et drogues.
+Dans la BPCO : mucus, toux et dyspnée à l'éveil ; en sommeil paradoxal, l'hypoventilation, la baisse de la capacité résiduelle fonctionnelle, l'aggravation du déséquilibre ventilation/perfusion (V/Q) et l'hypoxémie réveillent le patient.
+# L'insomnie primaire
+|! Forme | Caractéristique |
+| **Psychophysiologique** | Hyperéveil et associations apprises qui empêchent le sommeil |
+| **Hygiène du sommeil inadéquate** | Mode de vie et activités qui perturbent le sommeil |
+| **Idiopathique** | Présente toute la vie, depuis la petite enfance |
+| **Paradoxale** | Plainte sévère sans preuve objective de mauvais sommeil (mauvaise perception de l'état de sommeil) |
+| **D'ajustement** (adjustment) | Courte, après un facteur de stress identifiable |
+# Le modèle des 3 P (Spielman)
+|! Facteur | Question | Exemples |
+| **Prédisposants** | Qui est vulnérable ? | Gènes, **hyperéveil** (le facteur clé), dépression, tendance à s'inquiéter et à ruminer |
+| **Précipitants** | Qu'est-ce qui la déclenche ? | Stress aigu, maladie médicale ou psychiatrique, médicament |
+| **Perpétuants** | Qu'est-ce qui l'entretient ? | Fausses croyances sur le sommeil, rester éveillé au lit, passer plus de temps au lit, s'inquiéter de son insomnie |
+L'hyperéveil est somatique, cortical et cognitif. Les patients peuvent mal évaluer leur sommeil et surestimer le temps passé éveillé.
+* Traitez les facteurs perpétuants : ce sont eux que l'on peut changer.
+# La lumière bleue
+Courte longueur d'onde, haute énergie. Le cerveau ne distingue pas la lumière du soleil de celle des écrans : la lumière bleue atteint les cellules à **mélanopsine** de la rétine et supprime la **mélatonine**, signalant le jour.
+Limiter les réseaux sociaux le soir à 30 minutes ; pas d'écrans aux repas ; une heure limite pour les écrans ; des livres papier ; télévision et téléphone hors de la chambre ; mode « ne pas déranger » ; un réveil classique ; pas de temps d'écran comme récompense.
+# L'évaluation
+- **Questionnaires** et agendas du sommeil
+- **Actigraphie** : un appareil au poignet qui enregistre les mouvements sur plusieurs jours ; montre un repos irrégulier et fragmenté dans l'insomnie
+- **Polysomnographie et hypnogramme** quand on suspecte un trouble primaire du sommeil
+# 10 règles d'hygiène du sommeil
+1. Même heure de coucher et de lever chaque jour.
+2. Siestes de **45 minutes** au plus.
+3. Pas d'alcool en quantité ni de tabac dans les **4 heures** avant le coucher.
+4. Pas de caféine dans les **6 heures** avant le coucher (thé, chocolat, certains jus aussi).
+5. Pas de repas lourd, épicé ou sucré dans les 4 heures avant le coucher ; une collation légère est possible.
+6. Faire de l'exercice régulièrement, mais pas juste avant le coucher.
+7. Une literie confortable.
+8. Une bonne température et une chambre aérée.
+9. Calme et obscurité aussi complète que possible.
+10. Le lit sert seulement à dormir, pas à travailler ni à jouer.
+% Insomnie chronique (cours) | au moins 1 mois
+% Sieste la plus longue | 45 min
+% Pas de caféine avant le coucher | 6 h
+% Pas d'alcool, de tabac ni de repas lourd avant le coucher | 4 h
+% Réseaux sociaux le soir | 30 min au plus
+$ Durée de l'insomnie chronique | définit l'insomnie chronique comme durant au moins 1 mois. | l'ICSD-3 et le DSM-5 exigent des symptômes au moins **3 nuits par semaine pendant 3 mois**.
+? Quatre plaintes qui définissent l'insomnie ? = Difficulté à s'endormir, à rester endormi, réveil précoce, sommeil non réparateur, avec retentissement diurne.
+? Le modèle des 3 P de l'insomnie ? = Facteurs prédisposants, précipitants, perpétuants (Spielman).
+? Facteur prédisposant clé de l'insomnie ? = L'hyperéveil.
+? Donnez deux facteurs perpétuants. = Rester éveillé au lit, passer plus de temps au lit, fausses croyances sur le sommeil, s'inquiéter de son insomnie.
+? Qu'est-ce que l'insomnie paradoxale ? = Une plainte d'insomnie sévère sans preuve objective de sommeil anormal.
+? Comment la lumière bleue perturbe-t-elle le sommeil ? = Elle stimule les cellules à mélanopsine et supprime la mélatonine.
+? Combien de temps avant le coucher faut-il arrêter la caféine ? = 6 heures.
+? Durée maximale de la sieste selon l'hygiène du sommeil ? = 45 minutes.
+? Qu'enregistre l'actigraphie ? = Les mouvements du poignet sur plusieurs jours, pour estimer repos et activité.
+! Une insomnie apparue dans la petite enfance et présente toute la vie est… = Idiopathique | D'ajustement | Paradoxale | Psychophysiologique = L'insomnie d'ajustement est courte et suit un facteur de stress.
+! Rester plus longtemps au lit pour « rattraper » est un… = Facteur perpétuant | Facteur prédisposant | Facteur précipitant | Facteur protecteur = Il entretient l'insomnie.
+! Un patient dit ne presque pas dormir, mais la polysomnographie est normale. C'est… = Une insomnie paradoxale | Une insomnie idiopathique | Une apnée du sommeil | Une narcolepsie = Mauvaise perception de l'état de sommeil.
+! Laquelle n'est PAS une règle d'hygiène du sommeil ? = Travailler au lit pour s'y détendre | Même heure de lever chaque jour | Pas de caféine 6 h avant le coucher | Garder la chambre sombre = Le lit doit servir seulement à dormir.
+! Pourquoi une soirée sur le téléphone retarde-t-elle le sommeil ? = La lumière bleue supprime la mélatonine | Elle augmente la température du corps | Elle baisse le cortisol | Elle augmente l'adénosine = Le cerveau interprète la lumière bleue comme la lumière du jour.

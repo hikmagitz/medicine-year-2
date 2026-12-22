@@ -1,1 +1,376 @@
-// French lessons: phc. Format: see fr/build.py.
+@ phcframe | Soins de santé primaires : le cadre général
+> Distinguer soins primaires et soins de santé primaires, nommer les modèles de système de santé et le paquet de base du médecin de famille.
+= Cours 1 : soins de santé primaires, cadre général ; TP 1
+%% Chiffres
+# Soins primaires et soins de santé primaires
+|! Soins primaires (primary care, OMS) | Soins de santé primaires (primary health care, OMS et UNICEF) |
+| Un **modèle de soins** : premier contact, accessible, continu, global, coordonné et centré sur la personne. Vise à réduire les inégalités par un accès égal. | Une **approche de toute la société** : le meilleur niveau de santé possible, équitablement réparti, de la promotion et de la prévention au traitement, à la réadaptation et aux soins palliatifs, au plus près du lieu de vie des gens. |
+Les soins de santé primaires ont **trois composantes** :
+1. Les soins primaires et les fonctions essentielles de santé publique au cœur de services intégrés
+2. Des politiques et une action **multisectorielles** (des secteurs hors santé agissent sur la santé)
+3. Des personnes et des communautés **autonomisées** (empowered)
+**WONCA Europe** : la médecine générale / médecine de famille est une discipline universitaire et une spécialité clinique orientée vers les soins primaires.
+# Disease, illness, sickness
+|! Disease (maladie) | Illness (vécu de la maladie) | Sickness (maladie sociale) |
+| Diagnostic médical | Perception personnelle | Perception sociale |
+# Les déterminants de la santé au fil du temps
+- **Première moitié du XXᵉ siècle** : environnements insalubres (mauvais assainissement : typhoïde, diarrhées ; mauvaise alimentation : pellagre, goitre ; travail dangereux). La santé publique a maîtrisé les infections et la mortalité maternelle et infantile a baissé.
+- **Milieu du siècle** : les maladies cardiaques et les cancers dominent ; l'attention passe au traitement et à la prévention clinique.
+- **Lalonde, 1974** : quatre déterminants : environnement, biologie humaine, mode de vie, soins de santé.
+- **XXIᵉ siècle** : déterminants sociaux et économiques (revenu, éducation, profession).
+|! Risque (pays à revenu élevé, 2004) | Décès | DALY (années de vie ajustées sur l'incapacité) |
+| Alimentation et sédentarité | 25 % | 13 % |
+| Tabac | 18 % | 11 % |
+| Alcool et drogues | 2 % | 9 % |
+| Environnement | 3 % | 1 % |
+# Modèles de système de santé
+Objectifs : **couverture sanitaire universelle** (universal health coverage : des soins quand et où il le faut sans difficultés financières), de meilleurs indicateurs de santé, l'**équité**, un bon usage des ressources, la satisfaction, la qualité, l'implication de l'État et de la communauté.
+|! Modèle | Financé par | Caractéristiques |
+| **Semachko** (Semashko, État centralisé) | Budget de l'État | Europe de l'Est ; planification centrale ; monopole d'État ; personnel salarié ; pas de secteur privé |
+| **Beveridge** (service national de santé) | Impôts généraux | Couverture générale ; un secteur privé existe ; ticket modérateur (co-payment) |
+| **Bismarck** (assurance maladie sociale) | Cotisations obligatoires des salariés et des employeurs, un % du salaire | L'argent va aux caisses d'assurance ; large couverture |
+| **Marché libre** (free market) | Assurance privée et paiement direct |  |
+Dans un système d'assurance, le patient verse des cotisations à un **tiers payant** (third-party payer : la caisse nationale d'assurance maladie), qui paie les prestataires.
+# Le médecin de famille
+- Premier point de contact ; coordonne les soins et utilise les ressources avec efficience
+- Centré sur la personne ; assure la **continuité**
+- Gère en même temps les problèmes aigus et chroniques
+- Promeut la santé ; prend en compte les dimensions physique, psychologique, sociale, culturelle et existentielle
+Charge de travail : environ **50 % de chronique**, 40 % d'aigu, 10 % d'urgences.
+|! Paiement | Utilisé pour | Remarque |
+| **Capitation** (per capita) | Médecins de famille | Somme fixe par patient inscrit et par période, quels que soient les actes ; peut varier selon l'âge et le sexe |
+| **À l'acte** (per service) | Spécialistes ambulatoires, médecins de famille | Payé après chaque acte remboursable ; récompense le volume |
+| **Salaire** | Médecins hospitaliers | Aucune incitation à l'activité, à la qualité ou à l'efficience |
+# Le paquet de base (TP 1)
+1. **Urgences** : premiers gestes, ambulance ou orientation ; médicaments de la trousse d'urgence du cabinet.
+2. **Maladies aiguës et subaiguës**, poussées de maladies chroniques : anamnèse, examen, examens complémentaires, petite chirurgie, traitement, orientation, soins à domicile ou palliatifs.
+3. **Consultations régulières de suivi chronique** : suivre la maladie, poursuivre le traitement, dépister les complications, éduquer.
+4. **Suivi actif** avec un plan intégré pour l'hypertension, la dyslipidémie, la maladie rénale chronique, le diabète de type 2, l'asthme et la BPCO (COPD) : deux consultations programmées en 3 mois au plus.
+5. **Prévention** : enfants de 0 à 18 ans ; grossesse (inscription au premier trimestre, une fois par mois du 3ᵉ au 7ᵉ mois, deux fois par mois du 7ᵉ au 9ᵉ ; enfant vu 4 semaines après la naissance) ; dépistage précoce des maladies chroniques.
+6. **Visites à domicile** : patients immobilisés, enfants de 0 à 1 an, enfants contagieux, après une naissance.
+7. Actes diagnostiques et thérapeutiques ; **vaccination**.
+< <div class="key"><p><b>Cas</b> : un jeune de 17 ans avec fièvre, céphalées, photophobie et raideur de la nuque. Couvert : appeler le <b>112</b>, traiter la fièvre, adresser à l'hôpital des maladies infectieuses pour suspicion de méningite.</p></div>
+% Charge de travail du médecin de famille | 50 % chronique, 40 % aigu, 10 % urgences
+% Rapport Lalonde | 1974
+% Consultations de suivi (plan chronique) | 2 en 3 mois
+% Consultations de grossesse | mensuelles du 3ᵉ au 7ᵉ mois, bimensuelles du 7ᵉ au 9ᵉ
+? Trois composantes des soins de santé primaires ? = Soins primaires et fonctions essentielles de santé publique ; politiques et action multisectorielles ; personnes et communautés autonomisées.
+? Disease, illness, sickness : quelle perception pour chacun ? = Disease = diagnostic médical ; illness = perception personnelle ; sickness = perception sociale.
+? Les quatre déterminants de Lalonde ? = Environnement, biologie humaine, mode de vie, soins de santé.
+? Comment le modèle Bismarck est-il financé ? = Par les cotisations obligatoires des salariés et des employeurs, une part du salaire.
+? Comment le modèle Beveridge est-il financé ? = Par les impôts généraux.
+? Caractéristiques principales du modèle Semachko ? = Budget de l'État, planification centrale, monopole d'État, personnel salarié, pas de secteur privé.
+? Comment les médecins de famille sont-ils principalement payés ? = À la capitation : une somme fixe par patient inscrit.
+? Quelles maladies chroniques ont un plan de suivi intégré ? = Hypertension, dyslipidémie, maladie rénale chronique, diabète de type 2, asthme, BPCO.
+! Un système financé par les impôts généraux, avec couverture générale et ticket modérateur, est… = Beveridge | Bismarck | Semachko | Le marché libre = Bismarck utilise les cotisations des salariés et des employeurs ; Semachko le budget de l'État, sans secteur privé.
+! Quel mode de paiement donne la même somme quel que soit le nombre d'actes ? = La capitation | Le paiement à l'acte | La rémunération à la prestation | Le ticket modérateur = C'est une somme fixe par patient inscrit sur la liste.
+! « Illness » désigne… = La perception propre du patient | Le diagnostic médical | La perception de la société | La cause de la maladie = Disease est médical, sickness est social.
+! Quelle part environ du travail du médecin de famille concerne les maladies chroniques ? = 50 % | 10 % | 25 % | 80 % = Environ 50 % de chronique, 40 % d'aigu, 10 % d'urgences.
+! Laquelle n'est PAS une composante des soins de santé primaires ? = Les soins spécialisés hospitaliers | Les politiques multisectorielles | Les communautés autonomisées | Les fonctions essentielles de santé publique = Les trois composantes sont les autres.
+
+@ phcmanage | Gérer un cabinet de soins primaires
+> Appliquer les fonctions du management à un cabinet de médecine de famille et connaître les sept domaines à maîtriser.
+= Cours 8 : management des soins de santé primaires
+%% Points clés
+# Les fonctions du management
+|! Fonction | Dans un cabinet de médecine de famille |
+| **Planifier** (planning) | Fixer les priorités locales à partir des données des patients (tension artérielle, diabète, dépistage, vaccins) ; estimer le personnel, les fournitures et les coûts ; planifier les rendez-vous et le suivi |
+| **Organiser** (organising) | Des rôles clairs pour les médecins, infirmiers, travailleurs sociaux, accueil ; des transmissions claires pour les sorties d'hôpital et les orientations |
+| **Recruter et gérer le personnel** (staffing, souvent une 5ᵉ fonction) | Embaucher des personnes adaptées au travail d'équipe et au suivi au long cours ; former aux recommandations, aux soins chroniques, à la communication, aux dossiers ; protéger leur bien-être |
+| **Diriger** (leading) | Garder des soins centrés sur la personne ; courtes réunions d'équipe quotidiennes ; encadrer, déléguer, résoudre les conflits |
+| **Contrôler** (controlling) | Surveiller les délais d'attente, les rendez-vous manqués, la couverture vaccinale et de dépistage, le contrôle des maladies chroniques ; exploiter les plaintes et les retours |
+# Un modèle de soins
+La façon dont les services sont choisis, organisés et gérés, avec les valeurs et les objectifs qui les sous-tendent. Le management agit à deux niveaux : **la structure** (équipe, budget, flux de patients, amélioration de la qualité) et **le système** (hôpitaux, spécialistes, communauté, santé publique départementale et assurance).
+# Sept domaines à maîtriser
+1. **Finances et trésorerie** (cash flow) : ce sont les encaissements qui paient les salaires, pas le bénéfice sur le papier. Suivre les recettes, les coûts fixes et variables, les sommes dues par l'assureur et les réserves. Séparer le compte du cabinet de son compte personnel.
+2. **Tarification** : partir du coût réel de chaque acte (temps, consommables, usure du matériel, part des coûts fixes), puis comparer au marché.
+3. **Flux de patients** : chaque créneau vide est une recette perdue, donc le **taux de rendez-vous non honorés** (no-show rate) est un indicateur clé. Prise de rendez-vous en ligne, rappels 24 heures avant, durées de consultation réalistes.
+4. **Équipe** : des rôles clairs et un guide écrit pour s'adresser aux patients.
+5. **Conformité et documents** : inscription au Collège des médecins ; locaux conformes aux règles d'hygiène ; autorisation de fonctionnement ; enregistrement fiscal ; contrats pour les déchets médicaux, la médecine du travail, les logiciels, le personnel et (facultativement) la caisse d'assurance maladie ; registres des consultations, des vaccins, de la stérilisation et des maladies infectieuses.
+6. **Marketing et réputation** : profil en ligne, réponses aux avis, « comment nous avez-vous connus ? »
+7. **Numérisation** : agenda, dossiers électroniques, facturation ; l'IA seulement pour l'administratif, sans exposer les données des patients.
+% Fonctions essentielles du management | 4 (+ gestion du personnel en 5ᵉ)
+% Domaines qu'un cabinet doit maîtriser | 7
+% Rappel de rendez-vous | 24 heures avant
+? Les quatre fonctions essentielles du management ? = Planifier, organiser, diriger, contrôler (la gestion du personnel est souvent une cinquième).
+? Quel indicateur mesure les rendez-vous perdus ? = Le taux de rendez-vous non honorés (no-show rate).
+? Comment un cabinet doit-il fixer le prix d'un acte ? = D'abord à partir de son coût réel, puis en comparant au marché.
+? Citez trois choses que surveille la fonction « contrôler » dans un cabinet. = Délais d'attente, rendez-vous manqués, couverture vaccinale et de dépistage, contrôle des maladies chroniques.
+? Définissez un modèle de soins. = La façon dont les services sont choisis, organisés et gérés, avec les valeurs et les objectifs qui les sous-tendent.
+! Suivre la couverture de dépistage et les délais d'attente relève de quelle fonction ? = Contrôler | Planifier | Organiser | Diriger = Contrôler compare les progrès aux objectifs et aux normes.
+! Envoyer des rappels par SMS réduit surtout… = Les rendez-vous non honorés | Les coûts fixes | La rotation du personnel | Les dettes d'assurance = Un créneau vide est une recette perdue.
+! Préciser qui fait quoi entre médecin, infirmier et secrétaire, c'est… = Organiser | Gérer le personnel | Contrôler | Planifier = Organiser structure les équipes et les rôles.
+
+@ community | Services de santé communautaire
+> Définir la santé communautaire, connaître son histoire, ses éléments clés, qui fait quoi, et les besoins des agents de santé communautaire.
+= Cours 2 : services de santé communautaire ; TP 2
+%% Chiffres
+# Communautés et définitions
+|! Type | Exemple |
+| Géographique | Quartier, ville |
+| Fondée sur un intérêt | Supporters sportifs, forums en ligne |
+| Fondée sur une situation | Lieu de travail, école |
+| Fondée sur une identité | Religieuse, culturelle |
+- **Santé communautaire** (community health) : la partie de la santé publique qui étudie, protège ou améliore la santé au sein d'une communauté.
+- **Assistance de santé communautaire** (community health assistance) : des services au niveau de la communauté qui résolvent les problèmes médico-sociaux d'une personne pour qu'elle puisse **rester dans son propre milieu de vie**.
+# Histoire
+- La Chine ancienne protégeait l'eau potable, tuait les rats, construisait des latrines ; Rome construisait des aqueducs.
+- Le code d'Hammurabi fixait les honoraires médicaux et les peines pour faute.
+- Moyen Âge : la maladie était vue comme spirituelle, ce qui favorisait les épidémies ; la peste du XIVᵉ siècle a tué environ 25 millions de personnes en Europe.
+- 1796 : **Jenner** vaccine contre la variole.
+- Chine des années 1930 : les « paysans lettrés », précurseurs des **médecins aux pieds nus** (barefoot doctors, 1966). De 1969 à 1978, la mortalité infantile est passée de 117,2 à 69,6 pour 1000 naissances vivantes et l'espérance de vie de 57,6 à 65,9 ans.
+- Ouganda : en 3 ans, mortalité des enfants −27 %, infantile −33 %, néonatale −28 %. Bangladesh (1994) : vaccination +52 %.
+# Éléments clés
+1. **Identifier** les principaux problèmes de santé de la zone (enquêtes, entretiens, **groupes de discussion** (focus groups), statistiques).
+2. **Planifier** une intervention : objectifs clairs, réussites passées, adaptation à la culture locale.
+3. **Éduquer** les habitants à la prévention et aux comportements sains.
+4. **Fournir des services** : dépistage, soutien social, conseil.
+5. **Relier aux ressources** : soins médicaux, dentaires et psychiques abordables, logement, alimentation, éducation.
+6. **Réduire** les passages aux urgences et les hospitalisations coûteux.
+7. **Travailler avec les autres organismes** : partenariats intersectoriels.
+Pourquoi c'est important : réduit les **inégalités**, baisse les **coûts**, porte les initiatives de santé publique.
+# Qui fait quoi (Roumanie)
+La **loi 95/2006** sur la réforme de la santé couvre 17 domaines, dont les soins primaires. Les médecins de famille soignent les patients assurés inscrits sur leur liste.
+|! Niveau | Rôle |
+| État, central | Politique médico-sociale, contrôle de la loi, financement |
+| État, département (județ) | Service public d'assistance sociale (familles vulnérables) ; Direction de l'assistance sociale et de la protection de l'enfance (plans individuels) |
+| Local | Enseignants, personnel de santé, prêtres, police coopèrent |
+| Communauté | Voisins, église, cabinet médical apportent un soutien et alertent les institutions. La **participation communautaire** est le moyen le plus rentable d'atteindre les personnes vulnérables. |
+| Services de santé | Avec les travailleurs sociaux, infirmiers à domicile, médiateurs sociaux : information, premiers secours, vaccins, visites à domicile, collecte de données |
+# Les agents de santé communautaire
+**Difficultés** : formation, distance et routes en mauvais état, faible rémunération (beaucoup sont bénévoles), peu de dossiers médicaux, patients qui ne comprennent pas leur rôle.
+**Compétences** : communication et compréhension culturelle, empathie, résilience émotionnelle, éthique (honnêteté, confidentialité), adaptabilité, **écoute active**, travail d'équipe.
+Le soignant idéal répond aux besoins de soins, de structure, de reconnaissance et d'**autonomisation** (empowerment), ce qui mène à l'estime de soi, à l'indépendance et au respect mutuel.
+# TP : un programme contre le prédiabète
+Mesurer le risque avec un questionnaire validé (par exemple le test de risque de prédiabète des CDC). Si 18 % de la communauté est prédiabétique : ateliers de cuisine avec les banques alimentaires et les marchés à partir des produits disponibles cette semaine, et au moins **150 minutes** d'activité aérobie modérée par semaine plus du renforcement musculaire deux fois par semaine, par des séances de groupe, le soutien par les pairs ou des agents de santé communautaire.
+Autres modèles : les « maisons de la communauté » et les hôpitaux communautaires en Italie ; au Danemark, le médecin généraliste comme filtre (gatekeeping) et les soins à domicile municipaux ; le Brésil (mortalité infantile de 114 à 19 pour 1000, 1975–2007) ; l'Indonésie (la réhydratation orale a fait reculer la diarrhée parmi les causes de décès des enfants).
+% Médecins aux pieds nus | 1966
+% Vaccin de Jenner contre la variole | 1796
+% Loi roumaine de réforme de la santé | 95/2006, 17 domaines
+% Objectif d'activité hebdomadaire | 150 min modérée + renforcement ×2
+? Définissez l'assistance de santé communautaire. = Des services au niveau de la communauté qui résolvent les problèmes médico-sociaux d'une personne pour qu'elle reste dans son propre milieu.
+? Quatre types de communauté ? = Géographique, fondée sur un intérêt, fondée sur une situation, fondée sur une identité.
+? Qui étaient les médecins aux pieds nus ? = Des agents de santé ruraux chinois à formation de base, qui travaillaient aussi aux champs (à partir de 1966).
+? Premier élément clé de la santé communautaire ? = Identifier les principaux problèmes de santé de la zone.
+? Qu'est-ce qu'un groupe de discussion (focus group) ? = Un petit groupe représentant un public cible qui discute d'un sujet avec un animateur.
+? Moyen le plus rentable d'étendre les soins aux personnes vulnérables ? = La participation communautaire.
+? Quelle loi roumaine a réformé la santé ? = La loi 95/2006 (17 domaines).
+! Les supporters d'un club de football forment une… = Communauté fondée sur un intérêt | Communauté géographique | Communauté fondée sur une situation | Communauté fondée sur une identité = Fondée sur un intérêt : sport, groupes en ligne.
+! Quelle est une difficulté majeure des agents de santé communautaire ? = Une faible rémunération ; beaucoup sont bénévoles | Trop de dossiers médicaux | Des distances trop courtes | Un excès de formation = Aussi la distance, la formation et des patients qui ne comprennent pas leur rôle.
+! Quel organisme départemental suit les familles vulnérables en Roumanie ? = Le service public d'assistance sociale | La caisse départementale d'assurance maladie | Le Collège des médecins | L'École nationale de santé publique = La Direction de la protection de l'enfance assure les services spécialisés.
+! Quelle est la première étape pour planifier un programme communautaire contre le diabète ? = Mesurer l'ampleur réelle du risque | Acheter des glucomètres | Commencer l'insuline | Construire un hôpital = Identifier d'abord le problème, idéalement avec un questionnaire validé.
+
+@ familyplan | Planification familiale
+> Définir la planification familiale, lister les méthodes contraceptives avec leur efficacité, et connaître le rôle du médecin de famille.
+= Cours 3 : planification familiale ; TP 3
+%% Chiffres
+# Définitions
+- **Planification familiale** (family planning) : le processus volontaire qui fixe des objectifs et un plan pour le nombre d'enfants et l'espacement des naissances, et les moyens d'y parvenir.
+- **Santé reproductive** : un complet bien-être physique, mental et social pour tout ce qui touche à l'appareil reproducteur.
+- **Droits reproductifs** : le droit des couples et des individus de décider librement du nombre, de l'espacement et du moment des naissances, avec l'information et les moyens de le faire.
+Bénéfices : moins de grossesses non désirées, moins d'**infections sexuellement transmissibles** (IST), donc moins d'infertilité.
+# Le problème
+- États-Unis 2006 : **49 %** des grossesses non désirées ; taux 2 à 3 fois plus élevés chez les femmes de 18–24 ans, pauvres ou en concubinage.
+- Roumanie et Bulgarie : 34 et 36,8 naissances pour 1000 filles de 15–19 ans, trois fois la moyenne de l'UE ; les naissances avant 15 ans atteignent 4 % en Roumanie.
+- Lacunes en Roumanie : pas de politique cohérente ni d'éducation à la santé pour les adolescents ; les services sont gratuits mais **pas les contraceptifs** ; les adolescentes enceintes rencontrent souvent le système pour la première fois à l'accouchement.
+La grossesse adolescente entraîne éclampsie, endométrite, infection, prématurité et petit poids de naissance, et une moindre scolarisation de la mère et de l'enfant.
+# Méthodes et efficacité
+|! Méthode | Durée | Efficacité |
+| Stérilisation : vasectomie, ligature des trompes | Définitive |  |
+| **DIU** (dispositif intra-utérin, IUD ; longue durée, réversible) | 5–10 ans | 99 % |
+| Implant | 5 ans | 99 % |
+| Patch | Hebdomadaire | 91–99 % |
+| Pilule (combinée ou progestative seule) | Quotidienne | 99 % |
+| Injection de médroxyprogestérone | Tous les 3 mois | 99 % |
+| **Préservatif** (condom) | À chaque rapport | 98 % + protège des IST |
+| Diaphragme | À chaque rapport | 94 % |
+| Méthodes d'observation du cycle (fertility awareness) | Suivi quotidien | 76–91 % |
+| Pilule d'urgence | Une fois | 97 % |
+Seul le **préservatif** protège de façon fiable contre les IST. Effets indésirables : saignements irréguliers (DIU hormonal, injection), expulsion du DIU (1 sur 20), oubli de pilule, rares thromboses avec le patch ou l'anneau.
+# Ce que fait le médecin de famille
+1. Dépister les pathologies qui retentissent sur la grossesse (diabète, hypertension)
+2. Conseils d'hygiène de vie : arrêt du tabac, limitation de l'alcool, poids sain
+3. Nutrition et **acide folique**
+4. Suivi de l'ovulation
+5. Diagnostiquer les problèmes de fertilité et orienter
+6. Conseil en contraception
+7. Soutien émotionnel
+8. Suivi prénatal et post-partum
+**Pourquoi des femmes n'utilisent pas de contraception** : rapports rares ou conviction d'être infertile, peur des effets indésirables, désapprobation sociale, coût ou mauvais accès. Restez **sans jugement** ; les femmes de plus de 40 ans sont souvent surprises par une grossesse. Des appels de suivi 1 à 3 mois après le début d'une méthode évitent les arrêts. Le médecin généraliste est aussi central dans la prévention, le diagnostic et la prise en charge des IST.
+La **planification familiale communautaire** apporte l'information et les méthodes là où vivent les gens : agents de santé, pharmacies, services mobiles.
+% Grossesses non désirées (États-Unis, 2006) | 49 %
+% Durée du DIU | 5–10 ans, 99 %
+% Préservatif | 98 % + protection contre les IST
+% Méthodes d'observation du cycle | 76–91 %
+% Expulsion du DIU | 1 sur 20
+? Définissez la planification familiale. = Le processus volontaire qui planifie le nombre d'enfants et l'espacement des naissances, et les moyens d'y parvenir.
+? Quel contraceptif protège aussi contre les IST ? = Le préservatif (98 %).
+? Efficacité et durée d'un DIU ? = 99 %, 5–10 ans.
+? À quelle fréquence donne-t-on l'injection de médroxyprogestérone ? = Tous les 3 mois.
+? Citez trois raisons pour lesquelles des femmes n'utilisent pas de contraception. = Elles pensent ne pas pouvoir être enceintes ou ont des rapports rares ; peur des effets indésirables ; désapprobation sociale ; coût ou accès.
+? Quel supplément le médecin de famille donne-t-il avant une grossesse ? = L'acide folique.
+? Comment une infirmière peut-elle réduire les arrêts de contraception ? = Par des appels de suivi 1 à 3 mois après le début, pour régler les petits problèmes.
+! La méthode la moins efficace de la liste est… = L'observation du cycle | L'implant | Le DIU | Le préservatif = 76–91 %, contre 98–99 % pour les autres.
+! En Roumanie, les services de planification familiale sont gratuits, mais… = Pas les contraceptifs eux-mêmes | Seulement pour les couples mariés | Seulement à l'hôpital | Pas pour les adolescents = Le coût est l'une des raisons de non-utilisation.
+! Une adolescente de 16 ans demande une contraception. La meilleure attitude est… = Un conseil sans jugement et, si besoin, les circuits de protection de l'enfance | Refuser jusqu'à 18 ans | Prévenir l'école | Prescrire sans discussion = Connaître les circuits d'orientation locaux et rester sans jugement.
+! La planification familiale communautaire vise surtout à… = Améliorer l'accès dans les zones mal desservies | Remplacer les gynécologues | Promouvoir la stérilisation | Réduire le dépistage = Elle apporte les méthodes là où vivent les gens.
+
+@ vulnerable | Groupes vulnérables
+> Reconnaître les groupes vulnérables et connaître les interventions de soins primaires pour les enfants, les personnes âgées et les pauvres.
+= Cours 4 : assistance médicale et sociale des groupes vulnérables
+%% Chiffres
+# Définitions
+- **Groupes vulnérables** : des personnes désavantagées sur le plan physique, mental ou social, qui peuvent ne pas satisfaire leurs besoins fondamentaux et ont besoin d'une aide spécifique.
+- **Équité en santé** (healthcare equity) : un accès abordable quels que soient la race, l'origine ethnique, l'âge, le handicap, l'orientation sexuelle, la nationalité ou le revenu.
+* L'**égalité** donne à tous la même chose ; l'**équité** donne à chacun selon ses besoins.
+Groupes : les très jeunes et les très âgés, les mères adolescentes, les victimes de la traite, les personnes LGBT, les très pauvres, les sans-abri, les sans-papiers et les travailleurs migrants, les Roms.
+# Les enfants
+- Un enfant qui tombe dans la pauvreté a rarement une seconde chance ; une mauvaise nutrition signifie maladie, mauvais résultats scolaires et adultes moins productifs.
+- **18 000** enfants de moins de 5 ans meurent chaque jour, souvent de causes évitables.
+- Risques climatiques : environ 1 milliard d'enfants exposés à une pollution de l'air très élevée ; 1 sur 5 vit dans une zone de conflit.
+- Principales maladies des enfants en Roumanie : maladies respiratoires, traumatismes, anémie ferriprive, asthme, troubles de la réfraction.
+**Soins primaires** : visites postnatales, soins du cordon et de la peau, allaitement précoce, suivi de la croissance, vaccination de routine, traitement de la malnutrition sévère, éducation des mères.
+|! Consultations préventives en Roumanie (0–18 ans) |
+| À la sortie de la maternité ; à 1 mois |
+| À 2, 4, 6, 9, 12, 15, 18, 24 et 36 mois |
+| Une fois par an de 4 à 18 ans |
+# Les personnes âgées
+Entre 2015 et 2050, la part des plus de 60 ans va presque doubler, de **12 % à 22 %**. Problèmes fréquents : perte auditive, cataracte, lombalgies, arthrose, BPCO, diabète, dépression, démence.
+- **Communauté** : environnements praticables à pied et favorables ; **soins de transition** (transition care) après l'hôpital ; soins de longue durée (maladies chroniques, réadaptation, soins palliatifs).
+- **Soins primaires** : bilan annuel (taille, poids, tension artérielle) ; dépistage du diabète et des cancers ; vaccins contre la grippe et le pneumocoque ; conseils sur l'alimentation et le tabac.
+- Après 60 ans en Roumanie : les consultations préventives évaluent le mode de vie, les besoins psychosociaux, la santé bucco-dentaire, et les risques cardiovasculaire, de cancer, rénal, psychique et d'ostéoporose.
+# La pauvreté
+**Pauvreté** : ne pas avoir la possibilité d'atteindre un niveau de vie minimal. Le seuil mondial est passé de 1,08 $ par jour (1983) à 1,25 $ (2008), 1,90 $ (2015) et **2,15 $ (2024)**. Dans l'UE, le seuil est de **60 % du revenu médian** (taux de pauvreté relative).
+Pauvreté et santé agissent dans les deux sens : la pauvreté entraîne malnutrition, risques et mauvais accès aux soins ; la maladie réduit le travail et le revenu. Les pauvres ont plus d'infections et d'IST (VIH, tuberculose, syphilis, diarrhées), plus de décès maternels et infantiles, plus de violence, de tabac et d'alcool.
+**Soins primaires** : visites à domicile, mise en lien avec l'aide alimentaire et au logement, orientation vers les services gratuits, médicaments **génériques**. Politique : présenter la santé comme un investissement productif ; accès équitable ; stratégies locales de lutte contre la pauvreté.
+L'**indice de développement humain** (Human Development Index) combine l'espérance de vie, le savoir (alphabétisation) et le niveau de vie (PIB par habitant).
+% Décès d'enfants de moins de 5 ans par jour | 18 000
+% Personnes de plus de 60 ans, 2015 → 2050 | 12 % → 22 %
+% Seuil mondial de pauvreté (2024) | 2,15 $ par jour
+% Seuil de pauvreté dans l'UE | 60 % du revenu médian
+% Enfants en zone de conflit | 1 sur 5
+? Égalité ou équité ? = L'égalité donne à tous la même chose ; l'équité donne selon les besoins.
+? Définissez les groupes vulnérables. = Des personnes désavantagées sur le plan physique, mental ou social, qui peuvent ne pas satisfaire leurs besoins fondamentaux.
+? Citez quatre interventions de soins primaires pour les enfants vulnérables. = Visites postnatales, allaitement précoce, suivi de la croissance, vaccination de routine (aussi soins du cordon, traitement de la malnutrition, éducation des mères).
+? Comment la pauvreté relative est-elle définie dans l'UE ? = Un revenu inférieur à 60 % du revenu disponible médian national.
+? Trois composantes de l'indice de développement humain ? = Espérance de vie, savoir (alphabétisation), niveau de vie (PIB par habitant).
+? Quels vaccins encourage-t-on chez les patients âgés ? = Grippe et pneumocoque.
+? Pourquoi prescrire des génériques aux patients pauvres ? = Ils coûtent moins cher que les médicaments de marque.
+! Aider chaque personne selon ses besoins, c'est… = L'équité | L'égalité | La solidarité | La couverture = L'égalité traite tout le monde de la même façon.
+! Le seuil mondial de pauvreté actuel est de… = 2,15 $ par jour | 1,08 $ par jour | 1,90 $ par jour | 5 $ par jour = Il est passé de 1,08 (1983) à 1,25, 1,90 puis 2,15 (2024).
+! Après une sortie d'hôpital, des soins de courte durée en attendant les soins de longue durée sont… = Un programme de soins de transition | Des soins palliatifs | Une aide à domicile | Un hôpital de jour = Ils permettent à la récupération de se poursuivre hors de l'hôpital.
+! Quelle est une cause majeure de maladie chez les enfants en Roumanie ? = Les maladies respiratoires | Le paludisme | L'hypertension | L'ostéoporose = Aussi les traumatismes, l'anémie ferriprive, l'asthme et les troubles de la réfraction.
+
+@ epidemiology | Épidémiologie et types d'études
+> Définir les termes de base, la chaîne épidémiologique, les caractéristiques des maladies chroniques et les types d'études.
+= Cours 5 : épidémiologie, enquêtes épidémiologiques ; TP 5
+%% Chiffres
+# Définitions
+- **Épidémiologie** (epi = sur, demos = peuple, logos = science) : la science qui étudie de façon quantitative la répartition et la fréquence des maladies et de leurs déterminants dans une population (MacMahon, 1960).
+- **Flambée / épidémie** (outbreak / epidemic) : de nombreux cas en peu de temps et dans une zone limitée.
+- **Endémique** : présent régulièrement dans une population ou une zone.
+- **Association épidémiologique** : un lien démontré entre un facteur de risque ou de protection et une maladie.
+Branches : maladies transmissibles (la branche fondatrice), maladies non transmissibles, **pharmaco-épidémiologie**, pathologie iatrogène.
+# Le processus épidémique
+**Facteurs déterminants** :
+1. **Source d'infection** : là où le germe se multiplie et d'où il sort. Les porteurs peuvent être pré-infectieux, convalescents, chroniques ou sains.
+2. **Voie de transmission**.
+3. **Population réceptive**.
+**Facteurs favorisants** : naturels (climat, géographie), économiques et sociaux (promiscuité, éducation, bouleversements), biologiques (vecteurs, rongeurs).
+La **relation entre les cas** (case relation) relie les cas dans la limite de la période d'incubation maximale, d'un cas primaire aux cas secondaires. La prévention peut être primordiale, primaire, secondaire, tertiaire ou quaternaire.
+# Les maladies chroniques
+- **Multifactorielles** : pas de cause unique
+- **Longue période de latence** : des années à des décennies
+- **Début insidieux** : découvertes lors d'un bilan, d'un dépistage ou d'une première complication
+- Lésions **irréversibles** : le traitement limite mais rétablit rarement
+- Exigent un **changement de mode de vie à vie**
+- Nécessitent une **approche pluridirectionnelle**
+Le médecin de famille aide l'épidémiologie par le premier contact, la continuité (incidence et prévalence), le **repérage des cas** (case-finding) et le travail sur une population définie et une petite zone. En médecine générale, les maladies graves se montrent tôt et de façon vague, les petits problèmes spontanément résolutifs dominent, et les maladies chroniques sont suivies pendant des années.
+# Types d'études
+|! Descriptives | Analytiques : observationnelles | Analytiques : expérimentales |
+| Cas clinique, série de cas, étude d'incidence | Cohorte, cas-témoins, transversale, écologique | Essai clinique, essai communautaire |
+| **Génèrent** des hypothèses : qui, quoi, où, quand ; pas de groupe de comparaison | **Testent** des hypothèses : comment et pourquoi ; un groupe de comparaison |
+- **Cas clinique** (case report) : un patient inhabituel ; preuve faible mais idées nouvelles et valeur pédagogique.
+- **Série de cas** (case series) : des patients ayant un point commun. Weichselbaum (1887) a décrit 10 décès par méningite et trouvé un nouveau diplocoque Gram négatif : <i>Neisseria meningitidis</i>.
+- **Étude d'incidence** : nouveaux cas au fil du temps. Une croisière : 84 malades sur 2 318 passagers = **4 %** en 7 jours.
+Études descriptives : peu coûteuses, rapides, pédagogiques ; mais non reproductibles et non généralisables.
+# TP : lire des cas cliniques
+- La tension artérielle s'est déséquilibrée 2 semaines après le début de la **rifampicine** pour une tuberculose latente : l'induction enzymatique diminue l'effet des inhibiteurs calciques. Revoir la liste des médicaments quand le contrôle se dégrade brutalement.
+- Une série de cas de complications de la **rougeole** (hépatite, appendicite, méningite) chez des adultes non ou mal vaccinés : environ 30 % des cas ont des complications ; donner les deux doses de ROR (MMR).
+% Définition de l'épidémiologie | MacMahon, 1960
+% Exemple d'incidence en croisière | 84 / 2 318 = 4 %
+% Cas de rougeole avec complications | environ 30 %
+? Définissez l'épidémiologie. = La science qui étudie de façon quantitative la répartition et la fréquence des maladies et de leurs déterminants dans une population.
+? Épidémique ou endémique ? = Épidémique : de nombreux cas en peu de temps et dans une zone limitée. Endémique : présent régulièrement dans une population ou une zone.
+? Trois facteurs déterminants d'une maladie infectieuse ? = Source d'infection, voie de transmission, population réceptive.
+? Quatre types de porteurs ? = Pré-infectieux, convalescent, chronique, sain.
+? Études descriptives ou analytiques ? = Les descriptives génèrent des hypothèses sans groupe de comparaison ; les analytiques les testent avec un groupe de comparaison.
+? Citez quatre études analytiques observationnelles. = Cohorte, cas-témoins, transversale, écologique.
+? Six caractéristiques des maladies chroniques ? = Multifactorielles, longue latence, début insidieux, irréversibles, changement de mode de vie, approche pluridirectionnelle.
+! Le récit d'un seul patient avec une présentation inhabituelle est un… = Cas clinique | Série de cas | Étude de cohorte | Essai clinique = Descriptif, sans groupe de comparaison.
+! Quel type d'étude teste une hypothèse avec un groupe de comparaison ? = Cas-témoins | Série de cas | Cas clinique | Étude d'incidence = L'étude cas-témoins est analytique observationnelle.
+! 84 passagers sur 2 318 tombent malades en une semaine. La proportion d'incidence est d'environ… = 4 % | 0,4 % | 27 % | 84 % = 84 ÷ 2 318 ≈ 0,036.
+! Laquelle n'est PAS une caractéristique des maladies chroniques ? = Une cause unique identifiable | Une longue période de latence | Un début insidieux | Des lésions irréversibles = Les maladies chroniques sont multifactorielles.
+! Une personne qui excrète des germes après sa guérison est un… = Porteur convalescent | Porteur pré-infectieux | Porteur sain | Hôte réceptif = Les porteurs pré-infectieux excrètent avant les symptômes.
+
+@ screening | Programmes de dépistage
+> Définir le dépistage, ses types et ses étapes, et calculer sensibilité, spécificité et valeurs prédictives.
+= Cours 6 : programmes de dépistage
+%% Formules
+# Définition et types
+**Dépistage** (screening, OMS) : des tests simples dans une population apparemment saine pour trouver les personnes qui ont des facteurs de risque ou une maladie débutante **encore sans symptômes**.
+|! Type | Sens |
+| **De masse** (mass) | Toute la population |
+| **Sélectif** (selective) | Seulement les groupes à haut risque |
+| **Multiphasique** (multiphasic) | Plusieurs tests à la fois (test sanguin du nouveau-né : mucoviscidose, hypothyroïdie congénitale, drépanocytose) |
+# Bénéfices et limites
+|! Bénéfices | Limites |
+| Détection avant les symptômes ; traitement plus efficace ; choix mieux éclairés ; moins de complications ; certains décès évités (cancers colorectal, du sein, du col) | Aucun test n'est fiable à 100 %. Un test négatif signifie un risque faible **maintenant**, pas jamais. Un test positif signifie un risque élevé, pas la maladie : d'autres examens sont nécessaires. Anxiété. |
+Exemple : le programme pilote de dépistage du cancer du sein en Biélorussie (2016) rappelait environ 20 % des femmes, trop pour être soutenable ; il a donc introduit la **double lecture** pour réduire les faux positifs.
+# Un bon test de dépistage
+- **Fiable** (reliable) : le même résultat quand on le répète chez les mêmes personnes et dans les mêmes conditions
+- **Valide** (valid) : sépare ceux qui ont la maladie de ceux qui ne l'ont pas
+- **Sûr et acceptable**, non douloureux
+- **Simple et peu coûteux**
+# Le tableau 2×2
+|! Test | Malade + | Malade − |
+| **+** | a : vrai positif | b : faux positif |
+| **−** | c : faux négatif | d : vrai négatif |
+|! Mesure | Formule | Question |
+| **Sensibilité** | a / (a + c) | Parmi les malades, combien sont positifs ? |
+| **Spécificité** | d / (b + d) | Parmi les sujets sains, combien sont négatifs ? |
+| **VPP** (PPV) | a / (a + b) | Parmi les positifs, combien sont malades ? |
+| **VPN** (NPV) | d / (c + d) | Parmi les négatifs, combien sont sains ? |
+**Rendement** (yield) : la quantité de maladie jusque-là inconnue trouvée par le programme.
+* Sensibilité et spécificité se lisent **dans les colonnes** ; les valeurs prédictives **dans les lignes**.
+# Sensibilité ou spécificité ?
+- **Haute sensibilité** : peu de malades manqués. À utiliser pour les **maladies graves** et le dépistage (VIH, coronavirus). La sensibilité peut varier dans le temps : la PCR baisse quand l'excrétion virale diminue ; les tests d'anticorps commencent bas.
+- **Haute spécificité** : peu de sujets sains étiquetés malades. À utiliser en phase **diagnostique**.
+# Étapes d'un programme
+1. Identifier la population éligible
+2. Inviter et informer
+3. Tester avec des protocoles standard et une assurance qualité
+4. Orienter les positifs ; communiquer les négatifs
+5. Diagnostic
+6. Traitement
+7. Rendre compte des résultats
+La couverture ne suffit pas : en 2019, 84 % des femmes de 30–49 ans des pays à revenu élevé avaient déjà eu un dépistage du cancer du col, contre 9 % dans les pays à revenu intermédiaire inférieur ; il faut aussi suivre les positifs.
+% Sensibilité | a / (a + c)
+% Spécificité | d / (b + d)
+% Valeur prédictive positive | a / (a + b)
+% Valeur prédictive négative | d / (c + d)
+% Femmes de 30–49 ans jamais dépistées pour le cancer du col | environ 2 sur 3
+? Définissez le dépistage. = Des tests simples dans une population apparemment saine pour trouver des facteurs de risque ou une maladie débutante avant les symptômes.
+? Dépistage de masse, sélectif et multiphasique ? = Toute la population ; les groupes à haut risque ; plusieurs tests à la fois.
+? Formule de la sensibilité ? = Vrais positifs / tous les malades = a / (a + c).
+? Formule de la spécificité ? = Vrais négatifs / tous les non-malades = d / (b + d).
+? Formule de la valeur prédictive positive ? = a / (a + b) : parmi les positifs, la part de malades.
+? Quand veut-on une haute sensibilité ? = Pour les maladies graves et le dépistage, afin de manquer peu de cas.
+? Test fiable ou test valide ? = Fiable = même résultat à la répétition ; valide = sépare les malades des sujets sains.
+? Qu'est-ce que le rendement d'un dépistage ? = La quantité de maladie jusque-là méconnue qui est trouvée.
+! 90 malades sur 100 ont un test positif. La sensibilité est de… = 90 % | 10 % | 100 % | Cela dépend de la prévalence = Sensibilité = a / (a + c) = 90/100.
+! Sur 200 positifs, 50 sont vraiment malades. La VPP est de… = 25 % | 50 % | 75 % | 200 % = VPP = a / (a + b) = 50/200.
+! Dépister le cancer du poumon seulement chez les fumeurs de plus de 50 ans, c'est… = Un dépistage sélectif | Un dépistage de masse | Un dépistage multiphasique | Seulement du repérage de cas = Il cible un groupe à haut risque.
+! Pour confirmer un diagnostic, on préfère un test à haute… = Spécificité | Sensibilité | Rendement | Couverture = Peu de sujets sains étiquetés malades à tort.
+! Un test de dépistage négatif signifie… = Un risque faible pour l'instant | Que la maladie ne surviendra jamais | Que le test n'était pas valide | Qu'il faut refaire le test tout de suite = Il ne garantit pas l'avenir.
+! Pourquoi la Biélorussie a-t-elle ajouté la double lecture des mammographies ? = Pour réduire les faux positifs | Pour trouver plus de cancers | Pour abaisser l'âge limite | Pour remplacer les radiologues = Environ 20 % des femmes étaient rappelées, trop pour être soutenable.
