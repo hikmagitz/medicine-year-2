@@ -4,6 +4,8 @@
 # "% name | value" (numbers to know), "$ point | the course says | textbooks say" (ask your lecturer),
 # "^ PG 37; WHO 46" (books used, with the page of the PDF file), "~ drawingid" (labelled drawing for this section),
 # "-> lessonid" (related lesson), "> goal", "= source". Other lines are paragraphs. **text** is bold.
+# Also: "1. item" (numbered list), "< <html>" (a line of HTML kept as it is), "+ caption" (caption of the section's next slide picture,
+# used by the French lessons) and "%% heading" (heading of the numbers box).
 import re
 LEGACY_HEADS = ('', 'Feature', 'Level', 'Part', 'Wall', 'Layer', 'Type', 'Source', 'Cell', 'Duct', 'Point', 'Fold', 'Organ', 'Diameter')
 BOOKS = {'PG': 'Pocket Guide to Musculoskeletal Diagnosis', 'WHO': 'WHO Manual of Diagnostic Imaging: Musculoskeletal System', 'SM': 'Sports Medicine: Just the Facts',
@@ -21,9 +23,10 @@ def inline(s):
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
     return re.sub(r'(?<![\w*])_(.+?)_(?!\w)', r'<i>\1</i>', s)
 def section_html(lines, legacy=False):
-    out, ul, tb = [], [], []
+    out, ul, tb, ol = [], [], [], []
     def flush():
         if ul: out.append('<ul>' + ''.join(f'<li>{inline(x)}</li>' for x in ul) + '</ul>'); ul.clear()
+        if ol: out.append('<ol>' + ''.join(f'<li>{inline(x)}</li>' for x in ol) + '</ol>'); ol.clear()
         if tb:
             head = tb[0]
             has = head[0] == '!' if not legacy else (not any('**' in c for c in head[1]) and len(tb) > 1 and head[1][0] in LEGACY_HEADS)
@@ -32,20 +35,23 @@ def section_html(lines, legacy=False):
             out.append('<table>' + h + '<tbody>' + ''.join('<tr>' + ''.join(f'<td>{inline(c)}</td>' for c in r) + '</tr>' for r in rows) + '</tbody></table>'); tb.clear()
     for x in lines:
         if x.startswith('- '):
-            if tb: flush()
+            if tb or ol: flush()
             ul.append(x[2:])
+        elif re.match(r'\d+\. ', x):
+            if tb or ul: flush()
+            ol.append(x.split('. ', 1)[1])
         elif x.startswith('|'):
-            if ul: flush()
+            if ul or ol: flush()
             mark = '!' if x.startswith('|!') else ''
             tb.append((mark, [c.strip() for c in x.strip().lstrip('|!').rstrip('|').split('|')]))
         else:
             flush()
-            out.append(sources(x[2:]) if x.startswith('^ ') else f'<p class="key">{inline(x[2:])}</p>' if x.startswith('* ') else f'<p>{inline(x)}</p>')
+            out.append(x[2:] if x.startswith('< ') else sources(x[2:]) if x.startswith('^ ') else f'<p class="key">{inline(x[2:])}</p>' if x.startswith('* ') else f'<p>{inline(x)}</p>')
     flush()
     return ''.join(out)
 def parse_body(lines, where, legacy=False, extra=False):
     """Returns a dict with sections, cards, quiz, numbers, checks, rel, goal, deck."""
-    secs, cur, d = [], None, {'cards': [], 'quiz': [], 'numbers': [], 'checks': [], 'rel': None, 'goal': None, 'deck': None}
+    secs, cur, d = [], None, {'cards': [], 'quiz': [], 'numbers': [], 'checks': [], 'rel': None, 'goal': None, 'deck': None, 'numHead': None}
     for l in lines:
         if not l.strip() or l.startswith('//'): continue
         if l.startswith('# '): cur = [l[2:], []]; secs.append(cur)
@@ -55,6 +61,7 @@ def parse_body(lines, where, legacy=False, extra=False):
             q, o, e = l[2:].split(' = ', 2); opts = [inline(x.strip()) for x in o.split(' | ')]
             assert len(opts) == 4 and len(set(opts)) == 4, (where, opts)
             d['quiz'].append({'q': inline(q), 'o': opts, 'e': inline(e)})
+        elif l.startswith('%% '): d['numHead'] = inline(l[3:])
         elif l.startswith('% '):
             k, v = l[2:].split(' | ', 1); d['numbers'].append([inline(k), inline(v)])
         elif l.startswith('$ '):
@@ -68,7 +75,8 @@ def parse_body(lines, where, legacy=False, extra=False):
     assert extra or secs and d['cards'] and d['quiz'], where
     d['sections'] = []
     for h, ls in secs:
-        s = {'h': inline(h), 'html': section_html([x for x in ls if not x.startswith('~ ')], legacy)}
+        s = {'h': inline(h), 'html': section_html([x for x in ls if not x.startswith(('~ ', '+ '))], legacy)}
+        if any(x.startswith('+ ') for x in ls): s['caps'] = [inline(x[2:]) for x in ls if x.startswith('+ ')]
         if any(x.startswith('~ ') for x in ls): s['draw'] = [x[2:].strip() for x in ls if x.startswith('~ ')]
         d['sections'].append(s)
     return d

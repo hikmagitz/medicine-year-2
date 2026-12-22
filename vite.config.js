@@ -9,6 +9,7 @@ export default defineConfig({
         // Lessons and drawings get their own files: after a change, visitors only download the part that changed.
         codeSplitting: {
           groups: [
+            { name: 'fr', test: /src[\\/]content[\\/]fr[\\/]/, priority: 2 }, // the French lessons, loaded only in French
             { name: 'year1', test: /src[\\/]content[\\/]year1[\\/]/ },
             { name: 'year2', test: /src[\\/]content[\\/][^\\/]+[\\/]/ },
             { name: 'drawings', test: /src[\\/]drawings[\\/]/ },

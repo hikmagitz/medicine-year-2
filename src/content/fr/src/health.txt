@@ -1,0 +1,129 @@
+@ hphistory | De l'hygiène à la Charte d'Ottawa
+> Retracer les débuts de la promotion de la santé (health promotion) et apprendre la Charte d'Ottawa (Ottawa Charter) : 3 stratégies, 5 domaines d'action.
+= Promotion de la santé, cours 1 et début du cours 2
+%% Dates
+# De l'assainissement au mode de vie
+1. **XIXᵉ siècle** : la santé publique lutte contre les eaux usées, l'air vicié, l'eau et les aliments souillés, les infections et la pauvreté. Les définitions portent sur l'hygiène et l'assainissement (sanitation).
+2. **Fin du XIXᵉ au début du XXᵉ siècle** : la théorie microbienne (germ theory), la bactériologie et l'immunologie déplacent l'attention vers la **prévention des maladies** (disease prevention).
+3. **XXᵉ siècle** dans les pays occidentaux : les infections cèdent la place aux **maladies liées au mode de vie** (lifestyle diseases) et aux maladies de l'abondance. La santé publique se tourne vers l'**éducation pour la santé** (health education : tabac, alimentation) et les **services préventifs** comme le dépistage, aussi parce que les gouvernements s'inquiètent des budgets.
+# Étapes clés
+|! Année | Événement | Idée |
+| 1945 | **Henry Sigerist** invente l'expression « promotion de la santé » | Quatre missions de la médecine : **promotion** de la santé, **prévention** de la maladie, **restauration** (guérison) des malades, **réadaptation** (rehabilitation). La santé exige un niveau de vie décent, un bon travail, l'éducation, le repos et l'effort conjoint de nombreux secteurs. |
+| 1948 | Définition de la santé par l'OMS (WHO) | Un état de complet bien-être physique, mental et social, et pas seulement l'absence de maladie |
+| 1974 | **Rapport Lalonde** (Canada) | Remplace le concept biomédical par le **concept de champ de la santé** (Health Field concept) : mode de vie, environnement, organisation des soins, biologie humaine |
+| 1986 | **Charte d'Ottawa**, première Conférence internationale sur la promotion de la santé | « La santé pour tous d'ici l'an 2000 » (Health for All by the year 2000) |
+| 1997 | **Déclaration de Jakarta** | Réaffirme les cinq domaines d'action pour le XXIᵉ siècle |
+| 2016 | 9ᵉ conférence mondiale, **Shanghai** | Relie la promotion de la santé aux Objectifs de développement durable 2030 : « La santé pour tous et tous pour la santé » |
+Lalonde soutenait que les cancers, les maladies cardiovasculaires et respiratoires et les accidents de la route ne pouvaient pas être prévenus par le seul modèle médical.
+# Trois stratégies
+|! Stratégie | Sens |
+| **Plaider** (advocate) | Rendre les conditions politiques, économiques, sociales, culturelles, environnementales, comportementales et biologiques favorables à la santé |
+| **Habiliter** (enable) | Aider les gens à atteindre leur plein potentiel de santé, avec **équité** : accès à l'information, aptitudes à la vie, environnement favorable |
+| **Servir de médiateur** (mediate) | Coordonner le gouvernement, les organismes non gouvernementaux, l'industrie et les médias |
+# Cinq domaines d'action
+|! Domaine d'action | Exemple |
+| 1. **Élaborer une politique publique saine** (build healthy public policy) : la santé à l'ordre du jour de chaque décideur ; lois, taxes, changements organisationnels ; rendre le choix le plus sain le plus facile | Interdiction de fumer, casques, port obligatoire de la ceinture |
+| 2. **Créer des milieux favorables** (create supportive environments) : des conditions de vie et de travail qui favorisent la santé (approche socio-écologique) | Espaces d'allaitement dans les lieux publics, conseil là où se réunissent les jeunes |
+| 3. **Renforcer l'action communautaire** (strengthen community action) : les communautés définissent et maîtrisent leurs besoins de santé | Associations de consommateurs, groupes de soutien |
+| 4. **Acquérir des aptitudes individuelles** (develop personal skills) : information, éducation et compétences pour bien décider | Programmes d'éducation et de compétences |
+| 5. **Réorienter les services de santé** (reorient health services) : au-delà du soin curatif, vers la promotion et la prévention | Hôpitaux « amis des bébés » qui favorisent l'allaitement |
+* Moyen mnémotechnique (ordre anglais) : **B**uild, **C**reate, **S**trengthen, **D**evelop, **R**eorient.
+# L'emblème
+Un cercle avec trois ailes et un point rond :
+- Le **cercle extérieur** (rouge à l'origine) = la politique publique saine, qui « tient l'ensemble » et entoure les cinq domaines.
+- Le **point rond** = les trois stratégies : habiliter, servir de médiateur, plaider.
+- Les **trois ailes** = les cinq domaines d'action.
+% Expression « promotion de la santé » | 1945, Sigerist
+% Définition de la santé par l'OMS | 1948
+% Rapport Lalonde | 1974
+% Charte d'Ottawa | 1986
+% Déclaration de Jakarta | 1997
+% Conférence de Shanghai (9ᵉ) | 2016
+? Qui a inventé l'expression « promotion de la santé », et quand ? = Henry Sigerist, 1945.
+? Les quatre missions de la médecine selon Sigerist ? = Promotion de la santé, prévention de la maladie, restauration des malades, réadaptation.
+? Les quatre champs de la santé du rapport Lalonde ? = Mode de vie, environnement, organisation des soins, biologie humaine.
+? Les trois stratégies d'Ottawa ? = Plaider, habiliter, servir de médiateur.
+? Les cinq domaines d'action d'Ottawa ? = Élaborer une politique publique saine, créer des milieux favorables, renforcer l'action communautaire, acquérir des aptitudes individuelles, réorienter les services de santé.
+? Que représente le cercle extérieur de l'emblème ? = La politique publique saine.
+? À quoi la conférence de Shanghai 2016 a-t-elle relié la promotion de la santé ? = Aux Objectifs de développement durable 2030.
+? Les lois sur la ceinture de sécurité relèvent de quel domaine d'action ? = Élaborer une politique publique saine.
+! Quelle stratégie consiste à coordonner gouvernement, industrie et médias ? = Servir de médiateur | Plaider | Habiliter | Réorienter = Plaider = rendre les conditions favorables ; habiliter = aider chacun à atteindre son potentiel, avec équité.
+! Un hôpital forme son personnel à encourager l'allaitement. Quel domaine d'action ? = Réorienter les services de santé | Acquérir des aptitudes individuelles | Élaborer une politique publique saine | Renforcer l'action communautaire = Le service de santé va au-delà du soin curatif, vers la promotion.
+! Le rapport Lalonde (1974) a remplacé le concept biomédical par… = Le concept de champ de la santé | La Charte d'Ottawa | La santé pour tous | La théorie microbienne = Quatre champs : mode de vie, environnement, organisation des soins, biologie.
+! Où et quand s'est tenue la première Conférence internationale sur la promotion de la santé ? = Ottawa, 1986 | Jakarta, 1997 | Alma-Ata, 1978 | Shanghai, 2016 = Elle visait la santé pour tous d'ici l'an 2000.
+! Dans l'emblème, les trois ailes représentent… = Les cinq domaines d'action | Les trois stratégies | La politique publique saine | Les trois visions de la santé = Le point rond représente les stratégies ; le cercle, la politique publique.
+! Des groupes de soutien créés par les habitants illustrent… = Le renforcement de l'action communautaire | La création de milieux favorables | La réorientation des services de santé | La médiation = Les communautés décident de leurs propres besoins et de la façon d'y répondre.
+
+@ hpdefine | Ce que signifient santé et promotion de la santé
+> Citer les définitions clés et les trois éléments clés de la promotion de la santé.
+= Promotion de la santé, cours 2
+%% Dates
+# La santé
+**OMS, 1948** : « Un état de complet bien-être physique, mental et social, et ne consiste pas seulement en une absence de maladie ou d'infirmité. »
+- **Point fort** : la santé est positive et concerne la personne entière, avec ses ressources sociales et personnelles.
+- **Critique** : idéaliste, inaccessible et non mesurable. Des personnes atteintes d'une maladie chronique peuvent se dire en bonne santé.
+Vision plus récente : la santé est une **ressource de la vie quotidienne, et non le but de la vie** : la mesure dans laquelle une personne ou un groupe peut réaliser ses aspirations, satisfaire ses besoins et faire face à son environnement ou le modifier (Pencheon et collègues, 2001).
+# La promotion de la santé
+* « Le processus qui confère aux populations les moyens d'assurer un plus grand contrôle sur leur propre santé, et d'améliorer celle-ci. » (Glossaire de la promotion de la santé, Health Promotion Glossary, 1998)
+Les facteurs liés au mode de vie (tabac, alimentation, sédentarité, alcool) expliquent la hausse des maladies non transmissibles (noncommunicable diseases) : d'où l'importance de la promotion.
+# Trois éléments clés
+|! Élément | Ce qu'il signifie |
+| 1. **Bonne gouvernance pour la santé** (good governance for health) | Chaque ministère évalue l'effet de ses décisions sur la santé et privilégie la prévention. La réglementation aligne les intérêts privés sur la santé publique, par exemple les taxes sur l'alcool, le tabac et les aliments riches en sel, sucre et graisses. |
+| 2. **Littératie en santé** (health literacy) | Connaissances, compétences et informations pour bien choisir (alimentation, services), la possibilité de faire ces choix, et un environnement où l'on peut exiger de meilleures politiques. |
+| 3. **Villes-santé** (healthy cities) | Un fort leadership municipal pour un urbanisme favorable à la santé et pour la prévention dans les communautés et les soins primaires. Les villes-santé font les pays en bonne santé. |
+% Définition de la santé par l'OMS | 1948
+% Glossaire de la promotion de la santé | 1998
+? Donnez la définition de la santé de l'OMS (1948). = Un état de complet bien-être physique, mental et social, et ne consiste pas seulement en une absence de maladie ou d'infirmité.
+? Principale critique de la définition de l'OMS ? = Elle est idéaliste, inaccessible et non mesurable.
+? Définissez la promotion de la santé. = Le processus qui confère aux populations les moyens d'assurer un plus grand contrôle sur leur propre santé, et d'améliorer celle-ci.
+? Les trois éléments clés de la promotion de la santé ? = Bonne gouvernance pour la santé, littératie en santé, villes-santé.
+? La santé comme ressource : complétez « une ressource de la vie quotidienne, et non… » = …le but de la vie.
+! Une taxe sur les boissons sucrées est un exemple de… = Bonne gouvernance pour la santé | Littératie en santé | Villes-santé | Réorientation des services de santé = Une réglementation qui aligne les intérêts privés sur les objectifs de santé publique.
+! La principale critique de la définition de l'OMS (1948) est qu'elle est… = Inaccessible et non mesurable | Trop centrée sur la maladie | Limitée à la santé physique | Seulement centrée sur la santé mentale = Elle est positive et globale, mais un « complet bien-être » est difficile à atteindre ou à mesurer.
+! Savoir lire les étiquettes alimentaires relève de… = La littératie en santé | Les villes-santé | La gouvernance | La médiation = Connaissances, compétences et informations pour faire des choix sains.
+
+@ hpmodels | Trois visions de la santé et ses déterminants
+> Comparer les approches biomédicale, comportementale et socio-environnementale, et lister les déterminants de la santé.
+= Promotion de la santé, cours 3
+%% Points clés
+# Une maladie, trois réponses
+Qu'est-ce qui cause les maladies cardiaques ?
+- Un **médecin** : hypertension, cholestérol, plaque d'athérome, antécédents familiaux. Vision **biomédicale** : santé = absence de maladie.
+- Une **infirmière de santé publique ou un éducateur** : sédentarité, tabac, mauvaise alimentation, alcool. Vision **comportementale / mode de vie** (lifestyle/behavioural) : on améliore sa santé par les connaissances et les choix.
+- Un **épidémiologiste social** : expériences précoces, isolement, stress, chômage, pauvreté. Vision **socio-environnementale** : beaucoup de choses échappent au contrôle de l'individu.
+# Les trois approches comparées
+|!  | Biomédicale | Comportementale | Socio-environnementale |
+| Cible | Individus à haut risque | Comportement des individus et des groupes | Communautés et conditions de vie |
+| Problèmes définis comme | Maladies et facteurs de risque physiologiques ; par les médecins | Facteurs de risque comportementaux (tabac, alimentation, condition physique, alcool) ; par des experts | Pauvreté, conditions dangereuses, isolement, faible estime de soi ; **équité** ; la communauté aide à les définir |
+| Stratégies principales | Traitement, **dépistage, vaccination** | **Campagnes dans les médias de masse**, marketing social, politiques sur les agents nocifs | **Action communautaire**, autonomisation (empowerment), plaidoyer politique |
+| Succès | Moins de maladie et de décès, moins de risques physiologiques | Changement de comportement, moins de facteurs de risque | Plus de contrôle, réseaux plus solides, **moins d'inéquité** |
+# Cinq niveaux de changement
+1. **Individuel** : connaissances, attitudes, croyances, personnalité
+2. **Interpersonnel** : famille, amis, pairs
+3. **Communautaire** : réseaux, normes
+4. **Institutionnel** : règles et politiques
+5. **Politiques publiques** : politiques locales et nationales
+# Déterminants sociaux
+OMS : « les circonstances dans lesquelles les individus naissent, grandissent, vivent, travaillent et vieillissent, y compris le système de santé », façonnées par la répartition de l'argent, du pouvoir et des ressources. Ils expliquent l'essentiel des **inéquités en santé** (health inequities) : des écarts de santé injustes et évitables.
+- **Approche épidémiologique** : les **facteurs de risque** (risk factors : comportements, expositions) et les **conditions de risque** (risk conditions), causes plus profondes comme la précarité et l'impuissance.
+- **Approche des sciences sociales** : comment interagissent la pauvreté, la répartition des revenus, l'impuissance, l'âge, le genre, l'origine ethnique, le lieu de vie, l'éducation, le soutien social, la culture et le recours aux services.
+# Les déterminants en un coup d'œil
+|! Niveau individuel | Environnement |
+| Biologiques : âge, genre, origine ethnique, **génétique** | Social, culturel, économique, politique |
+| Socio-économiques : éducation, emploi, revenu | Environnement bâti : logement, routes, lieux de travail |
+| Cognitifs : connaissances, attitudes, valeurs, croyances | Naturel : eau et air propres |
+| Comportements et capacités d'adaptation | Services de santé : accès et utilisation |
+Les personnes qui travaillent, surtout si elles maîtrisent leurs conditions de travail, sont en meilleure santé. Un soutien plus fort de la famille, des amis et de la communauté va de pair avec une meilleure santé.
+% Visions de la santé | 3
+% Niveaux de changement de comportement | 5
+? Citez les trois visions de la santé. = Biomédicale, comportementale (mode de vie), socio-environnementale.
+? Stratégies principales de l'approche biomédicale ? = Traitement, dépistage, vaccination, changement de comportement encadré médicalement.
+? Stratégies principales de l'approche socio-environnementale ? = Organisation et autonomisation des communautés, action politique et plaidoyer.
+? Définition des déterminants sociaux de la santé selon l'OMS ? = Les circonstances dans lesquelles les individus naissent, grandissent, vivent, travaillent et vieillissent, y compris le système de santé.
+? Définissez les inéquités en santé. = Des écarts de santé injustes et évitables, au sein des pays et entre eux.
+? Facteur de risque ou condition de risque ? = Un facteur de risque vient d'un comportement ou d'une exposition ; une condition de risque est une cause plus profonde, comme la précarité ou l'impuissance.
+? Les cinq niveaux de changement de comportement ? = Individuel, interpersonnel, communautaire, institutionnel, politiques publiques.
+! Un succès mesuré par « moins d'inéquité entre les groupes » appartient à quelle approche ? = Socio-environnementale | Biomédicale | Comportementale | Aux trois = L'équité est au cœur de la vision socio-environnementale.
+! Une campagne télévisée nationale contre le tabac est typique de… = L'approche comportementale | L'approche biomédicale | L'approche socio-environnementale | Un changement uniquement institutionnel = Les médias de masse et le marketing social visent les comportements.
+! Dans l'approche épidémiologique, la pauvreté et l'impuissance sont… = Des conditions de risque | Des facteurs de risque | Des déterminants biologiques | Des services de santé = Les conditions de risque sont les causes les plus profondes.
+! La famille et les amis agissent à quel niveau de changement ? = Interpersonnel | Individuel | Communautaire | Institutionnel = Individuel = connaissances et croyances ; communautaire = réseaux et normes.

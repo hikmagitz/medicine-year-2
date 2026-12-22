@@ -1,15 +1,19 @@
 import { DRAWINGS, FIGS, LESSONS, SUBJECTS, WIDGETS } from './content/index.js';
 import { NOTES } from './notes.js';
 import { SYNC } from './sync.js';
+import { LANG, FR, T, setLang } from './lang.js';
 
-(() => {
+(async () => {
+  for (const l of LESSONS) l.hideGoal = /^Exam topic/.test(l.goal); // exam topic pages have no lead sentence
+  // French: lessons, subjects and drawing titles are replaced by their French versions where these exist.
+  if (FR) try { (await import('./content/fr/index.js')).apply(LESSONS, SUBJECTS, DRAWINGS); } catch (e) { console.error(e); }
   const L = LESSONS, $ = s => document.querySelector(s), main = $('#main'), DAY = 864e5;
   const byId = id => L.find(l => l.id === id);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const SUB = SUBJECTS;
   // Years and semesters, newest first; each lists its subjects in menu and home page order.
-  const TERMS = { y2s1: 'Year 2 · Semester 1', y1s2: 'Year 1 · Semester 2', y1s1: 'Year 1 · Semester 1' };
+  const TERMS = { y2s1: T('Year 2 · Semester 1', 'Année 2 · Semestre 1'), y1s2: T('Year 1 · Semester 2', 'Année 1 · Semestre 2'), y1s1: T('Year 1 · Semester 1', 'Année 1 · Semestre 1') };
   const ORDER = {
     y2s1: ['anatomy', 'bacteriology', 'behaviour', 'deontology', 'health', 'histology', 'microbio', 'phc', 'physiology', 'sleepcourse'],
     y1s2: ['anat2', 'biochem2', 'biophys', 'firstaid', 'history', 'medcomm', 'physio1'],
@@ -18,7 +22,7 @@ import { SYNC } from './sync.js';
   for (const t in ORDER) ORDER[t] = ORDER[t].filter(s => SUB[s]); // a subject appears once its lessons are added
   const names = Object.values(ORDER).flat();
   const termOf = s => SUB[s] ? SUB[s].term : TERMS[s] ? s : null;
-  const tag = s => TERMS[termOf(s)].replace('Year ', 'Y').replace(' · Semester ', ' S');
+  const TAG = { y2s1: T('Y2 S1', 'A2 S1'), y1s2: T('Y1 S2', 'A1 S2'), y1s1: T('Y1 S1', 'A1 S1') }, tag = s => TAG[termOf(s)];
   for (const n of names) SUB[n].full = `${SUB[n].name} (${tag(n)})`; // the name with its year, where subjects of several years are mixed
   for (const n of names) SUB[n].list = Object.keys(SUB[n].groups).flatMap(g => L.filter(l => l.system === g).map(l => Object.assign(l, { subject: n })));
   const of = s => SUB[s].list;
@@ -69,13 +73,27 @@ import { SYNC } from './sync.js';
   const mastered = l => !!S.read[l.id] && (S.best[l.id] || 0) >= 80;
   const state = l => mastered(l) ? 'done' : S.read[l.id] || l.id in S.best ? 'part' : 'new';
 
-  /* ---------- Theme ---------- */
-  function theme(t) { document.documentElement.dataset.theme = t; $('#theme').textContent = t === 'dark' ? 'Light' : 'Dark'; }
+  /* ---------- Language and theme ---------- */
+  // The fixed texts of index.html, in the reader's language.
+  document.documentElement.lang = LANG;
+  if (FR) {
+    $('.skip').textContent = 'Aller au contenu'; $('#menu').textContent = 'Leçons'; $('.brand span').textContent = 'Médecine · Années 1 et 2';
+    $('.search .sr').textContent = 'Rechercher dans toutes les leçons'; $('#search').placeholder = 'Rechercher, ex. rein'; $('#nav').setAttribute('aria-label', 'Leçons');
+    const tabs = ['Accueil', 'Leçons', 'Cartes', 'Quiz', 'Images'];
+    [...$('#tabs').children].forEach((x, i) => { const n = [...x.childNodes].find(c => c.nodeType === 3 && c.data.trim()); if (n) n.data = tabs[i]; });
+    $('#tabs').setAttribute('aria-label', 'Menu principal');
+    $('#zoom').querySelectorAll('button').forEach((b, i) => { b.textContent = ['Fermer', 'Précédente', 'Suivante'][i]; });
+  }
+  $('#lang').textContent = FR ? 'EN' : 'FR';
+  $('#lang').setAttribute('lang', FR ? 'en' : 'fr');
+  $('#lang').setAttribute('aria-label', FR ? 'Read in English' : 'Lire en français');
+  $('#lang').onclick = () => setLang(FR ? 'en' : 'fr');
+  function theme(t) { document.documentElement.dataset.theme = t; $('#theme').textContent = t === 'dark' ? T('Light', 'Clair') : T('Dark', 'Sombre'); }
   theme(S.theme || document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
   $('#theme').onclick = () => { S.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; theme(S.theme); save(); };
 
   function syncNote() {
-    if ($('#sync')) $('#sync').textContent = synced === 'on' ? 'Your progress is saved to your account and follows you to your other devices.' : synced === 'error' ? 'Your progress is saved on this device. Syncing is not working right now.' : 'Your progress is saved on this device.';
+    if ($('#sync')) $('#sync').textContent = synced === 'on' ? T('Your progress is saved to your account and follows you to your other devices.', 'Votre progression est enregistrée dans votre compte et vous suit sur vos autres appareils.') : synced === 'error' ? T('Your progress is saved on this device. Syncing is not working right now.', 'Votre progression est enregistrée sur cet appareil. La synchronisation ne fonctionne pas pour le moment.') : T('Your progress is saved on this device.', 'Votre progression est enregistrée sur cet appareil.');
   }
 
   /* ---------- Navigation ---------- */
@@ -85,8 +103,8 @@ import { SYNC } from './sync.js';
     here = cur;
     const a = (h, t) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}</a>`;
     const top = (h, t, n) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}${n ? ` <b class="count">${n}</b>` : ''}</a>`, n = due().length;
-    $('#nav').innerHTML = top('', 'Home') + Object.entries(TERMS).map(([k, name]) => `<details class="term" ${k === term ? 'open' : ''}><summary>${name}</summary>${ORDER[k].map(n => `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, `${SUB[n].name} overview`)}${notesOf(n).map(x => a(`notes-${x.id}`, esc(x.name))).join('')}${Object.entries(SUB[n].groups).map(([s, t]) => { const ls = of(n).filter(l => l.system === s), links = ls.map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join(''); return ls.length > 12 ? `<div data-system="${s}"><details class="sub" ${ls.some(l => cur === `lesson-${l.id}`) ? 'open' : ''}><summary>${t} (${ls.length})</summary>${links}</details></div>` : `<div data-system="${s}"><h2>${t}</h2>${links}</div>`; }).join('')}</details>`).join('')}</details>`).join('') + `<div class="tools">` +
-      top('cards', 'Flashcards', n) + top('words', 'Key words') + top('own', 'My own cards') + top('notes', 'My notes') + notes.filter(x => !SUB[x.subject]).map(x => a(`notes-${x.id}`, esc(x.name))).join('') + top('quiz', 'Mixed quiz') + top('atlas', 'Pictures') + top('checks', 'Ask your lecturer') + '</div>';
+    $('#nav').innerHTML = top('', T('Home', 'Accueil')) + Object.entries(TERMS).map(([k, name]) => `<details class="term" ${k === term ? 'open' : ''}><summary>${name}</summary>${ORDER[k].map(n => `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, T(`${SUB[n].name} overview`, `${SUB[n].name} : vue d’ensemble`))}${notesOf(n).map(x => a(`notes-${x.id}`, esc(x.name))).join('')}${Object.entries(SUB[n].groups).map(([s, t]) => { const ls = of(n).filter(l => l.system === s), links = ls.map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join(''); return ls.length > 12 ? `<div data-system="${s}"><details class="sub" ${ls.some(l => cur === `lesson-${l.id}`) ? 'open' : ''}><summary>${t} (${ls.length})</summary>${links}</details></div>` : `<div data-system="${s}"><h2>${t}</h2>${links}</div>`; }).join('')}</details>`).join('')}</details>`).join('') + `<div class="tools">` +
+      top('cards', T('Flashcards', 'Cartes mémoire'), n) + top('words', T('Key words', 'Mots clés')) + top('own', T('My own cards', 'Mes propres cartes')) + top('notes', T('My notes', 'Mes notes')) + notes.filter(x => !SUB[x.subject]).map(x => a(`notes-${x.id}`, esc(x.name))).join('') + top('quiz', T('Mixed quiz', 'Quiz mélangé')) + top('atlas', T('Pictures', 'Images')) + top('checks', T('Ask your lecturer', 'À demander au professeur')) + '</div>';
     document.querySelectorAll('#tabs a').forEach(x => x.toggleAttribute('aria-current', x.hash === (cur === '' ? '#home' : `#${cur}`)));
     const on = $('#nav').querySelector('[aria-current]'); if (on) $('#nav').scrollTop += on.getBoundingClientRect().top - $('#nav').getBoundingClientRect().top - innerHeight / 3;
     $('#tabs .count').textContent = n > 99 ? '99+' : n || '';
@@ -96,18 +114,18 @@ import { SYNC } from './sync.js';
   $('#nav').onclick = e => { if (e.target.closest('a')) closeMenu(); };
 
   /* ---------- Overview ---------- */
-  const count = s => `${of(s).filter(mastered).length} of ${of(s).length}`;
-  const bar = s => { const ls = of(s), pct = k => ls.filter(l => state(l) === k).length / ls.length * 100; return `<div class="bar" role="img" aria-label="${count(s)} lessons mastered"><i style="width:${pct('done')}%"></i><i style="width:${pct('part')}%"></i></div>`; };
-  const chip = l => `<span class="chip ${state(l)}">${mastered(l) ? 'Mastered' : S.read[l.id] ? 'Read' : 'Not read'}</span>${l.id in S.best ? `<span class="chip">Quiz ${S.best[l.id]}%</span>` : ''}${l.new && state(l) === 'new' ? '<span class="chip fresh">New</span>' : ''}`;
+  const count = s => T(`${of(s).filter(mastered).length} of ${of(s).length}`, `${of(s).filter(mastered).length} sur ${of(s).length}`);
+  const bar = s => { const ls = of(s), pct = k => ls.filter(l => state(l) === k).length / ls.length * 100; return `<div class="bar" role="img" aria-label="${count(s)} ${T('lessons mastered', 'leçons maîtrisées')}"><i style="width:${pct('done')}%"></i><i style="width:${pct('part')}%"></i></div>`; };
+  const chip = l => `<span class="chip ${state(l)}">${mastered(l) ? T('Mastered', 'Maîtrisée') : S.read[l.id] ? T('Read', 'Lue') : T('Not read', 'Non lue')}</span>${l.id in S.best ? `<span class="chip">Quiz ${S.best[l.id]} %</span>` : ''}${l.new && state(l) === 'new' ? `<span class="chip fresh">${T('New', 'Nouveau')}</span>` : ''}`;
   const thumb = l => { const d = l.sections.flatMap(s => s.draw || [])[0], f = l.sections.flatMap(s => s.figs || [])[0], g = f && FIGS[f.f]; return `<span class="thumb" aria-hidden="true">${d ? DR[d].svg : g ? `<img loading="lazy" src="${g.src}" alt="">` : ''}</span>`; };
   function subjectPage(s) {
     if (SUB[s].notes) { notesPage('', s); return; }
     const ls = of(s), n = due(s).length, l0 = last.get(), open = (l0 && l0.subject === s ? l0 : ls[0]).system;
     main.innerHTML = `<p class="crumb">${TERMS[SUB[s].term]}</p><h1>${SUB[s].name}</h1><p class="lead">${SUB[s].about}</p>
-      <div class="row"><a class="btn primary" href="#cards-${s}">Review flashcards (${n} due)</a><a class="btn" href="#quiz-${s}">${SUB[s].name} quiz</a><a class="btn" href="#sheet-${s}">Revision sheet</a><a class="btn" href="#words-${s}">Key words</a></div>
-      ${bar(s)}<p class="note">${count(s)} lessons mastered. A lesson is mastered when you have marked it read and scored at least 80% on its quiz.</p>` +
-      (ls.some(l => l.topic) ? '<label><span class="sr">Find a topic</span><input class="find" type="search" placeholder="Find a topic, e.g. femoral" autocomplete="off"></label>' : '') +
-      Object.entries(SUB[s].groups).map(([g, t]) => { const own = ls.filter(l => l.system === g); return own[0]?.topic ? `<details class="topicgroup" data-system="${g}" ${g === open ? 'open' : ''}><summary><i></i><h2>${t}</h2><span class="note">${own.filter(mastered).length} of ${own.length} mastered</span></summary><ol class="topics">${own.map(l => `<li><a href="#lesson-${l.id}"><i class="dot ${state(l)}"></i>${l.title}</a></li>`).join('')}</ol></details>` : `<section class="group" data-system="${g}"><h2>${t}</h2><ul class="tiles">${ls.map((l, i) => l.system !== g ? '' :
+      <div class="row"><a class="btn primary" href="#cards-${s}">${T(`Review flashcards (${n} due)`, `Réviser les cartes (${n} à revoir)`)}</a><a class="btn" href="#quiz-${s}">${T(`${SUB[s].name} quiz`, `Quiz : ${SUB[s].name}`)}</a><a class="btn" href="#sheet-${s}">${T('Revision sheet', 'Fiche de révision')}</a><a class="btn" href="#words-${s}">${T('Key words', 'Mots clés')}</a></div>
+      ${bar(s)}<p class="note">${T(`${count(s)} lessons mastered. A lesson is mastered when you have marked it read and scored at least 80% on its quiz.`, `${count(s)} leçons maîtrisées. Une leçon est maîtrisée quand vous l’avez marquée comme lue et avez obtenu au moins 80 % à son quiz.`)}</p>` +
+      (ls.some(l => l.topic) ? `<label><span class="sr">${T('Find a topic', 'Trouver un sujet')}</span><input class="find" type="search" placeholder="${T('Find a topic, e.g. femoral', 'Trouver un sujet, ex. fémoral')}" autocomplete="off"></label>` : '') +
+      Object.entries(SUB[s].groups).map(([g, t]) => { const own = ls.filter(l => l.system === g); return own[0]?.topic ? `<details class="topicgroup" data-system="${g}" ${g === open ? 'open' : ''}><summary><i></i><h2>${t}</h2><span class="note">${T(`${own.filter(mastered).length} of ${own.length} mastered`, `${own.filter(mastered).length} sur ${own.length} maîtrisées`)}</span></summary><ol class="topics">${own.map(l => `<li><a href="#lesson-${l.id}"><i class="dot ${state(l)}"></i>${l.title}</a></li>`).join('')}</ol></details>` : `<section class="group" data-system="${g}"><h2>${t}</h2><ul class="tiles">${ls.map((l, i) => l.system !== g ? '' :
         `<li><a href="#lesson-${l.id}">${thumb(l)}<b>${i + 1}. ${l.title}</b><span>${l.goal}</span></a><p>${chip(l)}</p></li>`).join('')}</ul></section>`; }).join('');
     const find = main.querySelector('.find'), lists = [...main.querySelectorAll('.topicgroup')];
     if (find) find.oninput = () => {
@@ -118,21 +136,21 @@ import { SYNC } from './sync.js';
   function home() {
     const l = last.get() || of(ORDER[term].find(s => SUB[s]))[0], d = due(term).length, miss = allQ(term).filter(q => S.missed[q.key]).length, next = of(l.subject)[of(l.subject).indexOf(l) + 1];
     const go = mastered(l) && next ? next : l;
-    main.innerHTML = `<h1>${last.get() ? 'Welcome back' : 'Your lectures, ready to revise'}</h1>
-      <div class="pick terms" role="group" aria-label="Year and semester">${Object.entries(TERMS).map(([k, n]) => `<button data-term="${k}" ${k === term ? 'aria-pressed="true"' : 'aria-pressed="false"'}>${n}</button>`).join('')}</div>
-      <div class="today"><a class="go" data-system="${go.system}" href="#lesson-${go.id}"><span>${last.get() ? go === l ? 'Continue reading' : 'Next lesson' : 'Start here'}</span><b>${go.title}</b><em>${SUB[go.subject].full}</em></a>
-        <a href="#cards-${term}"><span>Flashcards</span><b>${d} due</b><em>${d ? 'About 20 cards per session' : 'Nothing to review now'}</em></a>
-        <a href="#quiz-${term}"><span>Quiz</span><b>${miss ? `${miss} missed` : 'Mixed quiz'}</b><em>${miss ? 'Retry the ones you missed' : `Questions from ${TERMS[term]}`}</em></a></div>` +
-      `<h2>Subjects</h2><div class="subjects">${ORDER[term].map(s => SUB[s].notes ? `<section class="subject"><h2><a href="#${s}">${SUB[s].name}</a></h2><p class="note">Your own notes, kept on this device.</p><div class="links">${notesOf(s).map(x => `<a href="#notes-${x.id}">${esc(x.name)}</a>`).join('')}<a href="#${s}">${notesOf(s).length ? 'Add or remove notes' : 'Add my notes'}</a></div></section>` : `<section class="subject"><h2><a href="#${s}">${SUB[s].name}</a></h2>${bar(s)}<p class="note">${count(s)} lessons mastered</p><div class="links"><a href="#cards-${s}">Cards</a><a href="#quiz-${s}">Quiz</a><a href="#sheet-${s}">Revision sheet</a></div></section>`).join('')}</div>` +
-      `<section class="group"><h2>Pictures</h2><p class="note">Labelled drawings. Open one and hide its labels to test yourself.</p><div class="strip">${drawIds.filter(d => SUB[DR[d].l.subject].term === term).filter((_, i, a) => i % Math.ceil(a.length / 8) === 0).map(tile).join('')}</div><p><a href="#atlas">See all ${drawIds.length} drawings</a></p></section>
-      <section class="group"><h2>My own cards</h2><p class="note">Write or paste questions from any course. They are reviewed together with the other flashcards.</p><a class="btn" href="#own">Open my cards</a></section>
-      <section class="group"><h2>My notes</h2><p class="note">Read your own PDF notes here. They stay on this device.</p><div class="row">${notes.map(x => `<a class="btn" href="#notes-${x.id}">${esc(x.name)}</a>`).join('')}<a class="btn" href="#notes">${notes.length ? 'Add or remove notes' : 'Add my notes'}</a></div></section>
-      <div class="row" style="margin-top:40px"><button id="reset" class="quiet">Reset all progress</button></div><p class="note" id="sync"></p>`;
+    main.innerHTML = `<h1>${last.get() ? T('Welcome back', 'Bon retour') : T('Your lectures, ready to revise', 'Vos cours, prêts à réviser')}</h1>
+      <div class="pick terms" role="group" aria-label="${T('Year and semester', 'Année et semestre')}">${Object.entries(TERMS).map(([k, n]) => `<button data-term="${k}" ${k === term ? 'aria-pressed="true"' : 'aria-pressed="false"'}>${n}</button>`).join('')}</div>
+      <div class="today"><a class="go" data-system="${go.system}" href="#lesson-${go.id}"><span>${last.get() ? go === l ? T('Continue reading', 'Continuer la lecture') : T('Next lesson', 'Leçon suivante') : T('Start here', 'Commencer ici')}</span><b>${go.title}</b><em>${SUB[go.subject].full}</em></a>
+        <a href="#cards-${term}"><span>${T('Flashcards', 'Cartes mémoire')}</span><b>${T(`${d} due`, `${d} à revoir`)}</b><em>${d ? T('About 20 cards per session', 'Environ 20 cartes par séance') : T('Nothing to review now', 'Rien à revoir pour le moment')}</em></a>
+        <a href="#quiz-${term}"><span>Quiz</span><b>${miss ? T(`${miss} missed`, `${miss} manquées`) : T('Mixed quiz', 'Quiz mélangé')}</b><em>${miss ? T('Retry the ones you missed', 'Reprendre celles que vous avez manquées') : T(`Questions from ${TERMS[term]}`, `Questions de ${TERMS[term]}`)}</em></a></div>` +
+      `<h2>${T('Subjects', 'Matières')}</h2><div class="subjects">${ORDER[term].map(s => SUB[s].notes ? `<section class="subject"><h2><a href="#${s}">${SUB[s].name}</a></h2><p class="note">${T('Your own notes, kept on this device.', 'Vos propres notes, gardées sur cet appareil.')}</p><div class="links">${notesOf(s).map(x => `<a href="#notes-${x.id}">${esc(x.name)}</a>`).join('')}<a href="#${s}">${notesOf(s).length ? T('Add or remove notes', 'Ajouter ou retirer des notes') : T('Add my notes', 'Ajouter mes notes')}</a></div></section>` : `<section class="subject"><h2><a href="#${s}">${SUB[s].name}</a></h2>${bar(s)}<p class="note">${count(s)} ${T('lessons mastered', 'leçons maîtrisées')}</p><div class="links"><a href="#cards-${s}">${T('Cards', 'Cartes')}</a><a href="#quiz-${s}">Quiz</a><a href="#sheet-${s}">${T('Revision sheet', 'Fiche de révision')}</a></div></section>`).join('')}</div>` +
+      `<section class="group"><h2>${T('Pictures', 'Images')}</h2><p class="note">${T('Labelled drawings. Open one and hide its labels to test yourself.', 'Dessins légendés. Ouvrez-en un et masquez ses légendes pour vous tester.')}</p><div class="strip">${drawIds.filter(d => SUB[DR[d].l.subject].term === term).filter((_, i, a) => i % Math.ceil(a.length / 8) === 0).map(tile).join('')}</div><p><a href="#atlas">${T(`See all ${drawIds.length} drawings`, `Voir les ${drawIds.length} dessins`)}</a></p></section>
+      <section class="group"><h2>${T('My own cards', 'Mes propres cartes')}</h2><p class="note">${T('Write or paste questions from any course. They are reviewed together with the other flashcards.', 'Écrivez ou collez des questions de n’importe quel cours. Elles sont révisées avec les autres cartes.')}</p><a class="btn" href="#own">${T('Open my cards', 'Ouvrir mes cartes')}</a></section>
+      <section class="group"><h2>${T('My notes', 'Mes notes')}</h2><p class="note">${T('Read your own PDF notes here. They stay on this device.', 'Lisez ici vos propres notes en PDF. Elles restent sur cet appareil.')}</p><div class="row">${notes.map(x => `<a class="btn" href="#notes-${x.id}">${esc(x.name)}</a>`).join('')}<a class="btn" href="#notes">${notes.length ? T('Add or remove notes', 'Ajouter ou retirer des notes') : T('Add my notes', 'Ajouter mes notes')}</a></div></section>
+      <div class="row" style="margin-top:40px"><button id="reset" class="quiet">${T('Reset all progress', 'Effacer toute la progression')}</button></div><p class="note" id="sync"></p>`;
     syncNote();
     main.querySelectorAll('[data-term]').forEach(b => b.onclick = () => { setTerm(b.dataset.term); nav(here); home(); });
     $('#reset').onclick = () => { 
       const b = $('#reset');
-      if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Tap again to erase everything'; setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.textContent = 'Reset all progress'; } }, 5000); return; }
+      if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = T('Tap again to erase everything', 'Touchez encore pour tout effacer'); setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.textContent = T('Reset all progress', 'Effacer toute la progression'); } }, 5000); return; }
       S = { ...SYNC.blank(), reset: Date.now(), theme: S.theme }; save(); route();
     };
   }
@@ -140,19 +158,19 @@ import { SYNC } from './sync.js';
   /* ---------- Lesson ---------- */
   const figure = f => {
     const n = FIGS[f.f] || {};
-    return `<figure><button data-src="${n.src}" data-cap="${esc(f.c)} (slide ${n.slide})" aria-label="Enlarge: ${esc(f.c)}"><img loading="lazy" src="${n.src}" width="${n.w}" height="${n.h}" alt="${esc(f.c)}"></button><figcaption>${f.c}. Slide ${n.slide}.</figcaption></figure>`;
+    return `<figure><button data-src="${n.src}" data-cap="${esc(f.c)} (${T('slide', 'diapositive')} ${n.slide})" aria-label="${T('Enlarge', 'Agrandir')} : ${esc(f.c)}"><img loading="lazy" src="${n.src}" width="${n.w}" height="${n.h}" alt="${esc(f.c)}"></button><figcaption>${f.c}. ${T('Slide', 'Diapositive')} ${n.slide}.</figcaption></figure>`;
   };
   const tile = id => `<a class="tile" data-system="${DR[id].l.system}" href="#atlas-${id}"><span class="thumb" aria-hidden="true">${DR[id].svg}</span><b>${DR[id].t}</b></a>`;
-  const drawing = id => `<figure class="draw"><div class="dw">${DR[id].svg}</div><figcaption>${DR[id].t}. Simplified drawing.</figcaption><div class="row"><button data-hide aria-pressed="false">Hide labels</button><button data-big>Enlarge</button></div></figure>`;
+  const drawing = id => `<figure class="draw"><div class="dw">${DR[id].svg}</div><figcaption>${DR[id].t}. ${T('Simplified drawing.', 'Dessin simplifié.')}</figcaption><div class="row"><button data-hide aria-pressed="false">${T('Hide labels', 'Masquer les légendes')}</button><button data-big>${T('Enlarge', 'Agrandir')}</button></div></figure>`;
   // "Hide labels" covers every label; tap a cover to check your answer.
   function cover(fig, on) {
     fig.querySelectorAll('.mask').forEach(m => m.remove());
-    fig.querySelector('[data-hide]').setAttribute('aria-pressed', on); fig.querySelector('[data-hide]').textContent = on ? 'Show labels' : 'Hide labels';
+    fig.querySelector('[data-hide]').setAttribute('aria-pressed', on); fig.querySelector('[data-hide]').textContent = on ? T('Show labels', 'Afficher les légendes') : T('Hide labels', 'Masquer les légendes');
     if (on) fig.querySelectorAll('.lb').forEach(g => {
       const b = [...g.querySelectorAll('text')].map(t => t.getBBox()), x = Math.min(...b.map(r => r.x)), y = Math.min(...b.map(r => r.y)), m = document.createElementNS('http://www.w3.org/2000/svg', 'g');
       const w = Math.max(...b.map(r => r.x + r.width)) - x, h = Math.max(...b.map(r => r.y + r.height)) - y;
       m.innerHTML = `<rect x="${x - 4}" y="${y - 1}" width="${w + 8}" height="${h + 2}" rx="5"/><text x="${x + w / 2}" y="${y + h / 2 + 6}" text-anchor="middle">?</text>`;
-      m.setAttribute('class', 'mask'); m.setAttribute('tabindex', 0); m.setAttribute('role', 'button'); m.setAttribute('aria-label', 'Hidden label, tap to show');
+      m.setAttribute('class', 'mask'); m.setAttribute('tabindex', 0); m.setAttribute('role', 'button'); m.setAttribute('aria-label', T('Hidden label, tap to show', 'Légende masquée, touchez pour l’afficher'));
       m.onclick = () => { m.remove(); if (!fig.querySelector('.mask')) cover(fig, false); }; m.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); m.onclick(); } };
       g.append(m);
     });
@@ -172,22 +190,22 @@ import { SYNC } from './sync.js';
   $('#zoom').addEventListener('click', e => { if (e.target.id === 'zoom') $('#zoom').close(); });
   $('#zoom').addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d && !$('#zoom img').hidden && shots.length > 1) showShot(shot + d); });
 
-  const checkBox = l => ([w, s, r]) => `<div class="check"><b>${w}</b><p>${SUB[l.subject].said}: ${s}</p><p>Textbooks: ${r}</p></div>`;
+  const checkBox = l => ([w, s, r]) => `<div class="check"><b>${w}</b><p>${SUB[l.subject].said} : ${s}</p><p>${T('Textbooks', 'Manuels')} : ${r}</p></div>`;
   function lesson(l, at) {
     last.set(l.id);
-    const ls = of(l.subject), k = ls.indexOf(l), prev = ls[k - 1], next = ls[k + 1], heads = [...l.sections.map((s, i) => [`s${i}`, s.h]), ...(l.numbers.length ? [['num', l.numHead || 'Numbers to know']] : []), ...(l.checks.length ? [['ask', 'Ask your lecturer']] : [])];
-    main.innerHTML = `<div class="reader"><article class="lesson"><p class="crumb"><i></i>${TERMS[SUB[l.subject].term]} / <a href="#${l.subject}">${SUB[l.subject].name}</a> / ${SUB[l.subject].groups[l.system]}</p><h1>${l.title}</h1>${/^Exam topic/.test(l.goal) ? '' : `<p class="lead">${l.goal}</p>`}
-      <div class="row"><a class="btn primary" href="#quiz-${l.id}">Take the quiz</a><a class="btn" href="#cards-${l.id}">Flashcards</a></div>
-      ${l.topic ? '' : `<p class="note">${SUB[l.subject].source}: ${esc(l.deck)}</p>`}
+    const ls = of(l.subject), k = ls.indexOf(l), prev = ls[k - 1], next = ls[k + 1], heads = [...l.sections.map((s, i) => [`s${i}`, s.h]), ...(l.numbers.length ? [['num', l.numHead || T('Numbers to know', 'Chiffres à retenir')]] : []), ...(l.checks.length ? [['ask', T('Ask your lecturer', 'À demander au professeur')]] : [])];
+    main.innerHTML = `<div class="reader"><article class="lesson"><p class="crumb"><i></i>${TERMS[SUB[l.subject].term]} / <a href="#${l.subject}">${SUB[l.subject].name}</a> / ${SUB[l.subject].groups[l.system]}</p><h1>${l.title}</h1>${l.hideGoal ? '' : `<p class="lead">${l.goal}</p>`}
+      <div class="row"><a class="btn primary" href="#quiz-${l.id}">${T('Take the quiz', 'Faire le quiz')}</a><a class="btn" href="#cards-${l.id}">${T('Flashcards', 'Cartes mémoire')}</a></div>
+      ${l.topic ? '' : `<p class="note">${SUB[l.subject].source} : ${esc(l.deck)}</p>`}
       ${l.sections.map((s, i) => `<section id="s${i}"><h2>${s.h}</h2><div class="prose">${s.html.replace(/<table>/g, '<div class="tw"><table>').replace(/<\/table>/g, '</table></div>')}</div> ${(s.draw || []).map(drawing).join('')}${s.widget ? `<div class="widget" data-widget="${s.widget}"></div>` : ''}${s.figs ? `<div class="figs">${s.figs.map(figure).join('')}</div>` : ''}</section>`).join('')}
-      ${l.rel && byId(l.rel) ? `<p class="related">Labelled drawings and more detail: <a href="#lesson-${l.rel}">${byId(l.rel).title}</a></p>` : ''}${l.numbers.length ? `<section id="num"><h2>${l.numHead || 'Numbers to know'}</h2><dl class="numbers">${l.numbers.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></section>` : ''}
-      ${l.checks.length ? `<section class="prose" id="ask"><h2>Ask your lecturer</h2><p>These points differ from standard textbooks. Find out which version the exam expects.</p>${l.checks.map(checkBox(l)).join('')}</section>` : ''}
-      <div class="row" style="margin-top:40px"><button id="read"></button><a class="btn primary" href="#quiz-${l.id}">Take the quiz</a></div>
-      <div class="pager">${prev ? `<a data-system="${prev.system}" href="#lesson-${prev.id}"><span>Previous</span>${prev.title}</a>` : '<i></i>'}${next ? `<a class="nx" data-system="${next.system}" href="#lesson-${next.id}"><span>Next</span>${next.title}</a>` : ''}</div></article>
-      <aside class="toc" aria-label="In this lesson"><h2>In this lesson</h2>${heads.map(([id, h]) => `<a href="#lesson-${l.id}-${id}" data-to="${id}">${h}</a>`).join('')}</aside></div>`;
+      ${l.rel && byId(l.rel) ? `<p class="related">${T('Labelled drawings and more detail', 'Dessins légendés et plus de détails')} : <a href="#lesson-${l.rel}">${byId(l.rel).title}</a></p>` : ''}${l.numbers.length ? `<section id="num"><h2>${l.numHead || T('Numbers to know', 'Chiffres à retenir')}</h2><dl class="numbers">${l.numbers.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></section>` : ''}
+      ${l.checks.length ? `<section class="prose" id="ask"><h2>${T('Ask your lecturer', 'À demander au professeur')}</h2><p>${T('These points differ from standard textbooks. Find out which version the exam expects.', 'Ces points diffèrent des manuels de référence. Demandez quelle version l’examen attend.')}</p>${l.checks.map(checkBox(l)).join('')}</section>` : ''}
+      <div class="row" style="margin-top:40px"><button id="read"></button><a class="btn primary" href="#quiz-${l.id}">${T('Take the quiz', 'Faire le quiz')}</a></div>
+      <div class="pager">${prev ? `<a data-system="${prev.system}" href="#lesson-${prev.id}"><span>${T('Previous', 'Précédente')}</span>${prev.title}</a>` : '<i></i>'}${next ? `<a class="nx" data-system="${next.system}" href="#lesson-${next.id}"><span>${T('Next', 'Suivante')}</span>${next.title}</a>` : ''}</div></article>
+      <aside class="toc" aria-label="${T('In this lesson', 'Dans cette leçon')}"><h2>${T('In this lesson', 'Dans cette leçon')}</h2>${heads.map(([id, h]) => `<a href="#lesson-${l.id}-${id}" data-to="${id}">${h}</a>`).join('')}</aside></div>`;
     wireDrawings(main); wireShots(); follow();
     main.querySelectorAll('[data-widget]').forEach(w => WIDGETS[w.dataset.widget](w));
-    const r = $('#read'), label = () => r.textContent = S.read[l.id] ? 'Mark as not read' : 'Mark as read';
+    const r = $('#read'), label = () => r.textContent = S.read[l.id] ? T('Mark as not read', 'Marquer comme non lue') : T('Mark as read', 'Marquer comme lue');
     r.onclick = () => { set('read', l.id, !S.read[l.id]); save(); label(); };
     label();
     if (at) document.getElementById(at)?.scrollIntoView();
@@ -210,25 +228,25 @@ import { SYNC } from './sync.js';
     if (DR[id]) {
       const i = drawIds.indexOf(id), d = DR[id], to = k => drawIds[(i + k + drawIds.length) % drawIds.length];
       main.dataset.system = d.l.system;
-      main.innerHTML = `<p class="crumb"><a href="#atlas">Pictures</a> / ${SUB[d.l.subject].full}</p><h1>${d.t}</h1>${drawing(id)}<p>Explained in <a href="#lesson-${d.l.id}-s${d.i}">${d.l.title}</a>.</p>
-        <div class="pager"><a href="#atlas-${to(-1)}"><span>Previous</span>${DR[to(-1)].t}</a><a class="nx" href="#atlas-${to(1)}"><span>Next</span>${DR[to(1)].t}</a></div>`;
+      main.innerHTML = `<p class="crumb"><a href="#atlas">${T('Pictures', 'Images')}</a> / ${SUB[d.l.subject].full}</p><h1>${d.t}</h1>${drawing(id)}<p>${T('Explained in', 'Expliqué dans')} <a href="#lesson-${d.l.id}-s${d.i}">${d.l.title}</a>.</p>
+        <div class="pager"><a href="#atlas-${to(-1)}"><span>${T('Previous', 'Précédent')}</span>${DR[to(-1)].t}</a><a class="nx" href="#atlas-${to(1)}"><span>${T('Next', 'Suivant')}</span>${DR[to(1)].t}</a></div>`;
       return wireDrawings(main);
     }
     const slides = id === 'slides', pics = L.flatMap(l => l.sections.flatMap(s => (s.figs || []).map(f => ({ f, l }))));
-    main.innerHTML = `<h1>Pictures</h1><div class="row tabs"><a class="btn" href="#atlas" ${slides ? '' : 'aria-current="page"'}>Labelled drawings (${drawIds.length})</a><a class="btn" href="#atlas-slides" ${slides ? 'aria-current="page"' : ''}>Slide pictures (${pics.length})</a></div>
-      <p class="note">${slides ? 'Every picture taken from the lectures. Tap one to enlarge it, then use the arrows.' : 'Open a drawing and hide its labels to test yourself.'}</p>` +
+    main.innerHTML = `<h1>${T('Pictures', 'Images')}</h1><div class="row tabs"><a class="btn" href="#atlas" ${slides ? '' : 'aria-current="page"'}>${T('Labelled drawings', 'Dessins légendés')} (${drawIds.length})</a><a class="btn" href="#atlas-slides" ${slides ? 'aria-current="page"' : ''}>${T('Slide pictures', 'Images des diapositives')} (${pics.length})</a></div>
+      <p class="note">${slides ? T('Every picture taken from the lectures. Tap one to enlarge it, then use the arrows.', 'Toutes les images tirées des cours. Touchez-en une pour l’agrandir, puis utilisez les flèches.') : T('Open a drawing and hide its labels to test yourself.', 'Ouvrez un dessin et masquez ses légendes pour vous tester.')}</p>` +
       names.map(n => { const b = slides ? of(n).filter(l => l.sections.some(s => s.figs)).map(l => `<h3>${l.title}</h3><div class="gallery">${l.sections.flatMap(s => s.figs || []).map(figure).join('')}</div>`).join('') : `<div class="gallery">${drawIds.filter(d => DR[d].l.subject === n).map(tile).join('')}</div>`; return b && b !== '<div class="gallery"></div>' ? `<section class="group"><h2>${SUB[n].name}</h2>${b}</section>` : ''; }).join('');
     wireShots();
   }
 
   /* ---------- Quiz ---------- */
   function quiz(id) {
-    const l = id && byId(id), s = SUB[id], missed = allQ(id).filter(q => S.missed[q.key]), title = s ? `${s.full} quiz` : TERMS[id] ? `Mixed quiz: ${TERMS[id]}` : 'Mixed quiz';
+    const l = id && byId(id), s = SUB[id], missed = allQ(id).filter(q => S.missed[q.key]), title = s ? T(`${s.full} quiz`, `Quiz : ${s.full}`) : TERMS[id] ? T(`Mixed quiz: ${TERMS[id]}`, `Quiz mélangé : ${TERMS[id]}`) : T('Mixed quiz', 'Quiz mélangé');
     if (l) return runQuiz(shuffle(allQ(id)), l.title, id);
-    main.innerHTML = `<div class="practice"><h1>${title}</h1><p class="lead">Questions from every ${s ? `${s.name.toLowerCase()} lesson` : 'subject'}, in random order. Mixing topics makes recall harder now and stronger later.</p>
-      <div class="row"><button class="primary" data-n="10">10 questions</button><button data-n="20">20 questions</button><button data-n="999">All ${allQ(id).length}</button>${missed.length ? `<button data-m>Retry ${missed.length} missed</button>` : ''}</div></div>`;
+    main.innerHTML = `<div class="practice"><h1>${title}</h1><p class="lead">${T(`Questions from every ${s ? `${s.name.toLowerCase()} lesson` : 'subject'}, in random order. Mixing topics makes recall harder now and stronger later.`, `Des questions de ${s ? `toutes les leçons de ${s.name.toLowerCase()}` : 'toutes les matières'}, dans un ordre aléatoire. Mélanger les sujets rend le rappel plus difficile maintenant et plus solide ensuite.`)}</p>
+      <div class="row"><button class="primary" data-n="10">10 questions</button><button data-n="20">20 questions</button><button data-n="999">${T('All', 'Toutes')} (${allQ(id).length})</button>${missed.length ? `<button data-m>${T(`Retry ${missed.length} missed`, `Reprendre les ${missed.length} manquées`)}</button>` : ''}</div></div>`;
     main.querySelectorAll('[data-n]').forEach(b => b.onclick = () => runQuiz(shuffle(allQ(id)).slice(0, +b.dataset.n), title));
-    const m = main.querySelector('[data-m]'); if (m) m.onclick = () => runQuiz(shuffle(missed), 'Missed questions');
+    const m = main.querySelector('[data-m]'); if (m) m.onclick = () => runQuiz(shuffle(missed), T('Missed questions', 'Questions manquées'));
   }
   let keys = null;
   function runQuiz(qs, title, id) {
@@ -236,7 +254,7 @@ import { SYNC } from './sync.js';
     const step = () => {
       if (i >= qs.length) return end();
       const q = qs[i], opts = shuffle(q.o.map((t, k) => ({ t, ok: k === 0 }))); // the first option in the content file is the correct one
-      main.innerHTML = `<div class="practice" data-system="${q.l.system}"><p class="note">${title}: question ${i + 1} of ${qs.length}${i ? `, ${score} correct so far` : ''}</p><div class="meter"><i style="width:${i / qs.length * 100}%"></i></div>
+      main.innerHTML = `<div class="practice" data-system="${q.l.system}"><p class="note">${title} : ${T(`question ${i + 1} of ${qs.length}${i ? `, ${score} correct so far` : ''}`, `question ${i + 1} sur ${qs.length}${i ? `, ${score} juste${score > 1 ? 's' : ''} pour l’instant` : ''}`)}</p><div class="meter"><i style="width:${i / qs.length * 100}%"></i></div>
         <h2 tabindex="-1">${q.q}</h2><div class="opts">${opts.map((o, k) => `<button><kbd>${k + 1}</kbd><span>${o.t}</span></button>`).join('')}</div><div aria-live="polite" id="fb"></div></div>`;
       const bs = [...main.querySelectorAll('.opts button')];
       keys = e => { if (!e.target.matches('input') && bs[e.key - 1] && !bs[0].disabled) bs[e.key - 1].click(); };
@@ -244,7 +262,7 @@ import { SYNC } from './sync.js';
         bs.forEach((x, j) => { x.disabled = true; if (opts[j].ok) x.classList.add('right'); });
         if (opts[k].ok) { score++; if (S.missed[q.key]) set('missed', q.key, 0); } else { b.classList.add('wrong'); wrong.push(q); set('missed', q.key, 1); }
         save();
-        $('#fb').innerHTML = `<p><b>${opts[k].ok ? 'Correct.' : 'Not quite.'}</b> ${q.e}</p><button class="primary" id="next">${i + 1 < qs.length ? 'Next question' : 'See result'}</button>`;
+        $('#fb').innerHTML = `<p><b>${opts[k].ok ? T('Correct.', 'Juste.') : T('Not quite.', 'Pas tout à fait.')}</b> ${q.e}</p><button class="primary" id="next">${i + 1 < qs.length ? T('Next question', 'Question suivante') : T('See result', 'Voir le résultat')}</button>`;
         $('#next').onclick = () => { i++; step(); }; $('#next').focus();
       });
       if (i) main.querySelector('h2').focus();
@@ -254,11 +272,11 @@ import { SYNC } from './sync.js';
       keys = null;
       const pc = Math.round(score / qs.length * 100);
       if (id) { S.best[id] = Math.max(S.best[id] || 0, pc); save(); }
-      main.innerHTML = `<div class="practice"><div class="ring" style="--p:${pc}"><b>${pc}%</b></div><h1>${score} of ${qs.length} correct</h1><p class="lead">${pc >= 80 ? 'Solid. Come back in a few days to check it stays.' : 'Reread the sections below, then try again.'}</p>
-        ${wrong.length ? `<h2>To review</h2><ul class="hits">${wrong.map(q => `<li>${q.q}<br><b>${q.o[0]}</b><br><a href="#lesson-${q.l.id}">${q.l.title}</a></li>`).join('')}</ul>` : ''}
-        <div class="row"><button class="primary" id="again">Try again</button>${wrong.length ? '<button id="redo">Only the missed ones</button>' : ''}<a class="btn" href="#home">Overview</a></div></div>`;
+      main.innerHTML = `<div class="practice"><div class="ring" style="--p:${pc}"><b>${pc} %</b></div><h1>${T(`${score} of ${qs.length} correct`, `${score} sur ${qs.length} justes`)}</h1><p class="lead">${pc >= 80 ? T('Solid. Come back in a few days to check it stays.', 'Solide. Revenez dans quelques jours pour vérifier que c’est acquis.') : T('Reread the sections below, then try again.', 'Relisez les sections ci-dessous, puis réessayez.')}</p>
+        ${wrong.length ? `<h2>${T('To review', 'À revoir')}</h2><ul class="hits">${wrong.map(q => `<li>${q.q}<br><b>${q.o[0]}</b><br><a href="#lesson-${q.l.id}">${q.l.title}</a></li>`).join('')}</ul>` : ''}
+        <div class="row"><button class="primary" id="again">${T('Try again', 'Recommencer')}</button>${wrong.length ? `<button id="redo">${T('Only the missed ones', 'Seulement les manquées')}</button>` : ''}<a class="btn" href="#home">${T('Overview', 'Accueil')}</a></div></div>`;
       $('#again').onclick = () => runQuiz(shuffle(qs), title, id);
-      if ($('#redo')) $('#redo').onclick = () => runQuiz(shuffle(wrong), 'Missed questions');
+      if ($('#redo')) $('#redo').onclick = () => runQuiz(shuffle(wrong), T('Missed questions', 'Questions manquées'));
       main.focus(); scrollTo(0, 0);
     };
     step();
@@ -267,22 +285,22 @@ import { SYNC } from './sync.js';
   /* ---------- Flashcards ---------- */
   function cards(id, all) {
     const l = id && byId(id); let deck = shuffle(all ? allCards(id) : due(id)).slice(0, all || l ? undefined : 20), done = 0;
-    const total = deck.length, title = l ? l.title : SUB[id] ? `${SUB[id].full} flashcards` : TERMS[id] ? `Flashcards: ${TERMS[id]}` : isOwn(id) ? esc(id.slice(4)) || 'My own cards' : 'Today\'s flashcards';
+    const total = deck.length, title = l ? l.title : SUB[id] ? T(`${SUB[id].full} flashcards`, `Cartes : ${SUB[id].full}`) : TERMS[id] ? T(`Flashcards: ${TERMS[id]}`, `Cartes : ${TERMS[id]}`) : isOwn(id) ? esc(id.slice(4)) || T('My own cards', 'Mes propres cartes') : T('Today\'s flashcards', 'Cartes du jour');
     const step = () => {
       nav(id ? null : 'cards');
       if (!deck.length) {
         keys = null;
         const left = due(id).length;
-        main.innerHTML = `<div class="practice"><h1>${total ? 'Session finished' : 'Nothing due'}</h1><p class="lead">${total ? `You reviewed ${total} cards. ` : ''}${left ? `${left} more are due.` : 'The next cards will appear when they are due.'}</p>
-          <div class="row">${left ? '<button class="primary" id="more">Keep going</button>' : ''}<button id="all">Review all cards anyway</button><a class="btn" href="#${isOwn(id) ? 'own' : 'home'}">${isOwn(id) ? 'My own cards' : 'Overview'}</a></div></div>`;
+        main.innerHTML = `<div class="practice"><h1>${total ? T('Session finished', 'Séance terminée') : T('Nothing due', 'Rien à revoir')}</h1><p class="lead">${total ? T(`You reviewed ${total} cards. `, `Vous avez révisé ${total} cartes. `) : ''}${left ? T(`${left} more are due.`, `${left} autres sont à revoir.`) : T('The next cards will appear when they are due.', 'Les prochaines cartes apparaîtront quand elles seront à revoir.')}</p>
+          <div class="row">${left ? `<button class="primary" id="more">${T('Keep going', 'Continuer')}</button>` : ''}<button id="all">${T('Review all cards anyway', 'Réviser toutes les cartes quand même')}</button><a class="btn" href="#${isOwn(id) ? 'own' : 'home'}">${isOwn(id) ? T('My own cards', 'Mes propres cartes') : T('Overview', 'Accueil')}</a></div></div>`;
         if ($('#more')) $('#more').onclick = () => cards(id); $('#all').onclick = () => cards(id, true); return;
       }
       const c = deck[0];
-      main.innerHTML = `<div class="practice" data-system="${c.l.system}"><p class="note">${title}: ${done} of ${total} learned in this session</p><div class="meter"><i style="width:${done / total * 100}%"></i></div>
+      main.innerHTML = `<div class="practice" data-system="${c.l.system}"><p class="note">${title} : ${T(`${done} of ${total} learned in this session`, `${done} sur ${total} apprises pendant cette séance`)}</p><div class="meter"><i style="width:${done / total * 100}%"></i></div>
         <div class="card" aria-live="polite"><p class="q">${c.q}</p><p class="a" hidden>${c.a}</p></div>
-        <div class="row" id="ask"><button class="primary">Show answer</button><span class="note">or press Space</span></div>
-        <div class="row" id="rate" hidden><button>1. I did not know</button><button class="primary">2. I knew it</button></div>
-        <p class="note">Say the answer out loud before you look. From: ${c.l.title}</p></div>`;
+        <div class="row" id="ask"><button class="primary">${T('Show answer', 'Voir la réponse')}</button><span class="note">${T('or press Space', 'ou appuyez sur Espace')}</span></div>
+        <div class="row" id="rate" hidden><button>${T('1. I did not know', '1. Je ne savais pas')}</button><button class="primary">${T('2. I knew it', '2. Je savais')}</button></div>
+        <p class="note">${T('Say the answer out loud before you look. From', 'Dites la réponse à voix haute avant de regarder. Tiré de')} : ${c.l.title}</p></div>`;
       const show = () => { main.querySelector('.a').hidden = false; $('#ask').hidden = true; $('#rate').hidden = false; $('#rate .primary').focus(); };
       const rate = ok => {
         const box = ok ? Math.min((S.cards[c.key]?.box || 0) + 1, WAIT.length - 1) : 0;
@@ -320,52 +338,52 @@ import { SYNC } from './sync.js';
   function ownPage(say = '', undo) {
     const all = own.get(), topics = [...new Set(all.map(c => c.s))].sort((a, b) => a.localeCompare(b)), n = due('own').length;
     if (!topics.includes(filter)) filter = '';
-    const many = k => `${k} card${k === 1 ? '' : 's'}`, shown = all.filter(c => !filter || c.s === filter).reverse();
-    main.innerHTML = `<div class="own"><h1>My own cards</h1><p class="lead">Add questions from any course. They come back for review just before you forget them.</p>
-      ${all.length ? `<div class="row"><a class="btn primary" href="#cards-own">Review my cards (${n} due)</a></div>` : ''}
-      <p id="say" role="status">${say}</p>${undo ? '<button id="undo">Undo</button>' : ''}
-      <section class="panel"><h2>Add cards</h2>
-        <label>Subject or topic<input id="topic" list="topics" maxlength="60" autocomplete="off" value="${esc(topic)}"></label><datalist id="topics">${topics.map(t => `<option value="${esc(t)}">`).join('')}</datalist>
-        <form id="one"><label>Question<textarea id="q" rows="2"></textarea></label><label>Answer<textarea id="a" rows="3"></textarea></label><button class="primary">Add card</button></form>
-        <details id="paste"><summary>Paste many cards at once</summary>
-          <p>Put one card on each line: the question, then <b>::</b>, then the answer. You can also copy a two-column table from Word or Excel.</p>
-          <label>Cards<textarea id="bulk" rows="8" placeholder="Normal resting heart rate :: 60 to 100 per minute"></textarea></label><p class="note" id="preview" role="status"></p><button class="primary" id="addbulk" disabled>Add cards</button></details></section>
-      ${all.length ? `<section><h2>Your cards</h2>${topics.length > 1 ? `<label class="pick">Show<select id="filter"><option value="">All topics (${all.length})</option>${topics.map(t => `<option value="${esc(t)}" ${t === filter ? 'selected' : ''}>${esc(t)} (${all.filter(c => c.s === t).length})</option>`).join('')}</select></label>` : ''}
-        ${filter ? `<p><a href="${ownLink(filter)}">Review only ${esc(filter)} (${due(`own/${filter}`).length} due)</a></p>` : ''}
-        <ul class="mine">${shown.map(c => `<li data-id="${esc(c.id)}"><div><b>${esc(c.q)}</b><p>${esc(c.a)}</p><span class="note">${esc(c.s)}</span></div><div class="row"><button data-edit>Edit</button><button data-del>Delete</button></div></li>`).join('')}</ul></section>` : '<p class="note">You have no cards yet.</p>'}
-      <section class="panel"><h2>Backup and other devices</h2><p>Your cards are saved only in this browser. They are not published on the website, and clearing your browser data deletes them. Save a backup file, then open it on your phone or another computer.</p>
-        <div class="row"><button id="export" ${own.get().length ? '' : 'disabled'}>Save backup file</button><label class="btn">Open backup file<input id="import" type="file" accept=".json,application/json"></label></div></section></div>`;
-    const commit = (v, text, back) => { const ok = own.put(v); ownPage(ok ? text : 'This browser could not save the change. Its storage may be full or blocked.', ok && back); nav('own'); return ok; };
-    const named = () => topic.trim() || 'My cards';
+    const many = k => T(`${k} card${k === 1 ? '' : 's'}`, `${k} carte${k > 1 ? 's' : ''}`), shown = all.filter(c => !filter || c.s === filter).reverse();
+    main.innerHTML = `<div class="own"><h1>${T('My own cards', 'Mes propres cartes')}</h1><p class="lead">${T('Add questions from any course. They come back for review just before you forget them.', 'Ajoutez des questions de n’importe quel cours. Elles reviennent en révision juste avant que vous les oubliiez.')}</p>
+      ${all.length ? `<div class="row"><a class="btn primary" href="#cards-own">${T(`Review my cards (${n} due)`, `Réviser mes cartes (${n} à revoir)`)}</a></div>` : ''}
+      <p id="say" role="status">${say}</p>${undo ? `<button id="undo">${T('Undo', 'Annuler')}</button>` : ''}
+      <section class="panel"><h2>${T('Add cards', 'Ajouter des cartes')}</h2>
+        <label>${T('Subject or topic', 'Matière ou sujet')}<input id="topic" list="topics" maxlength="60" autocomplete="off" value="${esc(topic)}"></label><datalist id="topics">${topics.map(t => `<option value="${esc(t)}">`).join('')}</datalist>
+        <form id="one"><label>Question<textarea id="q" rows="2"></textarea></label><label>${T('Answer', 'Réponse')}<textarea id="a" rows="3"></textarea></label><button class="primary">${T('Add card', 'Ajouter la carte')}</button></form>
+        <details id="paste"><summary>${T('Paste many cards at once', 'Coller plusieurs cartes d’un coup')}</summary>
+          <p>${T('Put one card on each line: the question, then <b>::</b>, then the answer. You can also copy a two-column table from Word or Excel.', 'Mettez une carte par ligne : la question, puis <b>::</b>, puis la réponse. Vous pouvez aussi copier un tableau à deux colonnes depuis Word ou Excel.')}</p>
+          <label>${T('Cards', 'Cartes')}<textarea id="bulk" rows="8" placeholder="${T('Normal resting heart rate :: 60 to 100 per minute', 'Fréquence cardiaque normale au repos :: 60 à 100 par minute')}"></textarea></label><p class="note" id="preview" role="status"></p><button class="primary" id="addbulk" disabled>${T('Add cards', 'Ajouter les cartes')}</button></details></section>
+      ${all.length ? `<section><h2>${T('Your cards', 'Vos cartes')}</h2>${topics.length > 1 ? `<label class="pick">${T('Show', 'Afficher')}<select id="filter"><option value="">${T('All topics', 'Tous les sujets')} (${all.length})</option>${topics.map(t => `<option value="${esc(t)}" ${t === filter ? 'selected' : ''}>${esc(t)} (${all.filter(c => c.s === t).length})</option>`).join('')}</select></label>` : ''}
+        ${filter ? `<p><a href="${ownLink(filter)}">${T(`Review only ${esc(filter)} (${due(`own/${filter}`).length} due)`, `Réviser seulement ${esc(filter)} (${due(`own/${filter}`).length} à revoir)`)}</a></p>` : ''}
+        <ul class="mine">${shown.map(c => `<li data-id="${esc(c.id)}"><div><b>${esc(c.q)}</b><p>${esc(c.a)}</p><span class="note">${esc(c.s)}</span></div><div class="row"><button data-edit>${T('Edit', 'Modifier')}</button><button data-del>${T('Delete', 'Supprimer')}</button></div></li>`).join('')}</ul></section>` : `<p class="note">${T('You have no cards yet.', 'Vous n’avez encore aucune carte.')}</p>`}
+      <section class="panel"><h2>${T('Backup and other devices', 'Sauvegarde et autres appareils')}</h2><p>${T('Your cards are saved only in this browser. They are not published on the website, and clearing your browser data deletes them. Save a backup file, then open it on your phone or another computer.', 'Vos cartes sont enregistrées uniquement dans ce navigateur. Elles ne sont pas publiées sur le site, et effacer les données du navigateur les supprime. Enregistrez un fichier de sauvegarde, puis ouvrez-le sur votre téléphone ou un autre ordinateur.')}</p>
+        <div class="row"><button id="export" ${own.get().length ? '' : 'disabled'}>${T('Save backup file', 'Enregistrer une sauvegarde')}</button><label class="btn">${T('Open backup file', 'Ouvrir une sauvegarde')}<input id="import" type="file" accept=".json,application/json"></label></div></section></div>`;
+    const commit = (v, text, back) => { const ok = own.put(v); ownPage(ok ? text : T('This browser could not save the change. Its storage may be full or blocked.', 'Ce navigateur n’a pas pu enregistrer la modification. Son stockage est peut-être plein ou bloqué.'), ok && back); nav('own'); return ok; };
+    const named = () => topic.trim() || T('My cards', 'Mes cartes');
     $('#topic').oninput = e => { topic = e.target.value; };
     $('#one').onsubmit = e => {
       e.preventDefault(); const q = $('#q').value.trim(), a = $('#a').value.trim();
-      if (!q || !a) { $('#say').textContent = 'Write both a question and an answer.'; (q ? $('#a') : $('#q')).focus(); return; }
-      if (commit([...own.get(), { id: newId(), s: named(), q, a }], `Card added to ${esc(named())}.`)) $('#q').focus(); else { $('#q').value = q; $('#a').value = a; }
+      if (!q || !a) { $('#say').textContent = T('Write both a question and an answer.', 'Écrivez une question et une réponse.'); (q ? $('#a') : $('#q')).focus(); return; }
+      if (commit([...own.get(), { id: newId(), s: named(), q, a }], T(`Card added to ${esc(named())}.`, `Carte ajoutée à ${esc(named())}.`))) $('#q').focus(); else { $('#q').value = q; $('#a').value = a; }
     };
     $('#bulk').oninput = () => {
       const { good, bad } = readLines($('#bulk').value);
-      $('#preview').textContent = good.length || bad.length ? `${many(good.length)} ready.${bad.length ? ` ${bad.length} line${bad.length === 1 ? ' has' : 's have'} no answer, for example: ${bad[0].slice(0, 60)}` : ''}` : '';
-      $('#addbulk').disabled = !good.length; $('#addbulk').textContent = good.length ? `Add ${many(good.length)}` : 'Add cards';
+      $('#preview').textContent = good.length || bad.length ? T(`${many(good.length)} ready.${bad.length ? ` ${bad.length} line${bad.length === 1 ? ' has' : 's have'} no answer, for example: ${bad[0].slice(0, 60)}` : ''}`, `${many(good.length)} prête${good.length > 1 ? 's' : ''}.${bad.length ? ` ${bad.length} ligne${bad.length > 1 ? 's n’ont' : ' n’a'} pas de réponse, par exemple : ${bad[0].slice(0, 60)}` : ''}`) : '';
+      $('#addbulk').disabled = !good.length; $('#addbulk').textContent = good.length ? T(`Add ${many(good.length)}`, `Ajouter ${many(good.length)}`) : T('Add cards', 'Ajouter les cartes');
     };
     $('#addbulk').onclick = () => {
       const text = $('#bulk').value, { good, bad } = readLines(text);
-      const ok = commit([...own.get(), ...good.map(c => ({ id: newId(), s: named(), ...c }))], `${many(good.length)} added to ${esc(named())}.${bad.length ? ' The lines without an answer are still in the box.' : ''}`);
+      const ok = commit([...own.get(), ...good.map(c => ({ id: newId(), s: named(), ...c }))], T(`${many(good.length)} added to ${esc(named())}.${bad.length ? ' The lines without an answer are still in the box.' : ''}`, `${many(good.length)} ajoutée${good.length > 1 ? 's' : ''} à ${esc(named())}.${bad.length ? ' Les lignes sans réponse sont restées dans la zone.' : ''}`));
       if (!ok || bad.length) { $('#paste').open = true; $('#bulk').value = ok ? bad.join('\n') : text; $('#bulk').oninput(); }
     };
     if ($('#filter')) $('#filter').onchange = e => { filter = e.target.value; ownPage(); $('#filter').focus(); };
-    if (undo) $('#undo').onclick = () => { const v = own.get(); v.splice(undo.i, 0, undo.c); commit(v, 'Card restored.'); };
+    if (undo) $('#undo').onclick = () => { const v = own.get(); v.splice(undo.i, 0, undo.c); commit(v, T('Card restored.', 'Carte restaurée.')); };
     main.querySelectorAll('.mine li').forEach(li => {
       const id = li.dataset.id;
-      li.querySelector('[data-del]').onclick = () => { const v = own.get(), i = v.findIndex(c => c.id === id); if (i < 0) return ownPage(); const [c] = v.splice(i, 1); if (commit(v, 'Card deleted.', { i, c })) $('#undo').focus(); };
+      li.querySelector('[data-del]').onclick = () => { const v = own.get(), i = v.findIndex(c => c.id === id); if (i < 0) return ownPage(); const [c] = v.splice(i, 1); if (commit(v, T('Card deleted.', 'Carte supprimée.'), { i, c })) $('#undo').focus(); };
       li.querySelector('[data-edit]').onclick = () => {
         const c = own.get().find(c => c.id === id); if (!c) return ownPage();
-        li.innerHTML = `<form><label>Topic<input maxlength="60" value="${esc(c.s)}"></label><label>Question<textarea rows="2">${esc(c.q)}</textarea></label><label>Answer<textarea rows="3">${esc(c.a)}</textarea></label><div class="row"><button class="primary">Save</button><button type="button">Cancel</button></div></form>`;
+        li.innerHTML = `<form><label>${T('Topic', 'Sujet')}<input maxlength="60" value="${esc(c.s)}"></label><label>Question<textarea rows="2">${esc(c.q)}</textarea></label><label>${T('Answer', 'Réponse')}<textarea rows="3">${esc(c.a)}</textarea></label><div class="row"><button class="primary">${T('Save', 'Enregistrer')}</button><button type="button">${T('Cancel', 'Annuler')}</button></div></form>`;
         const [q, a] = li.querySelectorAll('textarea'), s = li.querySelector('input'); q.focus();
         li.querySelector('[type=button]').onclick = () => ownPage();
         li.querySelector('form').onsubmit = e => {
           e.preventDefault(); if (!q.value.trim() || !a.value.trim()) return (q.value.trim() ? a : q).focus();
-          commit(own.get().map(x => x.id === id ? { ...x, s: s.value.trim() || 'My cards', q: q.value.trim(), a: a.value.trim() } : x), 'Card saved.');
+          commit(own.get().map(x => x.id === id ? { ...x, s: s.value.trim() || T('My cards', 'Mes cartes'), q: q.value.trim(), a: a.value.trim() } : x), T('Card saved.', 'Carte enregistrée.'));
         };
       };
     });
@@ -377,15 +395,15 @@ import { SYNC } from './sync.js';
       try {
         const d = JSON.parse(await e.target.files[0].text()), text = v => typeof v === 'string' && v.trim();
         if (d.type !== 'medicine-y2-cards' || !Array.isArray(d.cards)) throw 0;
-        const v = own.get(), have = new Set(v.map(c => c.id)), add = d.cards.filter(c => c && text(c.id) && text(c.q) && text(c.a) && !have.has(c.id) && have.add(c.id)).map(c => ({ id: c.id, s: text(c.s) || 'My cards', q: c.q, a: c.a }));
-        commit([...v, ...add], add.length ? `${many(add.length)} added from the backup.` : 'Every card in this backup is already here.');
-      } catch { $('#say').textContent = 'This is not a backup file from this page.'; scrollTo(0, 0); }
+        const v = own.get(), have = new Set(v.map(c => c.id)), add = d.cards.filter(c => c && text(c.id) && text(c.q) && text(c.a) && !have.has(c.id) && have.add(c.id)).map(c => ({ id: c.id, s: text(c.s) || T('My cards', 'Mes cartes'), q: c.q, a: c.a }));
+        commit([...v, ...add], add.length ? T(`${many(add.length)} added from the backup.`, `${many(add.length)} ajoutée${add.length > 1 ? 's' : ''} depuis la sauvegarde.`) : T('Every card in this backup is already here.', 'Toutes les cartes de cette sauvegarde sont déjà là.'));
+      } catch { $('#say').textContent = T('This is not a backup file from this page.', 'Ce n’est pas un fichier de sauvegarde de cette page.'); scrollTo(0, 0); }
     };
   }
 
   /* ---------- Lecturer list and search ---------- */
   function checks() {
-    main.innerHTML = `<div class="prose"><h1>Ask your lecturer</h1><p class="lead">Points where the course material differs from standard textbooks. Bring this list to class and confirm which version the exam expects.</p>${L.filter(l => l.checks.length).map(l => `<section class="group" data-system="${l.system}"><h2>${l.title}</h2>${l.checks.map(checkBox(l)).join('')}</section>`).join('')}</div>`;
+    main.innerHTML = `<div class="prose"><h1>${T('Ask your lecturer', 'À demander au professeur')}</h1><p class="lead">${T('Points where the course material differs from standard textbooks. Bring this list to class and confirm which version the exam expects.', 'Points où le cours diffère des manuels de référence. Apportez cette liste en cours et confirmez la version attendue à l’examen.')}</p>${L.filter(l => l.checks.length).map(l => `<section class="group" data-system="${l.system}"><h2>${l.title}</h2>${l.checks.map(checkBox(l)).join('')}</section>`).join('')}</div>`;
   }
   /* ---------- Search, key words and revision sheets ---------- */
   const strip_ = h => h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
@@ -406,11 +424,12 @@ import { SYNC } from './sync.js';
         if (e.at.length < 6 && !e.at.some(x => x.l === l && x.i === i)) e.at.push({ l, i, ctx: sentences.find(x => fold(x).includes(k)) || '' });
       }
     });
-    return [...m.values()].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
+    return [...m.values()].sort((a, b) => a.term.localeCompare(b.term, LANG, { sensitivity: 'base' }));
   })();
   const prep = x => ({ ...x, H: fold(x.h), T: fold(x.t), S: fold(x.l.title) });
   const index = [...L.flatMap(l => [{ k: 'Lesson', l, h: l.title, t: l.goal }, ...l.sections.map((s, i) => ({ k: 'Section', l, i, h: strip_(s.h), t: strip_(s.html) })), ...l.cards.map(c => ({ k: 'Flashcard', l, h: strip_(c[0]), t: strip_(c[1]) }))]),
     ...WORDS.map(x => ({ k: 'Key word', term: 1, l: x.at[0].l, i: x.at[0].i, h: x.term, t: x.at[0].ctx }))].map(prep);
+  const KIND = { Lesson: T('Lesson', 'Leçon'), Section: 'Section', Flashcard: T('Flashcard', 'Carte'), 'Key word': T('Key word', 'Mot clé'), 'My card': T('My card', 'Ma carte') };
   const href = x => x.own ? '#own' : `#lesson-${x.l.id}${x.i != null ? `-s${x.i}` : ''}`;
 
   let searchIn = '', glowWords = null;
@@ -427,13 +446,13 @@ import { SYNC } from './sync.js';
     const hits = all.filter(x => !searchIn || where(x) === searchIn).slice(0, 80);
     const rx = new RegExp(`(&[#a-z0-9]+;)|(${words.map(reEsc).sort((a, b) => b.length - a.length).join('|')})`, 'gi');
     const hl = s => esc(s).replace(rx, (m, ent, w) => ent || `<mark>${w}</mark>`);
-    const chips = [['', 'All', all.length], ...names.filter(s => per[s]).map(s => [s, SUB[s].full, per[s]]), ...(per.own ? [['own', 'My own cards', per.own]] : [])];
-    main.innerHTML = `<div class="prose search"><h1>Results for “${esc(v)}”</h1>
-      ${all.length ? `<div class="pick filters" role="group" aria-label="Show results from">${chips.map(([k, t, n]) => `<button data-in="${k}" aria-pressed="${k === searchIn}">${t} <b>${n}</b></button>`).join('')}</div><p class="note">Press Enter to open the first result. Words are found in lessons, flashcards and key words.</p>`
-        : `<p class="lead">Nothing found. Try a shorter word, such as “stress” or “kidney”, or browse the <a href="#words">key words</a>.</p>`}
+    const chips = [['', T('All', 'Tout'), all.length], ...names.filter(s => per[s]).map(s => [s, SUB[s].full, per[s]]), ...(per.own ? [['own', T('My own cards', 'Mes propres cartes'), per.own]] : [])];
+    main.innerHTML = `<div class="prose search"><h1>${T(`Results for “${esc(v)}”`, `Résultats pour « ${esc(v)} »`)}</h1>
+      ${all.length ? `<div class="pick filters" role="group" aria-label="${T('Show results from', 'Afficher les résultats de')}">${chips.map(([k, t, n]) => `<button data-in="${k}" aria-pressed="${k === searchIn}">${t} <b>${n}</b></button>`).join('')}</div><p class="note">${T('Press Enter to open the first result. Words are found in lessons, flashcards and key words.', 'Appuyez sur Entrée pour ouvrir le premier résultat. La recherche couvre les leçons, les cartes et les mots clés.')}</p>`
+        : `<p class="lead">${T('Nothing found. Try a shorter word, such as “stress” or “kidney”, or browse the <a href="#words">key words</a>.', 'Aucun résultat. Essayez un mot plus court, comme « stress » ou « rein », ou parcourez les <a href="#words">mots clés</a>.')}</p>`}
       <ul class="hits">${hits.map(x => {
         const w = words.find(w => x.T.includes(w)), p = w ? Math.max(0, x.T.indexOf(w) - 70) : 0;
-        return `<li data-system="${x.l.system}"><span class="kind">${x.k}</span> <a href="${href(x)}">${hl(x.h)}</a><br><span class="note">${x.own ? 'My own cards' : `${SUB[x.l.subject].full}: ${x.l.title}`}</span>${x.t ? `<br>${p ? '…' : ''}${hl(x.t.slice(p, p + 200))}${x.t.length > p + 200 ? '…' : ''}` : ''}</li>`;
+        return `<li data-system="${x.l.system}"><span class="kind">${KIND[x.k]}</span> <a href="${href(x)}">${hl(x.h)}</a><br><span class="note">${x.own ? T('My own cards', 'Mes propres cartes') : `${SUB[x.l.subject].full}: ${x.l.title}`}</span>${x.t ? `<br>${p ? '…' : ''}${hl(x.t.slice(p, p + 200))}${x.t.length > p + 200 ? '…' : ''}` : ''}</li>`;
       }).join('')}</ul></div>`;
     main.querySelector('.filters')?.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { searchIn = b.dataset.in; search(v); } });
     main.querySelector('.hits').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; glowWords = words; if (a.hash === location.hash) { e.preventDefault(); $('#search').value = ''; route(); } });
@@ -455,15 +474,15 @@ import { SYNC } from './sync.js';
 
   function words(s) {
     const list = WORDS.filter(x => !s || x.at.some(a => a.l.subject === s));
-    main.innerHTML = `<div class="prose words"><h1>Key words${s ? `: ${SUB[s].full}` : ''}</h1><p class="lead">Every term in bold in the lessons, from A to Z. Open one to read it in context and jump to its lesson.</p>
-      <div class="pick filters" role="group" aria-label="Subject"><a class="btn" href="#words" ${s ? '' : 'aria-current="page"'}>All</a>${ORDER[term].filter(n => of(n).length).map(n => `<a class="btn" href="#words-${n}" ${n === s ? 'aria-current="page"' : ''}>${SUB[n].name}</a>`).join('')}</div>
-      <label class="wf"><span class="sr">Filter key words</span><input type="search" placeholder="Filter ${list.length} key words" autocomplete="off"></label>
-      <p class="az" aria-label="Jump to a letter"></p><div id="wl"></div></div>`;
+    main.innerHTML = `<div class="prose words"><h1>${T('Key words', 'Mots clés')}${s ? ` : ${SUB[s].full}` : ''}</h1><p class="lead">${T('Every term in bold in the lessons, from A to Z. Open one to read it in context and jump to its lesson.', 'Tous les termes en gras des leçons, de A à Z. Ouvrez-en un pour le lire dans son contexte et aller à sa leçon.')}</p>
+      <div class="pick filters" role="group" aria-label="${T('Subject', 'Matière')}"><a class="btn" href="#words" ${s ? '' : 'aria-current="page"'}>${T('All', 'Tous')}</a>${ORDER[term].filter(n => of(n).length).map(n => `<a class="btn" href="#words-${n}" ${n === s ? 'aria-current="page"' : ''}>${SUB[n].name}</a>`).join('')}</div>
+      <label class="wf"><span class="sr">${T('Filter key words', 'Filtrer les mots clés')}</span><input type="search" placeholder="${T(`Filter ${list.length} key words`, `Filtrer ${list.length} mots clés`)}" autocomplete="off"></label>
+      <p class="az" aria-label="${T('Jump to a letter', 'Aller à une lettre')}"></p><div id="wl"></div></div>`;
     const draw = q => {
       const f = fold(q.trim()), by = {};
       for (const x of list) if (!f || fold(x.term).includes(f)) { const c = fold(x.term)[0].toUpperCase(); (by[/[A-Z]/.test(c) ? c : '#'] ||= []).push(x); }
       const where = x => [...new Set(x.at.map(a => SUB[a.l.subject].full))].join(', ');
-      $('#wl').innerHTML = Object.keys(by).length ? Object.entries(by).map(([c, xs]) => `<section id="w-${c}"><h2>${c}</h2>${xs.map(x => `<details><summary>${esc(x.term)} <span class="note">${where(x)}</span></summary>${x.at.map(a => `<p>${esc(a.ctx)} <a href="#lesson-${a.l.id}-s${a.i}" data-w="${esc(fold(x.term))}">${a.l.title}</a></p>`).join('')}</details>`).join('')}</section>`).join('') : '<p>No key word matches.</p>';
+      $('#wl').innerHTML = Object.keys(by).length ? Object.entries(by).map(([c, xs]) => `<section id="w-${c}"><h2>${c}</h2>${xs.map(x => `<details><summary>${esc(x.term)} <span class="note">${where(x)}</span></summary>${x.at.map(a => `<p>${esc(a.ctx)} <a href="#lesson-${a.l.id}-s${a.i}" data-w="${esc(fold(x.term))}">${a.l.title}</a></p>`).join('')}</details>`).join('')}</section>`).join('') : `<p>${T('No key word matches.', 'Aucun mot clé ne correspond.')}</p>`;
       $('.az').innerHTML = Object.keys(by).map(c => `<button data-c="${c}">${c}</button>`).join('');
     };
     const input = main.querySelector('.wf input');
@@ -475,15 +494,15 @@ import { SYNC } from './sync.js';
 
   function sheet(s) {
     const keyPoints = l => l.sections.flatMap(x => [...x.html.matchAll(/<(p|div) class="key">([\s\S]*?)<\/\1>/g)].map(m => m[2]));
-    main.innerHTML = `<div class="prose sheet"><p class="crumb">${TERMS[SUB[s].term]} / <a href="#${s}">${SUB[s].name}</a></p><h1>Revision sheet: ${SUB[s].full}</h1>
-      <p class="lead">The key points, numbers and questions of every lesson on one page. Hide the answers to test yourself, then tap an answer to see it.</p>
-      <div class="row"><button id="hide" aria-pressed="false">Hide answers</button><button id="print">Print</button><a class="btn" href="#cards-${s}">Flashcards</a></div>` +
+    main.innerHTML = `<div class="prose sheet"><p class="crumb">${TERMS[SUB[s].term]} / <a href="#${s}">${SUB[s].name}</a></p><h1>${T('Revision sheet', 'Fiche de révision')} : ${SUB[s].full}</h1>
+      <p class="lead">${T('The key points, numbers and questions of every lesson on one page. Hide the answers to test yourself, then tap an answer to see it.', 'Les points clés, les chiffres et les questions de toutes les leçons sur une page. Masquez les réponses pour vous tester, puis touchez une réponse pour la voir.')}</p>
+      <div class="row"><button id="hide" aria-pressed="false">${T('Hide answers', 'Masquer les réponses')}</button><button id="print">${T('Print', 'Imprimer')}</button><a class="btn" href="#cards-${s}">${T('Flashcards', 'Cartes mémoire')}</a></div>` +
       of(s).map(l => `<section class="group" data-system="${l.system}"><h2><a href="#lesson-${l.id}">${l.title}</a></h2>
         ${keyPoints(l).map(k => `<div class="key">${k}</div>`).join('')}
         ${l.numbers.length ? `<dl class="numbers">${l.numbers.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>` : ''}
         <dl class="qa">${l.cards.map(([q, a]) => `<dt>${q}</dt><dd tabindex="0">${a}</dd>`).join('')}</dl></section>`).join('') + '</div>';
     $('#print').onclick = () => print();
-    $('#hide').onclick = e => { const on = main.classList.toggle('noanswers'); e.target.setAttribute('aria-pressed', on); e.target.textContent = on ? 'Show answers' : 'Hide answers'; main.querySelectorAll('.qa dd').forEach(d => d.classList.remove('show')); };
+    $('#hide').onclick = e => { const on = main.classList.toggle('noanswers'); e.target.setAttribute('aria-pressed', on); e.target.textContent = on ? T('Show answers', 'Afficher les réponses') : T('Hide answers', 'Masquer les réponses'); main.querySelectorAll('.qa dd').forEach(d => d.classList.remove('show')); };
     main.querySelectorAll('.qa dd').forEach(d => d.onclick = d.onkeydown = e => { if (e.type === 'click' || e.key === 'Enter' || e.key === ' ') { e.preventDefault?.(); d.classList.toggle('show'); } });
   }
 
@@ -492,43 +511,43 @@ import { SYNC } from './sync.js';
   // s: a subject made of the reader's own notes ("notes": true in subjects.js). Without it, the page lists every PDF.
   function notesPage(say = '', s = '') {
     const mine = s ? notesOf(s) : notes, others = s ? notes.filter(x => !SUB[x.subject]) : [];
-    main.innerHTML = `<div class="own">${s ? `<p class="crumb">${TERMS[SUB[s].term]}</p>` : ''}<h1>${s ? SUB[s].name : 'My notes'}</h1><p class="lead">${s ? SUB[s].about : 'Read your own PDF notes here, next to your lessons.'}</p><p id="say" role="status">${say}</p>
-      ${mine.length ? `<ul class="mine">${mine.map(x => `<li data-id="${x.id}"><div><b><a href="#notes-${x.id}">${esc(x.name)}</a></b><p>${[x.pages && `${x.pages} pages`, x.marks.length && `${x.marks.length} lectures`].filter(Boolean).join(', ')}</p></div><div class="row"><button data-del>Remove</button></div></li>`).join('')}</ul>` : ''}
-      ${others.length ? `<h2>Already in My notes</h2><ul class="mine">${others.map(x => `<li data-id="${x.id}"><div><b>${esc(x.name)}</b></div><div class="row"><button data-move>Move to ${SUB[s].name}</button></div></li>`).join('')}</ul>` : ''}
-      ${s ? `<div class="row"><a class="btn" href="#own" id="mcard">Write a card</a>${ownCards(`own/${SUB[s].name}`).length ? `<a class="btn" href="${ownLink(SUB[s].name)}">Review my cards</a>` : ''}</div>` : ''}
-      <form class="panel" id="addnote"><h2>Add notes</h2><label>${s ? 'Name' : 'Course name'}<input id="nname" maxlength="60" autocomplete="off" placeholder="${s ? 'All lectures' : 'My course'}"></label><label>PDF file<input id="nfile" type="file" accept=".pdf,application/pdf"></label><button class="primary">Add</button>
-        <p class="note">The file is saved only in this browser. It is not uploaded and other visitors cannot see it. Clearing your browser data removes it from here, so keep the original. Add it once on each device.</p></form></div>`;
+    main.innerHTML = `<div class="own">${s ? `<p class="crumb">${TERMS[SUB[s].term]}</p>` : ''}<h1>${s ? SUB[s].name : T('My notes', 'Mes notes')}</h1><p class="lead">${s ? SUB[s].about : T('Read your own PDF notes here, next to your lessons.', 'Lisez ici vos propres notes en PDF, à côté de vos leçons.')}</p><p id="say" role="status">${say}</p>
+      ${mine.length ? `<ul class="mine">${mine.map(x => `<li data-id="${x.id}"><div><b><a href="#notes-${x.id}">${esc(x.name)}</a></b><p>${[x.pages && `${x.pages} pages`, x.marks.length && T(`${x.marks.length} lectures`, `${x.marks.length} cours`)].filter(Boolean).join(', ')}</p></div><div class="row"><button data-del>${T('Remove', 'Retirer')}</button></div></li>`).join('')}</ul>` : ''}
+      ${others.length ? `<h2>${T('Already in My notes', 'Déjà dans Mes notes')}</h2><ul class="mine">${others.map(x => `<li data-id="${x.id}"><div><b>${esc(x.name)}</b></div><div class="row"><button data-move>${T(`Move to ${SUB[s].name}`, `Déplacer vers ${SUB[s].name}`)}</button></div></li>`).join('')}</ul>` : ''}
+      ${s ? `<div class="row"><a class="btn" href="#own" id="mcard">${T('Write a card', 'Écrire une carte')}</a>${ownCards(`own/${SUB[s].name}`).length ? `<a class="btn" href="${ownLink(SUB[s].name)}">${T('Review my cards', 'Réviser mes cartes')}</a>` : ''}</div>` : ''}
+      <form class="panel" id="addnote"><h2>${T('Add notes', 'Ajouter des notes')}</h2><label>${s ? T('Name', 'Nom') : T('Course name', 'Nom du cours')}<input id="nname" maxlength="60" autocomplete="off" placeholder="${s ? T('All lectures', 'Tous les cours') : T('My course', 'Mon cours')}"></label><label>${T('PDF file', 'Fichier PDF')}<input id="nfile" type="file" accept=".pdf,application/pdf"></label><button class="primary">${T('Add', 'Ajouter')}</button>
+        <p class="note">${T('The file is saved only in this browser. It is not uploaded and other visitors cannot see it. Clearing your browser data removes it from here, so keep the original. Add it once on each device.', 'Le fichier est enregistré uniquement dans ce navigateur. Il n’est pas envoyé en ligne et les autres visiteurs ne peuvent pas le voir. Effacer les données du navigateur le supprime d’ici : gardez l’original. Ajoutez-le une fois sur chaque appareil.')}</p></form></div>`;
     $('#addnote').onsubmit = async e => {
       e.preventDefault(); const f = $('#nfile').files[0], b = e.target.querySelector('button');
-      if (!f) { $('#say').textContent = 'Choose a PDF file first.'; $('#nfile').focus(); return; }
-      b.disabled = true; $('#say').textContent = 'Adding your notes…';
+      if (!f) { $('#say').textContent = T('Choose a PDF file first.', 'Choisissez d’abord un fichier PDF.'); $('#nfile').focus(); return; }
+      b.disabled = true; $('#say').textContent = T('Adding your notes…', 'Ajout de vos notes…');
       try { const x = await NOTES.add(f, $('#nname').value.trim() || f.name.replace(/\.pdf$/i, ''), s); await loadNotes(); location.hash = `notes-${x.id}`; }
-      catch (err) { b.disabled = false; $('#say').textContent = err.message === 'not a PDF' ? 'This file is not a PDF. Save it as a PDF first.' : 'This browser could not save the file. Its storage may be full or blocked (private window).'; }
+      catch (err) { b.disabled = false; $('#say').textContent = err.message === 'not a PDF' ? T('This file is not a PDF. Save it as a PDF first.', 'Ce fichier n’est pas un PDF. Enregistrez-le d’abord en PDF.') : T('This browser could not save the file. Its storage may be full or blocked (private window).', 'Ce navigateur n’a pas pu enregistrer le fichier. Son stockage est peut-être plein ou bloqué (fenêtre privée).'); }
     };
     main.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => {
       const x = notes.find(n => n.id === b.closest('li').dataset.id);
-      if (!confirm(`Remove "${x.name}" from this browser? Your original file is not changed.`)) return;
-      await NOTES.remove(x.id); await loadNotes(); nav(s || 'notes'); notesPage(`${esc(x.name)} was removed.`, s);
+      if (!confirm(T(`Remove "${x.name}" from this browser? Your original file is not changed.`, `Retirer « ${x.name} » de ce navigateur ? Votre fichier d’origine n’est pas modifié.`))) return;
+      await NOTES.remove(x.id); await loadNotes(); nav(s || 'notes'); notesPage(T(`${esc(x.name)} was removed.`, `${esc(x.name)} a été retiré.`), s);
     });
     main.querySelectorAll('[data-move]').forEach(b => b.onclick = async () => {
       const x = notes.find(n => n.id === b.closest('li').dataset.id);
-      await NOTES.save({ ...x, subject: s }); await loadNotes(); nav(s); notesPage(`${esc(x.name)} is now in ${SUB[s].name}.`, s);
+      await NOTES.save({ ...x, subject: s }); await loadNotes(); nav(s); notesPage(T(`${esc(x.name)} is now in ${SUB[s].name}.`, `${esc(x.name)} est maintenant dans ${SUB[s].name}.`), s);
     });
     if (s) $('#mcard').onclick = () => { topic = SUB[s].name; };
   }
   let noteUrl = '';
   async function noteReader(id) {
-    const x = notes.find(n => n.id === id), hash = location.hash; if (!x) { notesPage('These notes are not on this device. Add the PDF below.'); return; }
-    main.innerHTML = '<p class="note">Opening your notes…</p>';
+    const x = notes.find(n => n.id === id), hash = location.hash; if (!x) { notesPage(T('These notes are not on this device. Add the PDF below.', 'Ces notes ne sont pas sur cet appareil. Ajoutez le PDF ci-dessous.')); return; }
+    main.innerHTML = `<p class="note">${T('Opening your notes…', 'Ouverture de vos notes…')}</p>`;
     const blob = await NOTES.file(id).catch(() => null); if (location.hash !== hash) return;
-    if (!blob) { notesPage('The file could not be opened. Remove it and add it again.'); return; }
+    if (!blob) { notesPage(T('The file could not be opened. Remove it and add it again.', 'Le fichier n’a pas pu être ouvert. Retirez-le et ajoutez-le à nouveau.')); return; }
     URL.revokeObjectURL(noteUrl); noteUrl = URL.createObjectURL(blob);
     const touch = matchMedia('(pointer:coarse)').matches || navigator.pdfViewerEnabled === false; // phones show only the first page, or nothing, inside a web page
     const marks = x.marks, cur = () => { let i = -1; marks.forEach((m, k) => { if (m.p <= x.page) i = k; }); return i; };
     main.innerHTML = `<div class="own reader">${SUB[x.subject] ? `<p class="crumb">${TERMS[SUB[x.subject].term]} / <a href="#${x.subject}">${SUB[x.subject].name}</a></p>` : ''}<h1>${esc(x.name)}</h1>
-      <div class="row">${marks.length ? `<label class="pick">Lecture<select id="nlec">${marks[0].p > 1 ? '<option value="-1">Start</option>' : ''}${marks.map((m, i) => `<option value="${i}">${i + 1}. ${esc(m.t)}</option>`).join('')}</select></label>` : ''}<label class="npage">Page${x.pages ? ` of ${x.pages}` : ''}<input id="npage" type="number" inputmode="numeric" min="1" ${x.pages ? `max="${x.pages}"` : ''}></label></div>
-      <div class="row">${marks.length ? '<button id="nprev">Previous lecture</button><button id="nnext">Next lecture</button>' : ''}<a class="btn ${touch ? 'primary' : ''}" id="nopen" target="_blank" rel="noopener">${touch ? 'Open the PDF' : 'Open in a new tab'}</a><button id="ncard">Write a card</button></div>
-      ${touch ? '<p class="note">On a phone or tablet the PDF opens in its own viewer. If it starts at page 1, go to the page number shown above.</p>' : '<div id="nframe"></div>'}</div>`;
+      <div class="row">${marks.length ? `<label class="pick">${T('Lecture', 'Cours')}<select id="nlec">${marks[0].p > 1 ? `<option value="-1">${T('Start', 'Début')}</option>` : ''}${marks.map((m, i) => `<option value="${i}">${i + 1}. ${esc(m.t)}</option>`).join('')}</select></label>` : ''}<label class="npage">Page${x.pages ? T(` of ${x.pages}`, ` sur ${x.pages}`) : ''}<input id="npage" type="number" inputmode="numeric" min="1" ${x.pages ? `max="${x.pages}"` : ''}></label></div>
+      <div class="row">${marks.length ? `<button id="nprev">${T('Previous lecture', 'Cours précédent')}</button><button id="nnext">${T('Next lecture', 'Cours suivant')}</button>` : ''}<a class="btn ${touch ? 'primary' : ''}" id="nopen" target="_blank" rel="noopener">${touch ? T('Open the PDF', 'Ouvrir le PDF') : T('Open in a new tab', 'Ouvrir dans un nouvel onglet')}</a><button id="ncard">${T('Write a card', 'Écrire une carte')}</button></div>
+      ${touch ? `<p class="note">${T('On a phone or tablet the PDF opens in its own viewer. If it starts at page 1, go to the page number shown above.', 'Sur téléphone ou tablette, le PDF s’ouvre dans sa propre visionneuse. S’il commence à la page 1, allez au numéro de page indiqué ci-dessus.')}</p>` : '<div id="nframe"></div>'}</div>`;
     const go = (p, keep) => {
       x.page = Math.max(1, Math.min(x.pages || 1e6, Math.round(+p) || 1)); const i = cur();
       $('#npage').value = x.page; $('#nopen').href = `${noteUrl}#page=${x.page}`;
@@ -551,7 +570,7 @@ import { SYNC } from './sync.js';
     subject = l ? l.subject : SUB[id] ? id : SUB[p] ? p : p === 'notes' && notes.find(n => n.id === id)?.subject || null;
     setTerm(termOf(subject || (TERMS[id] ? id : '')));
     nav(p === 'notes' && id ? `notes-${id}` : p === 'lesson' ? `lesson-${id}` : p === 'atlas' || p === 'words' ? p : id ? null : p || ''); scrollTo(0, 0);
-    document.title = `${p === 'words' ? 'Key words' : p === 'sheet' ? `Revision sheet: ${SUB[id] ? SUB[id].full : ''}` : p === 'atlas' ? 'Pictures' : p === 'own' || isOwn(id) ? 'My own cards' : p === 'notes' ? 'My notes' : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].full : TERMS[id] ? TERMS[id] : 'Medicine: years 1 and 2'}`;
+    document.title = `${p === 'words' ? T('Key words', 'Mots clés') : p === 'sheet' ? `${T('Revision sheet', 'Fiche de révision')} : ${SUB[id] ? SUB[id].full : ''}` : p === 'atlas' ? T('Pictures', 'Images') : p === 'own' || isOwn(id) ? T('My own cards', 'Mes propres cartes') : p === 'notes' ? T('My notes', 'Mes notes') : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].full : TERMS[id] ? TERMS[id] : T('Medicine: years 1 and 2', 'Médecine : années 1 et 2')}`;
     if (SUB[id]?.notes) subjectPage(id); else if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id] || TERMS[id]) && id); else if (p === 'cards') cards((l || SUB[id] || TERMS[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own') ownPage(); else if (p === 'notes') id ? noteReader(id) : notesPage(); else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
   }
   addEventListener('hashchange', () => { $('#search').value = ''; route(); });
