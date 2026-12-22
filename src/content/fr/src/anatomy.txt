@@ -676,3 +676,1024 @@ $ Fundus à 24 semaines | donne 2–3 travers de doigt au-dessus de l'ombilic, p
 ! Un cancer de l'utérus près du ligament rond peut s'étendre : = Aux nœuds inguinaux superficiels | Aux nœuds axillaires | Aux nœuds poplités | Aux nœuds cœliaques = La lymphe suit le ligament à travers le canal inguinal.
 ! Un fundus plus haut que prévu à 20 semaines peut signifier : = Des jumeaux ou une erreur de dates | Un résultat normal à 12 semaines | Une vessie vide | Un engagement précoce = Un excès de liquide en est une autre cause.
 
+@ ex1t01 | I.1 Caractères généraux des séreuses et des cavités séreuses
+> Sujet d'examen I.1 : Caractères généraux des séreuses et des cavités séreuses (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 1
+# Les séreuses
+- Une mince membrane double : feuillet **pariétal** (tapisse la paroi) et feuillet **viscéral** (recouvre les organes), continus au niveau du pédicule de chaque organe ; une **cavité** virtuelle entre eux avec un film de liquide.
+- Structure : **mésothélium** (épithélium pavimenteux simple) sur une couche de tissu conjonctif.
+- Trois systèmes : **plèvre**, **péricarde**, **péritoine** (et la vaginale du testicule).
+# Innervation
+- Feuillet **pariétal** : nerfs somatiques : douleur vive et bien localisée (nerfs intercostaux, phrénique, thoraciques inférieurs).
+- Feuillet **viscéral** : nerfs autonomes : insensible à la coupure, douleur sourde mal localisée liée à la distension et à l'ischémie.
+# Fonctions
+- Permettent le glissement des organes ; absorbent et sécrètent du liquide (le péritoine a une grande surface, environ 2 m²) ; défense (omentum).
+# Intérêt clinique
+- **Épanchements** : épanchement pleural, épanchement péricardique (tamponnade), **ascite**.
+- Inflammation : pleurésie, péricardite (frottement), **péritonite** (défense, contracture).
+- Air : pneumothorax, pneumopéritoine (air sous le diaphragme après une perforation).
+- La **dialyse péritonéale** utilise le péritoine comme membrane ; adhérences après chirurgie.
+# En cours : le péritoine
+- La **troisième séreuse** du corps, mince comme la plèvre : **mésothélium** (une couche de cellules plates) sur une membrane basale et un peu de tissu conjonctif.
+- Il recouvre toute la cavité et forme des **replis** qui attachent les organes à la paroi ou entre eux : **ligaments, mésos, omentums**. Vaisseaux et nerfs cheminent entre leurs feuillets.
+- La cavité péritonéale est **close chez l'homme** et **ouverte par les trompes utérines chez la femme**.
+|! Type | Mobilité | Organes |
+| **Intrapéritonéal** | Élevée | Estomac, D1, jéjunum, iléon, côlon transverse et sigmoïde, rate, foie |
+| **Rétropéritonéal secondaire** | Faible | Côlon ascendant et descendant, D2–D4, la plus grande partie du pancréas |
+| **Rétropéritonéal primaire** | Nulle ou très faible | Reins, glandes surrénales, uretères, aorte, VCI |
+- **Accolement** : le péritoine viscéral d'un organe fusionne avec le péritoine pariétal postérieur (**fascia d'accolement de Toldt**). L'organe perd son méso et devient fixe.
+? Quel feuillet d'une séreuse donne une douleur vive et localisée ? = Le feuillet pariétal (nerfs somatiques).
+? Citez les trois principales cavités séreuses. = Les cavités pleurale, péricardique et péritonéale.
+? Qu'est-ce que l'accolement du péritoine ? = La fusion du péritoine viscéral avec le péritoine pariétal postérieur (fascia de Toldt) : l'organe perd son méso et devient fixe.
+? Pourquoi la cavité péritonéale est-elle « ouverte » chez la femme ? = Chaque trompe utérine s'y ouvre par son ostium abdominal.
+! Le liquide dans la cavité péritonéale s'appelle… = Ascite | Hydrocèle | Épanchement pleural | Tamponnade = On peut l'évacuer par paracentèse.
+! Quel organe est rétropéritonéal secondaire ? = Le côlon descendant | Le rein | Le côlon sigmoïde | La rate = Le rein est rétropéritonéal primaire ; le côlon sigmoïde et la rate sont intrapéritonéaux.
+
+@ ex1t02 | I.2 Développement des cavités séreuses ; cœlome intraembryonnaire et canaux péricardo-péritonéaux
+> Sujet d'examen I.2 : Développement des cavités séreuses ; cœlome intraembryonnaire et canaux péricardo-péritonéaux.
+= Sujets de l'examen final, liste I, sujet 2
+# Le cœlome intraembryonnaire
+- À la 3ᵉ semaine, des espaces apparaissent dans le **mésoderme latéral** et fusionnent en un **cœlome intraembryonnaire** en fer à cheval, qui le divise en feuillets **somatique (pariétal)** et **splanchnique (viscéral)**.
+- Avec la délimitation de l'embryon (4ᵉ semaine), le cœlome forme une grande cavité du thorax au pelvis ; le **mésoderme somatique** tapisse la paroi, le **mésoderme splanchnique** recouvre l'intestin.
+- Au début, il communique avec le **cœlome extraembryonnaire** à l'ombilic (plus tard le lieu de la hernie physiologique).
+# Les parties
+- La courbure du fer à cheval devant le cœur devient la **cavité péricardique** ; les branches deviennent la **cavité péritonéale**.
+- Les **canaux péricardo-péritonéaux** : deux passages étroits derrière le septum transversum, de chaque côté de l'intestin antérieur, reliant les cavités péricardique et péritonéale.
+# Devenir
+- Les bourgeons pulmonaires poussent dans les canaux péricardo-péritonéaux, qui deviennent les **cavités pleurales** ; elles sont fermées par les membranes pleuropéricardiques et pleuropéritonéales (sujet I.3).
+- **Septum transversum** : mésoderme entre la cavité péricardique et le pédicule vitellin ; donne le centre tendineux et le tissu conjonctif du foie.
+? Où se forme le cœlome intraembryonnaire ? = Dans le mésoderme latéral (3ᵉ semaine).
+? Que deviennent les canaux péricardo-péritonéaux ? = Les cavités pleurales.
+! Le septum transversum donne naissance… = Au centre tendineux du diaphragme | Aux piliers du diaphragme | À la membrane pleuropéricardique | Aux bourgeons pulmonaires = Il forme aussi le tissu conjonctif du foie.
+
+@ ex1t03 | I.3 Développement du diaphragme ; séparations pleuropéricardique et pleuropéritonéale
+> Sujet d'examen I.3 : Développement du diaphragme ; séparations pleuropéricardique et pleuropéritonéale.
+= Sujets de l'examen final, liste I, sujet 3
+# Les membranes pleuropéricardiques
+- Replis de la paroi latérale qui portent les **nerfs phréniques** et les **veines cardinales communes** ; ils croissent vers la ligne médiane et fusionnent avec le mésoderme en avant de l'œsophage (5ᵉ semaine).
+- Ils séparent la **cavité péricardique** des **cavités pleurales** et forment le **péricarde fibreux**.
+# Les membranes pleuropéritonéales
+- Replis qui ferment les canaux péricardo-péritonéaux du côté de la cavité péritonéale ; fusionnent avec le septum transversum et le méso de l'œsophage vers la **7ᵉ semaine**. La **droite** se ferme avant la gauche.
+# Le diaphragme : quatre origines
+|! Origine | Donne |
+| **Septum transversum** | Centre tendineux |
+| **Membranes pleuropéritonéales** | Petites parties postérolatérales |
+| **Méso dorsal de l'œsophage** | Partie médiane, les **piliers** |
+| **Muscle de la paroi** (des parois latérales) | Bordure musculaire périphérique |
+# Position et innervation
+- Le septum transversum naît au niveau des somites cervicaux (C3–C5), puis le diaphragme descend vers la région thoracolombaire : le **nerf phrénique (C3–C5)** est donc long.
+# Anomalies
+- **Hernie diaphragmatique congénitale (de Bochdalek)** : postérolatérale, habituellement **gauche** (le canal gauche se ferme plus tard) ; l'intestin dans le thorax cause une **hypoplasie pulmonaire**.
+- Hernie de Morgagni (parasternale), éventration (muscle mince).
+# D'après les livres : hernies diaphragmatiques
+- **Bochdalek** : postérolatérale, beaucoup plus souvent **gauche** (le foie protège la droite). L'intestin dans le thorax comprime le poumon : un nouveau-né qui ne peut pas respirer.
+- **Morgagni** : en avant, à côté du sternum ; plus rare et habituellement petite.
+- La **hernie hiatale** est habituellement acquise : l'estomac glisse par l'orifice œsophagien.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 80, 117</p>
+? Citez les quatre origines du diaphragme. = Septum transversum, membranes pleuropéritonéales, méso dorsal de l'œsophage, muscle de la paroi.
+? Pourquoi le nerf phrénique est-il si long ? = Le diaphragme naît au niveau de C3–C5 puis descend.
+? Où se situe une hernie de Bochdalek ? = À l'arrière et sur le côté du diaphragme, habituellement à gauche.
+! La hernie diaphragmatique congénitale est le plus souvent… = Postérolatérale gauche | Rétrosternale droite | À travers le hiatus œsophagien | À travers l'orifice de la veine cave = Le canal pleuropéritonéal gauche se ferme en dernier.
+! Un nouveau-né en détresse respiratoire a des anses intestinales dans l'hémithorax gauche. C'est une… = Hernie de Bochdalek | Hernie de Morgagni | Hernie hiatale | Hernie ombilicale = Le canal pleuropéritonéal gauche est resté ouvert.
+
+@ ex1t04 | I.4 Intestin primitif : développement, composants principaux ; intestin antérieur (proentéron) : limites, évolution et principaux dérivés
+> Sujet d'examen I.4 : Intestin primitif : développement, composants principaux ; intestin antérieur (proentéron) : limites, évolution et principaux dérivés.
+= Sujets de l'examen final, liste I, sujet 4
+# L'intestin primitif
+- Formé à la 4ᵉ semaine quand l'embryon se plie et incorpore la partie dorsale de la **vésicule vitelline** ; bordé par l'**endoderme** (épithélium et glandes), le reste vient du **mésoderme splanchnique** (muscle, tissu conjonctif, péritoine).
+- Fermé aux deux bouts par les **membranes oropharyngienne** et **cloacale**.
+|! Partie | Vascularisation artérielle | Dérivés |
+| **Intestin antérieur** (proentéron) | Tronc cœliaque | Pharynx, œsophage, estomac, duodénum jusqu'à la papille, foie, voies biliaires, pancréas, bourgeons respiratoires |
+| **Intestin moyen** (mésentéron) | Mésentérique supérieure | Duodénum sous la papille jusqu'aux deux tiers du côlon transverse |
+| **Intestin postérieur** (métentéron) | Mésentérique inférieure | Dernier tiers du côlon transverse jusqu'au canal anal supérieur, épithélium vésical |
+# Limites et évolution de l'intestin antérieur
+- De la membrane oropharyngienne à la **grande papille duodénale** (bourgeon hépatique).
+- **Intestin pharyngien** : pharynx, poches (thymus, parathyroïdes, amygdales), thyroïde.
+- **Intestin antérieur postpharyngien** : **diverticule respiratoire** (séparé par le **septum trachéo-œsophagien**), œsophage, estomac, duodénum supérieur, **foie**, **vésicule biliaire**, **pancréas**.
+- Mésos : méso ventral (petit omentum, ligament falciforme) et méso dorsal (grand omentum, ligaments gastrosplénique et splénorénal).
+# D'après les livres : sténose du pylore
+- Muscle pylorique épais, surtout chez les **garçons**, vers **6 semaines** : vomissements **en jet** **sans bile**, perte de poids, une masse **en olive**. Diagnostic par échographie.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 76–77</p>
+? Quelle est la vascularisation artérielle de l'intestin antérieur ? = Le tronc cœliaque.
+? Citez quatre dérivés de l'intestin antérieur sous le pharynx. = Œsophage, estomac, duodénum supérieur, foie, vésicule biliaire, pancréas, poumons.
+? Pourquoi les vomissements sont-ils sans bile dans la sténose du pylore ? = L'obstacle est au-dessus de l'abouchement du cholédoque.
+! L'épithélium du tube digestif vient… = De l'endoderme | De l'ectoderme | Du mésoderme splanchnique | De la crête neurale = Le muscle et le tissu conjonctif viennent du mésoderme splanchnique.
+
+@ ex1t05 | I.5 Intestin antérieur postpharyngien (proentéron) ; développement de l'œsophage et de l'estomac ; anomalies ; développement de la bourse omentale
+> Sujet d'examen I.5 : Intestin antérieur postpharyngien (proentéron) ; développement de l'œsophage et de l'estomac ; anomalies ; développement de la bourse omentale (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 5
+# L'œsophage
+- Vient de l'intestin antérieur juste sous le **diverticule respiratoire**, séparé par le **septum trachéo-œsophagien** ; il s'allonge avec la descente du cœur et des poumons.
+- La lumière est presque fermée par l'épithélium, puis se **reperméabilise**.
+- Musculeuse : tiers supérieur strié (arcs pharyngiens), tiers inférieur lisse (mésoderme splanchnique).
+- Anomalies : **atrésie de l'œsophage** avec **fistule trachéo-œsophagienne** (le plus souvent cul-de-sac supérieur borgne, œsophage inférieur relié à la trachée) : hydramnios, étouffement, inhalation ; sténose de l'œsophage ; œsophage court (hernie hiatale congénitale).
+# L'estomac
+- Un renflement fusiforme à la 4ᵉ semaine ; le bord dorsal croît plus vite (**grande courbure**).
+- Il tourne de **90° dans le sens horaire** autour d'un axe longitudinal (le côté gauche regarde en avant : le vague gauche devient antérieur), et autour d'un axe antéropostérieur (le pylore monte et va à droite).
+- Anomalie : **sténose hypertrophique du pylore** (vomissements en jet non bilieux à 3–6 semaines, masse en olive).
+# La bourse omentale
+- La rotation tire le **mésogastre dorsal** vers la gauche, créant un espace derrière l'estomac : la **bourse omentale** (arrière-cavité des épiploons).
+- Le mésogastre dorsal descend en un tablier à deux feuillets, le **grand omentum** (quatre feuillets), qui fusionne avec le mésocôlon transverse.
+- Le **foramen omental** (épiploïque) persiste comme son ouverture.
+# D'après les livres : atrésie de l'œsophage
+- **80–90 %** : le bout supérieur est borgne et la partie **inférieure** s'ouvre dans la trachée.
+- **5–10 %** : atrésie sans fistule : **pas d'air** dans l'intestin à la radiographie.
+- **5–8 %** : fistule en « H » sans atrésie : toux à chaque tétée.
+- **Indices** : excès de liquide amniotique, salive mousseuse, une sonde gastrique qui bute.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 121–122</p>
+? Comment l'estomac tourne-t-il ? = De 90° dans le sens horaire autour de son grand axe, et le pylore monte et va à droite.
+? Comment se forme la bourse omentale ? = Le mésogastre dorsal est tiré vers la gauche par la rotation de l'estomac, laissant un espace derrière lui.
+? Comment reconnaître sur une radiographie une atrésie de l'œsophage sans fistule inférieure ? = Il n'y a pas d'air dans l'estomac ni dans l'intestin.
+! Un nouveau-né qui s'étouffe à la première tétée, avec un hydramnios, a probablement… = Une atrésie de l'œsophage avec fistule trachéo-œsophagienne | Une sténose du pylore | Une atrésie duodénale | Un diverticule de Meckel = Le fœtus ne pouvait pas avaler le liquide amniotique.
+
+@ ex1t06 | I.6 Développement de la rate ; anomalies
+> Sujet d'examen I.6 : Développement de la rate ; anomalies (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 6
+# Développement
+- Le mésenchyme entre les deux feuillets du **mésogastre dorsal** se condense à la **5ᵉ semaine**.
+- Avec la rotation de l'estomac, elle passe à **gauche** ; la partie du mésogastre entre estomac et rate devient le **ligament gastrosplénique**, celle entre rate et rein le **ligament splénorénal**.
+- Lobulée chez le fœtus (des encoches persistent sur le bord supérieur).
+- Origine **mésodermique**, contrairement aux organes digestifs (endoderme) ; hématopoïétique chez le fœtus.
+# Anomalies
+- **Rates accessoires** (splénules, environ 10 %), habituellement près du hile ou dans le ligament gastrosplénique : peuvent causer une récidive après splénectomie.
+- **Asplénie** ou **polysplénie** (avec hétérotaxie et malformations cardiaques).
+- **Rate baladeuse** (ligaments longs) : torsion.
+# Intérêt clinique
+- Asplénie : infections à bactéries encapsulées ; une rate accessoire peut simuler une tumeur.
+? À partir de quel tissu la rate se développe-t-elle ? = Le mésenchyme du mésogastre dorsal (mésoderme).
+? Pourquoi la rate se retrouve-t-elle à gauche ? = Le mésogastre dorsal est emporté à gauche par la rotation de l'estomac.
+! Les rates accessoires se trouvent le plus souvent… = Près du hile splénique ou dans le ligament gastrosplénique | Dans le pelvis | Dans le foie | Dans le rein = On peut les trouver et les retirer lors de la splénectomie.
+
+@ ex1t07 | I.7 Développement du duodénum et du pancréas ; anomalies
+> Sujet d'examen I.7 : Développement du duodénum et du pancréas ; anomalies (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 7
+# Le duodénum
+- Vient de la fin de l'intestin antérieur et du début de l'intestin moyen (jonction juste sous la **grande papille**) : il reçoit donc à la fois le **tronc cœliaque** et l'artère **mésentérique supérieure**.
+- Tourne avec l'estomac en une **anse en C** vers la droite ; son méso fusionne avec la paroi postérieure : il devient **rétropéritonéal secondaire** (sauf le bulbe).
+- Aux 5ᵉ–6ᵉ semaines, sa lumière est comblée par des cellules, puis se **reperméabilise**.
+- Anomalies : **atrésie duodénale** (échec de la reperméabilisation ; vomissements bilieux, **signe de la double bulle** ; associée à la **trisomie 21**), sténose.
+# Le pancréas
+- **Bourgeon dorsal** (plus grand, dans le méso dorsal) et **bourgeon ventral** (près du cholédoque).
+- Avec la rotation du duodénum, le **bourgeon ventral passe en arrière** et fusionne avec le bourgeon dorsal (7ᵉ semaine).
+- Bourgeon ventral → **processus unciné** et bas de la **tête** ; bourgeon dorsal → reste de la tête, col, corps, queue.
+- Conduits : **conduit principal (de Wirsung)** = conduit ventral + conduit dorsal distal ; le conduit dorsal proximal persiste comme **conduit accessoire (de Santorini)**.
+- Les îlots apparaissent au 3ᵉ mois ; l'insuline dès le 5ᵉ mois.
+# Anomalies
+- **Pancréas annulaire** : le bourgeon ventral se divise et encercle le duodénum : obstruction.
+- **Pancreas divisum** : les conduits ne fusionnent pas (pancréatites).
+- Tissu pancréatique accessoire (estomac, diverticule de Meckel).
+# D'après les livres : atrésie duodénale
+- Radiographie : **« double bulle »** (air dans l'estomac et dans la première partie du duodénum), pas d'air au-delà.
+- Vomissements dès le premier jour, habituellement **bilieux**, car la plupart des obstacles sont sous la papille. Souvent associée à la **trisomie 21**.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 123</p>
+? Quel bourgeon pancréatique forme le processus unciné ? = Le bourgeon ventral.
+? Qu'est-ce que le signe de la double bulle ? = De l'air dans l'estomac et le duodénum dilaté sans air au-delà : atrésie duodénale.
+? Qu'est-ce que le signe de la « double bulle » ? = De l'air dans l'estomac et le duodénum proximal : atrésie duodénale.
+! Un anneau de tissu pancréatique autour du duodénum est… = Un pancréas annulaire | Un pancreas divisum | Un pancréas accessoire | Un diverticule de Meckel = Le bourgeon ventral bifide l'entoure.
+! Un nouveau-né vomit de la bile et la radiographie montre deux bulles d'air. Le diagnostic est… = Une atrésie duodénale | Une sténose du pylore | Un diverticule de Meckel | Une maladie de Hirschsprung = Estomac + première partie du duodénum.
+
+@ ex1t08 | I.8 Intestin moyen (mésentéron) : anse intestinale primitive : limites, évolution, dérivés, anomalies
+> Sujet d'examen I.8 : Intestin moyen (mésentéron) : anse intestinale primitive : limites, évolution, dérivés, anomalies (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 8
+# L'anse intestinale primitive
+- Limites : de juste sous la **grande papille** à la jonction des **deux tiers droits et du tiers gauche du côlon transverse**.
+- Anse en U dans le méso dorsal, avec l'**artère mésentérique supérieure** pour axe ; son sommet rejoint la vésicule vitelline par le **conduit vitellin**.
+- **Branche crâniale** → duodénum distal, **jéjunum**, la plus grande partie de l'**iléon**.
+- **Branche caudale** → bas de l'iléon, **cæcum** (bourgeon cæcal), **appendice**, côlon ascendant, deux tiers du côlon transverse.
+# Évolution
+- S'allonge vite, fait hernie dans le cordon ombilical (6ᵉ semaine), tourne de **270° dans le sens antihoraire**, revient (10ᵉ semaine) — voir le sujet I.9.
+- Le conduit vitellin disparaît normalement aux 7ᵉ–8ᵉ semaines.
+# Anomalies du conduit vitellin
+- **Diverticule de Meckel** (iléon, règle des 2 ; peut contenir de la muqueuse gastrique : saignement).
+- **Fistule vitelline** (méconium par l'ombilic), **kyste vitellin**, bride fibreuse (volvulus).
+# Intérêt clinique
+- La douleur des organes de l'intestin moyen est ressentie autour de l'**ombilic**.
+# D'après les livres : diverticule de Meckel
+- Reste du **conduit vitellin** sur le bord libre de l'**iléon**. Il peut contenir de la muqueuse gastrique et **saigner**, s'enflammer comme une appendicite, ou être le point de départ d'une **invagination**.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 79</p>
+? Quelles sont les limites de l'intestin moyen ? = De juste sous la grande papille aux deux tiers droits du côlon transverse.
+? Quel est l'axe de l'anse intestinale primitive ? = L'artère mésentérique supérieure.
+? De quel conduit vient le diverticule de Meckel ? = Du conduit vitellin (omphalo-entérique).
+! Un diverticule de Meckel est un reste… = Du conduit vitellin | De l'allantoïde | De l'ouraque | Du processus vaginal = Il se trouve sur l'iléon.
+
+@ ex1t09 | I.9 Intestin moyen (mésentéron) : hernie physiologique ; rotation de l'anse intestinale primitive ; anomalies
+> Sujet d'examen I.9 : Intestin moyen (mésentéron) : hernie physiologique ; rotation de l'anse intestinale primitive ; anomalies (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 9
+# La hernie physiologique
+- À la **6ᵉ semaine**, l'intestin grandit plus vite que l'abdomen (le foie et les reins prennent de la place) : l'anse entre dans le **cœlome extraembryonnaire** du cordon ombilical.
+- Elle revient à la **10ᵉ semaine** (abdomen plus grand, foie et reins relativement plus petits) : le jéjunum d'abord (à gauche), le cæcum en dernier (quadrant supérieur droit, puis descente vers la fosse iliaque droite).
+# La rotation
+- Au total **270° dans le sens antihoraire** (vu de face) autour de l'AMS : 90° pendant la hernie, 180° pendant le retour.
+- Le cæcum et le côlon finissent à droite et le côlon transverse croise devant le duodénum.
+- Les mésos du côlon ascendant et descendant fusionnent avec la paroi postérieure (rétropéritonéaux secondaires).
+# Anomalies
+- **Omphalocèle** : l'intestin ne revient pas ; recouvert par l'amnios, dans le cordon ombilical ; souvent avec d'autres malformations (trisomie).
+- **Laparoschisis** (gastroschisis) : défaut de la paroi abdominale à droite de l'ombilic ; intestin **non recouvert**.
+- **Malrotation** (seulement 90° : côlon à gauche, grêle à droite), **rotation inversée** (duodénum devant l'AMS), **rotation mixte** avec des **brides de Ladd** en travers du duodénum.
+- **Volvulus du grêle** (de l'intestin moyen) : le méso étroit se tord : vomissements bilieux chez un nouveau-né, ischémie : une urgence.
+- Cæcum sous-hépatique (appendice dans le quadrant supérieur droit).
+# D'après les livres : malrotation et volvulus
+- Si l'anse ne tourne pas complètement, le méso a une **racine étroite** et l'intestin peut se tordre autour de l'**artère mésentérique supérieure** : **volvulus**. Les vaisseaux sont comprimés et l'intestin meurt en quelques heures.
+- Des **vomissements bilieux** chez un nouveau-né sont une urgence chirurgicale jusqu'à preuve du contraire.
+- La radiographie simple peut paraître normale ; l'examen de choix est un **transit œso-gastro-duodénal** (opacification haute).
+- **Iléus méconial** : un méconium épais bloque l'iléon terminal ; plus de 90 % de ces bébés ont une **mucoviscidose**.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 123–124</p>
+? Quand la hernie physiologique revient-elle ? = À la 10ᵉ semaine.
+? Quelle est la rotation totale de l'intestin moyen ? = 270° dans le sens antihoraire autour de l'AMS.
+? Pourquoi la malrotation est-elle dangereuse ? = L'intestin peut se tordre autour de son méso étroit et perdre sa vascularisation.
+? Quelle maladie est à l'origine de la plupart des iléus méconiaux ? = La mucoviscidose.
+! Un défaut de la paroi abdominale avec des anses recouvertes d'amnios à l'ombilic est… = Une omphalocèle | Un laparoschisis | Une hernie ombilicale | Un diverticule de Meckel = Le laparoschisis n'a pas de recouvrement.
+! Chez un nouveau-né, des vomissements verts (bilieux) font d'abord éliminer… = Un volvulus sur malrotation | Une sténose du pylore | Un reflux | Une hernie ombilicale = La sténose du pylore donne des vomissements sans bile.
+
+@ ex1t10 | I.10 Intestin postérieur (métentéron) : limites, évolution, dérivés, anomalies
+> Sujet d'examen I.10 : Intestin postérieur (métentéron) : limites, évolution, dérivés, anomalies (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 10
+# Limites
+- Du **tiers gauche du côlon transverse** à la **partie supérieure du canal anal** (ligne pectinée) ; artère : **mésentérique inférieure**.
+# Dérivés
+- Côlon transverse distal, côlon descendant, sigmoïde, rectum, canal anal supérieur.
+- Le **cloaque** (extrémité endodermique) donne aussi l'épithélium de la vessie et de l'urètre (avec l'allantoïde).
+# Le cloaque
+- Le **septum urorectal** divise le cloaque (4ᵉ–7ᵉ semaine) en **sinus urogénital** (en avant) et **canal anorectal** (en arrière) ; l'extrémité du septum forme le **centre tendineux du périnée**.
+- La membrane cloacale se divise en **membrane urogénitale** et **membrane anale**, qui se rompt à la 8ᵉ semaine.
+- Canal anal supérieur : endoderme (artère mésentérique inférieure, nerfs viscéraux) ; inférieur : ectoderme du **proctodéum** (artère pudendale interne, nerf pudendal). La limite est la **ligne pectinée**.
+# Anomalies
+- **Maladie de Hirschsprung (mégacôlon congénital)** : pas de cellules ganglionnaires (la crête neurale n'a pas migré) dans un segment distal ; il reste contracté, le côlon au-dessus se dilate ; retard d'émission du méconium.
+- **Malformations anorectales** : imperforation anale, **fistules recto-urétrales**, rectovésicales ou **rectovaginales** (défaut du septum urorectal), sténose anale.
+# D'après les livres : maladie de Hirschsprung
+- **Pas de cellules ganglionnaires** dans la dernière partie de l'intestin : cette partie ne peut pas se relâcher, et l'intestin **normal** au-dessus devient énorme.
+- Le bébé n'émet pas de **méconium** dans les 24–48 premières heures.
+- Elle cause 10–20 % des occlusions intestinales du nouveau-né.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 125</p>
+? Qu'est-ce qui sépare le cloaque en deux parties ? = Le septum urorectal.
+? Quelle est la cause de la maladie de Hirschsprung ? = L'absence de cellules ganglionnaires dans le côlon distal car les cellules de la crête neurale n'ont pas migré.
+? Quelle partie de l'intestin est dilatée dans la maladie de Hirschsprung ? = L'intestin normal au-dessus de la partie sans cellules ganglionnaires.
+! L'extrémité du septum urorectal devient… = Le centre tendineux du périnée | La ligne pectinée | La membrane anale | Le trigone = Un soutien clé du périnée.
+! La maladie de Hirschsprung est causée par… = L'absence de cellules ganglionnaires dans la paroi intestinale | Un méso tordu | Un pylore épais | Un conduit vitellin ouvert = Les cellules de la crête neurale n'ont pas atteint la fin de l'intestin.
+
+@ ex1t11 | I.11 Développement du foie et des voies biliaires
+> Sujet d'examen I.11 : Développement du foie et des voies biliaires.
+= Sujets de l'examen final, liste I, sujet 11
+# Le foie
+- Le **diverticule hépatique** (bourgeon hépatique) naît de la fin de l'intestin antérieur aux **3ᵉ–4ᵉ semaines** ; il pousse dans le **septum transversum**.
+- Des **cordons hépatiques** d'endoderme (hépatocytes, épithélium des voies biliaires) se mêlent aux **veines vitellines et ombilicales**, qui forment les **sinusoïdes**.
+- Les cellules de Kupffer, les cellules hématopoïétiques et le tissu conjonctif viennent du **mésoderme** du septum transversum.
+- L'**hématopoïèse** est la fonction principale du foie fœtal (de la 6ᵉ semaine à la naissance ; le foie est volumineux : 10 % du poids du corps à 10 semaines) ; la bile dès la 12ᵉ semaine.
+- Le septum transversum entre le foie et la paroi ventrale devient le **ligament falciforme** ; entre le foie et l'intestin antérieur, le **petit omentum** ; en surface, il persiste comme l'**area nuda**.
+# Les voies biliaires
+- La connexion du bourgeon avec le duodénum se rétrécit en **cholédoque** ; une évagination ventrale forme la **vésicule biliaire** et le **conduit cystique**.
+- Le cholédoque passe derrière le duodénum avec sa rotation.
+# Anomalies
+- **Atrésie des voies biliaires** : conduits oblitérés : ictère néonatal, selles décolorées, urines foncées ; intervention de Kasai ou transplantation.
+- Vésicule double ou absente, conduits hépatiques accessoires (risque lors de la cholécystectomie), lobe de Riedel.
+# D'après les livres : atrésie des voies biliaires
+- Un **ictère** qui dure plus d'environ 2 semaines avec des **selles décolorées** et des urines foncées : penser à une **atrésie des voies biliaires** ; échographie sans tarder.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 127</p>
+? À partir de quelle structure le bourgeon hépatique pousse-t-il dans le septum transversum ? = Le diverticule hépatique de l'endoderme de l'intestin antérieur.
+? Qu'est-ce qui forme les sinusoïdes hépatiques ? = Les veines vitellines et ombilicales.
+? Quelles selles évoquent une atrésie des voies biliaires chez un bébé ictérique ? = Des selles décolorées (blanches).
+! Un ictère néonatal persistant avec des selles décolorées évoque… = Une atrésie des voies biliaires | Une atrésie duodénale | Une sténose du pylore | Un ictère physiologique = La bile ne peut pas atteindre l'intestin.
+
+@ ex1t12 | I.12 Développement de la circulation porte hépatique
+> Sujet d'examen I.12 : Développement de la circulation porte hépatique.
+= Sujets de l'examen final, liste I, sujet 12
+# Trois paires de veines chez l'embryon
+- Veines **vitellines** (vésicule vitelline, intestin), veines **ombilicales** (placenta), veines **cardinales** (corps).
+# Veines vitellines → système porte
+- Elles forment un réseau autour du duodénum et traversent le septum transversum jusqu'aux sinusoïdes du foie.
+- Anastomoses autour du duodénum : une partie des veines gauche et droite disparaît, laissant une seule **veine porte en S** qui s'enroule derrière le duodénum.
+- La **veine mésentérique supérieure** et la **veine splénique** se développent à partir des vaisseaux vitellins et s'y jettent.
+- Au-dessus du foie, la veine vitelline droite devient la **partie hépatique de la VCI** et les **veines hépatiques**.
+# Les veines ombilicales
+- La **veine ombilicale droite** et la partie crâniale de la gauche disparaissent.
+- La **veine ombilicale gauche** porte le sang oxygéné du placenta au foie ; le **conduit veineux** (ductus venosus) le dérive vers la VCI, en court-circuitant les sinusoïdes.
+- Après la naissance : veine ombilicale gauche → **ligament rond du foie** ; conduit veineux → **ligament veineux**.
+# Intérêt clinique
+- Chez le nouveau-né, on peut cathétériser la veine ombilicale.
+- Une veine porte préduodénale est une anomalie rare ; dans l'hypertension portale, les veines para-ombilicales peuvent se rouvrir (**tête de méduse**).
+# D'après les livres : la veine ombilicale
+- Un cathéter dans la **veine ombilicale** passe par le **conduit veineux** dans la veine cave inférieure : le trajet du sang fœtal.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 128</p>
+? Quelles veines embryonnaires forment la veine porte ? = Les veines vitellines.
+? Que devient la veine ombilicale gauche après la naissance ? = Le ligament rond du foie.
+? Quel vaisseau permet au sang ombilical de court-circuiter le foie ? = Le conduit veineux.
+! Le conduit veineux relie… = La veine ombilicale gauche à la VCI | La veine porte à la veine splénique | Le tronc pulmonaire à l'aorte | L'oreillette droite à l'oreillette gauche = Il court-circuite les sinusoïdes du foie.
+
+@ ex1t13 | I.13 Anastomoses porto-caves viscérales (shunts portosystémiques) : anastomose œsophagienne
+> Sujet d'examen I.13 : Anastomoses porto-caves viscérales (shunts portosystémiques) : anastomose œsophagienne (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 13
+# Anastomoses porto-caves : généralités
+- Lieux où les veines du système **porte** rencontrent celles du système **cave** (systémique).
+- Dans l'**hypertension portale** (cirrhose : pression au-dessus d'environ 10–12 mmHg), le sang est dérivé par elles vers le cœur : elles se dilatent en **varices**.
+# Anastomose œsophagienne (gastro-œsophagienne)
+- Côté porte : **veine gastrique gauche (coronaire stomachique)** et veines gastriques courtes.
+- Côté cave : **veines œsophagiennes** → **azygos** et hémi-azygos → **veine cave supérieure**.
+- Siège : sous-muqueuse du bas œsophage et du cardia.
+# Intérêt clinique
+- Les **varices œsophagiennes** saignent massivement (hématémèse), la complication la plus dangereuse de la cirrhose : ligature endoscopique, bêtabloquants, sonde à ballonnet (Sengstaken–Blakemore), TIPS (shunt entre veine porte et veine hépatique).
+? Quelles sont les deux veines qui se rejoignent à l'anastomose porto-cave œsophagienne ? = La gastrique gauche (porte) et les veines œsophagiennes qui se drainent vers l'azygos (cave).
+? Pourquoi les varices œsophagiennes saignent-elles si gravement ? = Ce sont des veines dilatées sous pression portale dans une sous-muqueuse mince.
+! Le côté cave de l'anastomose œsophagienne se draine dans… = La veine azygos | La veine mésentérique inférieure | La veine splénique | La veine rénale = Puis dans la veine cave supérieure.
+
+@ ex1t14 | I.14 Anastomoses porto-caves viscérales (shunts portosystémiques) : anastomose rectale, plexus veineux hémorroïdaires
+> Sujet d'examen I.14 : Anastomoses porto-caves viscérales (shunts portosystémiques) : anastomose rectale, plexus veineux hémorroïdaires (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 14
+# L'anastomose rectale
+- Côté porte : **veine rectale supérieure** → veine mésentérique inférieure.
+- Côté cave : veines **rectales moyennes** (iliaque interne) et **rectales inférieures** (pudendale interne → iliaque interne) → VCI.
+- Siège : le **plexus veineux rectal interne** dans la sous-muqueuse du canal anal et le plexus externe autour.
+# Les plexus hémorroïdaires
+- **Hémorroïdes internes** : **coussinets anaux** dilatés (plexus veineux interne, artérioveineux) au-dessus de la ligne pectinée ; recouvertes de muqueuse, **indolores**, saignent rouge vif ; stades I–IV selon le prolapsus.
+- **Hémorroïdes externes** : sous la ligne pectinée (plexus externe), recouvertes de peau, **douloureuses** quand elles thrombosent (nerf pudendal).
+# Intérêt clinique
+- Dans l'hypertension portale, des **varices anorectales** se forment ; elles diffèrent des hémorroïdes ordinaires (qui ne sont pas causées par l'hypertension portale).
+- Les hémorroïdes internes se ligaturent sans douleur car la zone a une innervation viscérale.
+# En cours : l'anastomose rectale
+- **Voie porte** : veine rectale supérieure → veine mésentérique inférieure → veine porte hépatique.
+- **Voie cave** : veines rectales moyennes → veine iliaque interne ; veines rectales inférieures → veine pudendale interne → veine iliaque interne → veine iliaque commune → VCI.
+- Les deux se rejoignent dans la paroi du rectum : **plexus hémorroïdaire interne** au-dessus de la ligne pectinée, plexus **externe** au-dessous.
+? Quelles veines se rejoignent à l'anastomose porto-cave rectale ? = La rectale supérieure (porte) avec les rectales moyennes et inférieures (caves).
+? Pourquoi les hémorroïdes internes sont-elles indolores ? = Elles sont au-dessus de la ligne pectinée, à innervation viscérale.
+? Par quelles veines le sang de la veine rectale inférieure atteint-il la VCI ? = Pudendale interne → iliaque interne → iliaque commune → VCI.
+! Les hémorroïdes externes sont… = Sous la ligne pectinée et douloureuses | Au-dessus de la ligne pectinée et indolores | Causées seulement par l'hypertension portale | Irriguées par l'artère rectale supérieure = Peau innervée par le nerf pudendal.
+
+@ ex1t15 | I.15 Anastomoses porto-caves pariétales (shunts portosystémiques) ; veines portes accessoires
+> Sujet d'examen I.15 : Anastomoses porto-caves pariétales (shunts portosystémiques) ; veines portes accessoires (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 15
+# Anastomoses porto-caves pariétales
+- **Para-ombilicales** : **veines para-ombilicales** le long du ligament rond (porte) avec les veines **épigastriques superficielles** et **thoraco-épigastriques** et les veines **épigastriques supérieures et inférieures** : **tête de méduse** autour de l'ombilic.
+- **Rétropéritonéales (veines de Retzius)** : veines du côlon ascendant et descendant, du duodénum, du pancréas avec les veines **lombaires**, rénales et gonadiques.
+- **Area nuda du foie** (Sappey) : petites veines du foie avec les veines **phréniques** et intercostales.
+- Aussi dans le ligament splénorénal (splénique avec rénale gauche) et par des adhérences après chirurgie.
+# Les veines portes accessoires
+- Petites veines qui entrent dans le foie hors du hile : **veines de Sappey** (dans le ligament falciforme), veines du lit vésiculaire, veines du petit omentum et des ligaments hépatiques.
+- Elles permettent à un peu de sang d'atteindre le foie même si la veine porte est bloquée, et expliquent des zones épargnées par la stéatose ou des modifications à côté de la vésicule.
+# Intérêt clinique
+- Tête de méduse : veines dilatées rayonnant à partir de l'ombilic (flux qui s'en éloigne) ; un signe d'hypertension portale.
+- Les shunts splénorénaux spontanés peuvent protéger des hémorragies variqueuses mais causent une encéphalopathie.
+? Qu'est-ce que la tête de méduse ? = Des veines para-ombilicales et pariétales dilatées rayonnant à partir de l'ombilic dans l'hypertension portale.
+? Citez une anastomose porto-cave rétropéritonéale. = Les veines de Retzius : veines coliques et duodénales avec les veines lombaires et rénales.
+! Les veines para-ombilicales cheminent dans… = Le ligament rond (ligament falciforme) | Le ligament gastrosplénique | Le ligament splénorénal | Le mésentère = Elles se rouvrent dans l'hypertension portale.
+
+@ ex1t16 | I.16 Anastomoses veineuses cavo-caves
+> Sujet d'examen I.16 : Anastomoses veineuses cavo-caves (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 16
+# Anastomoses cavo-caves
+- Liaisons entre les systèmes des veines caves **supérieure** et **inférieure** : elles portent le sang quand une veine cave est bloquée.
+# Principales voies
+- **Azygos–lombaire** : les veines **azygos** et **hémi-azygos** naissent des **veines lombaires ascendantes** (ou de la VCI / de la veine rénale gauche).
+- **Paroi abdominale antérieure** : **épigastrique supérieure** (thoracique interne → VCS) avec **épigastrique inférieure** (iliaque externe → VCI) ; **thoraco-épigastrique** (axillaire → VCS) avec **épigastrique superficielle** (fémorale → VCI).
+- **Plexus veineux vertébraux** (interne et externe, sans valvules) tout le long du rachis, reliant les veines intercostales, lombaires et sacrales.
+- Veine rénale gauche ↔ hémi-azygos ; veines phréniques inférieures et intercostales.
+# Intérêt clinique
+- **Obstruction de la VCI** (thrombose, tumeur) : veines dilatées sur la paroi abdominale avec un flux **ascendant** (de sous l'ombilic vers le thorax), contrairement à la tête de méduse (flux qui s'éloigne de l'ombilic).
+- Obstruction de la VCS : veines sur le thorax, flux descendant.
+- Le plexus vertébral propage les cancers (prostate, sein) au rachis.
+? Citez deux anastomoses cavo-caves. = Azygos–lombaire ascendante, épigastrique supérieure–inférieure, thoraco-épigastrique–épigastrique superficielle, plexus veineux vertébraux.
+? Comment distinguer sur la paroi abdominale une obstruction de la VCI d'une hypertension portale ? = Dans l'obstruction de la VCI, les veines se drainent vers le haut même sous l'ombilic.
+! La veine azygos relie la VCS aux… = Veines lombaires ascendantes | Veine rectale supérieure | Veine splénique | Seulement la veine gastrique gauche = Elle fait partie du réseau collatéral cavo-cave.
+
+@ ex1t17 | I.17 Microstructure générale de la paroi digestive ; système nerveux entérique
+> Sujet d'examen I.17 : Microstructure générale de la paroi digestive ; système nerveux entérique (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 17
+# La paroi du tube digestif (de l'œsophage à l'anus)
+|! Couche | Contenu |
+| **Muqueuse** | Épithélium, **chorion** (lamina propria : tissu conjonctif, glandes, tissu lymphoïde, MALT), **musculaire muqueuse** |
+| **Sous-muqueuse** | Tissu conjonctif dense, gros vaisseaux, **plexus sous-muqueux (de Meissner)**, glandes dans l'œsophage et le duodénum (Brunner) |
+| **Musculeuse** | Muscle lisse **circulaire** interne et **longitudinal** externe (trois couches dans l'estomac) ; **plexus myentérique (d'Auerbach)** entre elles |
+| **Séreuse / adventice** | Mésothélium (parties intrapéritonéales) ou tissu conjonctif (œsophage, parties rétropéritonéales) |
+- Épithélium : malpighien (pavimenteux stratifié) dans l'œsophage et le canal anal, cylindrique simple ailleurs ; villosités seulement dans l'intestin grêle.
+# Le système nerveux entérique
+- Environ 100 millions de neurones : le « deuxième cerveau » ; fonctionne seul, modulé par le système autonome.
+- **Plexus myentérique** : motricité (péristaltisme). **Plexus sous-muqueux** : sécrétion, débit sanguin, musculaire muqueuse.
+- Cellules interstitielles de Cajal : pacemakers (ondes lentes).
+- Issu de la **crête neurale** (vagale et sacrale).
+# Intérêt clinique
+- **Maladie de Hirschsprung** (côlon distal aganglionnaire), **achalasie** (perte des neurones myentériques du bas œsophage), maladie de Chagas.
+- La classification des cancers utilise les couches de la paroi (stade T).
+? Où se trouve le plexus myentérique (d'Auerbach) ? = Entre les couches circulaire et longitudinale de la musculeuse.
+? Que contrôle le plexus sous-muqueux ? = La sécrétion, le débit sanguin local et la musculaire muqueuse.
+! L'achalasie est due à la perte… = Des neurones myentériques du bas œsophage | Des cellules pariétales | Des glandes de Brunner | Des plaques de Peyer = Le sphincter ne peut pas se relâcher.
+
+@ ex1t18 | I.18 Microstructure du foie
+> Sujet d'examen I.18 : Microstructure du foie (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 18
+# Le lobule classique
+- Hexagonal, avec une **veine centrale** au milieu et des **triades portes** (espaces portes) aux angles : branche de la **veine porte**, de l'**artère hépatique**, **canal biliaire** (plus des lymphatiques), dans du tissu conjonctif.
+- Des **travées d'hépatocytes** (une ou deux cellules d'épaisseur) rayonnent depuis le centre ; entre elles, les **sinusoïdes** à endothélium fenêtré, les **cellules de Kupffer** (macrophages).
+- **Espace de Disse** entre le sinusoïde et les hépatocytes : microvillosités, **cellules stellaires (d'Ito)** qui stockent la vitamine A.
+- Les **canalicules biliaires** entre hépatocytes voisins portent la bile vers la triade porte (à contre-courant du sang) par les canaux de Hering.
+# Autres façons de voir l'unité
+- **Lobule portal** : triangulaire, centré sur une triade porte (sécrétion biliaire).
+- **Acinus hépatique (de Rappaport)** : en losange, entre deux veines centrales ; **zone 1** (périportale, la mieux oxygénée), **zone 2**, **zone 3** (centrolobulaire, la moins oxygénée).
+# Intérêt clinique
+- La **zone 3** est lésée en premier par l'ischémie et la toxicité du paracétamol ; la zone 1 par certains toxiques et l'hépatite virale.
+- **Cirrhose** : les cellules stellaires fabriquent du collagène → fibrose, nodules de régénération, hypertension portale.
+# En cours : le lobule hépatique au tableau
+- **Entrée** : les branches interlobulaires de la **veine porte** et de l'**artère hépatique propre** s'ouvrent dans les **sinusoïdes** ; le sang va vers la **veine centrale**.
+- **Sortie** : la bile coule dans l'**autre sens**, entre les hépatocytes → **cholangiole** → **canal biliaire interlobulaire**.
+- Les **macrophages de Kupffer** sont dans la paroi du sinusoïde ; l'**espace de Disse** est entre la paroi et les hépatocytes.
+- **Espace porte de Kiernan** : le point de rencontre des lobules, avec la triade enveloppée de tissu de la **capsule de Glisson**.
+|! Unité | Forme | Centre |
+| **Lobule classique** | Hexagone | Veine centrale |
+| **Lobule inversé (portal)** | Triangle entre trois veines centrales | Espace porte |
+| **Acinus hépatique** | Losange entre deux veines centrales et deux espaces portes | Vaisseaux terminaux |
+? Que contient une triade porte ? = Une branche de la veine porte, une de l'artère hépatique et un canal biliaire.
+? Quelle zone acinaire est la plus sensible à l'ischémie ? = La zone 3 (autour de la veine centrale).
+? Qu'y a-t-il au centre du lobule hépatique inversé (portal) ? = L'espace porte ; ses trois angles sont des veines centrales.
+? Où se trouve l'espace porte de Kiernan ? = Là où les lobules voisins se rejoignent ; il contient la triade porte.
+! Les cellules stellaires (d'Ito) stockent… = La vitamine A | Le fer | Le glycogène | Les sels biliaires = Activées, elles causent la fibrose.
+! Dans le lobule hépatique, la bile coule… = À contre-courant du sang, vers l'espace porte | Avec le sang, vers la veine centrale | Dans les sinusoïdes | Dans l'espace de Disse = Le sang va au centre, la bile à la périphérie.
+
+@ ex1t19 | I.19 Microstructure du pancréas
+> Sujet d'examen I.19 : Microstructure du pancréas (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 19
+# Pancréas exocrine (environ 98 %)
+- Lobules d'**acini séreux** : cellules pyramidales à base basophile et **grains de zymogène** à l'apex (enzymes : trypsinogène, amylase, lipase).
+- **Cellules centroacineuses** : le début du canal intercalaire à l'intérieur de l'acinus ; elles et les cellules canalaires sécrètent le **bicarbonate** (sécrétine).
+- Système de canaux : intercalaire → intralobulaire → interlobulaire → conduit principal. **Pas de canaux striés** (contrairement aux glandes salivaires).
+# Pancréas endocrine : îlots de Langerhans (1–2 %)
+|! Cellule | Hormone | Part |
+| **Bêta** | Insuline | Environ 70 % (centre) |
+| **Alpha** | Glucagon | Environ 20 % (périphérie) |
+| **Delta** | Somatostatine | 5–10 % |
+| PP (F) et epsilon | Polypeptide pancréatique, ghréline | Peu |
+- Plus d'îlots dans la **queue** ; riches capillaires fenêtrés.
+# Intérêt clinique
+- **Pancréatite aiguë** : les enzymes activées dans la glande la digèrent.
+- **Diabète de type 1** : perte auto-immune des cellules bêta ; tumeurs : insulinome.
+- Mucoviscidose : des sécrétions épaisses bouchent les canaux.
+? Quelles cellules pancréatiques sécrètent le bicarbonate ? = Les cellules centroacineuses et canalaires.
+? Quelle cellule des îlots fabrique l'insuline ? = La cellule bêta.
+! Où les îlots sont-ils les plus nombreux ? = Dans la queue du pancréas | Dans la tête | Dans le processus unciné | Dans le col = Important lors d'une pancréatectomie distale.
+
+@ ex1t20 | I.20 Microstructure de la rate
+> Sujet d'examen I.20 : Microstructure de la rate (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 20
+# La charpente
+- **Capsule** de tissu conjonctif dense avec un peu de muscle lisse, des **travées** dans l'organe ; les fibres réticulaires forment le réseau.
+# La pulpe blanche (lymphoïde)
+- **Gaine lymphoïde périartériolaire (PALS)** autour des artères centrales : **lymphocytes T**.
+- **Follicules lymphoïdes** (corpuscules de Malpighi) : **lymphocytes B**, centres germinatifs.
+- **Zone marginale** autour de la pulpe blanche : les antigènes y sont piégés, premier contact avec le sang.
+# La pulpe rouge
+- **Cordons spléniques (de Billroth)** : macrophages, cellules sanguines, cellules réticulaires.
+- **Sinus veineux** : cellules endothéliales avec des fentes, membrane basale incomplète (en cerceaux).
+- Les hématies âgées ou anormales ne peuvent pas passer et sont détruites (culling, pitting).
+# La circulation
+- Artère splénique → trabéculaires → **artères centrales** (pulpe blanche) → artérioles pénicillées → circulation **ouverte** (dans les cordons) ou **fermée** → sinus → veines trabéculaires → veine splénique.
+# Intérêt clinique
+- Élimine les hématies âgées et les bactéries encapsulées (opsonisées) ; après splénectomie, des **corps de Howell–Jolly** et des cellules cibles apparaissent et le risque de sepsis (pneumocoque) augmente.
+- Splénomégalie (hémolyse, hypertension portale, infection).
+? Qu'est-ce que la PALS ? = Une gaine de lymphocytes T autour des artères centrales dans la pulpe blanche.
+? Que sont les cordons spléniques ? = Des travées de pulpe rouge entre les sinus, riches en macrophages (cordons de Billroth).
+! Après splénectomie, quelles inclusions des hématies apparaissent ? = Les corps de Howell–Jolly | Seulement des corps de Heinz | Des corps d'Auer | Des cellules de Reed–Sternberg = Normalement, la rate les retire (pitting).
+
+@ ex1t21 | I.21 Microstructure du rein
+> Sujet d'examen I.21 : Microstructure du rein (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 21
+# Le néphron (environ 1 million par rein)
+- **Corpuscule rénal** : **glomérule** (capillaires fenêtrés) dans la **capsule de Bowman** (feuillet pariétal pavimenteux, feuillet viscéral de **podocytes** avec pédicelles et diaphragmes de fente). Barrière de filtration : endothélium, **membrane basale glomérulaire**, diaphragme de fente.
+- **Tubule proximal** : cellules cubiques avec une **bordure en brosse**, nombreuses mitochondries ; réabsorbe environ 65 % du filtrat.
+- **Anse de Henle** : branches fines (pavimenteuses), branche ascendante large (cubique, pompe Na-K-2Cl).
+- **Tubule distal** : pas de bordure en brosse ; la **macula densa** touche son propre glomérule.
+- **Tube collecteur** : cellules principales (ADH, aquaporines) et intercalaires (équilibre acido-basique).
+# L'appareil juxtaglomérulaire
+- **Cellules juxtaglomérulaires** (muscle lisse modifié de l'artériole afférente : **rénine**), **macula densa** (détecte le NaCl), **cellules mésangiales extraglomérulaires (de Lacis)**.
+# Néphrons corticaux et juxtamédullaires
+- Corticaux : anses courtes. Juxtamédullaires : anses longues au fond de la médullaire, **vasa recta** : concentrent l'urine.
+# Intérêt clinique
+- Glomérulonéphrite (barrière lésée : protéines et sang dans l'urine), syndrome néphrotique (podocytes), nécrose tubulaire aiguë (le tubule proximal est le plus vulnérable).
+# En cours : le néphron
+- Environ **1,3 million** de néphrons dans chaque rein ; après 40 ans, environ **1 % est perdu chaque année**.
+- **Ordre** : corpuscule rénal → tubule contourné proximal → anse de Henle → tubule contourné distal → tube collecteur → **conduit papillaire (de Bellini)** → petit calice.
+- **Pôle vasculaire** : les artérioles entrent et sortent, à côté du tubule distal. **Pôle urinaire** : le tubule proximal commence.
+|!  | Néphron cortical | Néphron juxtamédullaire |
+| **Anse de Henle** | Courte | Longue, au fond de la médullaire |
+| **Part** | 80 % ou plus | 15–20 % |
+| **Rôle** | Volume des urines | Dilution et concentration des urines |
+- Les **pyramides de Ferrein** (rayons médullaires) sont les petits « rayons de soleil » de médullaire dans le cortex. Les **vasa recta spuria** viennent de l'artériole efférente ; les **vasa recta vera** de l'artère arquée.
+# En cours : la formation de l'urine
+- **1. Ultrafiltration glomérulaire** : 125 ml/min (environ **180 L par jour** ; seulement 1,5 L deviennent de l'urine). Pression nette : 55 − 30 − 15 = **10 mmHg**. L'urine primitive est du plasma **sans protéines** : les fentes sont minuscules et la membrane est chargée négativement.
+- **2. Réabsorption tubulaire**, surtout dans le tubule proximal. Active : glucose, acides aminés, sodium, potassium, calcium. Passive : eau, urée, chlorure.
+- **3. Sécrétion tubulaire**, à partir des capillaires péritubulaires. Active : H⁺, acide urique, médicaments comme la pénicilline. Passive : ammoniac, urée.
+- **Urine définitive** : environ 95 % d'eau. **Pas de glucose** : s'il y en a, penser au diabète (glycémie au-dessus d'environ 180 mg/dl) ou à une maladie tubulaire.
+|! Hormone | Effet |
+| **ADH** | Réabsorption d'eau dans les tubes collecteurs : urine moins abondante, plus concentrée |
+| **Aldostérone** | Réabsorption de Na⁺ (l'eau suit), excrétion de K⁺ |
+| **Parathormone** | Réabsorption du calcium, excrétion du phosphate |
+- La **rénine** augmente quand la pression ou le volume baissent, avec l'activité sympathique (β1), ou avec moins de NaCl à la macula densa. Elle mène à l'angiotensine II et à l'aldostérone : la pression monte. Une pression élevée et le peptide natriurétique auriculaire l'arrêtent.
+% Urine primitive par jour | environ 180 L (125 ml/min)
+% Pression nette de filtration | environ 10 mmHg
+? Quelles cellules sécrètent la rénine ? = Les cellules juxtaglomérulaires de l'artériole afférente.
+? Quelles sont les trois couches de la barrière de filtration ? = L'endothélium fenêtré, la membrane basale glomérulaire et les diaphragmes de fente des podocytes.
+? Citez les trois étapes de la formation de l'urine. = Ultrafiltration glomérulaire, réabsorption tubulaire, sécrétion tubulaire.
+? Quels néphrons concentrent l'urine ? = Les néphrons juxtamédullaires, à longue anse de Henle (15–20 %).
+? Que sont les pyramides de Ferrein ? = Les rayons médullaires : petits prolongements de la médullaire dans le cortex.
+? D'où viennent les vasa recta spuria et vera ? = Spuria de l'artériole efférente, vera de l'artère arquée.
+! Le segment avec une bordure en brosse est… = Le tubule proximal | Le tubule distal | Le tube collecteur | L'anse fine de Henle = Les microvillosités augmentent la réabsorption.
+! Quelle substance ne doit PAS se trouver dans l'urine définitive normale ? = Le glucose | L'urée | La créatinine | Le chlorure = Il est entièrement réabsorbé dans le tubule proximal sauf si la glycémie est trop haute.
+! Quel signal augmente la libération de rénine ? = Moins de NaCl à la macula densa | Une pression artérielle élevée | Le peptide natriurétique auriculaire | Un volume sanguin élevé = Moins de sel ou une pression plus basse : le rein demande plus de pression.
+
+@ ex1t22 | I.22 Mésoderme intermédiaire : pronéphros et mésonéphros
+> Sujet d'examen I.22 : Mésoderme intermédiaire : pronéphros et mésonéphros.
+= Sujets de l'examen final, liste I, sujet 22
+# Le mésoderme intermédiaire
+- Entre le mésoderme paraxial et le mésoderme latéral ; forme la **crête urogénitale** avec le **cordon néphrogène** (urinaire) et la crête génitale.
+- Trois systèmes rénaux apparaissent l'un après l'autre, de la tête à la queue.
+# Le pronéphros
+- Dans la région **cervicale**, **4ᵉ semaine** ; quelques néphrotomes non fonctionnels ; disparaît complètement, mais son conduit se prolonge vers le bas.
+# Le mésonéphros
+- Dans la région thoracolombaire, **4ᵉ–8ᵉ semaine** ; **fonctionne brièvement** (tubules mésonéphriques avec glomérules).
+- Son **conduit mésonéphrique (de Wolff)** s'ouvre dans le cloaque.
+- Régresse ; chez l'**homme**, certains tubules deviennent les **cônes efférents** et le conduit devient l'**épididyme, le conduit déférent, la vésicule séminale, le conduit éjaculateur** ; chez la femme, seulement des vestiges (époophore, paroophore, **kyste du canal de Gartner**).
+- Le conduit mésonéphrique donne le **bourgeon urétéral** (sujet I.23).
+? Quel système rénal fonctionne un temps chez l'embryon puis disparaît ? = Le mésonéphros.
+? Que forme le conduit mésonéphrique chez l'homme ? = L'épididyme, le conduit déférent, la vésicule séminale et le conduit éjaculateur.
+! Le pronéphros se développe dans la… = Région cervicale | Région lombaire | Région sacrale | Pelvis = Il ne fonctionne jamais chez l'homme (l'espèce humaine).
+
+@ ex1t23 | I.23 Mésoderme intermédiaire : métanéphros, développement du rein définitif
+> Sujet d'examen I.23 : Mésoderme intermédiaire : métanéphros, développement du rein définitif.
+= Sujets de l'examen final, liste I, sujet 23
+# Le métanéphros (rein définitif), dès la 5ᵉ semaine
+- **Bourgeon urétéral** (issu du conduit mésonéphrique) : pousse dans le **blastème métanéphrogène** et se ramifie pour former le **système collecteur** : uretère, bassinet, grands et petits calices, **tubes collecteurs**.
+- **Blastème métanéphrogène** (mésenchyme, cordon néphrogène caudal) : coiffant chaque tube collecteur, il forme les **néphrons** : vésicule rénale → tubule en S → capsule de Bowman, tubule proximal, anse de Henle, tubule distal. Les capillaires glomérulaires y pénètrent.
+- Les deux parties s'induisent mutuellement (induction réciproque : GDNF, WT1) ; de nouveaux néphrons se forment jusque vers la 34ᵉ–36ᵉ semaine ; l'urine produite dès la **10ᵉ–12ᵉ semaine** forme le liquide amniotique.
+# L'ascension
+- Le rein naît dans le **pelvis** (sacral) et « monte » vers la région lombaire à mesure que le corps grandit au-dessous de lui, en tournant de 90° (le hile se tourne en dedans) ; il prend de nouvelles artères à chaque niveau : les anciennes peuvent persister comme **artères rénales accessoires**.
+- La lobulation fœtale disparaît après la naissance.
+? Quelle partie du rein vient du bourgeon urétéral ? = Le système collecteur : uretère, bassinet, calices, tubes collecteurs.
+? Que forme le blastème métanéphrogène ? = Les néphrons (de la capsule au tubule distal).
+! Les artères rénales accessoires s'expliquent par… = L'ascension du rein depuis le pelvis | La rotation de l'intestin | La fusion des bourgeons pancréatiques | La descente du testicule = Les artères inférieures régressent normalement.
+
+@ ex1t24 | I.24 Stade indifférencié (ambisexuel) du développement des voies urinaires et génitales (conduits)
+> Sujet d'examen I.24 : Stade indifférencié (ambisexuel) du développement des voies urinaires et génitales (conduits).
+= Sujets de l'examen final, liste I, sujet 24
+# Stade indifférencié (ambisexuel) des conduits
+- Jusque vers la **7ᵉ semaine**, les deux sexes ont **deux paires de conduits** :
+|! Conduit | Origine | S'ouvre dans |
+| **Mésonéphrique (de Wolff)** | Mésonéphros | Cloaque / sinus urogénital |
+| **Paramésonéphrique (de Müller)** | Invagination de l'épithélium cœlomique, en dehors du conduit mésonéphrique | En haut dans le cœlome ; en bas, ils croisent vers la ligne médiane et **fusionnent** en canal utérovaginal au tubercule sinusal |
+- Les voies urinaires et génitales partagent le conduit mésonéphrique : le lien **urogénital** (le bourgeon urétéral en naît).
+# Quel conduit persiste
+- **Homme** : la testostérone (cellules de Leydig) maintient le conduit mésonéphrique ; l'**hormone antimüllérienne** (cellules de Sertoli) fait régresser le conduit paramésonéphrique (vestiges : hydatide sessile du testicule, utricule prostatique).
+- **Femme** : pas de testostérone : le conduit mésonéphrique régresse ; pas d'AMH : les conduits paramésonéphriques forment les trompes, l'utérus, le haut du vagin.
+# Intérêt clinique
+- **Syndrome de persistance des canaux de Müller** : AMH absente chez un garçon (utérus et trompes présents).
+- **Insensibilité aux androgènes** : gonades masculines, aspect extérieur féminin, pas d'utérus.
+? Qu'est-ce qui fait régresser les conduits paramésonéphriques chez l'homme ? = L'hormone antimüllérienne des cellules de Sertoli.
+? Jusqu'à quand les conduits génitaux sont-ils indifférenciés ? = Jusque vers la 7ᵉ semaine.
+! Sans testostérone, le conduit mésonéphrique… = Régresse | Devient l'utérus | Devient l'ovaire | Forme la trompe utérine = Chez la femme, il ne reste que des vestiges.
+
+@ ex1t25 | I.25 Évolution du cloaque et du sinus urogénital
+> Sujet d'examen I.25 : Évolution du cloaque et du sinus urogénital (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 25
+# La division du cloaque
+- Le **septum urorectal** sépare le **sinus urogénital** (en avant) du **canal anorectal** (en arrière), 4ᵉ–7ᵉ semaine.
+# Le sinus urogénital (trois parties)
+- **Partie supérieure (vésicale)** : la **vessie**, en continuité avec l'**allantoïde** (→ **ouraque** → ligament ombilical médian).
+- **Partie pelvienne** : l'**urètre prostatique et membraneux** chez l'homme ; tout l'**urètre féminin**.
+- **Partie phallique** : l'urètre spongieux (homme) ou le vestibule (femme) ; croît vers le tubercule génital.
+# Le trigone
+- Les extrémités inférieures des conduits mésonéphriques sont absorbées dans la paroi vésicale : les **uretères** s'ouvrent séparément ; les conduits descendent vers l'urètre prostatique. Le trigone, d'abord mésodermique, est ensuite recouvert d'endoderme.
+# Les glandes
+- Bourgeons endodermiques de l'urètre : **prostate**, glandes bulbo-urétrales (homme) ; glandes urétrales, para-urétrales et grandes glandes vestibulaires (femme).
+# Anomalies
+- **Fistule de l'ouraque** (urine par l'ombilic), **kyste de l'ouraque**, **sinus de l'ouraque**.
+- **Exstrophie vésicale** (défaut de la paroi antérieure, vessie ouverte sur l'abdomen).
+- Fistules recto-urétrales et rectovésicales (septum urorectal).
+? Que forme la partie supérieure du sinus urogénital ? = La vessie.
+? Qu'est-ce que l'ouraque ? = Le reste de l'allantoïde, le ligament ombilical médian.
+! Une fuite d'urine par l'ombilic d'un nouveau-né évoque… = Un ouraque perméable | Un diverticule de Meckel | Une omphalocèle | Une exstrophie vésicale = L'allantoïde est restée ouverte.
+
+@ ex1t26 | I.26 Anomalies du développement de l'appareil urinaire
+> Sujet d'examen I.26 : Anomalies du développement de l'appareil urinaire (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 26
+# Le rein
+- **Agénésie rénale** : pas de bourgeon urétéral. Bilatérale : **séquence de Potter** (oligoamnios, hypoplasie pulmonaire, visage aplati, déformations des membres), incompatible avec la vie.
+- **Rein multikystique dysplasique** et **polykystose rénale** (autosomique récessive chez le nourrisson, dominante chez l'adulte).
+- **Rein pelvien** (ascension manquée), **rein en fer à cheval** (pôles inférieurs fusionnés et bloqués sous l'**artère mésentérique inférieure** ; sujet aux calculs et aux infections), ectopie croisée.
+- **Artères rénales accessoires** (les artères polaires peuvent comprimer l'uretère : hydronéphrose).
+# L'uretère
+- **Uretère double** (division précoce du bourgeon) ou **bifide** ; uretère ectopique (s'ouvre dans l'urètre ou le vagin : fuites permanentes chez la fille) ; **urétérocèle** ; **syndrome de la jonction pyélo-urétérale** ; **reflux vésico-urétéral**.
+# Vessie et urètre
+- Exstrophie vésicale, anomalies de l'ouraque (sujet I.25).
+- **Valves de l'urètre postérieur** (garçons) : obstruent l'urètre, la vessie et les reins se dilatent.
+- **Hypospadias** / épispadias (sujet I.31).
+# Intérêt clinique
+- Beaucoup sont découvertes à l'échographie prénatale (oligoamnios, hydronéphrose).
+# D'après les livres : masses du nouveau-né
+- La plupart des masses palpées dans l'abdomen d'un nouveau-né viennent de l'**appareil urinaire** (hydronéphrose, rein multikystique). Premier examen : **échographie**.
+- Si un rein manque ou est détruit, l'autre **grossit**.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 76, 127</p>
+? Qu'est-ce qui retient un rein en fer à cheval en bas ? = L'artère mésentérique inférieure accroche les pôles inférieurs fusionnés.
+? Qu'est-ce que la séquence de Potter ? = Une agénésie rénale bilatérale causant oligoamnios, hypoplasie pulmonaire, faciès typique et déformations des membres.
+? De quel appareil viennent la plupart des masses abdominales du nouveau-né ? = De l'appareil urinaire.
+! Des fuites permanentes chez une fille qui urine aussi normalement évoquent… = Un uretère ectopique s'ouvrant sous le sphincter | Des valves de l'urètre postérieur | Un rein en fer à cheval | Un kyste de l'ouraque = Il s'ouvre dans l'urètre ou le vagin.
+
+@ ex1t27 | I.27 Projection superficielle des viscères abdominaux
+> Sujet d'examen I.27 : Projection superficielle des viscères abdominaux (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 27
+# Projection des organes abdominaux
+|! Organe | Projection |
+| **Foie** | Bord supérieur de la 5ᵉ côte droite au 5ᵉ espace intercostal gauche ; bord inférieur le long du rebord costal droit, croisant l'épigastre |
+| **Fundus de la vésicule** | 9ᵉ cartilage costal droit au bord latéral du muscle droit |
+| **Estomac** | Cardia : 7ᵉ cartilage costal gauche (T11) ; pylore sur le plan transpylorique (L1) à droite de la ligne médiane |
+| **Rate** | 9ᵉ–11ᵉ côtes gauches, grand axe le long de la 10ᵉ, en arrière de la ligne axillaire moyenne |
+| **Pancréas** | Le long du plan transpylorique (L1–L2), tête à droite, queue jusqu'au hile splénique |
+| **Reins** | T12–L3 ; hiles à L1 (plan transpylorique), à 5 cm de la ligne médiane |
+| **Angle duodénojéjunal** | À gauche de L2 |
+| **Base de l'appendice** | Point de McBurney |
+| **Bifurcation aortique** | L4, juste à gauche de l'ombilic (plan supracrêtal) |
+# Intérêt clinique
+- Sert à l'examen (palpation, percussion), au placement des incisions, des aiguilles (biopsie, paracentèse), à la lecture de l'imagerie.
+- Les projections changent avec la respiration, la posture et la morphologie.
+? Où se projette le fundus de la vésicule biliaire ? = Au 9ᵉ cartilage costal droit, là où le bord latéral du muscle droit croise le rebord costal.
+? À quel niveau l'aorte se divise-t-elle ? = L4, un peu à gauche de l'ombilic.
+! Les hiles rénaux sont sur le… = Plan transpylorique (L1) | Plan subcostal | Plan intertuberculaire | Plan supracrêtal = À environ 5 cm de la ligne médiane.
+
+@ ex1t28 | I.28 Points douloureux abdominaux (zones douloureuses)
+> Sujet d'examen I.28 : Points douloureux abdominaux (zones douloureuses).
+= Sujets de l'examen final, liste I, sujet 28
+# Pourquoi des points douloureux
+- La douleur viscérale est d'abord ressentie sur la ligne médiane de son segment embryonnaire (intestin antérieur : épigastre ; intestin moyen : ombilic ; intestin postérieur : hypogastre), puis en regard de l'organe quand le **péritoine pariétal** est irrité.
+# Points classiques
+|! Point | Où | Organe |
+| **Point épigastrique** | À mi-chemin entre l'appendice xiphoïde et l'ombilic | Estomac, duodénum (ulcère) |
+| **Point cystique (de Murphy)** | Rebord costal droit au bord latéral du muscle droit | Vésicule biliaire |
+| **Zone cholédocopancréatique (de Chauffard)** | Quadrant supérieur droit entre la ligne médiane et la bissectrice de l'angle au-dessus de l'ombilic | Cholédoque, tête du pancréas |
+| **Point de Desjardins** | À 5–7 cm de l'ombilic sur la ligne vers l'aisselle droite | Tête du pancréas |
+| **Point de Mayo-Robson** | Angle costovertébral gauche | Queue du pancréas |
+| **Point solaire** | À mi-chemin entre l'appendice xiphoïde et l'ombilic, en profondeur | Plexus cœliaque |
+| **Point de McBurney** | Voir le sujet II.23 | Appendice |
+| **Points urétéraux** | Voir le sujet III.11 | Uretère |
+# Intérêt clinique
+- Douleur + contracture + douleur à la décompression (Blumberg) évoquent une péritonite.
+- Douleur projetée : vésicule vers l'épaule droite ; pancréas vers le dos ; rein vers l'aine.
+# D'après les livres : où les organes font mal
+|! Organe | Segments (environ) | Ressentie dans |
+| **Diaphragme** | C3–C5 | Pointe de l'épaule |
+| **Estomac** | T6–T10 | Épigastre |
+| **Foie, vésicule biliaire** | T7–T10 | Haut de l'abdomen à droite, omoplate droite |
+| **Pancréas** | T6–T10 | Épigastre, transfixiante vers le dos |
+| **Intestin grêle** | T7–T10 | Autour de l'ombilic |
+| **Appendice** | T10–T11 | Ombilic, puis fosse iliaque droite |
+| **Rein** | T10–L1 | Fosse lombaire |
+| **Uretère** | T11–L2 | De la fosse lombaire à l'aine |
+| **Testicule, ovaire** | T10–T11 | Autour de l'ombilic, aine |
+- **Pourquoi elle se déplace** : d'abord c'est l'**organe** qui fait mal (sourde, médiane, mal localisée), puis le **péritoine pariétal** (vive, juste en regard de l'organe).
+< <p class="src">Pour en savoir plus : <i>Screening Notes (Rehabilitation Specialist)</i>, p. 11, 16 ; <i>Pain Medicine: Just the Facts</i>, p. 141</p>
+? Où se trouve le point de Mayo-Robson ? = Dans l'angle costovertébral gauche : queue du pancréas.
+? Où la douleur des organes de l'intestin antérieur est-elle d'abord ressentie ? = Dans l'épigastre.
+? Pourquoi la douleur de l'appendicite commence-t-elle à l'ombilic ? = Les fibres douloureuses de l'appendice entrent à T10, le segment de l'ombilic.
+? Pourquoi la douleur passe-t-elle ensuite dans la fosse iliaque droite ? = Le péritoine pariétal en regard de l'appendice devient irrité.
+! Une sensibilité au rebord costal droit, au bord latéral du muscle droit, oriente vers… = La vésicule biliaire | L'appendice | Le rein gauche | Le côlon sigmoïde = Point de Murphy.
+! Une douleur transfixiante vers le dos, soulagée par la position penchée en avant, évoque… = Une pancréatite | Une appendicite | Une cystite | Une hépatite = Le pancréas repose sur la paroi abdominale postérieure.
+
+@ ex1t29 | I.29 Stade indifférencié (ambisexuel) du développement des gonades
+> Sujet d'examen I.29 : Stade indifférencié (ambisexuel) du développement des gonades.
+= Sujets de l'examen final, liste I, sujet 29
+# La gonade indifférenciée
+- **Crêtes gonadiques (génitales)** : épaississement de l'épithélium cœlomique et du mésenchyme en dedans du mésonéphros (5ᵉ semaine).
+- Les **cellules germinales primordiales** se forment dans la paroi de la **vésicule vitelline** près de l'allantoïde (endoderme), migrent le long du **mésentère dorsal de l'intestin postérieur** et atteignent les crêtes à la **6ᵉ semaine** ; sans elles, la gonade ne se forme pas.
+- Les **cordons sexuels primitifs** poussent de l'épithélium dans le mésenchyme et entourent les cellules germinales.
+- Jusqu'à la **7ᵉ semaine**, la gonade a le même aspect dans les deux sexes (indifférenciée).
+# Ce qui décide du sexe
+- **Gène SRY** sur le chromosome Y → facteur de détermination testiculaire → testicule ; sans lui, l'ovaire se développe (WNT4, FOXL2, DAX1).
+# Intérêt clinique
+- Des cellules germinales égarées pendant la migration peuvent former des **tératomes** (sacrococcygiens, médiastinaux).
+- Dysgénésie gonadique (Turner 45,X : ovaires en bandelettes).
+? Où se forment les cellules germinales primordiales ? = Dans la paroi de la vésicule vitelline près de l'allantoïde.
+? Quel gène fait de la gonade indifférenciée un testicule ? = SRY, sur le chromosome Y.
+! Les cellules germinales primordiales migrent vers la crête gonadique le long… = Du mésentère dorsal de l'intestin postérieur | Du cordon ombilical | Du mésentère ventral | Du tube neural = Elles arrivent à la 6ᵉ semaine.
+
+@ ex1t30 | I.30 Développement du testicule
+> Sujet d'examen I.30 : Développement du testicule.
+= Sujets de l'examen final, liste I, sujet 30
+# Le testicule
+- Avec SRY, les cordons sexuels primitifs s'enfoncent dans la médullaire en **cordons testiculaires (médullaires)**, qui forment les **tubes séminifères** (cellules de Sertoli + spermatogonies), les **tubes droits** et le **rete testis**.
+- Une épaisse **albuginée** sépare les cordons de l'épithélium de surface (typique du testicule).
+- **Cellules de Sertoli** : **hormone antimüllérienne** (dès la semaine 8). **Cellules de Leydig** (mésenchyme) : **testostérone** (semaine 8, stimulées par l'hCG placentaire).
+- Le rete testis rejoint les **tubules mésonéphriques** (cônes efférents).
+- Les cordons restent pleins jusqu'à la puberté (lumière et spermatogenèse ensuite).
+# Effets hormonaux
+- Testostérone : conduit mésonéphrique → voies génitales internes.
+- **Dihydrotestostérone** (5-alpha-réductase) : **organes génitaux externes** et prostate.
+# Intérêt clinique
+- Déficit en 5-alpha-réductase : organes génitaux ambigus à la naissance, virilisation à la puberté.
+? Quelles cellules du testicule fœtal produisent la testostérone ? = Les cellules de Leydig.
+? Quelle hormone forme les organes génitaux externes masculins ? = La dihydrotestostérone.
+! Le caractère qui identifie d'abord un testicule en développement est… = L'albuginée | Les cordons corticaux | Les follicules primordiaux | L'épithélium germinatif = Elle isole les cordons de la surface.
+
+@ ex1t31 | I.31 Développement des voies génitales masculines et de la prostate ; anomalies
+> Sujet d'examen I.31 : Développement des voies génitales masculines et de la prostate ; anomalies (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 31
+# Les voies génitales masculines
+- Sous l'effet de la **testostérone** : conduit mésonéphrique → **épididyme** (partie haute), **conduit déférent**, **vésicule séminale** (bourgeon), **conduit éjaculateur** ; certains tubules mésonéphriques → **cônes efférents**.
+- Vestiges : **appendice de l'épididyme** (mésonéphrique), **paradidyme** ; le conduit paramésonéphrique laisse l'**appendice du testicule** (hydatide sessile) et l'**utricule prostatique**.
+# La prostate
+- Des bourgeons endodermiques de l'**urètre prostatique** (sinus urogénital) poussent dans le mésenchyme (10ᵉ–12ᵉ semaine), stimulés par la **DHT** ; le mésenchyme donne le stroma et le muscle lisse. **Glandes bulbo-urétrales** à partir de l'urètre spongieux.
+# Organes génitaux externes
+- **Tubercule génital** → gland et pénis ; les **replis urétraux (urogénitaux)** fusionnent sur la ligne médiane → urètre spongieux ; les **bourrelets génitaux (labioscrotaux)** fusionnent → **scrotum**.
+# Anomalies
+- **Hypospadias** (1 garçon sur 300) : les replis urétraux ne fusionnent pas ; l'orifice est sur la face **ventrale** (du gland au périnée), avec une coudure (chordée).
+- **Épispadias** : orifice sur la face dorsale, souvent avec une exstrophie vésicale.
+- Absence congénitale du conduit déférent (mucoviscidose : infertilité).
+- **Micropénis**, scrotum bifide.
+? Quel échec cause l'hypospadias ? = Les replis urétraux ne fusionnent pas complètement.
+? À partir de quel tissu la prostate se développe-t-elle ? = Des bourgeons endodermiques de l'urètre prostatique (sinus urogénital).
+! L'absence congénitale des deux conduits déférents est associée à… = La mucoviscidose | La trisomie 21 | Le syndrome de Turner | La maladie de Hirschsprung = Mutations de CFTR.
+
+@ ex1t32 | I.32 Développement de l'ovaire
+> Sujet d'examen I.32 : Développement de l'ovaire.
+= Sujets de l'examen final, liste I, sujet 32
+# L'ovaire
+- Sans SRY, les cordons sexuels primitifs se fragmentent et disparaissent de la médullaire (leur vestige : rete ovarii) ; la médullaire devient un stroma vasculaire.
+- L'épithélium de surface produit des **cordons corticaux** (cordons sexuels secondaires) à la 7ᵉ semaine ; au 4ᵉ mois, ils se divisent en amas autour de chaque ovogonie : les **cellules folliculaires**.
+- Les **ovogonies** se multiplient par mitose (environ 7 millions au 5ᵉ mois), beaucoup meurent ; celles qui restent entrent en **méiose I** et s'arrêtent en **prophase (diplotène)** comme **ovocytes primaires**, chacun entouré de cellules folliculaires aplaties : les **follicules primordiaux**.
+- À la naissance environ 1–2 millions ; à la puberté environ 400 000 ; seulement environ 400 ovulent.
+- **Pas d'albuginée** au début (une mince se forme plus tard).
+# Environnement hormonal féminin
+- Les organes génitaux externes féminins se développent sans androgènes (les œstrogènes placentaires et maternels aident).
+# Intérêt clinique
+- **Syndrome de Turner (45,X)** : les ovocytes meurent tôt : ovaires en bandelettes, aménorrhée primaire, infertilité.
+- Tumeurs germinales, kystes ovariens.
+? À quel stade les ovocytes s'arrêtent-ils avant la naissance ? = À la prophase (diplotène) de la méiose I.
+? Que deviennent les cordons sexuels primitifs chez la femme ? = Ils dégénèrent dans la médullaire ; les cordons corticaux forment les follicules.
+! Combien d'ovocytes environ sont présents à la naissance ? = 1–2 millions | 400 | 7 millions | 40 000 = Le pic d'environ 7 millions est au 5ᵉ mois.
+
+@ ex1t33 | I.33 Développement des voies génitales féminines ; anomalies
+> Sujet d'examen I.33 : Développement des voies génitales féminines ; anomalies (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 33
+# Les voies génitales féminines
+- Sans AMH, les **conduits paramésonéphriques (de Müller)** se développent :
+- **Parties crâniales non fusionnées** → **trompes utérines** (s'ouvrent dans le cœlome : infundibulum).
+- **Parties caudales fusionnées** → **canal utérovaginal** → **utérus** et col (la cloison entre elles disparaît), peut-être le haut du vagin.
+- **Vagin** : le canal utérovaginal touche le sinus urogénital au **tubercule sinusal** ; les **bulbes sinovaginaux** forment la **plaque vaginale**, qui se creuse (5ᵉ mois). L'**hymen** est la membrane qui reste entre vagin et sinus. Haut du vagin : mésoderme paramésonéphrique (conception classique) ; bas : endoderme du sinus.
+- Les conduits fusionnés portent un repli de péritoine : le **ligament large** (les culs-de-sac recto-utérin et vésico-utérin se forment de part et d'autre).
+- Vestiges mésonéphriques : **époophore**, **paroophore**, **canal de Gartner** (kyste sur le côté du vagin).
+# Anomalies (défaut de fusion ou de résorption)
+- **Utérus didelphe** (deux utérus, deux cols, vagin double), **utérus bicorne** (deux cornes), **utérus cloisonné** (cloison non résorbée ; fausses couches), **utérus unicorne**.
+- **Agénésie müllérienne (MRKH)** : utérus et haut du vagin absents, ovaires normaux.
+- **Atrésie vaginale**, **imperforation de l'hymen** (hématocolpos à la puberté : douleur cyclique, pas de règles).
+# Intérêt clinique
+- Fausses couches à répétition, accouchement prématuré, anomalies rénales associées (les conduits se développent ensemble).
+? Qu'est-ce qui forme l'utérus ? = Les parties caudales fusionnées des conduits paramésonéphriques.
+? Qu'est-ce qu'un utérus cloisonné ? = La cloison entre les conduits fusionnés n'a pas été résorbée.
+! Une douleur pelvienne cyclique sans règles chez une adolescente avec une membrane bombante évoque… = Une imperforation de l'hymen | Un utérus bicorne | Un syndrome de Turner | Une torsion d'ovaire = Le sang s'accumule dans le vagin.
+
+@ ex1t34 | I.34 La descente des gonades
+> Sujet d'examen I.34 : La descente des gonades (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 34
+# La descente du testicule
+- **Gubernaculum** : une bande de mésenchyme du pôle inférieur de la gonade aux **bourrelets labioscrotaux**.
+- Le **processus vaginal** (péritoine) s'évagine à travers la paroi abdominale, entraînant ses couches : le **canal inguinal**.
+- Étapes : **transabdominale** (jusqu'à l'anneau profond au 3ᵉ mois, l'abdomen grandit) → **inguinoscrotale** (à travers le canal aux **7ᵉ–8ᵉ mois**, dans le scrotum à la naissance) : aidée par les **androgènes**, le raccourcissement du gubernaculum et la pression abdominale.
+- Le processus vaginal se ferme, laissant la **vaginale** autour du testicule.
+- Le testicule garde ses vaisseaux abdominaux (artère testiculaire de l'aorte) et son drainage lymphatique (nœuds latéro-aortiques).
+# L'ovaire
+- Ne descend que dans le pelvis ; le gubernaculum s'attache à l'utérus et devient le **ligament propre de l'ovaire** et le **ligament rond** ; le processus vaginal (canal de Nuck) se ferme habituellement.
+# Anomalies
+- **Cryptorchidie** (testicule non descendu ; environ 3 % à terme, 30 % chez les prématurés) : risque d'infertilité et de cancer ; orchidopexie avant 1 an.
+- Testicule ectopique ; **hernie inguinale indirecte congénitale**, **hydrocèle** (processus vaginal perméable), **hydrocèle communicante**.
+# D'après les livres : l'ovaire chez l'enfant
+- À la naissance, les **ovaires et la vessie** sont encore dans l'abdomen, au niveau du détroit supérieur. Ils atteignent le pelvis vers **6 ans**.
+- **Testicule** : non descendu chez 3–4 % des garçons à terme, davantage chez les prématurés.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 76</p>
+? Qu'est-ce qui guide le testicule vers le scrotum ? = Le gubernaculum.
+? Quand le testicule passe-t-il par le canal inguinal ? = Aux 7ᵉ–8ᵉ mois.
+? Où sont les ovaires à la naissance ? = Dans l'abdomen, au niveau du détroit supérieur.
+! Un processus vaginal perméable peut causer… = Une hernie inguinale indirecte | Une hernie inguinale directe | Une hernie fémorale | Une hernie épigastrique = Aussi une hydrocèle.
+
+@ ex1t35 | I.35 Espace rétropéritonéal : limites, contenu
+> Sujet d'examen I.35 : Espace rétropéritonéal : limites, contenu (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 35
+# L'espace rétropéritonéal
+- Entre le **péritoine pariétal** en avant et le **fascia transversalis** en arrière (paroi abdominale postérieure), du diaphragme au détroit supérieur (se continue avec l'espace sous-péritonéal pelvien).
+# Divisions (par le fascia rénal)
+- **Espace pararénal antérieur** : pancréas, duodénum (2ᵉ–4ᵉ parties), côlon ascendant et descendant.
+- **Espace périrénal** : reins, surrénales, vaisseaux rénaux, uretère proximal, graisse périrénale.
+- **Espace pararénal postérieur** : seulement de la graisse.
+- **Espace des gros vaisseaux** (médian) : **aorte**, **VCI**, nœuds lymphatiques, **origine du conduit thoracique (citerne du chyle)**, plexus autonomes, troncs sympathiques.
+# Tous les organes rétropéritonéaux
+- Glandes surrénales, aorte et VCI, duodénum (sauf le bulbe), pancréas (sauf la queue), uretères, côlon ascendant et descendant, reins, rectum (parties moyenne et inférieure).
+# Intérêt clinique
+- **Hématome rétropéritonéal** (rupture d'anévrisme aortique, fracture du bassin) : ecchymose des flancs (signe de Grey Turner).
+- La fibrose rétropéritonéale piège les uretères ; abcès du psoas ; les tumeurs (sarcomes) deviennent grosses avant les symptômes.
+? Quelles sont les limites de l'espace rétropéritonéal ? = Péritoine pariétal en avant, fascia transversalis et paroi postérieure en arrière, diaphragme en haut, détroit supérieur en bas.
+? Quel espace rétropéritonéal ne contient que de la graisse ? = L'espace pararénal postérieur.
+! Une ecchymose des flancs après une pancréatite aiguë ou un saignement rétropéritonéal est… = Le signe de Grey Turner | Le signe de Cullen | Le signe de Murphy | Le signe de Kehr = Cullen est une ecchymose péri-ombilicale.
+
+@ ex1t36 | I.36 Espace sous-péritonéal pelvien : limites, contenu
+> Sujet d'examen I.36 : Espace sous-péritonéal pelvien : limites, contenu (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 36
+# L'espace sous-péritonéal pelvien
+- Entre le **péritoine pelvien** (en haut) et le **diaphragme pelvien** (en bas) ; entoure les organes pelviens (vessie, rectum, utérus et vagin ou prostate et vésicules séminales).
+- Rempli de graisse et de **fascia pelvien viscéral**, qui se condense autour des organes et des vaisseaux en ligaments (sujet III.36).
+# Divisions
+- Espace **prévésical (rétropubien)** en avant, espaces **paravésicaux**, espaces **paramétriaux** (paramètre) / **paracervicaux** sur les côtés, espaces **pararectaux** et **rétrorectal (présacré)** en arrière.
+# Contenu
+- Vaisseaux iliaques internes et leurs branches, plexus veineux (vésical, utérin, rectal, prostatique), **uretères**, **plexus hypogastrique inférieur**, nœuds lymphatiques, conduit déférent.
+# Intérêt clinique
+- La **paramétrite** (infection après l'accouchement) diffuse dans le paramètre.
+- Hématome pelvien dans les fractures du bassin (plexus veineux) ; extension du cancer du col au paramètre (stade II B).
+- Les chirurgiens utilisent les plans avasculaires (espace présacré en chirurgie rectale).
+? Quelles sont les limites de l'espace sous-péritonéal pelvien ? = Le péritoine pelvien en haut, le diaphragme pelvien en bas.
+? Qu'est-ce que le paramètre ? = Le tissu conjonctif à côté de l'utérus dans l'espace sous-péritonéal.
+! Quel plexus se trouve dans l'espace sous-péritonéal pelvien ? = Le plexus hypogastrique inférieur | Le plexus cœliaque | Le plexus brachial | Le plexus mésentérique supérieur = Nerfs autonomes pelviens.
+
+@ ex1t37 | I.37 Espaces propéritonéal, prépéritonéal et rétropubien ; plexus veineux pelviens
+> Sujet d'examen I.37 : Espaces propéritonéal, prépéritonéal et rétropubien ; plexus veineux pelviens (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 37
+# Espaces propéritonéal et prépéritonéal
+- Graisse entre le **fascia transversalis** et le **péritoine pariétal** de la paroi abdominale antérieure ; contient les vaisseaux épigastriques inférieurs, le contenu des plis ombilicaux (ouraque, artères ombilicales), de la graisse.
+- Dans l'aine : l'**espace prépéritonéal de Bogros** (latéralement, derrière la région inguinale) : utilisé dans la cure de hernie par laparoscopie (TEP, TAPP).
+# L'espace rétropubien (de Retzius)
+- Entre la **symphyse pubienne** et la **vessie**, rempli de graisse et du **plexus veineux vésical (et prostatique)** ; limité en bas par les ligaments puboprostatiques ou pubovésicaux ; se continue en haut avec l'espace prépéritonéal.
+- Permet à la vessie de se distendre vers le haut.
+# Les plexus veineux pelviens
+- Plexus **vésical**, **prostatique (de Santorini)**, **utérin**, **vaginal** et **rectal** ; ils communiquent entre eux et se drainent dans les **veines iliaques internes** ; **pas de valvules** ; reliés au **plexus veineux vertébral (de Batson)**.
+# Intérêt clinique
+- Voie rétropubienne pour la prostatectomie et la chirurgie vésicale (évite le péritoine) ; cathéter sus-pubien.
+- Saignement du complexe veineux dorsal pendant la prostatectomie ; extension du cancer de la prostate au rachis.
+- Les fractures du bassin peuvent rompre la vessie dans l'espace rétropubien (rupture extrapéritonéale).
+# En cours : la vessie pleine et Retzius
+- Quand la vessie se remplit, son apex monte dans l'**espace prépéritonéal** contre la paroi antérieure et **soulève le péritoine**. On peut la palper (**globe vésical**) et la ponctionner au-dessus du pubis sans ouvrir le péritoine.
+? Qu'est-ce qui remplit l'espace rétropubien ? = De la graisse et le plexus veineux vésical (et prostatique).
+? Qu'est-ce que l'espace de Bogros ? = L'espace prépéritonéal latéral derrière la région inguinale, utilisé dans la cure de hernie par laparoscopie.
+? Qu'est-ce qu'un globe vésical ? = Une vessie pleine que l'on palpe au-dessus du pubis.
+! Les plexus veineux pelviens se drainent surtout dans les… = Veines iliaques internes | Veines iliaques externes | Veine mésentérique inférieure | Veines gonadiques = Ils communiquent aussi avec le plexus vertébral.
+
+@ ex1t38 | I.38 Aorte abdominale ; artères iliaques communes et externes
+> Sujet d'examen I.38 : Aorte abdominale ; artères iliaques communes et externes (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 38
+# L'aorte abdominale
+- Entre à **T12** (hiatus aortique), descend à gauche de la ligne médiane sur les vertèbres, se divise à **L4** en artères iliaques communes.
+- Rapports : en avant : plexus cœliaque, pancréas, veine splénique, veine rénale gauche, troisième partie du duodénum, racine du mésentère ; à droite : VCI, citerne du chyle ; à gauche : tronc sympathique gauche.
+# Les branches
+|! Type | Branches |
+| **Antérieures (impaires)** | Tronc cœliaque (T12), mésentérique supérieure (L1), mésentérique inférieure (L3) |
+| **Latérales (viscérales paires)** | Surrénale moyenne (L1), rénale (L1–L2), gonadique (L2) |
+| **Postérolatérales (pariétales)** | Phrénique inférieure (T12), quatre paires d'artères lombaires |
+| **Terminales** | Artères iliaques communes, artère sacrale médiane |
+# Les artères iliaques communes et externes
+- **Iliaque commune** : de L4 à l'**articulation sacro-iliaque**, où elle se divise en interne et externe ; croisée par l'uretère à la bifurcation.
+- **Iliaque externe** : le long du psoas, sous le ligament inguinal (point médio-inguinal) → **artère fémorale**. Branches : **épigastrique inférieure**, **circonflexe iliaque profonde**.
+# Intérêt clinique
+- **Anévrisme de l'aorte abdominale** (habituellement sous les artères rénales) : masse battante, rupture dans le rétropéritoine.
+- **Syndrome de Leriche** (occlusion aorto-iliaque) : claudication fessière, impuissance, pouls fémoraux absents.
+# D'après les livres : palper l'aorte
+- Appuyer profondément entre l'**appendice xiphoïde et l'ombilic**, juste à **gauche** de la ligne médiane. Un pouls large qui **écarte** les doigts évoque un **anévrisme**.
+- **Cathéter artériel ombilical** (nouveau-né) : artère iliaque interne → aorte. L'extrémité doit être **au-dessus de T12** ou **sous L3**, loin des artères rénales.
+< <p class="src">Pour en savoir plus : <i>Screening Notes (Rehabilitation Specialist)</i>, p. 24 ; <i>Paediatric Radiography</i>, p. 127–128</p>
+? À quel niveau l'aorte se divise-t-elle ? = L4.
+? Citez les trois branches antérieures impaires de l'aorte abdominale. = Le tronc cœliaque, les artères mésentériques supérieure et inférieure.
+? Où palpe-t-on l'aorte abdominale ? = Entre l'appendice xiphoïde et l'ombilic, juste à gauche de la ligne médiane.
+? Pourquoi l'extrémité d'un cathéter artériel ombilical doit-elle éviter T12–L3 ? = Les artères cœliaque, mésentériques et rénales y naissent.
+! L'artère iliaque externe devient l'artère fémorale au niveau… = Du ligament inguinal | De l'articulation sacro-iliaque | Du foramen obturé | Du hiatus des adducteurs = Au point médio-inguinal.
+
+@ ex1t39 | I.39 Veines iliaques communes et externes ; veine cave inférieure
+> Sujet d'examen I.39 : Veines iliaques communes et externes ; veine cave inférieure (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 39
+# Les veines iliaques communes et externes
+- **Iliaque externe** : continuation de la veine fémorale sous le ligament inguinal ; en dedans de l'artère ; reçoit les veines épigastrique inférieure et circonflexe iliaque profonde.
+- **Iliaque commune** : iliaque externe + interne en avant de l'articulation sacro-iliaque ; elles s'unissent à **L5** à **droite de la ligne médiane** (derrière l'artère iliaque commune droite).
+- La **veine iliaque commune gauche** est plus longue et passe **derrière l'artère iliaque commune droite** : elle peut être comprimée (**syndrome de May–Thurner** : thrombose veineuse profonde de la jambe gauche).
+# La veine cave inférieure
+- De L5, elle monte sur le côté droit des vertèbres, par l'**area nuda du foie**, l'**orifice de la veine cave (T8)**, jusqu'à l'oreillette droite.
+- Affluents : iliaques communes, lombaires, gonadique droite, rénales (la gauche plus longue), surrénale droite, phréniques inférieures, veines hépatiques (la gonadique et la surrénale gauches se jettent dans la veine rénale gauche).
+- Rapports : en avant : racine du mésentère, troisième partie du duodénum, tête du pancréas, veine porte (foramen omental), foie. En arrière : pilier droit, artère rénale droite, tronc sympathique droit. À gauche : aorte.
+- Développement : à partir de plusieurs veines (cardinale postérieure, subcardinale, supracardinale, vitelline droite) : anomalies comme une VCI double ou gauche.
+# Intérêt clinique
+- Obstruction de la VCI : œdème des jambes, collatérales cavo-caves ; filtre cave pour prévenir l'embolie pulmonaire.
+? Où se forme la VCI ? = À L5, à droite de la ligne médiane, par l'union des deux veines iliaques communes.
+? Qu'est-ce que le syndrome de May–Thurner ? = La compression de la veine iliaque commune gauche par l'artère iliaque commune droite.
+! La VCI traverse le diaphragme à… = T8 | T10 | T12 | L1 = À travers le centre tendineux.
+
+@ ex1t40 | I.40 Nœuds lymphatiques abdominaux et pelviens
+> Sujet d'examen I.40 : Nœuds lymphatiques abdominaux et pelviens (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 40
+# Nœuds lymphatiques abdominaux
+- Nœuds **préaortiques** (tube digestif) : groupes **cœliaque**, **mésentérique supérieur**, **mésentérique inférieur**, recevant les chaînes de nœuds le long de chaque artère (par exemple gastriques, pancréaticospléniques, hépatiques ; iléocoliques, coliques ; sigmoïdiens).
+- Nœuds **latéro-aortiques (lombaires)** : reins, surrénales, **gonades**, fundus utérin et trompes, paroi abdominale postérieure ; et les nœuds iliaques.
+- Nœuds **rétro-aortiques**.
+- Ils se drainent dans les **troncs intestinal** et **lombaires** → **citerne du chyle** (L1–L2, à droite de l'aorte) → **conduit thoracique** (hiatus aortique).
+# Nœuds lymphatiques pelviens
+- Nœuds **iliaques externes** (le long des vaisseaux ; venant des nœuds inguinaux, de la vessie, du haut du vagin, du col), **iliaques internes** (organes pelviens, périnée, région glutéale), **obturateurs**, **sacraux** → nœuds **iliaques communs** → nœuds lombaires.
+- Nœuds **inguinaux superficiels** (peau sous l'ombilic, périnée, canal anal sous la ligne pectinée, bas du vagin, vulve, scrotum, corne utérine) → inguinaux profonds → iliaques externes.
+# Intérêt clinique
+- L'extension ganglionnaire décide de la chirurgie et de la classification des cancers (curage D2 gastrique, exérèse du mésorectum, nœuds pelviens du cancer du col, nœuds latéro-aortiques du cancer du testicule).
+- Ascite chyleuse par lésion de la citerne du chyle.
+? Où se trouve la citerne du chyle ? = À droite de l'aorte à L1–L2, derrière le pilier droit.
+? Vers quels nœuds se draine le testicule ? = Les nœuds latéro-aortiques.
+! La lymphe du canal anal sous la ligne pectinée se draine vers les… = Nœuds inguinaux superficiels | Nœuds iliaques internes | Nœuds mésentériques inférieurs | Nœuds latéro-aortiques = Comme la peau du périnée.
+
+@ ex1t41 | I.41 Plexus prévertébral : organisation des nerfs autonomes abdominopelviens, composantes fonctionnelles, afférences, efférences
+> Sujet d'examen I.41 : Plexus prévertébral : organisation des nerfs autonomes abdominopelviens, composantes fonctionnelles, afférences, efférences (avec intérêt clinique).
+= Sujets de l'examen final, liste I, sujet 41
+# Le plexus prévertébral
+- Un réseau continu de nerfs et de ganglions en avant et sur les côtés de l'**aorte abdominale**, du tronc cœliaque au pelvis : plexus **cœliaque**, **aorticorénal**, **mésentérique supérieur**, **intermésentérique**, **mésentérique inférieur**, **hypogastrique supérieur**, **hypogastrique inférieur** ; des plexus secondaires suivent chaque artère.
+# Composantes fonctionnelles
+- Fibres **sympathiques préganglionnaires** : de **T5–L2** par les nerfs **splanchniques thoraciques** (grand T5–T9, petit T10–T11, imus T12) et **splanchniques lombaires** ; elles traversent le tronc sympathique **sans faire synapse** et font synapse dans les ganglions prévertébraux. Les fibres postganglionnaires suivent les artères.
+- Fibres **parasympathiques préganglionnaires** : **vague** (vers l'intestin moyen, jusqu'à l'angle colique gauche) et **nerfs splanchniques pelviens (S2–S4)** (intestin postérieur, organes pelviens) ; synapse dans la paroi de l'organe.
+- **Afférences viscérales** : les fibres de la douleur cheminent avec les nerfs **sympathiques** vers T5–L2 (douleur projetée) ; les afférences réflexes (distension, nausée) avec le vague et les splanchniques pelviens.
+- La **médullosurrénale** reçoit directement des fibres préganglionnaires.
+# Effets efférents
+|!  | Sympathique | Parasympathique |
+| Motricité, sécrétion digestives | Diminuées | Augmentées |
+| Sphincters | Contractés | Relâchés |
+| Vaisseaux | Contractés | — |
+# Intérêt clinique
+- Douleur projetée (intestin antérieur épigastrique, moyen ombilicale, postérieur hypogastrique).
+- **Bloc du plexus cœliaque** pour la douleur du cancer du pancréas ; **sympathectomie** ; une lésion en chirurgie latéro-aortique cause des troubles de l'éjaculation.
+# D'après les livres : les nerfs autonomes de l'abdomen
+- La **douleur** des organes abdominaux chemine avec les nerfs **sympathiques (splanchniques)**. Le **vague** porte les sensations normales : plénitude, nausée.
+- Les corps cellulaires sont dans les **ganglions spinaux** (douleur) et dans le **ganglion inférieur (plexiforme)** du vague.
+- Les organes perçoivent la **distension, le spasme et le manque de sang**, pas la coupure.
+< <p class="src">Pour en savoir plus : <i>Pain Medicine: Just the Facts</i>, p. 141–142</p>
+? Où les fibres splanchniques sympathiques font-elles synapse ? = Dans les ganglions prévertébraux (cœliaques, mésentériques, aorticorénaux).
+? Quels nerfs portent l'innervation parasympathique de l'intestin postérieur ? = Les nerfs splanchniques pelviens (S2–S4).
+? Quels nerfs portent la douleur des organes abdominaux ? = Les nerfs sympathiques (splanchniques).
+! La douleur viscérale des organes abdominaux chemine surtout avec… = Les nerfs sympathiques vers T5–L2 | Le nerf vague | Le nerf phrénique | Le nerf pudendal = C'est pourquoi elle est projetée sur ces dermatomes.
+
+@ ex1t42 | I.42 Le plexus cœliaque
+> Sujet d'examen I.42 : Le plexus cœliaque.
+= Sujets de l'examen final, liste I, sujet 42
+# Le plexus cœliaque (plexus solaire)
+- Le plus grand plexus prévertébral, autour du **tronc cœliaque** et de l'origine de l'AMS à **T12–L1**, sur les piliers et l'aorte, derrière l'estomac et la bourse omentale, au-dessus du pancréas.
+- **Ganglions cœliaques** (droit et gauche, les plus grands ganglions autonomes), avec les **ganglions aorticorénaux** au-dessous.
+# Les racines
+- **Grand** et **petit nerfs splanchniques** (sympathiques préganglionnaires, T5–T11).
+- **Tronc vagal postérieur** (branche cœliaque) et branches du tronc antérieur (parasympathiques, qui traversent sans synapse) ; branches du nerf phrénique droit.
+# Les branches (plexus secondaires le long des artères)
+- Plexus hépatique, splénique, gastrique, surrénal, rénal, mésentérique supérieur, intermésentérique.
+- Innerve les organes de l'intestin antérieur et moyen, les reins, les surrénales, les gonades (par les plexus rénaux/aortiques).
+# Intérêt clinique
+- Le **bloc du plexus cœliaque** (injection d'alcool, guidée par scanner) soulage la douleur du cancer du pancréas et de la pancréatite chronique.
+- Un coup à l'épigastre (« coup au plexus solaire ») peut causer une réaction vagale.
+# D'après les livres : le bloc du plexus cœliaque
+- Les ganglions sont en avant de l'**aorte** et des piliers à **T12–L1**, autour du tronc cœliaque.
+- **Bloc** par voie postérieure, une aiguille de chaque côté : fort soulagement de la douleur dans le cancer du **pancréas**.
+- Effets : **hypotension** et **diarrhée**, car le tonus sympathique disparaît.
+< <p class="src">Pour en savoir plus : <i>Pain Medicine: Just the Facts</i>, p. 369</p>
+? À quel niveau se trouve le plexus cœliaque ? = T12–L1, autour du tronc cœliaque.
+? Quels nerfs apportent les fibres sympathiques aux ganglions cœliaques ? = Les grand et petit nerfs splanchniques.
+? Pour quelle maladie utilise-t-on surtout le bloc du plexus cœliaque ? = Le cancer douloureux du pancréas.
+! Le bloc du plexus cœliaque sert à soulager la douleur… = Du cancer du pancréas | De l'appendicite | D'un kyste ovarien | Des hémorroïdes = Il interrompt les afférences viscérales.
+! Le plexus cœliaque se trouve en avant de l'aorte à… = T12–L1 | T8–T9 | L3–L4 | S1–S2 = Autour de l'origine du tronc cœliaque.
+
+@ ex1t43 | I.43 Le plexus hypogastrique inférieur
+> Sujet d'examen I.43 : Le plexus hypogastrique inférieur.
+= Sujets de l'examen final, liste I, sujet 43
+# Le plexus hypogastrique inférieur (pelvien)
+- Plexus pair sur les **faces latérales du rectum**, la base de la vessie et (chez la femme) le col et les culs-de-sac vaginaux, dans l'**espace sous-péritonéal**.
+# Les racines
+- **Nerfs hypogastriques** venant du **plexus hypogastrique supérieur** (en avant de L5, sympathique).
+- **Nerfs splanchniques sacraux** (du tronc sympathique sacral).
+- **Nerfs splanchniques pelviens (S2–S4)** : **parasympathiques** (« nerfs érecteurs »).
+- Afférences viscérales.
+# Les branches (plexus secondaires)
+- Plexus **rectal moyen**, **vésical**, **prostatique** (avec les **nerfs caverneux** dans les bandelettes neurovasculaires) / **utérovaginal** (de Frankenhäuser).
+- Des fibres ascendantes des nerfs splanchniques pelviens atteignent le côlon descendant et sigmoïde (intestin postérieur).
+# Fonctions
+- Parasympathique : **vidange vésicale**, **défécation**, **érection**.
+- Sympathique : **émission**, fermeture du col vésical, continence.
+# Intérêt clinique
+- Lésion en chirurgie rectale ou prostatique et lors de l'hystérectomie : **rétention urinaire**, **dysfonction érectile**, troubles de l'éjaculation (techniques de préservation nerveuse).
+# D'après les livres : les voies nerveuses pelviennes
+- **Plexus hypogastrique supérieur** : en avant de **L5–S1**, juste sous la bifurcation aortique ; se divise en nerfs hypogastriques droit et gauche.
+- **Plexus hypogastrique inférieur** : à côté du rectum, reçoit les nerfs hypogastriques et les **nerfs splanchniques pelviens (S2–S4)**.
+- Les deux chaînes sympathiques se terminent par un petit ganglion unique en avant du coccyx : le **ganglion impar**. Le bloquer aide la douleur du **périnée**.
+- **Lésion** en chirurgie rectale ou utérine : vessie qui ne se vide pas, perte de l'érection.
+< <p class="src">Pour en savoir plus : <i>Pain Medicine: Just the Facts</i>, p. 177–178, 185–186</p>
+? Citez les racines parasympathiques du plexus hypogastrique inférieur. = Les nerfs splanchniques pelviens, S2–S4.
+? Où se trouve le plexus hypogastrique inférieur ? = Sur les faces latérales du rectum, la base de la vessie et le col, dans l'espace sous-péritonéal.
+? Où se trouve le plexus hypogastrique supérieur ? = En avant de L5–S1, sous la bifurcation de l'aorte.
+? Qu'est-ce que le ganglion impar ? = Le dernier ganglion sympathique, unique, en avant de la jonction sacrococcygienne.
+! Une lésion du plexus hypogastrique inférieur pendant une chirurgie rectale cause souvent… = Une dysfonction érectile et une rétention urinaire | Une perte de sensibilité de la cuisse | Une paralysie du diaphragme | Seulement un fécalome = Il porte les nerfs des organes pelviens.
+
+@ ex1t44 | I.44 L'artère iliaque interne
+> Sujet d'examen I.44 : L'artère iliaque interne.
+= Sujets de l'examen final, liste I, sujet 44
+# Origine et divisions
+- De la bifurcation de l'**iliaque commune** en avant de l'**articulation sacro-iliaque** ; descend vers le grand foramen ischiatique et se divise en troncs **antérieur** et **postérieur**.
+# Tronc postérieur (pariétal)
+- **Iliolombale**, **sacrale latérale**, **glutéale supérieure** (la plus grosse ; sort au-dessus du piriforme).
+# Tronc antérieur (viscéral et pariétal)
+- **Artère ombilicale** (partie perméable → artères **vésicales supérieures** ; partie oblitérée → ligament ombilical médial).
+- **Obturatrice** (par le canal obturateur ; peut naître de l'épigastrique inférieure : artère obturatrice anormale, « corona mortis »).
+- **Vésicale inférieure** (homme) / **vaginale** (femme), **utérine** (femme), **rectale moyenne**.
+- **Pudendale interne** et **glutéale inférieure** (branches terminales, sous le piriforme).
+# Rapports
+- En avant : **uretère** ; en arrière : veine iliaque interne, tronc lombosacral, articulation sacro-iliaque ; latéralement : veine iliaque externe, nerf obturateur.
+# Intérêt clinique
+- **Ligature ou embolisation de l'iliaque interne** pour contrôler une hémorragie du post-partum ou d'une fracture du bassin (les collatérales gardent les organes en vie).
+- **Corona mortis** : un vaisseau obturateur anormal croisant la branche supérieure du pubis, blessé en chirurgie herniaire et pelvienne.
+# D'après les livres : les artères ombilicales
+- Avant la naissance, les **artères ombilicales** naissent des artères iliaques internes. Chez le nouveau-né, un cathéter poussé dans l'ombilic va **d'abord vers le bas**, puis remonte par l'artère iliaque interne.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 127–128</p>
+? Citez les branches du tronc postérieur de l'artère iliaque interne. = Les artères iliolombale, sacrale latérale et glutéale supérieure.
+? Que donne la partie perméable de l'artère ombilicale ? = Les artères vésicales supérieures.
+? De quelles artères naissent les artères ombilicales ? = Des artères iliaques internes.
+! La « corona mortis » est une… anormale = Artère obturatrice naissant de l'épigastrique inférieure | Artère glutéale supérieure | Artère utérine | Artère sacrale médiane = Elle croise la branche supérieure du pubis.
+
