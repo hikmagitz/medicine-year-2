@@ -1,1 +1,956 @@
-// French lessons: physiology. Format: see fr/build.py.
+@ myocardium | Le myocarde : structure et électricité
+> Expliquer comment une étincelle dans le nœud sinusal devient une contraction, et comment les nerfs autonomes la modifient.
+= Anatomie et fonction du myocarde
+# Deux pompes, quatre couches
+Le cœur droit pompe vers les poumons et le cœur gauche vers le corps. Chaque côté a une oreillette, une pompe d'amorçage faible, et un ventricule, la pompe principale. Le ventricule gauche est beaucoup plus épais car il travaille contre la pression systémique.
+De l'intérieur vers l'extérieur : **endocarde**, **myocarde**, **épicarde** (péricarde viscéral), puis liquide péricardique, **péricarde pariétal** et **péricarde fibreux**. La couche fibreuse ancre le cœur, le protège et empêche une distension excessive.
++ Couches de la paroi cardiaque
+# Pourquoi le cœur se contracte d'un bloc
+Les cellules cardiaques sont reliées par des **disques intercalaires** (stries scalariformes), qui contiennent deux types de jonctions :
+- Les **jonctions communicantes** (gap junctions) laissent passer les ions de cellule à cellule : l'excitation se propage.
+- Les **desmosomes** maintiennent les cellules ensemble pendant la contraction.
+Le muscle devient ainsi un **syncytium fonctionnel**. Il y en a deux : auriculaire et ventriculaire. Le tissu fibreux autour des valves auriculo-ventriculaires les isole l'un de l'autre : l'influx ne peut passer que par le faisceau auriculo-ventriculaire.
++ Disques intercalaires, jonctions communicantes et desmosomes
+# Cinq propriétés du myocarde
+|! Propriété | Nom | Sens |
+| Excitabilité | Bathmotrope | Répond à un stimulus liminaire |
+| Automatisme | Chronotrope | Fixe la fréquence |
+| Conductivité | Dromotrope | Conduit l'influx |
+| Contractilité | Inotrope | Produit la force |
+| Relaxation | Lusitrope | Permet le remplissage |
+# La voie de conduction
+1. **Nœud sinusal** (SA), 60–80/min. Dans l'oreillette droite près de la veine cave supérieure. C'est le pacemaker parce qu'il est le plus rapide.
+2. **Oreillettes**. Le faisceau de Bachmann porte l'influx à l'oreillette gauche ; les voies internodales le portent au nœud auriculo-ventriculaire.
+3. **Nœud auriculo-ventriculaire** (AV), 40–60/min. Retarde l'influx d'environ 0,1 s pour que les oreillettes se vident d'abord. Il est lent car il a moins de jonctions communicantes et des fibres plus fines.
+4. **Faisceau de His**, moins de 40/min. Se divise en branches droite et gauche.
+5. **Fibres de Purkinje**. Diffusent l'influx dans les ventricules.
++ Système électrique du cœur
+# Le potentiel d'action nodal
+Les cellules nodales n'ont pas de potentiel de repos stable. Elles se dépolarisent spontanément.
+1. **Potentiel pacemaker :** à partir de −60 mV, les canaux « funny » (courant If) laissent entrer le Na⁺. Vers −55 mV, les canaux Ca²⁺ de type T s'ouvrent.
+2. **Dépolarisation :** au seuil de −40 mV, les canaux **Ca²⁺ de type L** s'ouvrent et la cellule atteint environ +10 mV.
+3. **Repolarisation :** les canaux Ca²⁺ se ferment et le K⁺ sort, retour à −60 mV.
+* La dépolarisation nodale est portée par le calcium. La dépolarisation ventriculaire est portée par le sodium.
++ Potentiel d'action nodal
+# Le potentiel d'action ventriculaire
+|! Phase (numérotation standard) | Mouvement principal | Résultat |
+| 4 Repos | La perméabilité au K⁺ domine | −80 à −90 mV |
+| 0 Dépolarisation | Entrée rapide de Na⁺ | Dépolarisation à partir du seuil de −70 mV |
+| 1 Repolarisation précoce | Inactivation des canaux Na⁺, sortie de K⁺ | Petite baisse |
+| 2 Plateau | L'entrée de Ca²⁺ équilibre la sortie de K⁺ | Environ 250 ms |
+| 3 Repolarisation | Fermeture des canaux Ca²⁺, sortie de K⁺ | Retour au repos |
+Le long plateau garde la cellule réfractaire pendant la plus grande partie de la contraction. C'est pourquoi le muscle cardiaque ne peut pas être tétanisé.
++ Potentiel d'action ventriculaire
+# Du calcium à la contraction
+1. Le potentiel d'action parcourt le tubule T et ouvre les canaux Ca²⁺ de type L.
+2. Cette petite entrée de Ca²⁺ ouvre les **RyR2** du réticulum sarcoplasmique, qui libère beaucoup plus de calcium : **libération de calcium induite par le calcium**.
+3. Le Ca²⁺ se fixe sur la **troponine C**. La tropomyosine s'écarte et la myosine se lie à l'actine.
+4. Pour se relâcher, la **SERCA** repompe le Ca²⁺ dans le réticulum en consommant de l'ATP, et l'échangeur Na⁺/Ca²⁺ élimine le reste.
+La troponine **C** fixe le calcium, la **T** fixe la tropomyosine, et la **I** inhibe en se liant à l'actine.
+* La relaxation coûte de l'ATP. C'est pourquoi un cœur ischémique se relâche mal avant de se contracter mal.
++ Excitation, contraction et relaxation
+# Contrôle autonome
+|!  | Sympathique | Parasympathique (vague) |
+| Messager | Noradrénaline, adrénaline | Acétylcholine |
+| Récepteur | β1, Gs | M2, Gi |
+| Dans la cellule | ↑ adénylate cyclase, ↑ AMPc, ↑ PKA | ↓ AMPc, et βγ ouvre des canaux K⁺ |
+| Cellules nodales | Fréquence plus rapide | Hyperpolarisées, fréquence plus lente |
+| Muscle ventriculaire | Battement plus fort, relaxation plus rapide | Très peu d'effet direct |
++ Les voies β1 et M2 se rejoignent sur l'adénylate cyclase
+% Nœud sinusal | 60–80/min
+% Nœud AV | 40–60/min
+% His | < 40/min
+% Délai AV | ≈ 0,1 s
+% Seuil nodal | −40 mV
+% Repos ventriculaire | −80 à −90 mV
+% Plateau | ≈ 250 ms
+$ Diapositives 20–21 | Les phases ventriculaires sont numérotées autrement : la dépolarisation Na⁺ est appelée phase 1 et le plateau phase 3. | Numérotation standard : 0 dépolarisation, 1 repolarisation précoce, 2 plateau, 3 repolarisation, 4 repos.
+$ Diapositive 30 | Le phospholamban est décrit comme un canal qui libère le calcium. | Le phospholamban est un frein de la SERCA. Sa phosphorylation lève le frein : plus de Ca²⁺ est recapté, ce qui accélère la relaxation et charge davantage le battement suivant.
+$ Diapositive 28 | Les fibres sympathiques viendraient de C1 et C5. | Les fibres sympathiques cardiaques préganglionnaires naissent d'environ T1–T5, puis font relais dans les ganglions cervicaux et thoraciques hauts.
+? Quel ion porte la dépolarisation du nœud sinusal ? = Le calcium, par les canaux de type L.
+? Quel ion porte la dépolarisation du muscle ventriculaire ? = Le sodium, par les canaux rapides voltage-dépendants.
+? Pourquoi le nœud sinusal est-il le pacemaker ? = Il a la fréquence spontanée la plus rapide (60–80/min) : il décharge avant les autres.
+? À quoi sert le délai du nœud AV ? = Environ 0,1 s pour que les oreillettes se vident dans les ventricules avant la contraction ventriculaire.
+? Qu'est-ce que la libération de calcium induite par le calcium ? = Le Ca²⁺ entré par les canaux de type L ouvre les RyR2, qui libèrent beaucoup plus de Ca²⁺ du réticulum sarcoplasmique.
+? Que fixent les troponines C, T et I ? = C : le calcium. T : la tropomyosine. I : l'actine (inhibitrice).
+? Quel est le rôle de la SERCA ? = Elle utilise l'ATP pour repomper le Ca²⁺ dans le réticulum sarcoplasmique, ce qui provoque la relaxation.
+? Décrivez la voie β1. = Gs → adénylate cyclase → AMPc → PKA → plus d'entrée de Ca²⁺ et recaptage plus rapide par la SERCA.
+? Deux façons dont les récepteurs M2 ralentissent le cœur ? = βγ ouvre des canaux K⁺ (hyperpolarisation) ; αi inhibe l'adénylate cyclase (moins d'AMPc).
+? Pourquoi le muscle cardiaque ne peut-il pas être tétanisé ? = Le plateau fait durer la période réfractaire presque autant que la contraction.
+? Inotrope, chronotrope, dromotrope, lusitrope, bathmotrope ? = Force, fréquence, conduction, relaxation, excitabilité.
+! Un médicament bloque les canaux calciques de type L. Que se passe-t-il d'abord dans le nœud sinusal ? = La dépolarisation ralentit et la fréquence baisse | La dépolarisation sodique rapide disparaît | Les canaux potassiques ne s'ouvrent plus | Le potentiel de repos passe à −90 mV = La dépolarisation nodale dépend des canaux Ca²⁺ de type L : les bloquer ralentit les décharges. Le vérapamil agit ainsi.
+! Qu'est-ce qui empêche l'influx auriculaire d'entrer directement dans les ventricules par le muscle ? = Le tissu fibreux autour des valves AV | Les disques intercalaires | Le péricarde fibreux | Le faisceau de Bachmann = L'anneau fibreux isole les deux syncytiums et ne laisse que le faisceau AV comme passage.
+! Quelle structure libère la plus grande partie du calcium de la contraction ? = Le réticulum sarcoplasmique, par les RyR2 | Le liquide extracellulaire, par les canaux de type L | Les mitochondries | Les tubules T, par l'échangeur Na⁺/Ca²⁺ = L'entrée par les canaux L n'est que le déclencheur. L'essentiel du calcium vient du réticulum.
+! Le nœud sinusal est défaillant. Quelle fréquence attendre si le nœud AV prend le relais ? = 40–60/min | 60–80/min | Moins de 40/min | 100–120/min = Le pacemaker suivant le plus rapide prend le relais. Le nœud AV décharge à 40–60/min.
+! Le phospholamban phosphorylé entraîne : = Un recaptage plus rapide du calcium par la SERCA | Un recaptage plus lent du calcium par la SERCA | La fermeture des canaux de type L | L'ouverture des canaux K⁺ liés aux M2 = La phosphorylation lève le frein sur la SERCA. C'est ainsi que la stimulation β1 accélère la relaxation.
+! Qu'est-ce qui équilibre l'entrée de calcium pendant le plateau ? = La sortie de potassium | L'entrée de sodium | La sortie de chlore | L'entrée de potassium = L'entrée de Ca²⁺ et la sortie de K⁺ s'annulent à peu près, gardant le potentiel près de 0 mV.
+! La stimulation vagale agit surtout sur : = Les cellules nodales | Les cellules musculaires ventriculaires | Les fibres de Purkinje | L'épicarde = Le vague diminue la fréquence et la conduction AV. Il a peu d'effet direct sur la force ventriculaire.
+! Quelle jonction laisse passer le potentiel d'action entre les cellules cardiaques ? = La jonction communicante | Le desmosome | La jonction serrée | La strie Z = Les jonctions communicantes laissent passer les ions. Les desmosomes sont mécaniques.
+
+@ cycle | Cycle cardiaque, débit et insuffisance cardiaque
+> À tout moment du battement, dire quelles valves sont ouvertes, dans quel sens va le sang et ce que montre l'ECG.
+= Cycle cardiaque + performance cardiaque
+# Une seule règle pour tout le cycle
+Les valves s'ouvrent et se ferment à cause des **différences de pression**. Le sang va de la haute vers la basse pression, et les valves l'empêchent de revenir. À 72 battements/min, un cycle dure environ **0,8 s** : environ 0,3 s de systole ventriculaire et 0,5 s de diastole.
+Parcourez les phases ci-dessous et vérifiez les valves à chaque fois.
+# Les phases dans l'ordre
+|! Phase | Valves AV | Sigmoïdes | Ce qui se passe |
+| Remplissage lent (diastasis), 0,19 s | Ouvertes | Fermées | Remplissage passif. Ligne de base ECG plate. |
+| Systole auriculaire, 0,11 s | Ouvertes | Fermées | Ajoute les derniers 20–30 %. Suit l'onde P. |
+| Contraction isovolumétrique, 0,05 s | Fermées | Fermées | La pression monte, le volume est fixe. **B1** (S1). |
+| Éjection rapide, 0,09 s | Fermées | Ouvertes | Environ 70 % du sang éjecté sort. Le VG atteint 120 mmHg, le VD 25. |
+| Éjection lente, 0,13 s | Fermées | Ouvertes | Le flux continue par inertie. Onde T. |
+| Protodiastole, 0,04 s | Fermées | Se ferment | La pression ventriculaire baisse. Se termine par **B2** (S2). |
+| Relaxation isovolumétrique, 0,08 s | Fermées | Fermées | La pression baisse, le volume est fixe. |
+| Remplissage rapide, 0,11 s | Ouvertes | Fermées | Le sang stocké dans les oreillettes s'engouffre. |
+* 70–80 % du remplissage est passif. La contraction auriculaire compte surtout quand la diastole est courte ou le ventricule rigide.
++ État des valves au cours du cycle
++ Pression, volume, ECG et bruits du cœur ensemble
+# Bruits du cœur et ECG
+- **B1** (S1) : fermeture des valves AV, au début de la systole.
+- **B2** (S2) : fermeture des valves sigmoïdes, à la fin de la systole.
+B2 se dédouble normalement à l'inspiration. Plus de sang revient au cœur droit : l'éjection du ventricule droit dure plus longtemps et la valve pulmonaire se ferme plus tard.
+|! ECG | Sens |
+| Onde P | Dépolarisation auriculaire |
+| Intervalle PR | Comprend le délai du nœud AV |
+| QRS (< 0,12 s) | Dépolarisation ventriculaire |
+| Segment ST | Ventricules entièrement dépolarisés, donc pas de courant net |
+| Onde T | Repolarisation ventriculaire |
++ Ondes et intervalles de l'ECG
+# Le système hexaxial : trouver l'axe de l'ECG
+Les six dérivations des membres regardent le cœur selon six directions dans le plan frontal. Croisées en un point, elles forment une roue avec une ligne tous les 30°.
+- Courant **vers** le pôle positif d'une dérivation : le QRS est positif.
+- Courant qui s'**éloigne** : le QRS est négatif.
+- Courant à **90°** : le QRS est autant positif que négatif (isoélectrique).
+Faites tourner l'axe et regardez les six dérivations changer.
+< <p class="note">Ce sujet n'est pas dans vos diapositives. Il a été ajouté à partir de l'enseignement standard de l'ECG.</p>
+# Le débit cardiaque
+< <p class="formula">Q = FC × VES (CO = HR × SV) &nbsp;&nbsp;|&nbsp;&nbsp; VES = VTD − VTS (SV = EDV − ESV)</p>
+Au repos : 120 − 50 = 70 ml par battement, × 70 battements/min ≈ **5 L/min**.
+|! Déterminant | Sens | Effet sur le volume d'éjection |
+| Précharge | Étirement en fin de remplissage (VTD) | ↑ précharge, ↑ VES |
+| Contractilité | Force pour un étirement donné | ↑ contractilité, ↑ VES |
+| Postcharge | Résistance à l'éjection | ↑ postcharge, ↓ VES |
+**Augmentent la contractilité :** stimulation sympathique, hormones thyroïdiennes, glucagon, digoxine, dobutamine. **La diminuent :** bêtabloquants, vérapamil, hypocalcémie, hyperkaliémie, acidose.
++ Ce qui détermine le débit cardiaque
+# Comment le cœur s'autorégule
+|! Effet | Déclencheur | Pourquoi la force augmente |
+| **Frank–Starling** | Plus de remplissage | Meilleur chevauchement des filaments et plus grande sensibilité de la troponine C au Ca²⁺ |
+| **Anrep** | Brusque hausse de la postcharge | La force augmente sans changement durable du VTD |
+| **Gregg** | Pression de perfusion coronaire plus élevée | Les vaisseaux distendus étirent les fibres voisines |
+| **Bowditch (escalier, treppe)** | Fréquence plus rapide | Le Ca²⁺ s'accumule dans la cellule et le réticulum |
+Frank–Starling est **hétérométrique** (la longueur des fibres change). Les autres sont **homéométriques**. À fréquence très élevée, l'effet Bowditch s'inverse : la diastole est trop courte pour récupérer le calcium, et la force baisse.
++ Frank–Starling comme chaîne d'événements
++ Courbe longueur–tension du cœur
+# L'insuffisance cardiaque
+|!  | Systolique | Diastolique |
+| Problème | N'arrive pas à éjecter | N'arrive pas à se remplir |
+| Causes typiques | Infarctus du myocarde, cardiomyopathie dilatée, fuite valvulaire | Hypertrophie due à l'hypertension ou au rétrécissement aortique, fibrose, amylose, tamponnade |
+L'**insuffisance cardiaque droite** fait souvent suite à une maladie pulmonaire comme la BPCO, qui augmente les résistances pulmonaires.
+La compensation commence quand le débit baisse :
+1. Les barorécepteurs détectent la baisse de pression et augmentent l'activité sympathique : fréquence plus rapide, battement plus fort, vasoconstriction.
+2. La baisse du débit rénal libère la **rénine**, ce qui mène à l'**angiotensine II** : vasoconstriction, aldostérone et ADH.
+3. La rétention d'eau et de sel augmente le volume et la précharge.
+* La compensation aide un temps. Plus tard, la postcharge accrue cause une hypertrophie, et la précharge accrue une dilatation et des œdèmes.
++ Le cercle vicieux de l'insuffisance cardiaque
+% Cycle | 0,8 s
+% Systole / diastole | 0,3 / 0,5 s
+% VTD (EDV) | 120–140 ml
+% VTS (ESV) | 50–70 ml
+% Volume d'éjection | 70 ml
+% Débit cardiaque | ≈ 5 L/min
+% Pic VG / VD | 120 / 25 mmHg
+% QRS | < 0,12 s
+$ Diapositive 15 | La contraction isovolumétrique est décrite avec les valves AV ouvertes. | Par définition, les quatre valves sont fermées. Si les valves AV étaient ouvertes, le volume pourrait changer.
+$ Diapositive 30 | Le remplissage rapide est présenté comme identique à la systole auriculaire. | Le remplissage rapide est précoce et passif. La systole auriculaire est le dernier événement avant la systole ventriculaire.
+$ Diapositives 12–16 | Le dessin de l'ECG montre une onde T inversée. | Une onde T normale est positive dans la plupart des dérivations, comme I et II. Une inversion de T dans ces dérivations peut être un signe d'ischémie.
+$ Diapositive 91 | Le débit cardiaque serait égal à la pression artérielle. | Pression artérielle moyenne ≈ débit cardiaque × résistance périphérique totale.
+? Quelles valves sont ouvertes pendant la contraction isovolumétrique ? = Aucune. Les quatre sont fermées : la pression monte à volume constant.
+? Qu'est-ce qui cause B1 et B2 ? = B1 : fermeture des valves AV. B2 : fermeture des valves sigmoïdes.
+? Pourquoi B2 se dédouble-t-il à l'inspiration ? = Le retour veineux accru prolonge l'éjection du ventricule droit : la valve pulmonaire se ferme plus tard.
+? Quelle part du remplissage ventriculaire est passive ? = 70–80 %. La systole auriculaire ajoute les derniers 20–30 %.
+? Formule et valeur normale du volume d'éjection ? = VTD − VTS = 120 − 50 = 70 ml.
+? Énoncez la loi de Frank–Starling. = Dans certaines limites, plus le ventricule se remplit, plus il éjecte avec force.
+? Qu'est-ce que l'effet Anrep ? = La force de contraction augmente après une brusque hausse de la postcharge.
+? Qu'est-ce que l'effet Bowditch ? = La force augmente avec la fréquence cardiaque, car le calcium intracellulaire s'accumule.
+? Insuffisance cardiaque systolique ou diastolique ? = Systolique : n'arrive pas à éjecter. Diastolique : n'arrive pas à se remplir.
+? D1 positif, aVF négatif : que faire ensuite ? = Regarder D2. Positif : encore normal (0 à −30°). Négatif : déviation axiale gauche.
+? Quelles paires de dérivations sont perpendiculaires ? = D1 et aVF, D2 et aVL, D3 et aVR.
+? Que fait l'angiotensine II dans l'insuffisance cardiaque ? = Vasoconstriction, libération d'aldostérone et d'ADH. La postcharge et la précharge augmentent toutes deux.
+! La pression ventriculaire monte vite mais le volume ventriculaire est constant. Quelle phase ? = Contraction isovolumétrique | Éjection rapide | Relaxation isovolumétrique | Systole auriculaire = Un volume constant signifie que toutes les valves sont fermées. Une pression qui monte signifie la contraction.
+! VTD 130 ml, VTS 60 ml, fréquence 80/min. Quel est le débit cardiaque ? = 5,6 L/min | 4,8 L/min | 10,4 L/min | 7,0 L/min = VES = 130 − 60 = 70 ml. 70 × 80 = 5600 ml/min.
+! Le QRS est positif en D1 et en aVF. L'axe est : = Normal | Dévié à gauche | Dévié à droite | En déviation extrême = Deux positifs placent l'axe entre 0° et +90°.
+! aVL est isoélectrique et D2 nettement positif. L'axe est d'environ : = +60° | −30° | +90° | 0° = L'axe est perpendiculaire à aVL, c'est-à-dire sur la ligne de D2. D2 est positif, donc +60°.
+! La valve aortique s'ouvre quand : = La pression du ventricule gauche dépasse la pression aortique | La pression de l'oreillette gauche dépasse la pression ventriculaire | Le complexe QRS commence | Le volume ventriculaire atteint son minimum = Les valves répondent à la pression. La valve s'ouvre dès que le VG dépasse la pression aortique diastolique, environ 80 mmHg.
+! Quel changement diminue le volume d'éjection ? = Un rétrécissement aortique | Plus de retour veineux | La dobutamine | La stimulation sympathique = Le rétrécissement aortique augmente la postcharge : moins de sang est éjecté.
+! Quel effet est hétérométrique, c'est-à-dire dépendant de la longueur des fibres ? = Frank–Starling | Anrep | Bowditch | Bowditch négatif = Frank–Starling agit par un changement de la longueur télédiastolique des fibres.
+! Une longue histoire d'hypertension donne un ventricule épais et rigide qui se remplit mal. C'est : = Une insuffisance cardiaque diastolique | Une insuffisance systolique par dilatation | Une insuffisance droite due à la BPCO | Une tamponnade = L'hypertrophie diminue la compliance : le remplissage est le problème principal.
+! Quel élément de l'ECG correspond à la repolarisation ventriculaire ? = L'onde T | L'onde P | Le complexe QRS | L'intervalle PR = P = dépolarisation auriculaire, QRS = dépolarisation ventriculaire, T = repolarisation ventriculaire.
+
+@ coronary | Perfusion coronaire et ischémie
+> Suivre l'ischémie d'une artère bouchée jusqu'à une modification de l'ECG, en nommant chaque maillon.
+= Perfusion coronaire et cascade ischémique, 2026
+# Le ventricule gauche se nourrit en diastole
+Pendant la systole, la paroi qui se contracte comprime ses propres vaisseaux : le flux vers le ventricule gauche s'arrête presque. L'essentiel du flux coronaire gauche a lieu en **diastole**. Le sous-endocarde est le plus comprimé : c'est la première région à souffrir.
+* La tachycardie nuit deux fois : elle raccourcit la diastole (moins d'apport) et augmente le travail (plus de besoins).
++ La perfusion dépend de la diastole
+# Artères et territoires
+- **Interventriculaire antérieure** (IVA, LAD) : paroi antérieure et septum. L'artère la plus souvent occluse dans l'infarctus.
+- **Circonflexe** : oreillette gauche et parois latérale et postérieure du ventricule gauche.
+- **Coronaire droite** : oreillette droite et ventricule droit. Elle donne habituellement l'**artère interventriculaire postérieure**.
+La plupart du sang veineux revient par le **sinus coronaire** dans l'oreillette droite.
++ Les artères coronaires et leurs territoires
+# Apports contre besoins
+< <p class="formula">Apport d'O₂ = débit sanguin coronaire × contenu artériel en O₂</p>
+|! Diminue l'apport | Augmente les besoins |
+| Basse pression de perfusion (hypotension) | Fréquence cardiaque rapide |
+| Résistance élevée (plaque, spasme) | Postcharge et tension pariétale élevées |
+| Faible contenu en O₂ (anémie, hypoxémie) | Contractilité élevée |
+Au repos, le cœur extrait déjà la plus grande partie de l'oxygène de son sang. Il ne peut répondre à des besoins accrus qu'en **augmentant le débit**.
++ L'ischémie est un déséquilibre
+# Ce qui diminue le flux coronaire
+|! Cause | Mécanisme |
+| Athérosclérose (≈ 99 % des obstructions) | Lésion endothéliale → LDL oxydées et cellules spumeuses → plaque fibreuse → rupture et thrombose |
+| Spasme (Prinzmetal) | NO et prostacycline bas, endothéline et thromboxane élevés |
+| Vascularite | Paroi artérielle enflammée et rétrécie |
+| Embolie | Caillot venu d'ailleurs, par exemple d'une fibrillation auriculaire |
+| Causes myocardiques | L'hypertrophie dépasse ses capillaires ; la dilatation ou la myocardite compriment les vaisseaux |
+| Vol coronaire (coronary steal) | Les vaisseaux de la zone ischémique sont déjà dilatés au maximum. Un vasodilatateur n'ouvre que les vaisseaux sains et détourne le flux vers eux. |
++ Stades de l'athérosclérose
++ Vol coronaire
+# Le basculement métabolique
+Un cœur sain tire 60–90 % de son énergie de la **β-oxydation des acides gras**. Sans oxygène, elle s'arrête et la cellule passe à la **glycolyse anaérobie**. Résultats :
+- peu d'ATP, donc les pompes défaillent
+- acide lactique, donc le pH baisse
+- plus tard, les protéases lysosomales digèrent les protéines
++ Du métabolisme aérobie au métabolisme anaérobie
+# Pourquoi le muscle défaille
+|! Défaillance | Mécanisme |
+| La **relaxation** défaille en premier | La SERCA manque d'ATP, donc le Ca²⁺ reste dans le cytosol |
+| La **contraction** défaille ensuite | Les H⁺ entrent en compétition avec le Ca²⁺ sur la troponine C, et moins de Ca²⁺ est libéré |
++ Calcium, ions hydrogène et troponine C
+# Pourquoi l'ECG change
+Sans ATP, la pompe Na⁺/K⁺ ralentit, les gradients ioniques s'effacent et la cellule devient partiellement dépolarisée. Un courant circule alors entre le tissu sain et le tissu ischémique.
+- **Décalage du ST :** courant de lésion entre les deux zones.
+- **Onde T aplatie ou inversée :** repolarisation anormale.
+- **Arythmie :** une conduction lente et inégale permet des réentrées.
+* La cascade : ↓ débit → métabolisme anaérobie → ↓ ATP et ↑ H⁺ → défaut de relaxation → défaut de contraction → modifications ECG → douleur.
++ La cascade ischémique
++ Comment l'ischémie apparaît sur l'ECG
+% Débit coronaire au repos | ≈ 80 ml/min/100 g
+% Apport d'O₂ au repos | ≈ 16 ml/min/100 g
+% Énergie tirée des acides gras | 60–90 %
+% Obstruction athéroscléreuse | ≈ 99 %
+$ Diapositive 3 | Les valvules aortiques ouvertes boucheraient les orifices coronaires en systole. | La principale raison de la baisse du flux en systole est la compression des vaisseaux dans la paroi qui se contracte, pas les valvules.
+? Quand le ventricule gauche est-il surtout perfusé ? = En diastole, quand la paroi est relâchée et ses vaisseaux ne sont pas comprimés.
+? Quelle couche devient ischémique en premier, et pourquoi ? = Le sous-endocarde : il est le plus comprimé et se trouve au bout de la distribution.
+? Quelle artère vascularise la paroi antérieure et le septum ? = L'artère interventriculaire antérieure (IVA).
+? Formule de l'apport d'O₂ ? = Débit sanguin coronaire × contenu artériel en O₂.
+? Comment le cœur répond-il à des besoins accrus en oxygène ? = En augmentant le débit coronaire. L'extraction est déjà presque maximale au repos.
+? Expliquez le vol coronaire. = Les vaisseaux ischémiques sont déjà dilatés au maximum ; un vasodilatateur ouvre les vaisseaux sains et y détourne le sang.
+? Pourquoi la relaxation défaille-t-elle tôt dans l'ischémie ? = La SERCA a besoin d'ATP pour retirer le calcium du cytosol.
+? Comment l'acidose affaiblit-elle la contraction ? = Les H⁺ entrent en compétition avec le Ca²⁺ pour la troponine C.
+? Quel est le déséquilibre chimique dans l'angor de Prinzmetal ? = NO et prostacycline bas ; endothéline-1 et thromboxane élevés.
+? Principal carburant du cœur au repos ? = Les acides gras, par β-oxydation (60–90 %).
+! Pourquoi la tachycardie déclenche-t-elle un angor chez un patient aux coronaires rétrécies ? = La diastole raccourcit alors que les besoins en oxygène augmentent | La systole s'allonge | Le contenu artériel en oxygène baisse | Les veines coronaires s'affaissent = Le temps d'apport diminue et les besoins augmentent en même temps.
+! Un infarctus touche la paroi antérieure du ventricule gauche. Quelle artère est le plus probablement occluse ? = L'interventriculaire antérieure | La coronaire droite | L'interventriculaire postérieure | La circonflexe = L'IVA vascularise la paroi antérieure et la plus grande partie du septum.
+! Quel est le premier problème mécanique de l'ischémie ? = Une relaxation altérée | Une éjection altérée | Une rupture valvulaire | Un amincissement de la paroi = La SERCA a besoin d'ATP : la dysfonction diastolique précède la dysfonction systolique.
+! Un vasodilatateur aggrave l'ischémie d'une région. On appelle cela : = Le vol coronaire | L'angor de Prinzmetal | L'effet Gregg | L'effet Anrep = Les vaisseaux sains se dilatent et détournent le flux des vaisseaux déjà dilatés au maximum.
+! Quel facteur diminue le contenu en oxygène sans changer directement le débit coronaire ? = L'anémie | Le spasme coronaire | L'hypotension | La rupture de plaque = Moins d'hémoglobine signifie moins d'oxygène par ml de sang.
+! La dépolarisation partielle des cellules ischémiques est due surtout à : = La défaillance de la pompe Na⁺/K⁺ | Un excès d'activité de la SERCA | Une β-oxydation accrue | L'ouverture des canaux M2 = Sans ATP, la pompe ralentit et les gradients ioniques s'effacent.
+! Pourquoi un ventricule très hypertrophié peut-il être ischémique avec des coronaires perméables ? = La masse musculaire dépasse son réseau capillaire | L'hémoglobine ne peut plus fixer l'oxygène | Le sinus coronaire est bouché | La diastole s'allonge = Plus de muscle avec les mêmes vaisseaux signifie des distances de diffusion plus longues et des besoins plus grands.
+! L'angor de Prinzmetal est dû à : = Un spasme d'une grosse artère épicardique | Seulement une plaque calcifiée fixe | Une inflammation du péricarde | Un hématocrite bas = C'est un rétrécissement fonctionnel, souvent au repos ou la nuit.
+
+@ mechanics | Mécanique de la ventilation
+> Expliquer une respiration calme uniquement avec le volume et la pression.
+= Mécanique de la ventilation pulmonaire, 2026
+# Deux zones et l'alvéole
+La **zone de conduction** (du nez aux bronchioles terminales) ne fait que déplacer l'air. La **zone respiratoire** (bronchioles respiratoires, canaux alvéolaires, sacs alvéolaires) échange les gaz sur environ 75 m².
+- **Pneumocytes de type I :** plats, environ 95 % de la surface, siège de la diffusion.
+- **Pneumocytes de type II :** cubiques, sécrètent le surfactant.
++ Zones de conduction et respiratoire
++ L'unité alvéolaire
+# La loi de Boyle commande chaque respiration
+< <p class="formula">P₁V₁ = P₂V₂</p>
+À température constante, quand le volume augmente, la pression baisse. Le thorax se dilate, la pression alvéolaire passe sous la pression atmosphérique, et l'air entre.
++ Loi de Boyle
+# Trois pressions et leurs gradients
+Toutes les valeurs sont relatives à l'atmosphère, fixée à 0.
+|! Pression au repos | Valeur |
+| Atmosphérique | 0 |
+| Alvéolaire (intrapulmonaire) | 0 |
+| Intrapleurale | environ −5 cmH₂O |
+La pression intrapleurale est négative car les poumons tirent vers l'intérieur et la paroi thoracique vers l'extérieur.
+< <p class="formula">Pression transpulmonaire = alvéolaire − intrapleurale = 0 − (−5) = +5 cmH₂O</p>
+* La pression transpulmonaire maintient le poumon ouvert. Si de l'air entre dans la plèvre (pneumothorax), elle tombe à zéro et le poumon se rétracte.
++ Les trois gradients transmuraux
+# Une respiration calme, étape par étape
+|!  | Inspiration (active) | Expiration (passive) |
+| Nerf | Les nerfs phréniques (C3–C5) et intercostaux déchargent | Les nerfs cessent de décharger |
+| Muscle | Le diaphragme descend, les intercostaux externes soulèvent les côtes | Les muscles se relâchent, les poumons se rétractent |
+| Intrapleurale | −5 → environ −6 cmH₂O ou moins | Revient vers −5 |
+| Alvéolaire | 0 → −1 → 0 | 0 → +1 → 0 |
+| Air | Entre | Sort |
+La **respiration forcée** ajoute le sterno-cléido-mastoïdien, les scalènes et le petit pectoral pour l'inspiration, et les muscles abdominaux et intercostaux internes pour l'expiration.
++ Déroulement de l'inspiration calme
++ Respiration calme et forcée
+# Volumes et capacités
+Un **volume** est une mesure unique. Une **capacité** est la somme de deux volumes ou plus.
+|! Volume | ml | Capacité | Composée de |
+| Réserve inspiratoire (VRI, IRV) | 3100 | Inspiratoire (CI, IC) | VC + VRI |
+| Courant (VC, TV) | 500 | Résiduelle fonctionnelle (CRF, FRC) | VRE + VR |
+| Réserve expiratoire (VRE, ERV) | 1200 | Vitale (CV, VC) | VRI + VC + VRE |
+| Résiduel (VR, RV) | 1200 | Pulmonaire totale (CPT, TLC) | Les quatre |
+* La spirométrie ne peut pas mesurer le VR, donc ni la CRF ni la CPT.
++ Volumes et capacités pulmonaires
+# Espace mort et ventilation alvéolaire
+D'une respiration de 500 ml, environ 150 ml restent dans les voies de conduction (**espace mort anatomique**, environ 1 ml par livre de poids idéal). Seuls 350 ml atteignent les alvéoles.
+< <p class="formula">Ventilation alvéolaire = fréquence × (VC − espace mort) = 12 × (500 − 150) = 4200 ml/min</p>
+L'**espace mort physiologique** ajoute les alvéoles ventilées mais non perfusées. Il se calcule par l'**équation de Bohr** à partir du CO₂ artériel et expiré. L'emphysème et l'embolie pulmonaire l'augmentent.
+* Une respiration lente et profonde ventile mieux les alvéoles qu'une respiration rapide et superficielle, à ventilation minute égale.
++ Ventilation alvéolaire et espace mort
++ Comment la BPCO casse la pompe
+% Fréquence de l'adulte | 12–18/min
+% Fréquence du nouveau-né | 30–45/min
+% Volume courant | 500 ml
+% Espace mort | 150 ml
+% Ventilation alvéolaire | 4200 ml/min
+% Intrapleurale au repos | ≈ −5 cmH₂O
+% Surface | ≈ 75 m²
+$ Diapositives 10–17 | Les pressions figurent en −4 mmHg sur certaines diapositives et en −5 cmH₂O sur d'autres. | 1 mmHg ≈ 1,36 cmH₂O, donc −4 mmHg ≈ −5 cmH₂O. Vérifiez toujours l'unité.
+$ Diapositive 18 | La respiration forcée est montrée avec des pressions intrapleurales de seulement −7 à −3 cmH₂O. | Les efforts maximaux sont bien plus importants : environ −30 cmH₂O ou moins en inspiration profonde, et positives en expiration forcée.
+$ Diapositives 21–22 | Les volumes donnés ne s'additionnent pas : 3100 + 500 + 1200 = 4800, mais la CV est donnée à 4900. | Un VRE proche de 1300 ml (valeur du guide de spirométrie) corrige les totaux. Apprenez les valeurs de votre examen.
+? Énoncez la loi de Boyle pour la respiration. = À température constante, P × V est constant : le volume thoracique augmente, donc la pression alvéolaire baisse.
+? Pourquoi la pression intrapleurale est-elle négative ? = Les poumons se rétractent vers l'intérieur tandis que la paroi thoracique tire vers l'extérieur.
+? Formule et rôle de la pression transpulmonaire ? = Alvéolaire − intrapleurale. Elle maintient les poumons gonflés.
+? Quels muscles agissent dans l'expiration calme ? = Aucun. C'est un retour élastique passif.
+? Innervation du diaphragme ? = Le nerf phrénique, C3–C5.
+? Quels volumes composent la CRF ? = VRE + VR.
+? Quelles valeurs la spirométrie ne peut-elle pas mesurer ? = Le VR, et donc la CRF et la CPT.
+? Formule de la ventilation alvéolaire ? = Fréquence × (volume courant − espace mort).
+? Espace mort anatomique ou physiologique ? = Anatomique : voies de conduction. Physiologique : celui-ci plus les alvéoles ventilées mais non perfusées.
+? Pneumocytes de type I et de type II ? = Type I : minces, échanges gazeux. Type II : sécrètent le surfactant.
+! À la fin d'une inspiration calme, avant le début de l'expiration, la pression alvéolaire est : = 0 (égale à l'atmosphérique) | −1 cmH₂O | −6 cmH₂O | +1 cmH₂O = Le flux d'air s'arrête quand la pression alvéolaire égale la pression atmosphérique.
+! La pression alvéolaire est de −1 et la pression intrapleurale de −6 cmH₂O. La pression transpulmonaire est : = +5 cmH₂O | −7 cmH₂O | −5 cmH₂O | +7 cmH₂O = −1 − (−6) = +5.
+! Un patient respire 20 fois/min avec un volume courant de 300 ml et un espace mort de 150 ml. La ventilation alvéolaire est : = 3000 ml/min | 6000 ml/min | 4200 ml/min | 9000 ml/min = 20 × (300 − 150) = 3000. La ventilation minute est de 6000, mais la moitié est perdue.
+! Laquelle est une capacité et non un volume ? = La CRF | Le VRE | Le VR | Le volume courant = CRF = VRE + VR.
+! Qu'arrive-t-il au poumon quand de l'air entre dans l'espace pleural ? = Il se rétracte car la pression transpulmonaire chute | Il se dilate car la pression pleurale monte | Rien ne change | La production de surfactant s'arrête = La pression négative qui maintenait le poumon ouvert est perdue.
+! Quel muscle aide à l'expiration forcée ? = Les muscles de la paroi abdominale | Les scalènes | Le sterno-cléido-mastoïdien | Le diaphragme = Les muscles abdominaux repoussent le diaphragme vers le haut. Les autres sont inspiratoires.
+! Une embolie pulmonaire augmente : = L'espace mort physiologique | Seulement l'espace mort anatomique | La capacité vitale | Le surfactant = Les alvéoles sont toujours ventilées mais ne sont plus perfusées.
+! Où commencent les échanges gazeux ? = Dans les bronchioles respiratoires | Dans les bronchioles terminales | Dans les bronches tertiaires | Dans la trachée = Les bronchioles terminales sont la dernière partie de la zone de conduction.
+
+@ gas | Échanges gazeux, transport et contrôle
+> Suivre une molécule d'oxygène de l'alvéole jusqu'à un muscle au travail, et expliquer comment l'organisme ajuste ce trajet.
+= Physiologie des échanges gazeux, cours 2
+# Accorder l'air et le sang : V/Q
+< <p class="formula">V/Q ≈ 4200 / 5000 ≈ 0,8</p>
+|! Problème | V/Q | Réponse locale |
+| Mauvaise ventilation (asthme, BPCO) | Bas | O₂ alvéolaire bas → **vasoconstriction** ; le sang va vers les zones mieux ventilées |
+| Mauvaise perfusion (embolie) | Élevé | CO₂ alvéolaire bas → **bronchoconstriction** ; l'air va ailleurs |
+* L'hypoxie contracte les vaisseaux du poumon mais dilate ceux du reste du corps.
++ Déséquilibre V/Q et compensation
+# La gravité et les zones du poumon
+|! Zone | Pressions | Débit sanguin |
+| 1, apex | PA > Pa > Pv | Nul. Vu dans l'hypovolémie, pas chez le sujet sain au repos. |
+| 2, milieu | Pa > PA > Pv | Modéré |
+| 3, base | Pa > Pv > PA | Maximal |
+PA est la pression alvéolaire, Pa la pression artérielle et Pv la pression veineuse. La ventilation et la perfusion sont toutes deux maximales à la base, mais la perfusion augmente davantage. Le V/Q est donc **élevé à l'apex et bas à la base**.
++ Les zones du poumon
+# Le surfactant et la loi de Laplace
+< <p class="formula">P = 2T / r</p>
+Les petites alvéoles ont un petit rayon : il leur faut plus de pression pour rester ouvertes. Le surfactant abaisse la tension superficielle et les protège du collapsus. Il contient environ 90 % de lipides et 10 % de protéines. Les **SP-A et SP-D** participent à l'immunité ; les **SP-B et SP-C** aident le film à empêcher le collapsus.
++ Loi de Laplace et surfactant
+# Traverser la membrane
+La diffusion augmente avec la **surface** et le **gradient de pression partielle**, et diminue avec l'**épaisseur** (Fick). La solubilité du gaz compte aussi (Henry).
+|!  | O₂ | CO₂ |
+| Alvéole | 104 mmHg | 40 mmHg |
+| Sang veineux qui arrive | 40 mmHg | 45 mmHg |
+| Gradient | 64 mmHg | 5 mmHg |
+Le CO₂ se contente d'un tout petit gradient car il est environ **20 fois plus soluble**. Quand la membrane est lésée, c'est donc l'oxygène qui souffre en premier.
+- **Membrane épaissie :** œdème pulmonaire, pneumonie, fibrose.
+- **Surface réduite :** emphysème.
++ Trois états de la membrane
++ Pourquoi le CO₂ n'a besoin que d'un petit gradient
+# L'hémoglobine et la courbe de dissociation
+La fixation est **coopérative** : chaque O₂ facilite la fixation du suivant, d'où une courbe en S. L'**état T** (tendu) a une faible affinité pour l'O₂ ; l'**état R** (relâché) une forte affinité.
+- **Plateau, au-dessus de 60 mmHg :** la saturation change à peine. Une marge de sécurité pour le chargement.
+- **Partie raide, sous 60 mmHg :** de petites baisses de pression libèrent beaucoup d'oxygène.
+Changez les conditions d'un muscle au travail et regardez combien d'oxygène est libéré.
+# Bohr, Haldane et le transport du CO₂
+|!  | Où il compte | Énoncé |
+| **Bohr** | Tissus | Le CO₂ et les H⁺ élevés font libérer l'O₂ par l'hémoglobine |
+| **Haldane** | Poumons | La fixation de l'O₂ fait libérer le CO₂ et les H⁺ par l'hémoglobine |
+Le CO₂ voyage sous forme de **bicarbonate (environ 70 %)**, lié à l'hémoglobine (environ 20 %) et dissous (environ 10 %).
+< <p class="formula">CO₂ + H₂O ⇄ H₂CO₃ ⇄ H⁺ + HCO₃⁻</p>
+L'anhydrase carbonique de l'hématie accélère cette réaction. Dans les tissus, le HCO₃⁻ sort de la cellule et le Cl⁻ entre : c'est l'**effet Hamburger** (chloride shift). Dans les poumons, tout se fait en sens inverse.
++ Effets Bohr et Haldane
++ Trois voies pour le CO₂
+# Le contrôle de la respiration
+|! Centre | Rôle |
+| Groupe respiratoire dorsal (bulbe) | Reçoit les informations sensitives et les relaie |
+| Groupe respiratoire ventral (bulbe) | Contient le pacemaker pré-Bötzinger ; commande les muscles respiratoires |
+| Centre pneumotaxique (pont) | Met fin à l'inspiration |
+| Centre apneustique (pont) | Prolonge l'inspiration |
+|! Chémorécepteurs | Siège | Répondent à |
+| **Centraux** | Bulbe, baignés par le LCS | Le CO₂, par la baisse du pH du LCS. Le principal stimulus au repos. |
+| **Périphériques** | Corps carotidiens (IX) et aortiques (X) | PaO₂ sous 60 mmHg, aussi l'acidose et le CO₂ |
+**Réflexes :** les récepteurs à l'étirement arrêtent une distension excessive (Hering–Breuer), les récepteurs aux irritants déclenchent la toux, les récepteurs J détectent le liquide et provoquent une respiration rapide et superficielle.
++ Chémorécepteurs centraux et périphériques
++ Récepteurs pulmonaires et réflexes
+# Quatre types d'hypoxie
+|! Type | Ce qui défaille | Exemples |
+| Hypoxémique | L'O₂ n'atteint pas le sang | BPCO, altitude, œdème, shunt |
+| Ischémique | Le débit | Insuffisance cardiaque, occlusion artérielle |
+| Anémique | La capacité de transport | Anémie, monoxyde de carbone |
+| Histotoxique | L'utilisation par la cellule | Cyanure |
+Le **monoxyde de carbone** se fixe sur l'hémoglobine plus de 200 fois plus fortement que l'O₂ et déplace la courbe vers la gauche. La PaO₂ est normale et un oxymètre de pouls standard peut paraître normal, mais le contenu en oxygène est bas. Traitement : oxygène à haut débit.
++ Intoxication au monoxyde de carbone
+% V/Q | 0,8
+% PO₂ / PCO₂ alvéolaires | 104 / 40 mmHg
+% PO₂ / PCO₂ veineuses | 40 / 45 mmHg
+% P50 | 26,6 mmHg
+% SaO₂ à 40 mmHg | 75 %
+% CO₂ sous forme de bicarbonate | ≈ 70 %
+% Seuil des chémorécepteurs périphériques | PaO₂ < 60 mmHg
+$ Diapositive 6 | La bronchoconstriction dans le poumon mal perfusé est liée à une baisse de l'O₂ alvéolaire. | Le signal est une baisse du CO₂ alvéolaire. La diapositive 5 le dit correctement.
+$ Diapositive 21 | L'effet Bohr libérerait 3 molécules d'O₂. | Au repos, l'hémoglobine passe d'environ 98 % à 75 %, soit à peu près 1 de ses 4 oxygènes. On n'approche 3 que dans un muscle en plein effort.
+$ Diapositive 33 | Le monoxyde de carbone est classé dans l'hypoxie histotoxique. | On le classe habituellement dans l'hypoxie anémique car il bloque l'hémoglobine. Il a aussi un effet toxique moindre sur les mitochondries.
+$ Diapositive 32 | La tachypnée est définie comme une augmentation de la fréquence et de l'amplitude. | La tachypnée désigne une fréquence accrue. Une amplitude accrue est une hyperpnée.
+? Rapport V/Q normal ? = Environ 0,8 (4200 / 5000 ml/min).
+? Que fait l'hypoxie aux vaisseaux pulmonaires ? = Elle les contracte, détournant le sang vers les alvéoles mieux ventilées.
+? Où le V/Q est-il le plus élevé ? = À l'apex, car la perfusion baisse plus que la ventilation.
+? Loi de Laplace pour une alvéole ? = P = 2T / r. Les petites alvéoles tendent à se collaber ; le surfactant diminue T.
+? Pourquoi le CO₂ peut-il diffuser avec un gradient de 5 mmHg ? = Il est environ 20 fois plus soluble que l'O₂.
+? Qu'est-ce que la P50 et sa valeur normale ? = La PO₂ à laquelle l'hémoglobine est saturée à 50 % : environ 26,6 mmHg.
+? Qu'est-ce qui déplace la courbe vers la droite ? = Plus de CO₂, d'H⁺, de température et de 2,3-BPG. Plus d'O₂ est libéré.
+? Bohr ou Haldane ? = Bohr : CO₂ et H⁺ chassent l'O₂. Haldane : l'O₂ chasse le CO₂ et les H⁺.
+? Qu'est-ce que l'effet Hamburger (chloride shift) ? = Le HCO₃⁻ sort de l'hématie en échange du Cl⁻ dans les tissus.
+? Que détectent les chémorécepteurs centraux ? = Le CO₂, par le pH du LCS.
+? Quand les chémorécepteurs périphériques répondent-ils fortement à l'oxygène ? = Quand la PaO₂ passe sous environ 60 mmHg.
+? Citez les quatre types d'hypoxie. = Hypoxémique, ischémique, anémique, histotoxique.
+! Un bouchon muqueux obstrue une bronche. Les vaisseaux de cette zone vont : = Se contracter | Se dilater | Rester inchangés | Se rompre = La vasoconstriction pulmonaire hypoxique envoie le sang vers les zones mieux ventilées.
+! Quel changement déplace la courbe de dissociation vers la gauche ? = L'alcalose | La fièvre | Un 2,3-BPG élevé | L'hypercapnie = L'alcalose augmente l'affinité. Les trois autres déplacent la courbe vers la droite.
+! Dans un œdème pulmonaire débutant, pourquoi la PaO₂ baisse-t-elle avant que la PaCO₂ monte ? = Le CO₂ est bien plus soluble | Le CO₂ a un gradient plus grand | L'O₂ est lié aux protéines plasmatiques | L'hémoglobine ne peut pas transporter le CO₂ = La forte solubilité permet au CO₂ de traverser plus facilement une membrane épaissie. L'hyperventilation aide aussi à l'éliminer.
+! La plus grande partie du dioxyde de carbone voyage dans le sang sous forme de : = Bicarbonate | Carbaminohémoglobine | Gaz dissous | Carboxyhémoglobine = Environ 70 % sous forme de bicarbonate. La carboxyhémoglobine est l'hémoglobine liée au monoxyde de carbone.
+! Un patient intoxiqué au monoxyde de carbone a typiquement : = Une PaO₂ normale et un contenu en oxygène bas | Une PaO₂ basse et un contenu normal | Une P50 élevée | Une courbe déplacée vers la droite = L'O₂ dissous est normal, mais les sites de l'hémoglobine sont occupés. La courbe se déplace vers la gauche.
+! Le principal stimulus de la respiration chez le sujet sain au repos est : = Le CO₂ agissant par le pH du LCS | Une PaO₂ basse au corps carotidien | L'étirement du poumon | La pression artérielle = L'oxygène ne devient un stimulus fort que sous environ 60 mmHg.
+! PA > Pa > Pv décrit : = La zone 1 | La zone 2 | La zone 3 | La base normale du poumon = La pression alvéolaire dépasse la pression artérielle et ferme les capillaires.
+! Le cyanure cause une hypoxie parce que : = Les cellules ne peuvent pas utiliser l'oxygène | L'hémoglobine est détruite | La ventilation s'arrête d'abord | Les artères sont bouchées = Il bloque la cytochrome oxydase des mitochondries : hypoxie histotoxique.
+! Le réflexe qui empêche une distension excessive utilise : = Les récepteurs à l'étirement et le nerf vague | Les récepteurs J | Les récepteurs aux irritants | Les chémorécepteurs centraux = C'est le réflexe de Hering–Breuer.
+
+@ spirometry | La spirométrie en pratique clinique
+> Regarder le VEMS, la CVF et une courbe, et nommer le profil.
+= Guide clinique de spirométrie
+# Ce que mesure l'appareil
+John Hutchinson a inventé le spiromètre au XIXᵉ siècle. Les appareils modernes utilisent un **pneumotachographe** : l'air traverse une petite résistance, la chute de pression est proportionnelle au débit, et le débit est intégré dans le temps pour donner le volume.
++ De la chute de pression au volume
+# La manœuvre
+1. Asseoir le patient, pincer le nez et bien fermer les lèvres autour de l'embout.
+2. Deux ou trois respirations normales.
+3. Expirer à fond.
+4. Inspirer aussi profondément que possible.
+5. **Souffler fort et vite**, jusqu'à 6 secondes.
+6. Inspirer vite pour fermer la boucle.
+**Qualité :** au moins 3 courbes acceptables, au plus 8 essais, avec les meilleures valeurs proches les unes des autres.
++ La manœuvre du patient
+# Les trois valeurs qui comptent
+|! Valeur | Sens |
+| **CVF** (FVC) | Tout l'air expiré après une inspiration complète |
+| **VEMS** (FEV1) | La part expirée pendant la première seconde. Normal : 80–120 % de la valeur théorique. |
+| **VEMS/CVF** (FEV1/FVC) | Indice de Tiffeneau. Sous 0,7, c'est une obstruction. |
+# Lire les formes
+|! Profil | VEMS/CVF | Courbe | Exemples |
+| Obstructif | < 0,7 | Pic bas, descente concave (« creusée ») | Asthme, BPCO |
+| Restrictif | Normal ou élevé | Une version petite et étroite de la normale | Fibrose, atteinte pleurale ou neuromusculaire |
+| Obstruction fixe des voies aériennes supérieures | Variable | Aplatie des deux côtés | Sténose trachéale, tumeur |
++ Courbe volume–temps et boucle débit–volume normales
++ Profils pathologiques
+# S'entraîner à l'interprétation
+Réglez les valeurs, prédisez le profil, puis lisez le raisonnement. La CPT (TLC) et la DLCO viennent du cours suivant, les explorations fonctionnelles respiratoires.
+# Test de réversibilité
+Spirométrie → 400 µg de salbutamol (4 bouffées) → attendre 15 minutes → recommencer.
+< <p class="formula">Positif : le VEMS ou la CVF augmente de ≥ 12 % et ≥ 200 ml</p>
+Une nette réponse plaide pour un asthme. Une absence de réponse plaide pour une BPCO. Aucun des deux résultats ne prouve seul le diagnostic.
++ Le test de réversibilité
+# Quand faire l'examen, et quand s'abstenir
+|! Indications | Contre-indications |
+| Toux, dyspnée, sifflements | Hémoptysie, pneumothorax non traité |
+| Suivi d'un asthme, d'une BPCO ou d'une fibrose | Infarctus ou embolie pulmonaire récents |
+| Avant une chirurgie, dépistage professionnel | Chirurgie oculaire, thoracique ou abdominale récente |
+% Obstruction | VEMS/CVF < 0,7
+% VEMS normal | 80–120 % de la théorique
+% Expiration | jusqu'à 6 s
+% Courbes | ≥ 3, max 8
+% Réversibilité | ≥ 12 % et ≥ 200 ml
+% Salbutamol | 400 µg, attendre 15 min
+$ Diapositive 6 | Un VEMS/CVF au-dessus de 0,7 est étiqueté « restriction ». | Un rapport au-dessus de 0,7 est aussi normal. La restriction exige une CVF basse et doit être confirmée par une CPT basse. La diapositive 12 le montre correctement.
+$ Diapositive 7 | Les voies aériennes restent ouvertes à l'inspiration car la pression intrathoracique augmente. | La pression intrathoracique devient plus négative à l'inspiration, et c'est cela qui ouvre les voies aériennes.
+$ Diapositive 9 | Les courbes doivent concorder à 5 % ou 0,2 L près. | La norme ATS/ERS 2019 retient 0,15 L entre les deux meilleures valeurs chez l'adulte. Apprenez la valeur de la diapositive pour votre examen.
+$ Diapositive 10 | Réversibilité : ≥ 12 % et ≥ 200 ml. | C'est la règle classique, encore largement enseignée. La mise à jour ERS/ATS 2022 retient une variation de plus de 10 % de la valeur théorique.
+? Définissez le VEMS. = Le volume expiré pendant la première seconde d'une expiration forcée.
+? Que signifie VEMS/CVF < 0,7 ? = Une obstruction des voies aériennes.
+? Une CVF basse avec un rapport normal évoque ? = Une restriction. À confirmer par une CPT basse.
+? Décrivez la courbe obstructive. = Pic bas avec une courbe expiratoire concave.
+? Décrivez la courbe restrictive. = Forme normale mais petite et étroite.
+? Qu'est-ce qui donne une boucle aplatie des deux côtés ? = Une obstruction fixe des voies aériennes supérieures, comme une sténose trachéale.
+? Critère classique de réversibilité positive ? = Le VEMS ou la CVF augmente d'au moins 12 % et 200 ml.
+? Comment fonctionne un pneumotachographe ? = Il mesure une chute de pression proportionnelle au débit et intègre le débit pour obtenir le volume.
+? Trois contre-indications de la spirométrie ? = Pneumothorax non traité, infarctus récent, chirurgie oculaire ou thoracique récente.
+! VEMS 1,5 L, CVF 3,0 L. Quel profil ? = Obstructif | Restrictif | Normal | Impossible à calculer = 1,5 / 3,0 = 0,5, sous 0,7.
+! VEMS/CVF 0,85 et CVF à 55 % de la théorique. Quel est le meilleur examen suivant ? = Mesurer la CPT | Un test de réversibilité | Aucun autre examen | Un électrocardiogramme = Le profil évoque une restriction, que la CPT confirme.
+! Après salbutamol, le VEMS passe de 1,00 L à 1,15 L. Selon la règle classique, c'est : = Négatif : 15 % mais seulement 150 ml | Positif : plus de 12 % | Positif : plus de 100 ml | Non valide = Les deux conditions sont exigées : 12 % et 200 ml.
+! Une boucle débit–volume est aplatie à l'inspiration comme à l'expiration. Pensez à : = Une sténose trachéale | Un asthme | Une fibrose pulmonaire | Un emphysème = Un rétrécissement fixe limite le débit dans les deux sens.
+! Pourquoi la fibrose donne-t-elle souvent un VEMS/CVF normal ou élevé ? = La CVF baisse au moins autant que le VEMS | Les voies aériennes sont bouchées | Le volume résiduel augmente | Le VEMS dépasse la normale = Les deux baissent ensemble, et une forte rétraction élastique vide vite les petits poumons.
+! Quel patient ne doit pas faire de spirométrie aujourd'hui ? = Pneumothorax non traité | BPCO stable | Toux chronique | Bilan préopératoire = Des pressions élevées pourraient aggraver le pneumothorax.
+! Nombre minimal de courbes acceptables ? = 3 | 1 | 5 | 8 = Au moins 3, avec au plus 8 essais.
+
+@ function | Explorations fonctionnelles respiratoires
+> Choisir le bon examen, puis combiner VEMS/CVF, CPT et DLCO pour poser un diagnostic.
+= Exploration fonctionnelle pulmonaire, 2026
+# Compliance et élasticité
+< <p class="formula">Compliance = ΔV / ΔP &nbsp;&nbsp;|&nbsp;&nbsp; Élastance = ΔP / ΔV</p>
+|!  | Compliance élevée | Compliance basse |
+| Le poumon est | Mou | Rigide |
+| Problème | La vidange | Le remplissage |
+| Maladie | Emphysème | Fibrose, syndrome de détresse respiratoire |
+Le surfactant augmente la compliance et diminue le travail respiratoire.
++ Courbes pression–volume dans les maladies
+# Résistance des voies aériennes
+< <p class="formula">Raw = ΔP / débit &nbsp; (normale 0,6–2,4 cmH₂O/L/s)</p>
+La résistance est maximale dans les bronches moyennes. Elle est minimale dans les petites voies aériennes, car des millions d'entre elles travaillent en parallèle.
+- **Contractent :** vague, acétylcholine, irritants.
+- **Dilatent :** stimulation sympathique β2, atropine.
++ Résistance des voies aériennes
+# La pléthysmographie corporelle
+La méthode de référence pour la CPT, le VR et la résistance des voies aériennes. Elle repose sur la loi de Boyle.
+1. Le patient est assis dans une cabine étanche et respire calmement.
+2. Un clapet se ferme en fin d'expiration (CRF).
+3. Le patient essaie d'inspirer. Le thorax se dilate, le gaz pulmonaire se décomprime et la pression de la cabine augmente.
+4. Ces variations de pression donnent le volume de gaz thoracique, y compris l'**air piégé**.
++ Principe de la pléthysmographie
+# Lire les volumes pulmonaires
+- **Obstructif :** piégeage aérien, donc le VR et la CRF augmentent, et la CPT peut augmenter.
+- **Restrictif :** tout diminue. CPT sous 80 % de la théorique.
+|! % de la théorique | Normal | Léger | Modéré | Sévère |
+| CPT, restrictif | 80–120 | 80–70 | 70–60 | < 60 |
+| CPT, obstructif | 80–120 | 120–130 | 130–150 | > 150 |
+| VR, obstructif | 65–135 | 135–150 | 150–250 | > 250 |
+| CRF, obstructif | 65–135 | 135–150 | 150–200 | > 200 |
++ Volumes dans les poumons normaux, obstructifs et restrictifs
+# Ventilation inégale
+< <p class="formula">Constante de temps τ = résistance × compliance</p>
+Les unités à τ élevé se remplissent et se vident lentement. L'air peut alors passer des unités lentes aux unités rapides sans quitter le poumon : c'est l'**effet pendelluft**. Il s'aggrave aux fréquences respiratoires élevées, et la tolérance à l'effort baisse.
+La gravité compte aussi. Debout, les alvéoles de la base sont moins étirées au repos : elles sont plus compliantes et reçoivent **une plus grande part de chaque respiration**.
++ Constantes de temps et pendelluft
+# La DLCO : tester la membrane
+Le patient inhale une trace de monoxyde de carbone et retient sa respiration 10 secondes. Le CO qui disparaît montre avec quelle facilité le gaz passe dans le sang.
+< <p class="formula">DLCO = VA × KCO</p>
+|! DLCO basse | DLCO élevée |
+| Emphysème (moins de surface) | Exercice, décubitus |
+| Pneumopathie interstitielle (membrane épaissie) | Hémorragie pulmonaire |
+| Hypertension pulmonaire | Polyglobulie |
+| Anémie (moins d'hémoglobine) | Asthme, parfois |
+**Sévérité :** normale au-dessus de 75 %, légère 60–74 %, modérée 40–59 %, sévère sous 40 % de la théorique.
++ Ce qui modifie la DLCO
+# Assembler les examens
+|! VEMS/CVF | CPT | DLCO | Pensez à |
+| Bas | Normale ou élevée | Basse | Emphysème |
+| Bas | Normale ou élevée | Normale | Asthme, bronchite chronique |
+| Bas | Basse | Quelconque | Trouble mixte |
+| Normal | Basse | Basse | Pneumopathie interstitielle |
+| Normal | Basse | Normale | Atteinte pariétale, neuromusculaire, obésité |
++ Algorithme diagnostique
+% CPT normale | 80–120 %
+% VR, CRF normaux | 65–135 %
+% VR/CPT, adulte jeune | 20–35 %
+% Raw | 0,6–2,4 cmH₂O/L/s
+% Apnée de la DLCO | 10 s
+% DLCO normale | > 75 %
+$ Diapositive 19 | La pression pleurale serait plus élevée à l'apex et plus basse à la base. | Debout, elle est plus négative (plus basse) à l'apex. Le cours de mécanique, diapositive 11, le dit correctement.
+$ Diapositive 20 | L'épaisseur de la membrane est donnée à 0,2–0,4 µm, mais le cours sur les échanges gazeux dit 0,5–1 µm. | Les manuels citent une moyenne proche de 0,6 µm, avec des points les plus minces vers 0,2 µm. Apprenez la valeur du cours qui est examiné.
+$ Diapositive 7 | L'abréviation « CPT » apparaît sans explication. | C'est l'abréviation roumaine (et française) de la capacité pulmonaire totale (TLC).
+$ Diapositive 27 | Les puces de la diapositive sur les gaz du sang sont brouillées et illisibles. | L'oxymétrie de pouls dépiste la SaO₂ sans aiguille. Les gaz du sang artériel, en général prélevés à l'artère radiale, mesurent la PaO₂, la PaCO₂ et le pH. Demandez le texte prévu à votre enseignant.
+? Formule de la compliance ? = ΔV / ΔP.
+? Compliance dans l'emphysème et la fibrose ? = Élevée dans l'emphysème, basse dans la fibrose.
+? Pourquoi les petites voies aériennes contribuent-elles peu à la résistance ? = Elles sont des millions en parallèle : la section totale est énorme.
+? Sur quelle loi repose la pléthysmographie ? = Boyle–Mariotte : P × V est constant.
+? Que mesure la pléthysmographie que la spirométrie ne mesure pas ? = Le VR, la CRF, la CPT et l'air piégé ; aussi la résistance des voies aériennes.
+? VR et CPT dans l'obstruction ? = Le VR augmente par piégeage aérien. La CPT est normale ou élevée.
+? Qu'est-ce que le pendelluft ? = De l'air qui passe entre des unités pulmonaires de constantes de temps différentes sans quitter le poumon.
+? Que mesure la DLCO ? = La facilité avec laquelle le gaz passe des alvéoles à l'hémoglobine.
+? Obstruction avec DLCO basse ? = Emphysème.
+? Restriction avec DLCO normale ? = Atteinte pariétale ou neuromusculaire, ou obésité.
+! VEMS/CVF 0,55, CPT 125 %, DLCO 45 %. Diagnostic le plus probable ? = Emphysème | Asthme | Fibrose pulmonaire | Obésité = Obstruction, distension et perte de surface d'échange orientent vers l'emphysème.
+! VEMS/CVF 0,82, CPT 62 %, DLCO 40 %. Diagnostic le plus probable ? = Pneumopathie interstitielle | Faiblesse neuromusculaire | Bronchite chronique | Normal = Restriction avec une membrane lésée.
+! Quel examen montre l'air piégé ? = La pléthysmographie corporelle | La spirométrie | L'oxymétrie de pouls | Le débitmètre de pointe = Elle mesure tout le gaz thoracique, y compris l'air qui ne peut pas être expiré.
+! Un poumon a besoin d'une pression bien plus élevée pour atteindre le même volume. Sa compliance est : = Basse | Élevée | Normale | Nulle = Compliance = ΔV / ΔP. Un ΔP plus grand pour le même ΔV signifie une compliance basse.
+! Quelle situation peut augmenter la DLCO ? = La polyglobulie | L'anémie | L'emphysème | L'hypertension pulmonaire = Plus d'hémoglobine capte plus de monoxyde de carbone.
+! Un VR à 180 % de la théorique est : = Modérément augmenté | Normal | Légèrement augmenté | Sévèrement augmenté = Dans le tableau du cours, 150–250 % est modéré.
+! Chez une personne debout, quelle région reçoit la plus grande part d'une respiration normale ? = La base | L'apex | Les deux également | Seulement le milieu = Les alvéoles de la base sont moins étirées et plus compliantes.
+! La stimulation vagale des bronches provoque : = Une constriction et une résistance accrue | Une dilatation et une résistance diminuée | Une compliance accrue | Aucun changement = L'acétylcholine contracte le muscle lisse bronchique. L'atropine bloque cet effet.
+
+@ ecg | Lire un ECG : blocs, hypertrophies, infarctus
+> Lire un tracé dans un ordre fixe et nommer les blocs courants, les cavités dilatées et les sièges d'infarctus.
+= ECG 3
+# Un ordre de lecture fixe
+1. **Rythme** : y a-t-il une onde P avant chaque QRS ?
+2. **Fréquence** : régulière ou non ?
+3. **Intervalle PR** : 0,12–0,20 s.
+4. **QRS** : fin (moins de 0,12 s) ou large ? Axe ?
+5. **Voltage** : hypertrophie ?
+6. **ST, T et Q** : ischémie, lésion, nécrose ?
+* Regardez toujours l'onde P en premier. La plupart des questions de rythme s'y résolvent.
+# Les blocs au-dessus des ventricules
+|! Bloc | Ce que l'on voit |
+| Bloc sino-auriculaire | Un P–QRS–T entier manque |
+| Bloc interauriculaire | Onde P à deux bosses, plus longue que 0,12 s |
+| BAV du premier degré | Chaque P est conduite, PR plus long que 0,20 s |
+| Mobitz I (Wenckebach) | Le PR s'allonge jusqu'à ce qu'une P soit bloquée |
+| Mobitz II | PR constant, puis une P est soudain bloquée |
+| Troisième degré (complet) | Ondes P et QRS sans relation ; ventricules à 30–40/min |
+Quand un bloc complet s'installe, le cœur peut marquer une pause avant qu'un rythme d'échappement apparaisse. Le patient perd connaissance : c'est une **crise d'Adams–Stokes**.
+Le bloc du premier degré peut être normal chez les sportifs entraînés à tonus vagal élevé. L'ischémie, la fibrose (maladie de Lenègre), des infections comme la maladie de Lyme, la chirurgie, les digitaliques, les bêtabloquants et les inhibiteurs calciques causent les degrés supérieurs.
++ BAV du deuxième degré : Mobitz I, Mobitz II et 2:1
+# Oreillettes dilatées
+|!  | Oreillette droite | Oreillette gauche |
+| Onde P | Haute et pointue, plus de 2,5 mm | Large et bifide |
+| Nom | P pulmonaire | P mitrale |
+| Cause typique | Maladie pulmonaire, hypertension pulmonaire | Rétrécissement mitral |
+Meilleures dérivations : D2, aVF et V1.
+# Ventricules épaissis
+**Indice de Sokolow–Lyon :**
+- Gauche : S en V1 + R en V5 ou V6 **plus de 35 mm**.
+- Droit : R en V1 + S en V5 ou V6 **plus de 10,5 mm**.
+L'ECG n'est pas spécifique ici ; l'échographie confirme. Causes à gauche : hypertension, rétrécissement ou insuffisance aortique, coarctation. À droite : rétrécissement pulmonaire ou hypertension pulmonaire, embolie, tétralogie de Fallot.
++ QRS dans l'hypertrophie ventriculaire gauche et droite
+# Les blocs de branche
+|!  | Droit | Gauche |
+| QRS | 0,12 s ou plus | 0,12 s ou plus |
+| V1 | Aspect en M (rSR′) | Large et négatif |
+| V6 | S large | R large et crochetée |
+| Inversion secondaire de T | V1–V2 | V5–V6 |
+Les **hémiblocs** modifient l'axe : antérieur gauche vers −45° à −90°, postérieur gauche au-delà de +90° vers la droite.
+# Ischémie, lésion, nécrose
+|! Niveau | Signe |
+| Ischémie | Onde T : haute et symétrique, ou inversée |
+| Lésion | ST : sus-décalé dans le STEMI, sous-décalé ou normal dans le NSTEMI |
+| Nécrose | Onde Q : plus de ¼ de R et plus de 0,04 s |
+|! Stade | Délai | Tracé |
+| Hyperaigu | 0–6 h | T géante, ST qui monte |
+| Aigu | 6 h–2 semaines | Q apparaît, ST redescend, T s'inverse |
+| Subaigu | 2 semaines–2 mois | Q et T négative |
+| Chronique | Plus de 2 mois | La cicatrice Q persiste dans environ 80 % |
++ Comment le tracé évolue après un infarctus
+# Où est l'infarctus ?
+Deux dérivations voisines avec un sus-décalage du ST localisent la zone. Les infarctus postérieurs montrent une image en miroir (sous-décalage du ST) en V1–V4 ; confirmer avec V7–V9.
+% Intervalle PR | 0,12–0,20 s
+% QRS large | 0,12 s ou plus
+% Sokolow–Lyon, gauche | plus de 35 mm
+% Sokolow–Lyon, droit | plus de 10,5 mm
+% Bloc complet, fréquence ventriculaire | 30–40/min
+$ Onde P de l'oreillette droite | qualifie l'onde P de « large, plus de 2,5 mm ». | la limite de 2,5 mm est une hauteur. Une P large appartient à l'oreillette gauche.
+$ Hémibloc postérieur gauche | donne un axe de 120–160°. | la plupart des manuels retiennent tout axe droit au-delà de +90°, après avoir exclu les autres causes.
+? Quel est l'intervalle PR dans le BAV du premier degré ? = Plus long que 0,20 s, et chaque onde P est conduite.
+? En quoi Mobitz I et II diffèrent-ils ? = Dans le Mobitz I, le PR s'allonge avant le battement bloqué ; dans le Mobitz II, il reste constant.
+? Qu'est-ce qui marque le BAV complet ? = Les ondes P et les QRS sont indépendants les uns des autres.
+? À quoi ressemble la P pulmonaire, et que signifie-t-elle ? = Une P haute et pointue de plus de 2,5 mm : dilatation de l'oreillette droite.
+? À quoi ressemble la P mitrale, et que signifie-t-elle ? = Une P large et bifide : dilatation de l'oreillette gauche.
+? Quelles dérivations montrent un infarctus inférieur ? = D2, D3 et aVF.
+? Quelle onde montre la nécrose ? = Une onde Q pathologique.
+? Donnez la règle de Sokolow–Lyon pour le ventricule gauche. = S en V1 plus R en V5 ou V6 supérieur à 35 mm.
+! L'intervalle PR s'allonge battement après battement jusqu'à ce qu'une onde P soit bloquée. C'est : = Un Mobitz I | Un Mobitz II | Un bloc du premier degré | Un bloc complet = C'est la période de Wenckebach.
+! Un sus-décalage du ST en D2, D3 et aVF signifie : = Un infarctus inférieur | Un infarctus antérieur | Un infarctus latéral | Seulement une péricardite = La paroi inférieure est en général vascularisée par la coronaire droite.
+! Un QRS en M en V1 de 0,14 s évoque : = Un bloc de branche droit | Un bloc de branche gauche | Un BAV du premier degré | Une dilatation de l'oreillette gauche = Le ventricule droit est activé tardivement, ce qui donne le second R.
+! Quel signe évoque une dilatation de l'oreillette gauche ? = Une onde P large et bifide | Une onde P haute et pointue | Une onde P absente | Un PR court = L'oreillette gauche finit tard.
+! Un patient avec un BAV complet récent perd soudain connaissance. La cause est : = Une pause avant le début du rythme d'échappement | Un caillot dans le cerveau | Une hausse de la pression artérielle | Une hyperventilation = Sans battement ventriculaire, pas de sang vers le cerveau.
+! Quel signe indique une lésion plutôt qu'une ischémie ou une nécrose ? = Un sus-décalage du ST | Une onde Q profonde | Une inversion symétrique de T | Une onde P large = T montre l'ischémie, ST la lésion et Q la nécrose.
+
+@ flow | Débit sanguin et résistance
+> Prédire comment le débit change quand la pression, le rayon, la longueur ou la viscosité changent.
+= Hémodynamique
+# Une seule loi pour tout
+La **loi de Darcy** recopie la loi d'Ohm : débit = différence de pression ÷ résistance. Pour tout l'organisme :
+* Pression artérielle = débit cardiaque × résistance périphérique totale.
+Débit cardiaque = fréquence cardiaque × volume d'éjection = 70 × 70 ≈ **5 L/min**.
+# Le rayon l'emporte
+**Loi de Poiseuille :** résistance = 8 × viscosité × longueur ÷ (π × rayon⁴).
+- Doublez le rayon et le débit est multiplié par **16**.
+- La vasoconstriction (plus de tonus sympathique) augmente la résistance ; la vasodilatation la diminue.
+- La prise de poids ajoute de la longueur aux vaisseaux : la résistance augmente un peu.
+La loi suppose un tube droit et rigide, un écoulement laminaire régulier et une viscosité constante. Les vrais vaisseaux s'en approchent seulement.
+# La viscosité
+Le sang fait environ 3 centipoises. La viscosité augmente avec un **hématocrite** plus élevé, des hématies rigides ou sphériques, plus de protéines plasmatiques, le froid et un débit lent. Elle baisse dans les tout petits vaisseaux, où les hématies s'alignent en file indienne.
+# Quatre propriétés de la paroi
+|! Propriété | Sens | Qui en a le plus |
+| Distensibilité | Gain de volume par unité de pression, rapporté au volume de départ | Veines, 8 fois les artères |
+| Compliance | Gain de volume par unité de pression | Veines, 24 fois les artères |
+| Élasticité | Retour élastique, l'inverse de la compliance | Artères |
+| Contractilité | Le muscle lisse modifie le rayon | Artérioles |
+Les veines contiennent 3 fois plus de sang et sont 8 fois plus distensibles, donc 3 × 8 = **24 fois** plus compliantes. Elles sont le réservoir ; les artères maintiennent la pression. Le vieillissement et l'athérosclérose rigidifient les artères et diminuent leur compliance.
++ Paroi d'une artère, d'un capillaire et d'une veine
+# Où est le sang, et à quelle vitesse
+|! Lieu | Part du sang |
+| Veines systémiques | 64 % |
+| Artères systémiques | 13 % |
+| Artérioles et capillaires | 7 % |
+| Cœur | 7 % |
+| Vaisseaux pulmonaires | 9 % |
+**Vitesse = débit ÷ section.** Les capillaires ont ensemble la plus grande section : le sang ralentit de 33 cm/s dans l'aorte à environ 0,3 mm/s. Il y reste 1 à 3 secondes, assez pour les échanges.
+# Laminaire ou turbulent
+L'écoulement laminaire est stratifié, silencieux et plus rapide au centre. L'écoulement turbulent fait des tourbillons et des **souffles**.
+**Nombre de Reynolds** = masse volumique × vitesse × diamètre ÷ viscosité. La turbulence est favorisée par une vitesse élevée, un vaisseau large, un changement brusque de diamètre et une faible viscosité (anémie).
+L'athérosclérose préfère les bifurcations et les courbures, où la **contrainte de cisaillement** (shear stress) sur la paroi est perturbée.
++ L'écoulement laminaire a un profil de vitesse parabolique
++ Écoulement turbulent : plus de pression apporte moins de débit supplémentaire
+# La loi de Laplace
+Tension pariétale = pression × rayon ÷ épaisseur de la paroi. Un vaisseau large et mince supporte plus de tension à la même pression. C'est pourquoi un anévrisme tend à grossir, et pourquoi un fin capillaire au rayon minuscule n'éclate pas.
+# La gravité
+Chaque centimètre sous le cœur ajoute **0,77 mmHg**, chaque centimètre au-dessus en retire autant. En position couchée, les différences disparaissent presque.
+% Viscosité du sang | environ 3 cP
+% Débit quand le rayon double | × 16
+% Vitesse dans l'aorte | 33 cm/s
+% Vitesse dans les capillaires | 0,3 mm/s
+% Sang dans les veines systémiques | 64 %
+% Effet de la gravité | 0,77 mmHg par cm
+$ Le sang dans les veines | dit environ un tiers du volume sanguin sur une diapositive et 64 % sur une autre. | environ deux tiers (60–70 %).
+$ Loi de Laplace | écrit P = w·r·T. | contrainte pariétale = P·r ÷ w, ce qui concorde avec la phrase de la diapositive elle-même selon laquelle la pression baisse quand le rayon augmente.
+$ Nombre de Reynolds | donne « valeur normale 1600 g/cm³ ». | le nombre n'a pas d'unité. L'écoulement est laminaire en dessous d'environ 2000.
+? Énoncez la loi de Darcy pour la circulation. = Débit = différence de pression ÷ résistance.
+? Le rayon diminue de moitié. Que devient le débit ? = Il tombe au seizième.
+? Pourquoi le sang est-il lent dans les capillaires ? = Leur section totale est la plus grande.
+? Combien de fois les veines sont-elles plus compliantes que les artères ? = 24 fois.
+? Quelles conditions favorisent la turbulence ? = Vitesse élevée, grand diamètre, faible viscosité, changement brusque de diamètre.
+? Énoncez la loi de Laplace pour un vaisseau. = Tension pariétale = pression × rayon ÷ épaisseur de la paroi.
+? Où se trouve la plus grande partie du sang au repos ? = Dans les veines systémiques, environ 64 %.
+! Quel changement augmente le plus le débit ? = Doubler le rayon | Doubler la différence de pression | Diviser la longueur par deux | Diviser la viscosité par deux = Le rayon agit à la puissance quatre ; les autres ne font que doubler le débit.
+! Un patient avec une anémie sévère a un souffle systolique. Pourquoi ? = La faible viscosité et le débit rapide favorisent la turbulence | Une viscosité élevée ralentit le sang | Les vaisseaux s'allongent | Le nombre de Reynolds baisse = La viscosité est au dénominateur de la formule de Reynolds.
+! La résistance périphérique totale double alors que le débit cardiaque ne change pas. La pression artérielle : = Double | Diminue de moitié | Ne change pas | Est multipliée par 16 = La pression est le débit cardiaque multiplié par la résistance.
+! Quels vaisseaux ont la plus grande compliance ? = Les veines | L'aorte | Les artérioles | Les capillaires = Elles stockent le sang avec de petites variations de pression.
+! Pourquoi les petits vaisseaux opposent-ils moins de viscosité au sang ? = Les hématies y circulent en file indienne dans le plasma | Le sang y est plus froid | L'hématocrite augmente | L'écoulement est turbulent = La couche de plasma contre la paroi sert de lubrifiant.
+! Un hématocrite normal passe de 45 % à 60 %. La résistance à l'écoulement : = Augmente | Diminue | Reste la même | Devient nulle = Plus de cellules signifie plus de viscosité.
+
+@ pressure | La pression artérielle et son contrôle
+> Définir les quatre pressions et expliquer comment l'organisme les corrige en secondes, en heures et en jours.
+= Pression artérielle
+# Quatre termes
+|! Terme | Sens | Valeur habituelle |
+| Systolique | Maximum en systole | 120 mmHg |
+| Diastolique | Minimum en diastole | 80 mmHg |
+| Pression pulsée (différentielle) | Systolique − diastolique | 40 mmHg |
+| Pression artérielle moyenne | Diastolique + ⅓ de la pression pulsée | 93 mmHg |
+* Le débit cardiaque fixe surtout la pression systolique. La résistance périphérique fixe surtout la pression diastolique.
++ Pressions systolique, diastolique, moyenne et pulsée
+# Variations normales
+Plus élevée avec l'âge, l'obésité, l'émotion, les repas et l'exercice (systolique +20 à 30 mmHg). Plus basse en sommeil profond (de 15–20 mmHg), tôt le matin, et d'environ 5 mmHg chez la femme avant la ménopause.
+# En secondes : le baroréflexe
+- **Capteurs :** sinus carotidien (nerf glossopharyngien, 50–200 mmHg) et crosse de l'aorte (nerf vague, 100–200 mmHg). Ils répondent surtout aux <i>variations rapides</i>.
+- **Centre :** noyau du tractus solitaire, qui contrôle le centre vasomoteur du bulbe.
+- **Sortie :** nerfs sympathiques et vagaux.
+|!  | La pression monte | La pression baisse |
+| Barorécepteurs | Déchargent plus | Déchargent moins |
+| Sympathique | Baisse | Augmente |
+| Vague | Augmente | Baisse |
+| Fréquence cardiaque | Plus lente | Plus rapide |
+| Vaisseaux | Se dilatent | Se contractent |
+Les **chémorécepteurs** des corps carotidiens et aortiques détectent un O₂ bas, un CO₂ et des H⁺ élevés. Quand la pression est basse, ils excitent le centre vasoconstricteur, mais leur rôle principal est respiratoire. L'émotion (cortex), l'hypothalamus et la respiration agissent aussi sur le centre.
++ Nerfs entre les barorécepteurs, le bulbe et le cœur
+# En heures et en jours : le rein
+- Pression élevée → **diurèse et natriurèse de pression** → moins de volume sanguin.
+- Pression basse → **rénine** → angiotensine I → angiotensine II.
+L'**angiotensine II** contracte les artérioles, libère l'aldostérone (rétention de sodium et d'eau) et libère l'ADH (rétention d'eau).
+# Les hormones
+|! Augmentent la pression | Diminuent la pression |
+| Noradrénaline : surtout les vaisseaux, la diastolique monte | ANP, BNP, CNP |
+| Adrénaline : la systolique monte, la diastolique baisse | Bradykinine, histamine |
+| Thyroxine : la systolique monte, la diastolique baisse | Prostaglandine E₂ |
+| Aldostérone, ADH, angiotensine II | VIP, acétylcholine |
+# Le contrôle local
+**Vasoconstricteurs** de l'endothélium : les endothélines. **Vasodilatateurs :** CO₂, lactate, H⁺, adénosine venant des tissus actifs, et **monoxyde d'azote** (NO) de l'endothélium (fabriqué à partir de l'arginine). Trop peu de NO favorise l'hypertension.
+# Quand ça se dérègle
+|!  | Primitive | Secondaire |
+| Hypertension | 95 %, sans cause connue ; âge, sel, poids, tabac, hérédité | 5 % : sténose de l'artère rénale, phéochromocytome, hyperaldostéronisme, Cushing, coarctation, apnée du sommeil, grossesse |
+| Hypotension | Sans cause connue | Infarctus, insuffisance hypophysaire ou surrénalienne |
+L'**hypotension orthostatique** est une chute brutale de pression au passage en position debout.
+% Pression artérielle moyenne | environ 93 mmHg
+% Barorécepteurs carotidiens | 50–200 mmHg
+% Barorécepteurs aortiques | 100–200 mmHg
+% Baisse en sommeil profond | 15–20 mmHg
+% Hypertension primitive | 95 %
+$ L'angiotensine II dans le rein | dit qu'elle contracte les artérioles afférentes et diminue la filtration. | elle contracte surtout l'artériole efférente, ce qui protège la filtration quand la pression est basse.
+$ Endothélines | dit qu'elles agissent par la prostacycline et le thromboxane, tous deux constricteurs. | la prostacycline est un vasodilatateur. L'endothéline agit surtout sur les récepteurs ET-A qui augmentent le calcium.
+$ Origine du BNP | dit le muscle auriculaire. | surtout les ventricules, comme le dit aussi le cours sur les hormones cardiaques.
+? Comment calculer la pression artérielle moyenne ? = Pression diastolique plus un tiers de la pression pulsée.
+? Quel nerf porte les signaux du sinus carotidien ? = Le nerf glossopharyngien.
+? Quel nerf porte les signaux de la crosse de l'aorte ? = Le nerf vague.
+? Que fixe surtout la résistance périphérique ? = La pression diastolique.
+? Citez trois actions de l'angiotensine II. = Vasoconstriction, libération d'aldostérone, libération d'ADH.
+? Qu'est-ce que la natriurèse de pression ? = Plus de sodium dans les urines quand la pression artérielle monte.
+? À partir de quoi le monoxyde d'azote est-il fabriqué ? = L'arginine.
+! La pression artérielle est de 150/90. La pression moyenne est d'environ : = 110 mmHg | 120 mmHg | 100 mmHg | 130 mmHg = 90 + 60 ÷ 3 = 110.
+! Vous vous levez vite. La première correction vient : = Des barorécepteurs | De l'aldostérone | De la rénine | De la diurèse de pression = Les nerfs agissent en secondes, les hormones et les reins bien plus tard.
+! Appuyer sur le sinus carotidien provoque : = Un ralentissement cardiaque | Une accélération cardiaque | Une vasoconstriction | Une libération de rénine = Les récepteurs interprètent l'étirement comme une pression élevée.
+! Pourquoi l'adrénaline diminue-t-elle la pression diastolique ? = Elle diminue la résistance périphérique totale | Elle ralentit le cœur | Elle élimine le sodium | Elle bloque la rénine = Aux taux habituels, les récepteurs bêta-2 dilatent les vaisseaux musculaires.
+! Quel mécanisme contrôle la pression à long terme ? = Le rein et le volume des liquides corporels | Les barorécepteurs | Les chémorécepteurs | Le cortex cérébral = Les barorécepteurs s'adaptent à un changement durable.
+! Quelle substance est un vasodilatateur produit par l'endothélium ? = Le monoxyde d'azote | L'endothéline | L'angiotensine II | La noradrénaline = L'endothéline fait l'inverse.
+
+@ venous | Pression veineuse et retour veineux
+> Expliquer ce qui ramène le sang au cœur et lire une manœuvre de Valsalva.
+= Pression veineuse
+# Centrale et périphérique
+La **pression veineuse centrale** est la pression dans l'oreillette droite et les gros troncs veineux, normalement environ **0 mmHg**. Elle équilibre ce que le cœur éjecte et ce qui revient.
+|! Augmente (jusqu'à 20–30 mmHg) | Baisse (sous 0) |
+| Insuffisance cardiaque sévère | Hémorragie grave |
+| Transfusion massive | Pompage cardiaque très vigoureux |
+En position couchée, les petites veines périphériques ne sont que 4–6 mmHg au-dessus de l'oreillette droite, car les grosses veines sont comprimées au niveau de la première côte, du cou et de l'abdomen.
+# Les veines sont le réservoir
+Les artères contiennent environ 700 mL à 100 mmHg ; à 400 mL, la pression est nulle. Les veines contiennent 2000–3500 mL, et plusieurs centaines de millilitres ne modifient leur pression que de 3–5 mmHg. On peut donc transfuser un demi-litre avec peu d'effet.
++ Courbes volume–pression des artères et des veines
+# Ce qui pousse et tire le sang vers le cœur
+|! Force | Comment |
+| Par l'arrière (<i>vis a tergo</i>) | Le ventricule gauche pousse à travers les capillaires |
+| Par l'avant (<i>vis a fronte</i>) | Le cœur droit aspire |
+| Par le côté | Compression des veines par les côtes, les organes, les muscles |
+| Pompe respiratoire | L'inspiration baisse la pression thoracique et augmente la pression abdominale |
+| Pompe musculaire | Les muscles du mollet compriment les veines profondes ; les valvules empêchent le reflux |
+| Tonus veinomoteur | La constriction agit comme une transfusion |
+| Volume sanguin | Plus de volume, plus de remplissage (Starling) |
+# Debout immobile
+La pression des veines du pied atteint environ **+90 mmHg**, par le seul poids du sang. La marche la diminue à chaque pas. Les veines du cou s'affaissent en position debout. Des valvules abîmées ou une station debout prolongée mènent aux **varices** et aux œdèmes.
+# Valsalva : expiration forcée glotte fermée
+|! Phase | Pression artérielle | Pourquoi |
+| I | Brève hausse | La pression thoracique comprime les vaisseaux |
+| II précoce | Baisse | Le retour veineux est bloqué |
+| II tardive | Remonte un peu, pouls rapide | Baroréflexe, sympathique |
+| III | Brève baisse | La pression thoracique est relâchée |
+| IV | Dépassement, pouls lent | Le retour est rétabli dans des vaisseaux contractés |
+Elle teste les nerfs autonomes en environ 12 secondes.
+La **manœuvre de Müller** est l'inverse : <i>inspiration</i> forcée contre des voies aériennes fermées. La pression thoracique descend à environ −70 mmHg et l'oreillette droite et les veines centrales se dilatent. C'est aussi ce qui se passe dans l'apnée obstructive du sommeil.
+# Le pouls veineux
+C'est un pouls de **volume**, qui se voit et ne se palpe pas. Il reflète la pression de l'oreillette droite. Appuyer sur la veine jugulaire le fait disparaître ; un pouls artériel persisterait.
+% Pression de l'oreillette droite | environ 0 mmHg
+% Veines du pied, debout immobile | environ 90 mmHg
+% Volume veineux | 2000–3500 mL
+% Test de Valsalva | 12 s
+% Pression thoracique dans le Müller | environ −70 mmHg
+$ Manœuvre de Müller | dit que la pression veineuse centrale augmente. | la pression dans les veines thoraciques baisse avec la pression thoracique ; c'est la pression <i>de distension</i> (transmurale) et le remplissage qui augmentent.
+$ Position debout et retour veineux | dit que la position debout favorise le retour depuis le haut du corps. | vrai pour la tête et le cou, mais le retour total baisse car le sang s'accumule dans les jambes.
+? Quelle est la pression normale de l'oreillette droite ? = Environ 0 mmHg, égale à la pression atmosphérique.
+? Comment l'inspiration aide-t-elle le retour veineux ? = La pression thoracique baisse et la pression abdominale augmente.
+? De quoi la pompe musculaire du mollet a-t-elle besoin pour fonctionner ? = De valvules veineuses saines.
+? La veinoconstriction a le même effet que quoi ? = Une transfusion sanguine.
+? Quelle phase du Valsalva montre le pouls lent ? = La phase IV, après le dépassement.
+? Comment distinguer un pouls veineux d'un pouls artériel au cou ? = Le pouls veineux se voit, ne se palpe pas, et disparaît à la pression.
+! Pourquoi la pression artérielle baisse-t-elle au début de la phase II du Valsalva ? = Le retour veineux est bloqué | Le vague arrête le cœur | Les vaisseaux se dilatent | Du sang est perdu = La pression thoracique élevée empêche le sang d'entrer : le volume d'éjection baisse.
+! Debout immobile longtemps, la pression des veines du pied est d'environ : = 90 mmHg | 10 mmHg | 25 mmHg | 0 mmHg = C'est le poids de la colonne de sang jusqu'au cœur.
+! La pression veineuse centrale est élevée dans : = L'insuffisance cardiaque droite | L'hémorragie | La déshydratation | La veinodilatation = Le cœur droit n'arrive pas à évacuer le sang qui revient.
+! Pourquoi peut-on donner 500 mL rapidement à une personne en bonne santé ? = Les veines sont très compliantes | Le rein l'élimine aussitôt | Les artères le stockent | Le cœur cesse de se remplir = Plusieurs centaines de millilitres ne changent la pression veineuse que de 3–5 mmHg.
+! Quel facteur diminue le retour veineux ? = Une pression thoracique positive | La marche | Une inspiration profonde | La veinoconstriction = Elle comprime les gros troncs veineux.
+
+@ capillary | Microcirculation et échanges capillaires
+> Calculer la filtration nette et expliquer l'œdème.
+= Pression veineuse, deuxième partie
+# L'unité
+Artériole → métartériole → **sphincter précapillaire** → vrais capillaires → veinule. Une **anastomose artério-veineuse** (shunt) permet au sang d'éviter les capillaires, par exemple dans la peau pour conserver la chaleur. Un O₂ tissulaire bas ouvre les sphincters.
+Environ 10 milliards de capillaires offrent 500–700 m² de surface. Le sang y circule 1000 fois plus lentement que dans l'aorte, les hématies en file indienne.
++ Une unité microcirculatoire, de l'artériole à la veinule
+# Trois types de capillaires
+|! Type | Paroi | Localisation |
+| Continu | Petites fentes ; aucune dans le cerveau | Muscle, poumon, peau, cerveau |
+| Fenêtré | Pores | Intestin, rein, glandes |
+| Discontinu (sinusoïde) | Larges espaces | Foie, rate, moelle osseuse |
++ Parois capillaires, des plus étanches aux plus perméables
+# Quatre voies de passage
+1. **Diffusion** : la voie principale. Les gaz et les lipides traversent les cellules ; les ions, le glucose et l'urée passent par les fentes et les pores. Loi de Fick : flux = perméabilité × surface × différence de concentration.
+2. **Vésicules** : grosses molécules (endocytose, puis exocytose).
+3. **Diapédèse** : globules blancs dans l'inflammation.
+4. **Filtration et réabsorption** : eau et ions.
+# Les forces de Starling
+* Pression nette = (hydrostatique capillaire − hydrostatique interstitielle) − (oncotique plasmatique − oncotique interstitielle).
+|! Force (mmHg) | Extrémité artériolaire | Extrémité veinulaire | Pousse l'eau |
+| Hydrostatique capillaire | 35 | 15 | Vers l'extérieur |
+| Hydrostatique interstitielle | −2 | −2 | Vers l'extérieur, car elle est négative |
+| Oncotique plasmatique | 25 | 25 | Vers l'intérieur |
+| Oncotique interstitielle | 0,1 | 3 | Vers l'extérieur |
+| **Nette** | **+12, filtration** | **−5, réabsorption** |  |
+L'albumine assure l'essentiel de la pression oncotique plasmatique. La pression veineuse influence la pression capillaire davantage que la pression artérielle, car le sphincter précapillaire protège le capillaire.
+Environ 20 L sont filtrés chaque jour, 16–18 L reviennent dans les veinules et **2–4 L** reviennent par la lymphe.
+# La pression s'adapte à l'organe
+|! Capillaire | Pression | Effet |
+| Glomérule | 60 mmHg | Forte filtration |
+| Muscle | 17–25 mmHg | Équilibre |
+| Poumon | 7 mmHg | Les alvéoles restent sèches |
+# L'œdème
+|! Cause | Exemple |
+| Pression capillaire augmentée | Insuffisance cardiaque, thrombose veineuse |
+| Protéines plasmatiques diminuées | Syndrome néphrotique, cirrhose, malnutrition |
+| Paroi perméable | Inflammation, brûlures, allergie |
+| Lymphe bloquée | Après curage ganglionnaire |
+% Pression oncotique plasmatique | 25 mmHg
+% Hydrostatique interstitielle | −2 mmHg
+% Capillaire glomérulaire | 60 mmHg
+% Capillaire pulmonaire | 7 mmHg
+% Lymphe par jour | 2–4 L
+$ Part de l'albumine dans la pression oncotique | donne 80 % sur une diapositive et 70 % sur une autre. | habituellement 75–80 %.
+$ Réabsorption à l'extrémité veinulaire | dit que l'essentiel de l'eau filtrée y revient. | des travaux plus récents (principe de Starling révisé) montrent peu de réabsorption permanente dans la plupart des tissus ; la lymphe ramène bien plus de 2–4 L avant les ganglions. Les examens utilisent en général la version classique.
+$ Canaux à eau des capillaires | cite l'aquaporine 2. | aquaporine 1. L'aquaporine 2 se trouve dans le tube collecteur du rein.
+? Quelle force retient l'eau dans le capillaire ? = La pression oncotique plasmatique, surtout due à l'albumine.
+? Pression nette aux extrémités artériolaire et veinulaire ? = Environ +12 et −5 mmHg sur les diapositives.
+? Où trouve-t-on des capillaires fenêtrés ? = Intestin, rein et glandes.
+? Où trouve-t-on des capillaires discontinus ? = Foie, rate et moelle osseuse.
+? Combien de liquide revient par la lymphe chaque jour ? = 2–4 litres.
+? Donnez quatre mécanismes d'œdème. = Pression capillaire élevée, protéines plasmatiques basses, paroi perméable, lymphe bloquée.
+! Un patient perd de l'albumine dans les urines. Un œdème apparaît parce que : = La pression oncotique plasmatique baisse | La pression capillaire baisse | Le flux lymphatique s'arrête | La pression interstitielle devient plus négative = Moins de force retient l'eau dans le plasma.
+! Quelle pression capillaire est la plus élevée ? = Glomérulaire | Pulmonaire | Musculaire | Cutanée = Environ 60 mmHg, pour la filtration.
+! Quels capillaires n'ont pas de fentes entre les cellules ? = Ceux du cerveau | Ceux du foie | Ceux du rein | Ceux du muscle squelettique = Ils forment la barrière hémato-encéphalique.
+! Hydrostatique capillaire 30, interstitielle −2, oncotique plasmatique 25, oncotique interstitielle 3. La pression nette est : = +10 mmHg | −10 mmHg | +4 mmHg | 0 mmHg = 30 − (−2) − 25 + 3 = +10 : l'eau sort.
+! L'oxygène traverse la paroi capillaire surtout par : = Diffusion à travers les cellules | Vésicules | Filtration | Diapédèse = Il est liposoluble.
+
+@ peptides | Le cœur, glande hormonale
+> Expliquer quand l'ANP et le BNP sont libérés, ce qu'ils font, et comment le BNP sert en clinique.
+= Fonction endocrine du cœur
+# Trois peptides
+|!  | ANP | BNP | CNP |
+| Acides aminés | 28 | 32 | 22 |
+| Source principale | Oreillettes | Ventricules | Endothélium, cerveau |
+| Déclencheur principal | Étirement auriculaire | Étirement ventriculaire | Cytokines, lésion endothéliale |
+| Récepteur | NPR-A | NPR-A | NPR-B |
+| Effet | Natriurèse, vasodilatation | Le même | Vasodilatation, natriurèse faible |
+Adolfo de Bold a découvert le premier en 1981 : un extrait auriculaire faisait perdre du sodium et de l'eau aux rats. Le rein fabrique un peptide voisin, l'**urodilatine**.
+# La fabrication de l'hormone
+Pré-pro-ANP (151) → pro-ANP (126), stocké dans des granules auriculaires (**corps de Palade**). L'enzyme **corine** (corin) le coupe à la libération en ANP actif (28) et en un fragment inactif (98). Le pro-BNP (108) est coupé en **BNP** (32) et **NT-proBNP** (76).
++ Le proBNP est coupé en BNP actif et NT-proBNP inactif
+# Les récepteurs
+NPR-A et NPR-B contiennent une guanylyl cyclase : ils produisent du **GMPc**. Dans le muscle lisse, le GMPc active la protéine kinase G, la myosine perd son phosphate et le vaisseau se relâche. Le **NPR-C** ne fait qu'éliminer les peptides.
++ Les trois récepteurs des peptides natriurétiques
+# Les effets
+* Les peptides sont l'adversaire naturel du système rénine–angiotensine–aldostérone.
+|! Cible | Effet |
+| Veines | Dilatation : moins de précharge |
+| Artères | Dilatation : moins de résistance |
+| Rein | Filtration augmentée, sodium et eau éliminés |
+| Rénine, aldostérone, ADH | Diminuées |
+| Cœur | Moins d'hypertrophie et de fibrose |
+| Graisse | Lipolyse, « brunissement » de la graisse blanche |
+Le remplissage des oreillettes déclenche aussi un réflexe par le vague : fréquence cardiaque plus rapide, moins de tonus sympathique vers le rein et moins d'ADH. Les trois augmentent la diurèse.
+# Le BNP en clinique
+Les taux augmentent avec la sévérité de l'insuffisance cardiaque (classe NYHA). Un **BNP au-dessus de 35 pg/mL ou un NT-proBNP au-dessus de 125 pg/mL** est anormal hors urgence ; une valeur basse rend l'insuffisance cardiaque peu probable.
+Il est aussi élevé dans : l'infarctus (pic à 12–24 h), l'hypertrophie ventriculaire gauche, les valvulopathies, l'embolie pulmonaire, l'hypertension pulmonaire, le sepsis et la cirrhose. Il est élevé dans la cardiomyopathie restrictive mais bien plus bas dans la péricardite constrictive.
+Le **nésiritide** est un BNP de synthèse pour l'insuffisance cardiaque aiguë ; le **carpéritide** est un ANP de synthèse.
++ Taux de BNP chez un patient avec une dyspnée aiguë
+% ANP | 28 acides aminés
+% BNP | 32 acides aminés
+% Seuil du BNP | 35 pg/mL
+% Seuil du NT-proBNP | 125 pg/mL
+% Pic du BNP après infarctus | 12–24 h
+$ BNP au-dessus de 35 pg/mL | dit que les patients « ont très probablement une dysfonction systolique légère ». | le seuil signifie seulement qu'une insuffisance cardiaque est possible ; une échocardiographie doit confirmer.
+? Qu'est-ce qui libère l'ANP ? = L'étirement des oreillettes.
+? Où le BNP est-il surtout fabriqué ? = Dans les ventricules.
+? Quel second messager utilisent l'ANP et le BNP ? = Le GMPc.
+? Que fait le NPR-C ? = Il élimine les peptides du sang.
+? Quelle enzyme active le pro-ANP ? = La corine (corin).
+? Comment l'ANP et le BNP modifient-ils la rénine et l'aldostérone ? = Ils les diminuent toutes deux.
+! Un patient essoufflé a un BNP très bas. Quel diagnostic devient peu probable ? = L'insuffisance cardiaque | L'asthme | La pneumonie | L'anémie = Une valeur normale a une forte valeur prédictive négative.
+! L'ANP abaisse la pression artérielle par : = Vasodilatation et perte de sodium | Augmentation de l'aldostérone | Augmentation de la rénine | Constriction des veines = Il s'oppose au système rénine.
+! Quel peptide n'est pas principalement une hormone cardiaque ? = Le CNP | L'ANP | Le BNP | Le NT-proBNP = Il vient de l'endothélium et du cerveau.
+! Les récepteurs de l'ANP agissent par : = La guanylyl cyclase | L'adénylyl cyclase | La phospholipase C | Un canal sodique = Ils produisent du GMPc.
+! Quelle forme est inactive ? = Le NT-proBNP | Le BNP | L'ANP | Le CNP = On le dose car il reste plus longtemps dans le sang.
