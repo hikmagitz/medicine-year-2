@@ -36,6 +36,20 @@ for (const k of Object.keys(SUBJECTS_FR)) ok(SUBJECTS[k], `fr: unknown subject $
 for (const k of Object.keys(DRAWINGS_FR)) ok(DRAWINGS[k], `fr: unknown drawing ${k}`);
 const y2 = LESSONS.filter(l => Object.values(SUBJECTS).some(s => s.term === 'y2s1' && s.groups[l.system]));
 console.log(`French: ${y2.filter(l => LESSONS_FR[l.id]).length} of ${y2.length} Year 2 lessons translated`);
+// Accounts: privacy rules and the Firebase settings file.
+const rules = fs.existsSync(at('firestore.rules')) ? fs.readFileSync(at('firestore.rules'), 'utf8') : '';
+ok(rules.includes('request.auth.uid == uid') && rules.includes("hasOnly(['reset', 'read', 'best', 'cards', 'missed', 't'])"), 'firestore.rules: progress must be private to its owner');
+ok(rules.includes('match /profiles/{uid}') && rules.includes("hasOnly(['year', 'birth'])"), 'firestore.rules: profiles must be private to their owner');
+const { FIREBASE } = await import('../src/firebase-config.js').catch(() => ({}));
+ok(FIREBASE && ['apiKey', 'authDomain', 'projectId', 'appId'].every(k => typeof FIREBASE[k] === 'string'), 'src/firebase-config.js must export FIREBASE');
+const { profileError } = await import('../src/profile.js').catch(() => ({}));
+ok(typeof profileError === 'function', 'src/profile.js must export profileError');
+if (profileError) {
+  const today = new Date('2026-12-22');
+  ok(profileError({ year: 2, birth: '2006-05-01' }, today) === '', 'profile: a valid profile is refused');
+  ok(profileError({ year: 0, birth: '2006-05-01' }, today) === 'year' && profileError({ year: 7, birth: '2006-05-01' }, today) === 'year', 'profile: year must be 1 to 6');
+  ok(profileError({ year: 2, birth: '' }, today) === 'birth' && profileError({ year: 2, birth: '2015-01-01' }, today) === 'birth' && profileError({ year: 2, birth: '1930-01-01' }, today) === 'birth' && profileError({ year: 2, birth: '2006-02-30' }, today) === 'birth', 'profile: date of birth must be a real date, age 15 to 80');
+}
 const count = k => LESSONS.reduce((n, l) => n + l[k].length, 0);
 console.log(`${LESSONS.length} lessons, ${count('cards')} cards, ${count('quiz')} questions, ${count('checks')} checks, ${Object.keys(FIGS).length} pictures, ${bad} failures`);
 process.exitCode = bad ? 1 : 0;
