@@ -1,9 +1,9 @@
 # Adds a light and a dark colour for every lesson group in subjects.js that styles.css does not colour yet.
 # Run from the site folder: python tools/colors.py
 import json, re, colorsys
-t = open('subjects.js', encoding='utf8').read()
-i = t.index('window.SUBJECTS = ') + len('window.SUBJECTS = '); S = json.loads(t[i:t.index('\n};', i) + 2])
-css = open('styles.css', encoding='utf8').read()
+t = open('src/content/subjects.js', encoding='utf8').read()
+i = t.index('export default ') + len('export default '); S = json.loads(t[i:t.index('\n};', i) + 2])
+css = open('src/styles.css', encoding='utf8').read()
 lines = css.split('\n')
 li, di = [k for k, l in enumerate(lines) if l.strip().startswith('--heart:')]  # light, then dark
 ri = next(k for k, l in enumerate(lines) if l.startswith('[data-system=heart]'))
@@ -19,5 +19,5 @@ for s in S.values():
         lines[di] += ' --%s:%s;' % (g, hexc(h, .70, .50))
         lines[ri] += ' [data-system=%s]{--tone:var(--%s)}' % (g, g)
     n += 1
-open('styles.css', 'w', encoding='utf8', newline='\n').write('\n'.join(lines))
+open('src/styles.css', 'w', encoding='utf8', newline='\n').write('\n'.join(lines))
 print('done')
