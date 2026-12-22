@@ -3509,3 +3509,358 @@ $ Érection matinale | La vessie pleine comprime la veine dorsale profonde du p�
 ? Pourquoi n'y a-t-il pas de péritoine sur la face antérieure du col ? = Le péritoine passe directement du corps utérin à la vessie ; le col touche directement la vessie.
 ! Le cul-de-sac vaginal le plus profond, en rapport avec le Douglas, est… = Le cul-de-sac postérieur | Le cul-de-sac antérieur | Le cul-de-sac latéral | L'orifice externe = Utilisé pour la culdocentèse.
 
+@ ex3t30 | III.30 L'utérus : ligaments
+> Sujet d'examen III.30 : L'utérus : ligaments.
+= Sujets de l'examen final, liste III, sujet 30
+# Replis péritonéaux (peu de soutien)
+- **Ligament large** : double repli péritonéal des bords de l'utérus à la paroi pelvienne : **mésométrium**, **mésosalpinx** (trompe) et **mésovarium** (ovaire) ; contient les vaisseaux utérins, l'uretère à sa base, les ligaments rond et propre de l'ovaire.
+- Replis vésico-utérin et recto-utérin.
+# Ligaments issus du gubernaculum
+- **Ligament rond de l'utérus** : de la corne utérine, par l'**anneau inguinal profond et le canal inguinal**, jusqu'à la grande lèvre ; maintient l'antéversion.
+- **Ligament propre de l'ovaire** : de la corne utérine à l'ovaire.
+# Vrais moyens de soutien (fascia pelvien viscéral, voir sujet III.36)
+- **Ligaments cardinaux (transverses du col, de Mackenrodt)** : du col aux parois pelviennes latérales ; le principal soutien, avec l'artère utérine.
+- **Ligaments utérosacraux** : du col au sacrum autour du rectum.
+- Ligaments **pubocervicaux** ; et le **diaphragme pelvien** en bas (centre tendineux du périnée).
+# Intérêt clinique
+- Soutiens affaiblis après les accouchements : **prolapsus utérin**.
+# En cours : suspension et soutènement
+- **Suspension** : ligament large (mésosalpinx, mésovarium, mésométrium) et ligament rond.
+- **Soutènement actif** : diaphragme pelvien, surtout l'**élévateur de l'anus**, une sangle en U ouverte en avant.
+- **Soutènement passif** : ligaments sacrogénitaux, cardinaux (de Mackenrodt) et pubocervicaux, et les arcs tendineux du fascia pelvien. Ils transmettent le poids aux **os** du bassin.
+- **Centre tendineux du périnée** : le point de rencontre des muscles. Si une déchirure ou une épisiotomie n'est pas réparée, l'utérus ou le vagin peut descendre (**prolapsus**).
+- Le **ligament rond** (10–12 cm) et le **ligament propre de l'ovaire** viennent tous deux du gubernaculum ovarien.
+? Qu'est-ce qui forme le principal soutien de l'utérus ? = Les ligaments cardinaux et utérosacraux, avec le plancher pelvien.
+? Où se termine le ligament rond de l'utérus ? = Dans la grande lèvre, après avoir traversé le canal inguinal.
+? Quelle est la différence entre suspension et soutènement de l'utérus ? = Suspension : ligaments large et rond. Soutènement : diaphragme pelvien (actif) et ligaments du fascia pelvien (passif), plus le centre tendineux du périnée.
+! Le ligament large est… = Un double repli de péritoine | Le principal soutien fibreux du col | Un vestige du gubernaculum | Une partie de l'élévateur de l'anus = Il donne peu de soutien réel.
+! Quelle structure donne un soutien ACTIF à l'utérus ? = L'élévateur de l'anus | Le ligament cardinal | Le ligament large | Le ligament rond = Le muscle est actif ; le tissu conjonctif est passif.
+
+@ ex3t31 | III.31 L'utérus : vascularisation et innervation
+> Sujet d'examen III.31 : L'utérus : vascularisation et innervation.
+= Sujets de l'examen final, liste III, sujet 31
+# Artère utérine
+- Issue de l'**iliaque interne** (tronc antérieur) ; se dirige en dedans dans la base du ligament large, **croise l'uretère par au-dessus** à environ 2 cm en dehors du col, puis monte de façon sinueuse le long du bord de l'utérus.
+- Branches : **vaginale** (cervicovaginale), cervicales, du corps utérin (arquées → radiées → artères spiralées de l'endomètre), branches **tubaire** et **ovarique** (s'anastomosent avec l'artère ovarique).
+# Veines
+- **Plexus veineux utérin** dans le ligament large → veines iliaques internes ; communique avec les plexus vaginal et ovarique.
+# Nerfs
+- **Plexus utérovaginal** (issu du plexus hypogastrique inférieur) : sympathique T10–L1 (contractions ; douleur du corps par T10–L1), parasympathique S2–S4 (douleur du col).
+- Le corps de l'utérus est au-dessus de la **ligne de la douleur pelvienne** (douleur par les fibres sympathiques vers T10–L1), le col en dessous (douleur par les splanchniques pelviens, S2–S4).
+# Intérêt clinique
+- La ligature de l'artère utérine lors d'une hystérectomie peut prendre l'uretère.
+- Embolisation des artères utérines pour les fibromes.
+# En cours : artères et veines
+- **Artère utérine** : en dedans dans la base du ligament large, au-dessus de l'uretère à environ 2 cm du col, puis **sinueuse** le long du bord de l'utérus. Elle devient énorme pendant la grossesse.
+- **Artère ovarique** : deuxième source, par anastomose.
+- **Veines** : plexus utérin → veines utérines → iliaque interne → iliaque commune → VCI.
+# D'après les livres : les nerfs de la douleur de l'accouchement
+- **Corps de l'utérus et premier stade** : sympathique, **T10–L1**, par le plexus hypogastrique supérieur.
+- **Col et haut vagin** : nerfs splanchniques pelviens **S2–S4**. **Bas vagin et périnée** (deuxième stade) : **nerf pudendal**.
+< <p class="src">Pour en savoir plus : <i>Pain Medicine: Just the Facts</i>, p. 177–178 ; <i>Screening Notes (Rehabilitation Specialist)</i>, p. 16</p>
+? De quelle artère naît l'artère utérine ? = De l'artère iliaque interne (tronc antérieur).
+? Où est ressentie la douleur du corps utérin ? = Dans le bas-ventre et le dos (T10–L1), par les fibres sympathiques.
+? Quel nerf transmet la douleur du périnée au deuxième stade du travail ? = Le nerf pudendal (S2–S4).
+? Quels segments reçoivent la douleur du corps de l'utérus ? = T10–L1.
+? Quelle artère est la deuxième source de l'utérus ? = L'artère ovarique, qui rejoint l'artère utérine.
+! Pendant la grossesse, l'artère utérine forme des artères spiralées dans… = L'endomètre | Le myomètre seulement | Le périmètre | Le ligament large = Elles sont remodelées par le trophoblaste.
+
+@ ex3t32 | III.32 L'utérus : drainage lymphatique
+> Sujet d'examen III.32 : L'utérus : drainage lymphatique.
+= Sujets de l'examen final, liste III, sujet 32
+# Drainage lymphatique
+|! Partie | Nœuds |
+| **Fond et haut du corps** | Le long des vaisseaux ovariques vers les nœuds **lombaux (para-aortiques)** ; une partie le long du ligament rond vers les nœuds **inguinaux superficiels** |
+| **Corps** | Nœuds **iliaques externes** (à travers le ligament large) |
+| **Col** | Nœuds **iliaques externes**, **iliaques internes**, **obturateurs** et **sacraux** |
+# Intérêt clinique
+- Le **cancer du col** s'étend aux nœuds iliaques internes et externes et obturateurs (hystérectomie élargie avec lymphadénectomie).
+- Un cancer de l'endomètre au niveau du fond peut apparaître dans les nœuds **inguinaux** par le ligament rond.
+# En cours : trois voies
+- **Longue** : fond et haut du corps, le long des vaisseaux ovariques vers les nœuds **lombaux (aortiques)**.
+- **Courte** : bas du corps et col, le long des vaisseaux utérins vers les nœuds **iliaques internes et externes**.
+- **Le long des ligaments** : ligament rond → nœuds **inguinaux superficiels** ; ligament sacrogénital → nœuds **sacraux**.
+$ Troisième voie lymphatique de l'utérus | Le long des arcs tendineux du fascia pelvien (incertain dans les notes) | Le long du ligament rond vers les nœuds inguinaux et du ligament sacrogénital vers les nœuds sacraux
+? Où se draine la lymphe du col ? = Nœuds iliaques internes et externes, obturateurs et sacraux.
+? Pourquoi un cancer utérin peut-il atteindre les nœuds inguinaux ? = La lymphe de la corne chemine le long du ligament rond.
+? Citez les trois voies lymphatiques de l'utérus. = Longue (vaisseaux ovariques vers les nœuds lombaux), courte (vaisseaux utérins vers les nœuds iliaques), le long des ligaments rond et sacrogénital.
+! Le fond de l'utérus se draine surtout vers… = Les nœuds lombaux (para-aortiques) | Les nœuds sacraux | Les nœuds poplités | Les nœuds cœliaques = Le long des vaisseaux ovariques.
+
+@ ex3t33 | III.33 Le vagin
+> Sujet d'examen III.33 : Le vagin.
+= Sujets de l'examen final, liste III, sujet 33
+# Caractères
+- Tube fibromusculaire, **7–9 cm**, du col au vestibule ; dirigé en haut et en arrière, à environ 90° de l'utérus.
+- La paroi antérieure est plus courte (environ 7,5 cm) que la postérieure (environ 9 cm).
+- **Culs-de-sac** autour du col : antérieur, postérieur (le plus profond), latéraux.
+- L'extrémité inférieure est partiellement fermée par l'**hymen**.
+# Rapports
+- En avant : base de la vessie, urètre. En arrière : **cul-de-sac recto-utérin** (partie haute), **rectum** (partie moyenne), **centre tendineux du périnée** et canal anal (partie basse). Sur les côtés : uretères, artères utérines (culs-de-sac), élévateur de l'anus, diaphragme urogénital.
+# Paroi
+- Épithélium pavimenteux stratifié non kératinisé, plis (rides), pas de glandes ; couche musculaire ; adventice.
+# Vaisseaux et nerfs
+- **Artère vaginale** et branche vaginale de l'artère utérine ; pudendale interne (partie basse). Veines : plexus vaginal.
+- Lymphe : partie haute vers les nœuds iliaques, partie moyenne vers les iliaques internes, **partie basse vers les nœuds inguinaux superficiels**.
+- Trois quarts supérieurs : autonome (indolore) ; quart inférieur : nerf **pudendal** (sensible).
+? Quel cul-de-sac vaginal est le plus profond ? = Le cul-de-sac postérieur.
+? Où se draine le bas vagin ? = Vers les nœuds inguinaux superficiels.
+! Quelle partie du vagin est innervée par le nerf pudendal ? = Le quart inférieur | Les trois quarts supérieurs | Le cul-de-sac postérieur | Le cul-de-sac antérieur = Elle est sensible à la douleur.
+
+@ ex3t34 | III.34 Les organes génitaux externes féminins
+> Sujet d'examen III.34 : Les organes génitaux externes féminins.
+= Sujets de l'examen final, liste III, sujet 34
+# La vulve
+- **Mont du pubis** : coussinet graisseux sur la symphyse.
+- **Grandes lèvres** : replis cutanés avec de la graisse, poils sur la face externe ; le ligament rond s'y termine ; se rejoignent en avant (commissure antérieure).
+- **Petites lèvres** : replis minces sans graisse ni poils ; en avant, elles se dédoublent pour former le **prépuce et le frein du clitoris** ; en arrière, elles s'unissent en **frein des lèvres (fourchette)**.
+- **Vestibule** : entre les petites lèvres ; contient l'**orifice externe de l'urètre**, l'**orifice vaginal**, les orifices des **glandes vestibulaires majeures (de Bartholin)** et des glandes para-urétrales (de Skene).
+- **Clitoris** : érectile ; **piliers**, **corps** (deux corps caverneux) et **gland** ; très riche en nerfs.
+- **Bulbes du vestibule** : tissu érectile de chaque côté de l'orifice vaginal, sous le bulbospongieux.
+# Vaisseaux et nerfs
+- Artères pudendales internes et externes ; lymphe vers les nœuds **inguinaux superficiels**.
+- Nerfs : en avant, ilio-inguinal, branche génitale du génitofémoral ; en arrière, **pudendal** (branches labiales, nerf dorsal du clitoris).
+# Intérêt clinique
+- Kyste ou abcès de Bartholin à 4 h ou 8 h.
+- **Bloc du nerf pudendal** pour l'accouchement (à l'épine ischiatique).
+? Qu'est-ce qui s'ouvre dans le vestibule ? = L'urètre, le vagin, les glandes vestibulaires majeures et les glandes para-urétrales.
+? Où se trouvent les bulbes du vestibule ? = De chaque côté de l'orifice vaginal, sous le bulbospongieux.
+! La structure homologue du corps spongieux est… = Les bulbes du vestibule | Le corps du clitoris | Les grandes lèvres | La glande vestibulaire majeure = Les grandes lèvres correspondent au scrotum.
+
+@ ex3t35 | III.35 Pelvimétrie interne et externe
+> Sujet d'examen III.35 : Pelvimétrie interne et externe.
+= Sujets de l'examen final, liste III, sujet 35
+# Pelvimétrie externe (au pelvimètre)
+|! Diamètre | Normal |
+| **Bi-épineux** (entre les épines iliaques antérosupérieures) | environ 24–26 cm |
+| **Bicrête** (le plus large entre les crêtes iliaques) | environ 28–29 cm |
+| **Bitrochantérien** (entre les grands trochanters) | environ 31–32 cm |
+| **Conjugué externe (de Baudelocque)** : bord supérieur de la symphyse au processus épineux de L5 | environ 20–21 cm |
+- **Losange de Michaelis** (losange sacré) : un losange symétrique évoque un bassin normal.
+# Pelvimétrie interne (toucher vaginal, imagerie)
+- **Conjugué diagonal** : bord inférieur de la symphyse au promontoire : environ **12,5–13 cm**.
+- **Conjugué vrai (anatomique)** : bord supérieur de la symphyse au promontoire, environ 11 cm.
+- **Conjugué obstétrical** : le plus court, de la face postérieure de la symphyse au promontoire : environ **10,5–11 cm** ; estimé comme conjugué diagonal − 1,5 à 2 cm.
+- Excavation et détroit inférieur : diamètre **bi-ischiatique (bituberculaire)** environ 11 cm ; **bi-épineux** (épines ischiatiques) environ 10 cm, le plus étroit du bassin ; diamètre coccy-pubien 9,5 cm (jusqu'à 11,5 cm quand le coccyx recule).
+- Détroit supérieur : transverse environ 13 cm, oblique environ 12 cm.
+# Intérêt clinique
+- Un conjugué obstétrical court ou un diamètre bi-épineux étroit signifie une **disproportion fœto-pelvienne** : césarienne.
+? Comment estime-t-on le conjugué obstétrical ? = Conjugué diagonal moins 1,5–2 cm.
+? Quel est le diamètre le plus étroit du bassin ? = Le diamètre entre les épines ischiatiques (environ 10 cm).
+! Le conjugué externe (de Baudelocque) va de la symphyse… = Au processus épineux de L5 | Au promontoire | À la pointe du coccyx | À la tubérosité ischiatique = Normal environ 20 cm.
+
+@ ex3t36 | III.36 Ligaments de soutien du pelvis (fascia pelvien viscéral)
+> Sujet d'examen III.36 : Ligaments de soutien du pelvis (fascia pelvien viscéral).
+= Sujets de l'examen final, liste III, sujet 36
+# Fascia pelvien viscéral
+- Le fascia pelvien a un feuillet **pariétal** (sur l'obturateur interne, le piriforme, l'élévateur de l'anus) et un feuillet **viscéral** autour des organes ; l'**arc tendineux du fascia pelvien** va du pubis à l'épine ischiatique.
+- Entre les organes, il s'épaissit en « ligaments » fibreux et vasculaires qui portent vaisseaux et nerfs.
+# Ligaments (dans une ligne sagittale, « l'étoile » autour du col)
+- **Pubovésical** (femme) / **puboprostatique** (homme) : du pubis au col vésical ou à la prostate.
+- **Cardinal (transverse du col, de Mackenrodt)** : du col et du vagin à la paroi pelvienne latérale ; avec les vaisseaux utérins ; le principal soutien.
+- **Utérosacral** (femme) / **sacrogénital** (homme) : du col au sacrum, autour du rectum.
+- **Ligaments latéraux de la vessie** et **du rectum** (vaisseaux rectaux moyens).
+- **Cloisons rectovaginale** et **vésicovaginale** ; **fascia rectoprostatique** chez l'homme.
+# Intérêt clinique
+- Soutiens affaiblis après des accouchements par voie basse ou avec l'âge : **cystocèle**, **rectocèle**, **prolapsus utérin** ; incontinence urinaire d'effort.
+# En cours : le poids va à l'os
+- Tous ces ligaments sont des **bandes épaisses de fascia endopelvien** et tiennent surtout le **col**. Les **arcs tendineux du fascia pelvien** vont du pubis vers l'arrière de chaque côté et transmettent le poids des organes aux os.
+? Quel est le principal soutien fascial de l'utérus ? = Le ligament cardinal (transverse du col).
+? Citez deux ligaments formés par le fascia pelvien viscéral. = Cardinal, utérosacral, pubovésical ou puboprostatique, ligaments latéraux de la vessie et du rectum.
+? Que font les arcs tendineux du fascia pelvien ? = Ils transmettent le poids des organes pelviens aux os du bassin.
+! La descente de la vessie dans le vagin est… = Une cystocèle | Une rectocèle | Une entérocèle | Une procidence = Soutien pubocervical affaibli.
+
+@ ex3t37 | III.37 Le diaphragme pelvien
+> Sujet d'examen III.37 : Le diaphragme pelvien.
+= Sujets de l'examen final, liste III, sujet 37
+# Muscles
+- **Élévateur de l'anus** : **pubococcygien** (avec le puborectal, le pubovaginal ou l'élévateur de la prostate), **iliococcygien** (de l'arc tendineux du fascia obturateur).
+- **Coccygien (ischiococcygien)** : de l'épine ischiatique au sacrum et au coccyx, sur le ligament sacro-épineux.
+- Origine : corps du pubis, **arc tendineux de l'élévateur de l'anus** (fascia obturateur), épine ischiatique. Terminaison : centre tendineux du périnée, ligament anococcygien, coccyx.
+# Forme
+- Plancher du pelvis en entonnoir avec une fente en avant, le **hiatus urogénital** (urètre, vagin), fermé en bas par la membrane périnéale ; et le hiatus anorectal.
+# Nerfs et fonction
+- **Nerf de l'élévateur de l'anus (S3–S4)** et **nerf pudendal** (branches rectale inférieure, périnéales).
+- Soutient les organes pelviens, élève le plancher pelvien lors de la toux ; le **puborectal** maintient l'**angle anorectal** (continence fécale) ; aide la continence urinaire.
+# Intérêt clinique
+- Déchirures lors de l'accouchement (l'épisiotomie protège le sphincter anal) : prolapsus et incontinence ; rééducation du plancher pelvien.
+# D'après les livres : la douleur de l'élévateur de l'anus
+- **Syndrome de l'élévateur de l'anus** : pression sourde dans le rectum pendant plus de 20 minutes, pire en position assise ; le muscle est tendu et sensible. **Proctalgie fugace** : crampe brutale et vive qui disparaît en quelques minutes.
+< <p class="src">Pour en savoir plus : <i>Pain Medicine: Just the Facts</i>, p. 182</p>
+? Quels muscles forment le diaphragme pelvien ? = L'élévateur de l'anus (pubococcygien, puborectal, iliococcygien) et le coccygien.
+? Que fait le puborectal ? = Il forme une sangle autour de la jonction anorectale et maintient l'angle anorectal pour la continence fécale.
+? En quoi le syndrome de l'élévateur de l'anus diffère-t-il de la proctalgie fugace ? = Il dure longtemps et est sourd ; la proctalgie fugace est une crampe courte et vive.
+! Le hiatus urogénital de l'élévateur de l'anus est fermé en bas par… = La membrane périnéale (diaphragme urogénital) | Le ligament anococcygien | Le ligament sacro-épineux | Le fascia obturateur = Il laisse passer l'urètre et le vagin.
+
+@ ex3t38 | III.38 Muscles du périnée ; diaphragme urogénital
+> Sujet d'examen III.38 : Muscles du périnée ; diaphragme urogénital.
+= Sujets de l'examen final, liste III, sujet 38
+# Espace périnéal superficiel (sous la membrane périnéale, au-dessus du fascia de Colles)
+- **Ischiocaverneux** (sur les piliers) : maintient l'érection.
+- **Bulbospongieux** (sur le bulbe) : vide l'urètre, éjaculation ; chez la femme, rétrécit l'orifice vaginal.
+- Muscle **transverse superficiel du périnée** : fixe le centre tendineux du périnée.
+- Contient la racine du pénis ou du clitoris, les bulbes du vestibule et les glandes de Bartholin, les vaisseaux et nerfs périnéaux.
+# Espace périnéal profond et diaphragme urogénital
+- Description classique : muscle **transverse profond du périnée** et **sphincter externe de l'urètre** entre les fascias supérieur et inférieur (la **membrane périnéale**).
+- Homme : urètre membraneux, **glandes bulbo-urétrales (de Cowper)** ; femme : urètre, vagin (sphincter urétrovaginal, compresseur de l'urètre).
+- Vaisseaux pudendaux internes et nerf dorsal du pénis/clitoris.
+# Centre tendineux du périnée
+- Nœud fibromusculaire entre le canal anal et les structures urogénitales ; de nombreux muscles s'y insèrent ; déchiré lors de l'accouchement.
+# Nerf
+- Tous les muscles du périnée : **branche périnéale du nerf pudendal** (S2–S4).
+? Quel muscle recouvre le bulbe du pénis ? = Le bulbospongieux.
+? Citez les muscles de l'espace périnéal profond. = Transverse profond du périnée et sphincter externe de l'urètre.
+! Les glandes bulbo-urétrales (de Cowper) se trouvent dans… = L'espace périnéal profond | L'espace périnéal superficiel | La fosse ischio-anale | L'espace rétropubien = Leurs conduits s'ouvrent dans l'urètre spongieux.
+
+@ ex3t39 | III.39 Triangle anal du périnée ; fosse ischio-anale
+> Sujet d'examen III.39 : Triangle anal du périnée ; fosse ischio-anale (avec intérêt clinique).
+= Sujets de l'examen final, liste III, sujet 39
+# Triangle anal
+- Entre le coccyx et la ligne qui joint les tubérosités ischiatiques ; contient le **canal anal** avec le **sphincter externe de l'anus** (parties sous-cutanée, superficielle, profonde), le **ligament anococcygien** et les deux **fosses ischio-anales**.
+# Fosse ischio-anale (ischiorectale)
+- Espace cunéiforme rempli de graisse de chaque côté du canal anal.
+| En dehors | Obturateur interne avec son fascia (canal pudendal) |
+| En dedans | Élévateur de l'anus et sphincter externe de l'anus |
+| En haut (sommet) | Là où l'élévateur rejoint le fascia obturateur |
+| En bas (base) | Peau du périnée |
+| En avant | Membrane périnéale (récessus antérieur au-dessus du diaphragme urogénital) |
+| En arrière | Ligament sacrotubéral, grand fessier |
+- Contenu : **graisse**, vaisseaux et nerf **rectaux inférieurs** qui la traversent, **canal pudendal (d'Alcock)** dans sa paroi latérale avec les vaisseaux pudendaux internes et le nerf pudendal.
+- Les deux fosses communiquent **derrière le canal anal** (en fer à cheval).
+# Intérêt clinique
+- **Abcès ischio-anal**, s'étendant de l'autre côté (abcès en fer à cheval) ; fistules anales.
+- Bloc du nerf pudendal.
+? Qu'est-ce qui se trouve dans la paroi latérale de la fosse ischio-anale ? = Le canal pudendal (d'Alcock) avec les vaisseaux pudendaux internes et le nerf pudendal.
+? Comment un abcès ischio-anal peut-il atteindre l'autre côté ? = Par la communication derrière le canal anal (en fer à cheval).
+! Le principal contenu de la fosse ischio-anale est… = La graisse | La prostate | Le bulbe du pénis | Le côlon sigmoïde = Elle permet au canal anal de se dilater pendant la défécation.
+
+@ ex3t40 | III.40 Triangle urogénital masculin du périnée
+> Sujet d'examen III.40 : Triangle urogénital masculin du périnée.
+= Sujets de l'examen final, liste III, sujet 40
+# Triangle urogénital masculin
+- En avant de la ligne entre les tubérosités ischiatiques, limité par les branches ischiopubiennes.
+- **Couches** : peau → graisse superficielle → **couche membraneuse (fascia de Colles)** → **espace périnéal superficiel** (piliers, bulbe, ischiocaverneux, bulbospongieux, transverses superficiels du périnée, vaisseaux et nerfs périnéaux) → **membrane périnéale** → **espace périnéal profond** (urètre membraneux, sphincter externe de l'urètre, transverse profond du périnée, glandes bulbo-urétrales, vaisseaux et nerf dorsaux du pénis).
+# Intérêt clinique
+- **Rupture de l'urètre spongieux** (chute à califourchon) : l'urine diffuse dans l'espace superficiel : scrotum, pénis et vers le haut sur la paroi abdominale antérieure sous le fascia de Scarpa, mais **pas dans les cuisses** (le fascia de Colles s'attache au fascia lata).
+? Qu'est-ce qui limite la diffusion de l'urine dans les cuisses après une rupture de l'urètre ? = L'attache du fascia de Colles au fascia lata et à la membrane périnéale.
+? Qu'est-ce qui se trouve dans l'espace périnéal profond chez l'homme ? = Urètre membraneux, sphincter externe de l'urètre, transverse profond du périnée, glandes bulbo-urétrales.
+! L'espace périnéal superficiel se trouve entre… = Le fascia de Colles et la membrane périnéale | La membrane périnéale et l'élévateur de l'anus | La peau et le fascia de Colles | L'élévateur de l'anus et le péritoine = Il contient la racine du pénis.
+
+@ ex3t41 | III.41 Triangle urogénital féminin du périnée
+> Sujet d'examen III.41 : Triangle urogénital féminin du périnée.
+= Sujets de l'examen final, liste III, sujet 41
+# Triangle urogénital féminin
+- Mêmes couches que chez l'homme ; le hiatus urogénital est plus large à cause du **vagin**.
+- **Espace superficiel** : piliers du clitoris (ischiocaverneux), **bulbes du vestibule** (bulbospongieux), **glandes vestibulaires majeures (de Bartholin)**, transverse superficiel du périnée.
+- **Espace profond** : urètre, bas vagin, sphincter externe de l'urètre, compresseur de l'urètre et sphincter urétrovaginal, transverse profond du périnée.
+- **Centre tendineux du périnée** entre le vagin et l'anus.
+# Intérêt clinique
+- **Déchirures périnéales** lors de l'accouchement (degrés I–IV, le quatrième atteignant la muqueuse rectale) ; l'**épisiotomie** (médiolatérale) protège le sphincter anal.
+- Lésion du centre tendineux du périnée : prolapsus.
+? Qu'est-ce qui se trouve entre le vagin et l'anus ? = Le centre tendineux du périnée.
+? Où sont les glandes vestibulaires majeures ? = Dans l'espace périnéal superficiel, en arrière des bulbes du vestibule.
+! Une épisiotomie médiolatérale vise à protéger… = Le sphincter externe de l'anus | L'urètre | Le clitoris | La fosse ischio-anale = Une incision médiane peut s'étendre au sphincter.
+
+@ ex3t42 | III.42 L'artère pudendale interne
+> Sujet d'examen III.42 : L'artère pudendale interne.
+= Sujets de l'examen final, liste III, sujet 42
+# Trajet
+- Branche terminale du **tronc antérieur de l'artère iliaque interne**.
+- Quitte le pelvis par le **grand foramen ischiatique** sous le piriforme, contourne l'**épine ischiatique** (ligament sacro-épineux), et rentre par le **petit foramen ischiatique** dans le **canal pudendal (d'Alcock)** avec le nerf pudendal.
+# Branches
+- **Artère rectale inférieure** (canal anal, sphincter externe).
+- **Artère périnéale** (espace superficiel, branches scrotales ou labiales postérieures).
+- **Artère du bulbe** du pénis ou du vestibule ; artère urétrale.
+- **Artère profonde** et **artère dorsale du pénis/clitoris**.
+# Intérêt clinique
+- Principale artère du tissu érectile : l'athérosclérose à ce niveau cause une dysfonction érectile vasculaire.
+- Le nerf pudendal à côté d'elle est bloqué à l'épine ischiatique pour l'accouchement par voie basse.
+# D'après les livres : artère et nerf ensemble
+- L'**artère pudendale interne** et le **nerf pudendal** contournent l'**épine ischiatique**, puis cheminent dans le **canal pudendal (d'Alcock)** sur l'obturateur interne.
+- **Bloc pudendal** : l'aiguille va à l'épine ischiatique, juste derrière le ligament sacro-épineux ; l'artère est toute proche, il faut donc toujours **aspirer** d'abord. Il anesthésie le bas vagin et la plus grande partie de la vulve.
+- **Compression (syndrome canalaire)** : douleur en position **assise**, soulagée debout ou assis sur un siège de toilettes.
+< <p class="src">Pour en savoir plus : <i>Pain Medicine: Just the Facts</i>, p. 184, 188</p>
+? Par quels orifices passe l'artère pudendale interne ? = Elle sort par le grand foramen ischiatique et rentre par le petit foramen ischiatique.
+? Citez trois branches de l'artère pudendale interne. = Rectale inférieure, périnéale, artère du bulbe, artères profonde et dorsale du pénis ou du clitoris.
+? Qu'est-ce qui chemine dans le canal pudendal (d'Alcock) ? = Les vaisseaux pudendaux internes et le nerf pudendal.
+! L'artère pudendale interne chemine dans… = Le canal pudendal (d'Alcock) | Le canal obturateur | Le canal inguinal | Le canal fémoral = Dans la paroi latérale de la fosse ischio-anale.
+! Le repère du bloc pudendal est… = L'épine ischiatique | La tubérosité ischiatique | Le coccyx | Le tubercule pubien = Le nerf passe derrière elle.
+
+@ ex3t43 | III.43 Canal inguinal : parois
+> Sujet d'examen III.43 : Canal inguinal : parois (avec intérêt clinique).
+= Sujets de l'examen final, liste III, sujet 43
+# Canal inguinal
+- Passage oblique, environ **4 cm**, au-dessus de la moitié médiale du ligament inguinal, de l'anneau profond à l'anneau superficiel.
+# Parois (« MALT » : 2 Muscles, 2 Aponévroses, 2 Ligaments, 2 Tendons)
+|! Paroi | Formée par |
+| Antérieure | **Aponévrose de l'oblique externe** (+ oblique interne en dehors) |
+| Supérieure (toit) | Fibres arciformes de l'**oblique interne** et du **transverse de l'abdomen** |
+| Inférieure (plancher) | **Ligament inguinal** (+ ligament lacunaire en dedans) |
+| Postérieure | **Fascia transversalis** (+ **tendon conjoint** en dedans) |
+# Intérêt clinique
+- Le canal est un point faible, protégé par son obliquité, le tendon conjoint derrière l'anneau superficiel, l'oblique interne devant l'anneau profond, et l'effet d'obturateur des fibres arciformes lors des efforts.
+- Une faiblesse de la paroi postérieure (fascia transversalis) donne une **hernie directe**.
+# En cours : la paroi postérieure et ses quatre ligaments
+|! Ligament | Origine |
+| **Ligament réfléchi (de Colles)** | Aponévrose de l'oblique externe |
+| **Tendon conjoint** | Aponévroses de l'oblique interne et du transverse |
+| **Ligament de Henle** | Droit de l'abdomen et aponévrose du transverse |
+| **Ligament interfovéolaire (de Hesselbach)** | Fascia transversalis |
+- Ils renforcent le **fascia transversalis**. Le **triangle de Hesselbach** est la partie faible, en dedans des vaisseaux épigastriques inférieurs.
+? Qu'est-ce qui forme la paroi postérieure du canal inguinal ? = Le fascia transversalis, avec le tendon conjoint en dedans.
+? Qu'est-ce qui forme le plancher du canal inguinal ? = Le ligament inguinal (et le ligament lacunaire en dedans).
+? Quels quatre ligaments renforcent la paroi postérieure du canal inguinal ? = Ligament réfléchi, tendon conjoint, ligament de Henle, ligament interfovéolaire.
+? Quelle structure donne le ligament interfovéolaire ? = Le fascia transversalis.
+! La paroi antérieure du canal inguinal est surtout… = L'aponévrose de l'oblique externe | Le fascia transversalis | Le tendon conjoint | Le ligament inguinal = Renforcée en dehors par l'oblique interne.
+! Le ligament de Henle est lié… = Au droit de l'abdomen | À l'oblique externe | À l'iliopsoas | Au grand pectoral = C'est l'expansion latérale du tendon du droit.
+
+@ ex3t44 | III.44 Canal inguinal : anneaux, contenu
+> Sujet d'examen III.44 : Canal inguinal : anneaux, contenu (avec intérêt clinique).
+= Sujets de l'examen final, liste III, sujet 44
+# Anneaux
+- **Anneau profond** : un orifice dans le **fascia transversalis**, 1,25 cm au-dessus du **milieu du ligament inguinal**, en dehors des **vaisseaux épigastriques inférieurs**.
+- **Anneau superficiel** : une fente triangulaire dans l'**aponévrose de l'oblique externe**, au-dessus et en dehors du **tubercule pubien** ; piliers médial et latéral, fibres intercrurales.
+# Contenu
+- **Homme** : **cordon spermatique** (conduit déférent, artères testiculaire, crémastérique et déférentielle, plexus pampiniforme, branche génitale du nerf génitofémoral, lymphatiques).
+- **Femme** : **ligament rond de l'utérus**.
+- **Les deux** : **nerf ilio-inguinal** (entre dans le canal par le côté, pas par l'anneau profond, et sort par l'anneau superficiel).
+# Intérêt clinique
+- Une **hernie indirecte** entre par l'anneau profond, suit le cordon et peut atteindre le scrotum ; on la contrôle en appuyant sur l'anneau profond.
+- Le nerf ilio-inguinal peut être pris lors d'une cure de hernie (douleur de l'aine).
+# D'après les livres : les nerfs du canal
+- Le **nerf ilio-inguinal** (L1) traverse le canal mais ne sort que par l'anneau **superficiel** : aine, haut du scrotum ou grande lèvre. Il peut être pris lors d'une cure de hernie.
+- **Nerf génitofémoral** (L1–L2) : muscle crémaster, réflexe crémastérien.
+< <p class="src">Pour en savoir plus : <i>Pain Medicine: Just the Facts</i>, p. 178, 306</p>
+? Où se trouve l'anneau inguinal profond ? = 1,25 cm au-dessus du milieu du ligament inguinal, en dehors des vaisseaux épigastriques inférieurs.
+? Quel nerf traverse le canal sans entrer par l'anneau profond ? = Le nerf ilio-inguinal.
+? Quel nerf sort par l'anneau inguinal superficiel sans entrer par l'anneau profond ? = Le nerf ilio-inguinal.
+! Le contenu du canal inguinal chez la femme est… = Le ligament rond de l'utérus | Le ligament propre de l'ovaire | L'artère ovarique | La trompe utérine = Plus le nerf ilio-inguinal.
+
+@ ex3t45 | III.45 Régions inguinales (hernies inguinales)
+> Sujet d'examen III.45 : Régions inguinales (avec intérêt clinique, hernies inguinales).
+= Sujets de l'examen final, liste III, sujet 45
+# La région inguinale
+- Zone de la paroi antérieure au-dessus du ligament inguinal ; à l'intérieur, trois **fossettes** séparées par les **plis ombilicaux** :
+|! Pli | Contient | Fossette voisine |
+| **Pli ombilical latéral** | Vaisseaux épigastriques inférieurs | **Fossette inguinale latérale** (en dehors) : anneau profond, hernie indirecte |
+| **Pli ombilical médial** | Artère ombilicale oblitérée | **Fossette inguinale médiale** (entre les plis latéral et médial) : triangle inguinal, hernie directe |
+| **Pli ombilical médian** | Ouraque | **Fossette supravésicale** (entre les plis médial et médian) : hernie supravésicale rare |
+# Hernies inguinales
+|!  | Indirecte | Directe |
+| Sortie | Anneau profond, en dehors des vaisseaux épigastriques inférieurs | Par le triangle inguinal, en dedans d'eux |
+| Cause | Processus vaginal perméable, congénitale | Paroi postérieure faible, acquise (homme âgé) |
+| Trajet | Dans le cordon spermatique, peut atteindre le scrotum | Derrière le cordon, rarement jusqu'au scrotum |
+| Collet | Étroit : risque d'étranglement | Large |
+- Les deux sortent au-dessus et en dedans du **tubercule pubien** ; une **hernie fémorale** sort au-dessous et en dehors de lui.
+# En cours : trois plis, trois hernies
+|! Fossette | Entre | Hernie |
+| **Inguinale latérale** | En dehors des vaisseaux épigastriques | **Oblique externe** (indirecte) |
+| **Inguinale médiale** | Vaisseaux épigastriques et pli ombilical médial | **Directe** |
+| **Supravésicale (médiane)** | Plis ombilicaux médial et médian | **Oblique interne**, rare |
+- Le pli **médian** contient l'ouraque, le pli **médial** l'artère ombilicale fermée, le pli **latéral** les vaisseaux épigastriques inférieurs.
+? Quel vaisseau sépare les hernies inguinales directes des indirectes ? = Les vaisseaux épigastriques inférieurs.
+? Quel pli contient l'artère ombilicale oblitérée ? = Le pli ombilical médial.
+? Quelle hernie sort par la fossette inguinale médiale ? = La hernie inguinale directe.
+? Par quelle fossette passe la rare hernie oblique interne ? = La fossette supravésicale (médiane).
+! Une hernie inguinale indirecte est due à… = Un processus vaginal perméable | Un fascia transversalis faible seulement | Un anneau fémoral élargi | Un diastasis des grands droits = Elle est congénitale et fréquente chez l'homme jeune.
+! Le pli ombilical latéral recouvre… = Les vaisseaux épigastriques inférieurs | L'artère ombilicale fermée | L'ouraque | Le ligament rond = Il sépare les hernies indirectes des directes.
+
