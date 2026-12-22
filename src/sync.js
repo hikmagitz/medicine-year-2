@@ -1,5 +1,5 @@
-// Keeps progress the same on every device when the site is opened online while signed in.
-// Opened from the folder on a computer, this does nothing and progress stays in that browser.
+// Keeps progress the same on every device when a student is signed in (see account.js).
+// Without an account, progress stays in this browser.
 export const SYNC = (() => {
   const FIELDS = ['reset', 'read', 'best', 'cards', 'missed', 't'];
   const blank = () => ({ reset: 0, read: {}, best: {}, cards: {}, missed: {}, t: {} });
@@ -20,35 +20,61 @@ export const SYNC = (() => {
     return m;
   }
 
-  // get() returns this device's progress, put(p) replaces it, status(s) reports 'on' or 'error'.
-  async function connect({ get, put, status }) {
-    if (!window.claude?.use) return () => {};
-    let ref = null, remote = null, busy = false, timer = 0;
-    const push = async () => {
-      if (!ref || remote === null || busy) return;
-      const now = text(get());
-      if (now === remote) return;
-      busy = true;
-      try { await ref.set(JSON.parse(now)); remote = now; status('on'); } catch { status('error'); busy = false; timer = setTimeout(push, 15000); return; }
-      busy = false; push();
+  // Saves at most once every `wait` ms, so 200 students stay inside the free daily quota.
+  // changed() asks for a save; flush() saves now (when the page is hidden or closed); stop() forgets.
+  function saver({ write, status, wait = 15000, timers = globalThis }) {
+    let pending = false, timer = 0, busy = false, stopped = false;
+    const arm = () => { if (!timer && !stopped) timer = timers.setTimeout(run, wait); };
+    async function run() {
+      timer = 0;
+      if (!pending || busy || stopped) return;
+      pending = false; busy = true;
+      try { await write(); status('on'); } catch { pending = true; status('error'); }
+      busy = false;
+      if (pending) arm();
+    }
+    const clear = () => { if (timer) timers.clearTimeout(timer); timer = 0; };
+    return {
+      changed() { if (stopped) return; pending = true; arm(); },
+      flush() { clear(); run(); },
+      stop() { stopped = true; pending = false; clear(); }
     };
-    (async () => {
-      try {
-        const [db, user] = await Promise.all([window.claude.use('db'), window.claude.use('user')]);
-        const id = db && user && await user.id();
-        if (!id) return;
-        ref = db.doc(`data/users/${id}/progress`);
-        ref.onSnapshot(s => {
-          if (s.metadata?.fromCache) return; // may be older than what another device saved
-          const theirs = s.exists ? JSON.parse(JSON.stringify(s.data())) : blank();
-          remote = s.exists ? text(theirs) : '';
-          const both = merge(get(), theirs);
-          if (text(both) !== text(get())) put(both);
-          status('on'); push();
-        }, () => status('error'));
-      } catch { status('error'); }
-    })();
-    return () => { clearTimeout(timer); timer = setTimeout(push, 800); };
   }
-  return { connect, merge, text, blank };
+
+  // Keeps this device and the signed-in account in step.
+  // get() returns this device's progress, put(p) replaces it, status(s) reports 'on', 'error' or '' (signed out).
+  // account: see account.js (onUser, watch, save).
+  async function connect({ get, put, status, account, wait }) {
+    let current = null, unwatch = null;
+    account.onUser(user => {
+      if (unwatch) unwatch();
+      if (current) current.stop();
+      unwatch = current = null;
+      if (!user) { status(''); return; }
+      let remote = null; // the account's progress as last read or written, as text
+      const s = current = saver({
+        status, wait,
+        write: async () => {
+          if (remote === null) return; // not read yet: the first reading decides what to send
+          const now = text(get());
+          if (now === remote) return;
+          await account.save(user.uid, JSON.parse(now));
+          remote = now;
+        }
+      });
+      let first = true;
+      unwatch = account.watch(user.uid, (data, fromCache) => {
+        if (fromCache || current !== s) return; // a cached copy may be older than what another device saved
+        const theirs = data ? JSON.parse(JSON.stringify(data)) : blank();
+        remote = data ? text(theirs) : '';
+        const both = merge(get(), theirs);
+        if (text(both) !== text(get())) put(both);
+        status('on');
+        if (text(both) !== remote) { s.changed(); if (first) s.flush(); }
+        first = false;
+      }, () => status('error'));
+    });
+    return { changed: () => current && current.changed(), flush: () => current && current.flush() };
+  }
+  return { connect, saver, merge, text, blank };
 })();

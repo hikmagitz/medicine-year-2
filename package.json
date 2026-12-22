@@ -7,7 +7,7 @@
     "dev": "vite --open",
     "build": "vite build",
     "preview": "vite preview --open",
-    "test": "node tests/check.js"
+    "test": "node tests/check.js && node tests/sync.js"
   },
   "devDependencies": {
     "vite": "^8.4.5"
