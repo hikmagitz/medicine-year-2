@@ -2849,3 +2849,663 @@ $ Nombre de pyramides rénales | 7–18 en cours, 10–14 dans la liste des suje
 ? Quelle est la différence entre les pyramides de Malpighi et de Ferrein ? = Malpighi : la médullaire elle-même. Ferrein : les rayons médullaires dans le cortex.
 ! Le sommet d'une pyramide rénale est… = La papille rénale | La colonne rénale | Le rayon médullaire | Le hile = Elle se draine dans un petit calice.
 
+@ ex3t02 | III.2 Le rein : rapports postérieurs
+> Sujet d'examen III.2 : Le rein : rapports postérieurs.
+= Sujets de l'examen final, liste III, sujet 2
+# Rapports postérieurs (les deux reins)
+- **Diaphragme** (tiers supérieur) avec, derrière lui, le **récessus costodiaphragmatique** de la plèvre.
+- **Côtes** : la **12ᵉ** à droite ; les **11ᵉ et 12ᵉ** à gauche.
+- Muscles : **grand psoas** (en dedans), **carré des lombes** (au milieu), aponévrose du **transverse de l'abdomen** (en dehors).
+- Ligaments arqués médial et latéral.
+- Nerfs : **subcostal**, **ilio-hypogastrique**, **ilio-inguinal** sur le carré des lombes.
+# Intérêt clinique
+- La **voie lombaire** vers le rein traverse ces couches ; la plèvre peut être ouverte si on enlève la 12ᵉ côte.
+- La douleur rénale est ressentie dans l'**angle costovertébral** (signe de Giordano à la percussion) et irradie le long des nerfs subcostal et ilio-inguinal vers l'aine.
+- Un abcès périrénal peut contracter le psoas (hanche fléchie).
+# En cours : derrière le rein
+- Deux muscles comptent : le **grand psoas** (en dedans) et le **carré des lombes** (en dehors). Le **nerf obturateur** est plus profond, derrière le psoas.
+- Les côtes protègent le rein, mais une **côte cassée peut le perforer**, et il saigne beaucoup.
+- La voie lombaire atteint le rein **sans ouvrir le péritoine**.
+# D'après les livres : traumatisme du rein
+- Le rein est l'organe urinaire le plus souvent lésé en sport : un coup dans la **région lombaire**, fractures des côtes 11–12. Recherchez du **sang dans les urines**.
+- **Douleur projetée** : T10–L1 : région lombaire, irradiant vers l'aine.
+< <p class="src">Pour en savoir plus : <i>Sports Medicine: Just the Facts</i>, p. 181–185 ; <i>Screening Notes (Rehabilitation Specialist)</i>, p. 16</p>
+? Quelles côtes se trouvent derrière le rein gauche ? = Les 11ᵉ et 12ᵉ côtes.
+? Quels trois nerfs passent derrière le rein ? = Subcostal, ilio-hypogastrique et ilio-inguinal.
+? Quel est le signe principal d'un traumatisme rénal ? = Du sang dans les urines après un coup dans la région lombaire.
+? Pourquoi les chirurgiens aiment-ils la voie lombaire vers le rein ? = Elle n'ouvre pas le péritoine.
+! Quel muscle se trouve immédiatement derrière la partie moyenne du rein ? = Le carré des lombes | Le grand psoas | Le transverse de l'abdomen | Le grand dorsal = Le psoas est en dedans, le transverse en dehors.
+
+@ ex3t03 | III.3 Le rein droit : rapports antérieurs
+> Sujet d'examen III.3 : Le rein droit : rapports antérieurs.
+= Sujets de l'examen final, liste III, sujet 3
+# Rapports antérieurs du rein droit
+- **Glande surrénale droite** (pôle supérieur, en dedans).
+- **Foie** (lobe droit), séparé par le **récessus hépatorénal (de Morison)** : recouvert de péritoine.
+- **Deuxième partie du duodénum** (bord médial, hile) : pas de péritoine entre eux.
+- **Angle colique droit** (pôle inférieur) : pas de péritoine.
+- Intestin grêle (pôle inférieur, en dedans) : recouvert de péritoine.
+# Intérêt clinique
+- Le duodénum peut être lésé lors d'une néphrectomie droite ; une tumeur du rein droit peut envahir le duodénum ou la VCI.
+- Le récessus hépatorénal collecte les liquides.
+# En cours : les zones en avant du rein droit
+- **Foie** (le pôle supérieur rejoint l'area nuda), **D2** (le duodénum « prérénal ») au bord médial, **angle colique droit**, petites anses iléales, glande surrénale.
+- La **racine du mésocôlon transverse** divise la face en une partie sus-mésocolique et une partie sous-mésocolique.
+? Quelle partie du duodénum se trouve en avant du rein droit ? = La deuxième (descendante).
+? Quelles zones du rein droit sont recouvertes de péritoine en avant ? = Les zones en regard du foie et de l'intestin grêle.
+? Quelle partie du duodénum appelle-t-on prérénale ? = D2, en avant de la partie médiale du rein droit.
+! Le pôle supérieur du rein droit touche… = La glande surrénale droite | La rate | L'estomac | La queue du pancréas = La surrénale coiffe le pôle supérieur.
+
+@ ex3t04 | III.4 Le rein gauche : rapports antérieurs
+> Sujet d'examen III.4 : Le rein gauche : rapports antérieurs.
+= Sujets de l'examen final, liste III, sujet 4
+# Rapports antérieurs du rein gauche
+- **Glande surrénale gauche** (pôle supérieur, bord médial).
+- **Estomac** (à travers la bourse omentale), partie haute.
+- **Rate** (bord latéral, par le ligament splénorénal).
+- **Queue et corps du pancréas** et **vaisseaux spléniques** (hile) : pas de péritoine.
+- **Angle colique gauche** et côlon descendant (en dehors, en bas).
+- **Jéjunum** (pôle inférieur, en dedans).
+# Intérêt clinique
+- Lésion splénique ou pancréatique associée à un traumatisme du rein gauche ; une grosse tumeur du rein gauche pousse le côlon en avant (elle est perçue derrière le côlon).
+# En cours : les zones en avant du rein gauche
+- **Estomac** (à travers la bourse omentale), **corps du pancréas** en avant du hile et sa **queue**, **rate** en dehors, **angle colique gauche**, anses jéjunales, glande surrénale.
+- Les zones de l'estomac et de la rate sont **sus-mésocoliques** ; la zone jéjunale est **sous-mésocolique**.
+? Citez cinq rapports antérieurs du rein gauche. = Surrénale, estomac, rate, queue du pancréas avec les vaisseaux spléniques, angle colique gauche, jéjunum.
+? Quel ligament relie la rate au rein gauche ? = Le ligament splénorénal.
+? Qu'est-ce qui sépare l'estomac du rein gauche ? = La bourse omentale (arrière-cavité).
+! Quelle structure se trouve directement en avant du hile rénal gauche ? = Le pancréas et les vaisseaux spléniques | Le duodénum | Le foie | L'angle colique droit = Le duodénum est en avant du hile droit.
+
+@ ex3t05 | III.5 Fascia et espace périrénaux
+> Sujet d'examen III.5 : Fascia et espace périrénaux.
+= Sujets de l'examen final, liste III, sujet 5
+# Fascia rénal (de Gerota)
+- Tissu conjonctif rétropéritonéal condensé avec un feuillet **antérieur (prérénal, de Toldt)** et un feuillet **postérieur (rétrorénal, de Zuckerkandl)**.
+- En haut : ils fusionnent au-dessus de la surrénale et s'attachent au diaphragme. En dehors : ils fusionnent et se continuent par le fascia latéroconal.
+- En dedans : le feuillet antérieur passe en avant des vaisseaux rénaux, de l'aorte et de la VCI ; le feuillet postérieur s'attache au fascia du psoas et aux vertèbres.
+- En bas : ils restent **ouverts** (ou faiblement fusionnés) autour de l'uretère.
+# Espaces
+- **Espace périrénal** : rein, surrénale (séparée par une cloison), vaisseaux rénaux, uretère proximal, **graisse périrénale** (capsule adipeuse).
+- **Espace pararénal antérieur** : pancréas, duodénum, côlons ascendant et descendant.
+- **Espace pararénal postérieur** : seulement de la graisse (corps adipeux pararénal).
+# Intérêt clinique
+- La graisse et le fascia fixent le rein ; un amaigrissement peut causer une **néphroptose** (le rein descend dans son fascia ouvert en bas).
+- Un abcès ou un hématome périrénal est contenu par le fascia mais peut s'étendre vers le bas le long de l'uretère.
+# En cours : la loge rénale
+- **Fascia prérénal (de Gerota)** en avant, **fascia rétrorénal (de Zuckerkandl)** en arrière, plus épais.
+- **En dehors**, ils s'unissent : **fascia latéroconal**. **En haut**, ils s'unissent au-dessus de la glande surrénale et atteignent le diaphragme. **En dedans**, ils restent au contact sans fusionner : une maladie peut passer dans l'**autre loge**. **En bas**, ils descendent vers le pelvis avec l'uretère.
+- La **cloison rénosurrénale** sépare la glande du rein : la glande reste en place quand le rein est enlevé ou descend.
+- La **graisse périrénale** est dans le fascia, la **graisse pararénale** dehors, en arrière.
+- Aucun ligament ne tient le rein : après un régime strict, la graisse disparaît, le rein descend (**néphroptose**) et l'uretère peut se couder.
+$ Extrémité inférieure du fascia rénal | Ouverte vers le pelvis (cours) ; habituellement fermée en bas (liste des sujets) | Livres anciens : ouverte. Études récentes : les feuillets fusionnent faiblement, mais les liquides peuvent encore descendre
+? Quels sont les trois compartiments rétropéritonéaux autour du rein ? = Les espaces pararénal antérieur, périrénal et pararénal postérieur.
+? Pourquoi le rein peut-il descendre (néphroptose) ? = Le fascia rénal est ouvert en bas et la graisse peut fondre.
+? Pourquoi la glande surrénale reste-t-elle en place quand le rein descend ? = La cloison rénosurrénale les sépare dans le fascia rénal.
+? D'où vient le fascia latéroconal ? = De l'union des fascias prérénal et rétrorénal, en dehors du rein.
+! Où les feuillets antérieur et postérieur du fascia rénal ne sont-ils pas fusionnés ? = En bas, autour de l'uretère | Au-dessus de la surrénale | En dehors | Derrière le psoas = Les liquides peuvent descendre vers le pelvis.
+! Le fascia rétrorénal porte le nom de… = Zuckerkandl | Gerota | Toldt | Retzius = Gerota est le feuillet antérieur en cours.
+
+@ ex3t06 | III.6 Sinus, hile et pédicule rénaux ; petits et grands calices, pelvis rénal
+> Sujet d'examen III.6 : Sinus, hile et pédicule rénaux ; petits et grands calices, pelvis rénal.
+= Sujets de l'examen final, liste III, sujet 6
+# Hile et sinus
+- **Hile** : fente verticale sur le bord médial, à L1 (plan transpylorique) ; l'entrée du **sinus rénal**, l'espace à l'intérieur du rein contenant graisse, calices, pelvis, vaisseaux et nerfs.
+# Pédicule rénal (d'avant en arrière)
+- **Veine rénale**, **artère rénale**, **pelvis rénal** (VAP) ; des branches artérielles se trouvent aussi en avant et en arrière du pelvis.
+# Système collecteur
+- **Petits calices** (7–13) : chacun coiffe une à trois papilles.
+- **Grands calices** (2–3 : supérieur, moyen, inférieur), formés par les petits calices.
+- **Pelvis rénal (bassinet)** : entonnoir qui se rétrécit en uretère à la **jonction pyélo-urétérale** ; type ampullaire (grand) ou ramifié (dendritique).
+# Intérêt clinique
+- Les calculs des calices forment des calculs coralliformes ; une obstruction de la jonction pyélo-urétérale cause une hydronéphrose.
+- Visibles à l'urographie et au scanner.
+# En cours : le pédicule
+- D'avant en arrière : **veine, artère, pelvis**. Le pédicule est très court ; l'uretère est long.
+? Ordre des éléments du pédicule d'avant en arrière ? = Veine rénale, artère rénale, pelvis rénal.
+? Qu'est-ce que le sinus rénal ? = L'espace à l'intérieur du rein s'ouvrant au hile, avec calices, pelvis, vaisseaux, nerfs et graisse.
+? Ordre du pédicule rénal d'avant en arrière ? = Veine rénale, artère rénale, pelvis rénal.
+! Le premier rétrécissement de la voie urinaire sous le rein est… = La jonction pyélo-urétérale | Le détroit supérieur | La jonction urétérovésicale | L'orifice interne de l'urètre = Siège fréquent d'enclavement des calculs.
+
+@ ex3t07 | III.7 Vascularisation du rein
+> Sujet d'examen III.7 : Vascularisation du rein.
+= Sujets de l'examen final, liste III, sujet 7
+# Artères
+- **Artères rénales** issues de l'aorte à **L1–L2** ; la **droite est plus longue** et passe **derrière la VCI**.
+- Chacune donne une artère surrénale inférieure et la branche urétérique, puis des **divisions antérieure et postérieure** au hile.
+- **Cinq artères segmentaires** (terminales) : supérieure (apicale), antérosupérieure, antéro-inférieure, inférieure, postérieure.
+- Puis interlobaires → arquées → interlobulaires (radiées corticales) → artérioles afférentes → glomérules.
+- Artères accessoires (polaires) chez environ 25–30 %.
+- **Ligne de Brödel** : un plan avasculaire entre les territoires antérieur et postérieur, juste en arrière du bord latéral : on l'incise pour ouvrir le rein.
+# Veines
+- Suivent les artères mais s'anastomosent librement (pas de segments). La **veine rénale gauche** est plus longue : elle reçoit les veines **gonadique gauche** et **surrénale gauche** et croise en avant de l'aorte sous l'AMS.
+# Nerfs et lymphe
+- Plexus rénal (sympathique T10–L1, des ganglions cœliaques et aorticorénaux) ; lymphe vers les nœuds lombaux (para-aortiques).
+# Intérêt clinique
+- Les artères segmentaires sont terminales : une occlusion cause un infarctus du segment ; une résection segmentaire est possible.
+- La compression de la veine rénale gauche (casse-noisette) donne une varicocèle gauche.
+# En cours : deux troncs, cinq segments
+- **Tronc antérieur** : artères segmentaires supérieure (apicale), antérosupérieure, antéro-inférieure et inférieure. **Tronc postérieur** (**artère rétropyélique**) : la postérieure.
+- **Ligne de néphrotomie (de Brödel)** : un sillon en arrière du bord latéral, entre les segments antérieurs et postérieur, avec peu de vaisseaux.
+- **Artères** : rénale → segmentaire → interlobaire → arquée → interlobulaire → artériole afférente → glomérule → artériole efférente.
+- **Veines** : veines étoilées de **Verheyen** → interlobulaires → arquées (avec les vasa recta) → interlobaires → autour des calices → veine rénale → VCI.
+- **Artère droite** plus longue, derrière la VCI. **Veine gauche** plus longue, en avant de l'aorte sous l'AMS.
+? Pourquoi l'artère rénale droite est-elle plus longue ? = L'aorte est à gauche de la ligne médiane ; l'artère passe derrière la VCI.
+? Combien de segments vasculaires un rein a-t-il ? = Cinq.
+? Qu'est-ce que l'artère rétropyélique ? = Le tronc postérieur de l'artère rénale, derrière le pelvis rénal ; il irrigue le segment postérieur.
+? Que sont les veines étoilées de Verheyen ? = Des veines en étoile sous la capsule, l'origine des veines rénales.
+! La veine gonadique gauche se draine dans… = La veine rénale gauche | La veine cave inférieure | La veine iliaque commune gauche | La veine splénique = La droite se draine dans la VCI.
+! Combien d'artères segmentaires viennent du tronc antérieur ? = Quatre | Une | Deux | Cinq = Le tronc postérieur ne donne que la postérieure.
+
+@ ex3t08 | III.8 La glande surrénale
+> Sujet d'examen III.8 : La glande surrénale.
+= Sujets de l'examen final, liste III, sujet 8
+# Position et forme
+- Rétropéritonéale, au pôle supéro-médial de chaque rein, dans le fascia rénal ; environ 5 g.
+- **Droite** : pyramidale, derrière la VCI, touche l'area nuda du foie. **Gauche** : en croissant, sur le bord médial au-dessus du hile, derrière l'estomac et le pancréas.
+# Structure
+- **Cortex** (mésoderme) : zone glomérulée (aldostérone), fasciculée (cortisol), réticulée (androgènes) : « GFR, sel, sucre, sexe ».
+- **Médullaire** (crête neurale) : cellules chromaffines, adrénaline et noradrénaline ; innervée par des fibres sympathiques préganglionnaires (grand splanchnique).
+# Vaisseaux
+- **Trois artères** : surrénale supérieure (phrénique inférieure), surrénale moyenne (aorte), surrénale inférieure (artère rénale).
+- **Une veine** : la droite vers la **VCI** (très courte), la gauche vers la **veine rénale gauche**.
+# Intérêt clinique
+- La veine droite, courte, se déchire facilement lors d'une surrénalectomie.
+- Phéochromocytome, syndromes de Cushing et de Conn ; la surrénale reste en place quand on enlève un rein (compartiment fascial séparé).
+# D'après les livres : près de la surrénale
+- Une masse solide à cet endroit chez un **jeune enfant** peut être un **neuroblastome**, une tumeur de la médullosurrénale ou de la chaîne sympathique. Il peut donner des métastases aux poumons et aux os.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 57</p>
+? Quelles sont les trois artères de la surrénale ? = Supérieure (phrénique inférieure), moyenne (aorte), inférieure (rénale).
+? Où se draine la veine surrénale gauche ? = Dans la veine rénale gauche.
+! La médullosurrénale dérive de… = La crête neurale | Le mésoderme intermédiaire | L'endoderme | L'épithélium cœlomique = Ses cellules ressemblent à des neurones sympathiques postganglionnaires.
+
+@ ex3t09 | III.9 L'uretère : partie abdominale
+> Sujet d'examen III.9 : L'uretère : partie abdominale.
+= Sujets de l'examen final, liste III, sujet 9
+# Généralités
+- Tube musculaire de **25–30 cm** de long, 3–4 mm de large ; moitié abdominal, moitié pelvien ; rétropéritonéal.
+# Partie abdominale
+- Descend sur le **grand psoas**, croisant en avant le nerf génitofémoral, près de la pointe des processus transverses lombaux.
+- Croisé en avant par les **vaisseaux gonadiques**.
+- **Droit** : derrière la deuxième partie du duodénum, les vaisseaux coliques droits et iléocoliques, la racine du mésentère.
+- **Gauche** : derrière les vaisseaux coliques gauches et le **mésocôlon sigmoïde** (récessus intersigmoïdien).
+- Entre dans le pelvis en croisant la **bifurcation de l'artère iliaque commune** (au-dessus de l'articulation sacro-iliaque).
+# Vaisseaux
+- Segmentaires : artères rénales, gonadiques, aorte, iliaques communes ; dans l'abdomen, les branches l'atteignent par son côté médial.
+# En cours : segments et courbures
+- Segment **abdominal** : parties lombale et iliaque. Segment **pelvien** : parties pariétale et viscérale. Segment **intramural** : dans la paroi vésicale.
+- **Trois courbures** : rénale, marginale (au détroit supérieur), et la courbure pelvienne le long du sacrum.
+? Quels vaisseaux croisent en avant l'uretère abdominal ? = Les vaisseaux gonadiques (et les vaisseaux coliques).
+? Où l'uretère entre-t-il dans le pelvis ? = Au-dessus de la bifurcation de l'artère iliaque commune.
+? Citez les parties des segments abdominal et pelvien de l'uretère. = Abdominal : lombale et iliaque. Pelvien : pariétale et viscérale.
+! L'uretère gauche se trouve derrière… = Le mésocôlon sigmoïde | La racine du mésentère | La deuxième partie du duodénum | Le cæcum = Au niveau du récessus intersigmoïdien.
+
+@ ex3t10 | III.10 L'uretère : partie pelvienne
+> Sujet d'examen III.10 : L'uretère : partie pelvienne.
+= Sujets de l'examen final, liste III, sujet 10
+# Partie pelvienne
+- Descend le long de la paroi pelvienne latérale, en avant de l'artère iliaque interne, croisant le nerf et les vaisseaux obturateurs ; puis se dirige en dedans au niveau de l'épine ischiatique.
+- **Homme** : croisé en haut et en avant par le **conduit déférent** ; atteint la vessie au-dessus de la vésicule séminale.
+- **Femme** : chemine dans la base du **ligament large** (ligament cardinal), passe **sous l'artère utérine** (« l'eau sous le pont »), **à 1,5–2 cm en dehors du col**, près du cul-de-sac vaginal latéral.
+# Partie intramurale
+- Traverse obliquement la paroi vésicale sur environ 2 cm : une valve en clapet qui empêche le reflux.
+# Rétrécissements (sièges des calculs)
+- **Jonction pyélo-urétérale**, **détroit supérieur** (croisement des vaisseaux iliaques), **jonction urétérovésicale** (le plus étroit).
+# Vaisseaux
+- Partie pelvienne irriguée par des branches de l'**iliaque interne** (vésicales supérieure et inférieure, utérine) : elles l'atteignent par son côté latéral.
+# En cours : points étroits et péristaltisme
+- Noms du cours : **collet urétéral** (sous le pelvis rénal), rétrécissement **marginal** (détroit supérieur), rétrécissement **vésical**.
+- L'uretère a des **ondes péristaltiques** : une sonde (stent) ne peut donc pas y rester longtemps.
+# D'après les livres : l'uretère en danger
+- Il peut être déchiré lors des **fractures du bassin**, et ligaturé par erreur lors d'une **hystérectomie**, où l'**artère utérine le croise par au-dessus** (« l'eau sous le pont »).
+< <p class="src">Pour en savoir plus : <i>Sports Medicine: Just the Facts</i>, p. 181–185</p>
+? Qu'est-ce qui croise l'uretère par au-dessus près du col ? = L'artère utérine.
+? Citez les trois points étroits de l'uretère. = Jonction pyélo-urétérale, détroit supérieur, jonction urétérovésicale.
+? Quelle artère croise par au-dessus l'uretère pelvien chez la femme ? = L'artère utérine.
+? Qu'est-ce que le rétrécissement marginal de l'uretère ? = Le point étroit au détroit supérieur, où il croise les vaisseaux iliaques.
+! L'uretère peut être lésé lors d'une hystérectomie parce qu'il… = Passe sous l'artère utérine près du col | Chemine dans le ligament rond | Se trouve en avant de la vessie | Traverse le canal inguinal = La pince sur l'artère utérine peut le prendre.
+
+@ ex3t11 | III.11 Points douloureux urétéraux (zones de douleur)
+> Sujet d'examen III.11 : Points douloureux urétéraux (zones de douleur).
+= Sujets de l'examen final, liste III, sujet 11
+# Pourquoi des points
+- La colique néphrétique suit le trajet de l'uretère et les dermatomes T11–L2 ; la douleur irradie « de la fosse lombaire à l'aine » (testicule ou grande lèvre).
+# Points douloureux (tradition roumaine)
+- **Point urétéral supérieur (Bazy)** : sur la ligne transombilicale au bord latéral du droit de l'abdomen : la jonction pyélo-urétérale.
+- **Point urétéral moyen (Tourneux / Pasteau)** : sur la ligne bispinale (entre les épines iliaques antérosupérieures), à l'union de ses tiers latéral et moyen : là où l'uretère croise les vaisseaux iliaques.
+- **Point urétéral inférieur** : la jonction urétérovésicale, perçue au **toucher rectal ou vaginal**.
+- Points postérieurs : **costovertébral** (angle de la 12ᵉ côte et de l'érecteur du rachis) et **costomusculaire** (12ᵉ côte et bord latéral de l'érecteur).
+# Signes
+- Signe de **Giordano** : douleur quand on frappe légèrement la région lombaire (pyélonéphrite, calculs).
+- Les calculs s'arrêtent aux trois rétrécissements de l'uretère.
+# En cours : trois points
+|! Point | Où |
+| **Supérieur** | Ligne horizontale passant par l'ombilic × ligne pararectale |
+| **Moyen** | Ligne bispinale × ligne pararectale |
+| **Inférieur** | Pas de projection sur la paroi abdominale : seulement au toucher rectal ou vaginal |
+- **Homme** : le point inférieur est au-dessus et en dehors de la prostate. **Femme** : au cul-de-sac vaginal latéral.
+- À droite, le point moyen est au même endroit que le **point de Sonnenburg** de l'appendice.
+# D'après les livres : la douleur d'un calcul
+- Vagues de douleur intense ; le patient **ne tient pas en place** (contrairement à la péritonite). Segments **T11–L2** : fosse lombaire → aine → scrotum ou grande lèvre.
+< <p class="src">Pour en savoir plus : <i>Screening Notes (Rehabilitation Specialist)</i>, p. 16</p>
+? Où se trouve le point urétéral supérieur ? = Sur la ligne transombilicale au bord latéral du droit de l'abdomen.
+? Comment examine-t-on le point urétéral inférieur ? = Par le toucher rectal ou vaginal.
+? Comment se comporte un patient avec une colique néphrétique comparé à une péritonite ? = Agité dans la colique ; immobile dans la péritonite.
+? Où se trouve le point urétéral moyen ? = Là où la ligne bispinale croise la ligne pararectale.
+! Une douleur irradiant de la fosse lombaire vers l'aine évoque… = Une colique néphrétique | Une appendicite | Une lithiase biliaire | Une pancréatite = Elle suit les dermatomes T11–L2.
+! À droite, le point urétéral moyen est au même endroit que… = Le point de Sonnenburg | Le point de McBurney | Le point de Lanz | Le point de Monro = La douleur à cet endroit peut donc venir de l'uretère ou de l'appendice.
+
+@ ex3t12 | III.12 La vessie : caractères, structure
+> Sujet d'examen III.12 : La vessie : caractères, structure.
+= Sujets de l'examen final, liste III, sujet 12
+# Forme et parties
+- Réservoir musculaire creux derrière la symphyse pubienne ; capacité environ **300–500 ml**.
+- Vide : tétraédrique, dans le petit bassin. Pleine : ovoïde, monte au-dessus du pubis dans l'abdomen (extrapéritonéale en avant).
+- Parties : **apex** (ligament ombilical médian, ouraque), **corps**, **fond/base** (postérieur), **col** (orifice interne de l'urètre), faces supérieure et inférolatérales.
+# Intérieur
+- **Trigone** : triangle lisse entre les deux orifices urétéraux et l'orifice interne de l'urètre ; le **pli interurétérique** relie les orifices urétéraux.
+- Le reste de la muqueuse est plissé quand la vessie est vide.
+# Paroi
+- Épithélium transitionnel (urothélium), lamina propria, **muscle détrusor** (trois couches entrecroisées), adventice ou séreuse en haut.
+- Au col chez l'homme, le **sphincter interne de l'urètre** (préprostatique, lisse).
+# Intérêt clinique
+- Une vessie pleine peut être atteinte au-dessus du pubis sans entrer dans le péritoine (**cathéter sus-pubien**).
+# En cours : la vessie
+- **Triangle vésical (de Lieutaud)** : lisse même vessie vide, car il a une autre origine (**conduits mésonéphriques**) ; le reste vient du sinus urogénital.
+- **Vessie pleine** : comme un ballon gonflé ; les bords deviennent des faces et l'apex monte derrière la paroi antérieure.
+- **Péritoine** : seulement la face supérieure et une partie de la face postérieure.
+- **Deux sphincters** : interne (lisse, automatique) et externe (volontaire, nerf pudendal).
+- **Besoin d'uriner** : ressenti d'abord vers **150 ml**.
+# D'après les livres : comment la vessie se vide
+- **Remplissage** (sympathique T11–L2) : la paroi se relâche et le col se ferme. **Vidange** (parasympathique **S2–S4**) : le détrusor se contracte. **Volonté** : sphincter externe, **nerf pudendal**.
+- **Lésion au-dessus de la moelle sacrale** : petite vessie hyperactive. **Lésion de S2–S4 ou de la queue de cheval** : grande vessie flasque qui déborde.
+< <p class="src">Pour en savoir plus : <i>The Clinical Science of Neurologic Rehabilitation</i>, p. 334–336 ; <i>Screening Notes (Rehabilitation Specialist)</i>, p. 16</p>
+$ Érection matinale | La vessie pleine comprime la veine dorsale profonde du pénis | Surtout liée au sommeil paradoxal ; le rôle de la vessie est douteux
+? Qu'est-ce que le trigone ? = La zone triangulaire lisse entre les deux orifices urétéraux et l'orifice interne de l'urètre.
+? Quel muscle forme la paroi vésicale ? = Le détrusor.
+? Quels nerfs font contracter la vessie ? = Les nerfs splanchniques pelviens (parasympathique S2–S4).
+? Pourquoi le triangle vésical reste-t-il lisse ? = Il vient des conduits mésonéphriques, contrairement au reste de la vessie.
+? Vers quel volume ressent-on le premier besoin d'uriner ? = Vers 150 ml.
+! L'apex de la vessie se prolonge par… = Le ligament ombilical médian (ouraque) | Le ligament ombilical médial | Le ligament rond | Le pli ombilical latéral = L'ouraque est le vestige de l'allantoïde.
+! Une lésion de la queue de cheval donne une vessie… = Grande, flasque et qui déborde | Petite et hyperactive | Normale | Rompue = Le réflexe par S2–S4 est perdu.
+! Le triangle vésical se trouve entre les deux orifices urétéraux et… = L'orifice interne de l'urètre | L'orifice externe de l'urètre | L'apex de la vessie | Les orifices des conduits éjaculateurs = On l'appelle aussi trigone, ou triangle de Lieutaud.
+
+@ ex3t13 | III.13 La vessie : rapports, vascularisation, innervation
+> Sujet d'examen III.13 : La vessie : rapports, vascularisation, innervation.
+= Sujets de l'examen final, liste III, sujet 13
+# Rapports
+- En avant : symphyse pubienne, **espace rétropubien (de Retzius)** avec le plexus veineux.
+- En haut : péritoine, intestin grêle, côlon sigmoïde ; chez la femme, l'**utérus** repose sur elle (cul-de-sac vésico-utérin).
+- En arrière : homme : vésicules séminales, conduits déférents, rectum (cul-de-sac rectovésical) ; femme : col utérin et vagin.
+- En bas : homme : **prostate** ; femme : diaphragme pelvien et urètre.
+- Sur les côtés : élévateur de l'anus, obturateur interne.
+# Vaisseaux
+- Artères **vésicale supérieure** (partie perméable de l'artère ombilicale) et **vésicale inférieure** (homme ; artère **vaginale** chez la femme) : issues de l'iliaque interne.
+- Veines : **plexus veineux vésical** vers la veine iliaque interne (et le plexus prostatique).
+- Lymphe : nœuds iliaques externes et internes.
+# Nerfs
+- **Parasympathique** (splanchniques pelviens, S2–S4) : le détrusor se contracte → miction.
+- **Sympathique** (T11–L2, hypogastrique) : relâche le détrusor, contracte le sphincter interne (stockage, éjaculation).
+- **Somatique** (pudendal, S2–S4) : **sphincter externe de l'urètre**.
+# Intérêt clinique
+- Lésions médullaires : vessie réflexe ou atone ; rupture de vessie : intrapéritonéale (dôme) ou extrapéritonéale.
+# En cours : en arrière et en bas
+- **Homme** : les vésicules séminales, et en dedans d'elles les ampoules des conduits déférents, reposent sur la face postérieure ; le **col repose sur la prostate**.
+- **Femme** : le col repose sur le fascia pelvien et le diaphragme urogénital ; la **cloison vésicovaginale** unit la vessie, le col utérin et la paroi vaginale antérieure.
+- Le **parasympathique S2–S4** vide, le **sympathique T11–L2** stocke, et le **cortex** nous permet d'attendre grâce au sphincter externe.
+# D'après les livres : traumatisme de la vessie
+- Chez le jeune enfant, la vessie est un organe **abdominal**. Chez l'adulte, une vessie **pleine** monte au-dessus du pubis et peut éclater après un coup.
+- **Rupture du dôme** : l'urine s'écoule dans la **cavité péritonéale**. **Fracture du pubis** : l'urine fuit **en dehors** du péritoine.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 76 ; <i>Sports Medicine: Just the Facts</i>, p. 181–185 ; <i>WHO Manual of Diagnostic Imaging: Musculoskeletal System</i>, p. 81–83</p>
+? Quels nerfs font contracter le détrusor ? = Les nerfs splanchniques pelviens (parasympathique S2–S4).
+? Qu'est-ce qui remplit l'espace rétropubien ? = De la graisse et le plexus veineux vésical.
+? Où va l'urine quand le dôme d'une vessie pleine éclate ? = Dans la cavité péritonéale.
+? Sur quoi repose le col de la vessie chez l'homme et chez la femme ? = Homme : la base de la prostate. Femme : le fascia pelvien et le diaphragme urogénital.
+! Le sphincter externe de l'urètre est innervé par… = Le nerf pudendal | Les nerfs splanchniques pelviens | Les nerfs hypogastriques | Le nerf obturateur = Il est volontaire (somatique).
+
+@ ex3t14 | III.14 L'urètre : caractères, structure
+> Sujet d'examen III.14 : L'urètre : caractères, structure.
+= Sujets de l'examen final, liste III, sujet 14
+# Urètre masculin (environ 18–20 cm)
+- **Préprostatique** (intramural, sphincter interne), **prostatique** (3 cm ; crête urétrale, **colliculus séminal** avec l'utricule prostatique et les conduits éjaculateurs, sinus prostatiques), **membraneux** (1–2 cm, le plus étroit, traverse l'espace périnéal profond avec le **sphincter externe**), **spongieux** (15 cm, dans le corps spongieux ; conduits des glandes bulbo-urétrales ; **fosse naviculaire** dans le gland).
+- Deux courbures : sous-pubienne (fixe) et prépubienne (s'efface quand on relève le pénis).
+- Rétrécissements : orifice interne, partie membraneuse, méat externe (le plus étroit).
+# Urètre féminin (environ 4 cm)
+- Du col vésical, en avant du vagin, jusqu'à l'orifice externe dans le vestibule entre le clitoris et l'orifice vaginal ; sphincter externe ; glandes para-urétrales (de Skene).
+# Intérêt clinique
+- Le sondage suit les courbures ; rupture de l'urètre membraneux dans les fractures du bassin, de la partie spongieuse dans les chutes à califourchon.
+- L'urètre féminin court explique la fréquence des cystites.
+# D'après les livres : traumatisme de l'urètre
+- **Fracture du bassin** : déchire l'urètre **membraneux**. **Chute à califourchon** (barre de vélo) : écrase le **bulbe**.
+- **Sang au méat** = ne **pas** poser de sonde avant une radiographie avec produit de contraste.
+< <p class="src">Pour en savoir plus : <i>WHO Manual of Diagnostic Imaging: Musculoskeletal System</i>, p. 81–83 ; <i>Sports Medicine: Just the Facts</i>, p. 181–185</p>
+? Citez les quatre parties de l'urètre masculin. = Préprostatique, prostatique, membraneuse, spongieuse.
+? Quelle partie de l'urètre masculin est la plus étroite et la moins extensible ? = La partie membraneuse (et le méat externe).
+? Quelle partie de l'urètre est déchirée dans une fracture du bassin ? = La partie membraneuse.
+! Les conduits éjaculateurs s'ouvrent dans… = L'urètre prostatique | L'urètre membraneux | L'urètre spongieux | La vessie = Sur le colliculus séminal.
+! Du sang au méat urétral après une fracture du bassin signifie… = Pas de sonde avant une urétrographie | Poser une sonde immédiatement | Constatation normale | Lésion rénale seulement = Une sonde pourrait compléter la déchirure.
+
+@ ex3t15 | III.15 Testicule et épididyme : caractères, structure
+> Sujet d'examen III.15 : Testicule et épididyme : caractères, structure.
+= Sujets de l'examen final, liste III, sujet 15
+# Testicule
+- Ovoïde, environ **4–5 × 3 × 2,5 cm**, dans le scrotum ; le gauche habituellement plus bas.
+- Recouvert par la **tunique vaginale** (feuillets pariétal et viscéral, issus du processus vaginal) et par la solide **albuginée**.
+- **Médiastin du testicule** en arrière ; des cloisons le divisent en **250–300 lobules**, chacun avec 1–4 **tubes séminifères**, qui se drainent par les tubes droits dans le **rete testis**, puis par 12–20 **canalicules efférents** vers l'épididyme.
+- Les cellules interstitielles (de Leydig) fabriquent la testostérone ; les cellules de Sertoli soutiennent la spermatogenèse.
+# Épididyme
+- Sur la face postérolatérale : **tête** (canalicules efférents), **corps** et **queue** (un seul conduit pelotonné, environ 6 m), qui se continue par le conduit déférent. Stocke les spermatozoïdes et assure leur maturation.
+- Le **sinus de l'épididyme** le sépare du testicule en dehors.
+# Intérêt clinique
+- Hydrocèle (liquide dans la tunique vaginale), torsion du testicule (testicule « en battant de cloche »), épididymite.
+# D'après les livres : les bourses aiguës
+- **Torsion** : douleur brutale, testicule **haut et horizontal**, réflexe crémastérien absent : chirurgie dans les **6 heures** environ.
+- **Rupture** (sport) : scrotum gonflé, albuginée déchirée : échographie et réparation précoce.
+- La douleur du testicule peut être ressentie autour de l'**ombilic** (T10–T11).
+< <p class="src">Pour en savoir plus : <i>Sports Medicine: Just the Facts</i>, p. 40, 181–185 ; <i>Screening Notes (Rehabilitation Specialist)</i>, p. 16</p>
+? Qu'est-ce qui recouvre directement le testicule ? = L'albuginée, sous le feuillet viscéral de la tunique vaginale.
+? Où les spermatozoïdes sont-ils stockés et mûrissent-ils ? = Dans l'épididyme (queue).
+? Quel réflexe est aboli dans la torsion du testicule ? = Le réflexe crémastérien.
+! Du liquide dans la tunique vaginale est… = Une hydrocèle | Une varicocèle | Une spermatocèle | Une hernie inguinale = Elle est transilluminable.
+! En combien d'heures faut-il opérer un testicule tordu ? = Environ 6 heures | 24 heures | 3 jours | 1 semaine = Après, le testicule meurt habituellement.
+
+@ ex3t16 | III.16 Testicule et épididyme : vascularisation
+> Sujet d'examen III.16 : Testicule et épididyme : vascularisation.
+= Sujets de l'examen final, liste III, sujet 16
+# Artères
+- **Artère testiculaire** : issue de l'aorte à L2, descend sur le psoas, passe par l'anneau profond dans le cordon spermatique.
+- Artère du conduit déférent (vésicale inférieure ou supérieure) et **artère crémastérique** (épigastrique inférieure) : s'anastomosent avec elle.
+# Veines
+- Le **plexus pampiniforme** (8–12 veines) autour de l'artère refroidit le sang artériel (échange de chaleur à contre-courant) ; il forme la **veine testiculaire** : la droite vers la **VCI**, la gauche vers la **veine rénale gauche** (à angle droit).
+# Lymphe
+- Vers les **nœuds lombaux (para-aortiques)** à L1–L2, pas vers les nœuds inguinaux (le scrotum se draine vers les nœuds inguinaux superficiels).
+# Nerfs
+- Plexus testiculaire (T10) : la douleur testiculaire est projetée à la région ombilicale.
+# Intérêt clinique
+- La **varicocèle** est plus fréquente à gauche (la veine rejoint la veine rénale à angle droit, casse-noisette) ; une varicocèle droite brutale peut révéler une tumeur du rein.
+- Le cancer du testicule s'étend aux nœuds para-aortiques.
+? Où se draine la veine testiculaire gauche ? = Dans la veine rénale gauche.
+? Vers quels nœuds le testicule se draine-t-il ? = Les nœuds lombaux (para-aortiques).
+! La varicocèle est plus fréquente à gauche parce que… = La veine testiculaire gauche rejoint la veine rénale gauche à angle droit | Le testicule gauche est plus haut | L'artère gauche est plus longue | Le cordon gauche n'a pas de crémaster = Pression plus élevée et compression possible.
+
+@ ex3t17 | III.17 Le conduit déférent
+> Sujet d'examen III.17 : Le conduit déférent.
+= Sujets de l'examen final, liste III, sujet 17
+# Trajet (environ 45 cm)
+- **Partie scrotale** : de la queue de l'épididyme, remonte le long de la face postérieure du testicule.
+- **Partie funiculaire** : dans le cordon spermatique, perçue comme un cordon dur.
+- **Partie inguinale** : à travers le canal inguinal.
+- **Partie pelvienne** : à partir de l'anneau profond, contourne l'**artère épigastrique inférieure**, croise les vaisseaux iliaques externes, longe la paroi pelvienne latérale, croise l'uretère **par au-dessus**, et s'élargit en **ampoule** derrière la vessie.
+- S'unit au conduit de la vésicule séminale pour former le **conduit éjaculateur**.
+# Structure
+- Paroi musculaire épaisse (longitudinale interne et externe, circulaire moyenne), lumière étroite ; épithélium pseudostratifié avec stéréocils.
+# Vaisseaux
+- **Artère du conduit déférent** (vésicale supérieure ou inférieure).
+# Intérêt clinique
+- **Vasectomie** : il est facile à palper et à sectionner dans le scrotum.
+? Autour de quoi le conduit déférent se crochète-t-il à l'anneau inguinal profond ? = Autour de l'artère épigastrique inférieure.
+? Avec quoi s'unit-il pour former le conduit éjaculateur ? = Avec le conduit de la vésicule séminale.
+! Dans le pelvis, le conduit déférent croise… = L'uretère par au-dessus (en avant) | L'uretère par en dessous | Le rectum en arrière | Le canal obturateur = Encore « l'eau sous le pont ».
+
+@ ex3t18 | III.18 Le cordon spermatique
+> Sujet d'examen III.18 : Le cordon spermatique.
+= Sujets de l'examen final, liste III, sujet 18
+# Trajet
+- De l'anneau inguinal profond, à travers le canal, jusqu'au bord postérieur du testicule ; environ 20 cm.
+# Enveloppes (issues des couches de la paroi abdominale)
+| Fascia spermatique externe | Aponévrose de l'oblique externe |
+| Muscle et fascia crémastériens | Oblique interne |
+| Fascia spermatique interne | Fascia transversalis |
+# Contenu (« 3 artères, 3 nerfs, 3 autres »)
+- Artères : **testiculaire**, **crémastérique**, artère du **conduit déférent**.
+- Nerfs : **branche génitale du génitofémoral** (crémaster), fibres sympathiques, ilio-inguinal (sur le cordon, pas à l'intérieur).
+- Autres : **conduit déférent**, **plexus pampiniforme**, lymphatiques ; vestige du processus vaginal.
+# Intérêt clinique
+- **Réflexe crémastérien** : frotter la face médiale de la cuisse (branche fémorale du génitofémoral / ilio-inguinal) fait remonter le testicule (L1–L2) ; aboli dans la torsion.
+- Le sac d'une hernie indirecte chemine à l'intérieur des enveloppes du cordon.
+# En cours : coupe du cordon
+- **Groupe antérieur** : artère testiculaire dans le **plexus pampiniforme**.
+- **Au milieu** : le **canal péritonéovaginal fermé** (vestige du processus vaginal).
+- **Groupe postérieur** : conduit déférent avec son artère, artère crémastérique, veines postérieures.
+? Citez les trois enveloppes du cordon spermatique. = Fascia spermatique externe, crémaster, fascia spermatique interne.
+? Quel nerf innerve le crémaster ? = La branche génitale du nerf génitofémoral.
+? Qu'est-ce qui se trouve entre les groupes antérieur et postérieur du cordon spermatique ? = Le canal péritonéovaginal fermé.
+! Le fascia spermatique interne vient… = Du fascia transversalis | De l'oblique externe | De l'oblique interne | Du muscle transverse de l'abdomen = L'externe vient de l'oblique externe.
+! Sur la coupe du cordon au tableau, le conduit déférent se trouve… = Dans le groupe postérieur | En avant de l'artère testiculaire | En dehors des fascias | Au milieu du plexus pampiniforme = On le perçoit comme un cordon dur en arrière.
+
+@ ex3t19 | III.19 Le scrotum
+> Sujet d'examen III.19 : Le scrotum.
+= Sujets de l'examen final, liste III, sujet 19
+# Couches (de dehors en dedans)
+|! Couche | Origine |
+| Peau (pigmentée, plissée) | Peau |
+| **Dartos** (muscle lisse, sans graisse) | Fascia superficiel |
+| Fascia spermatique externe | Oblique externe |
+| Crémaster | Oblique interne |
+| Fascia spermatique interne | Fascia transversalis |
+| Tunique vaginale | Péritoine (processus vaginal) |
+- Un **raphé** médian et une cloison le divisent en deux compartiments.
+# Vaisseaux et nerfs
+- Artères : **pudendales externes** (fémorale), **scrotales postérieures** (pudendale interne), crémastérique.
+- Lymphe : nœuds **inguinaux superficiels**.
+- Nerfs : en avant, **ilio-inguinal**, branche génitale du génitofémoral (L1) ; en arrière, **scrotaux postérieurs** (pudendal, S3) et branche périnéale du nerf cutané postérieur de la cuisse.
+# Intérêt clinique
+- Le dartos plisse la peau et aide à garder les testicules environ 2–3 °C sous la température du corps.
+- Le cancer du scrotum s'étend aux nœuds inguinaux, celui du testicule non.
+? Quel muscle se trouve dans le fascia superficiel du scrotum ? = Le dartos.
+? Vers quels nœuds se draine la peau du scrotum ? = Les nœuds inguinaux superficiels.
+! La tunique vaginale dérive… = Du péritoine | Du fascia transversalis | De l'oblique interne | Du dartos = C'est le vestige du processus vaginal.
+
+@ ex3t20 | III.20 La prostate : caractères, structure
+> Sujet d'examen III.20 : La prostate : caractères, structure.
+= Sujets de l'examen final, liste III, sujet 20
+# Forme et position
+- De la taille d'une noix (environ 4 × 3 × 2 cm, 20 g), sous la vessie, au-dessus du diaphragme urogénital, derrière la symphyse pubienne, en avant du rectum.
+- **Base** (en haut, contre le col vésical), **apex** (en bas), faces antérieure, postérieure et inférolatérales.
+# Lobes et zones
+- Lobes anatomiques : latéraux droit et gauche, moyen (entre les conduits éjaculateurs et l'urètre), antérieur (isthme), postérieur.
+- Zones cliniques (McNeal) : **périphérique** (70 %, cancer), **centrale** (25 %, autour des conduits éjaculateurs), **de transition** (5 %, autour de l'urètre : hyperplasie bénigne), stroma fibromusculaire antérieur.
+# Structure et enveloppes
+- 30–50 glandes tubulo-alvéolaires dans un stroma fibromusculaire ; vraie capsule, et la **gaine prostatique** (fascia pelvien viscéral) avec le plexus veineux entre elles.
+- **Ligaments puboprostatiques** en avant ; **fascia de Denonvilliers** en arrière.
+- Traversée par l'**urètre prostatique** et les **conduits éjaculateurs**.
+# Intérêt clinique
+- L'**hyperplasie bénigne** (zone de transition) rétrécit l'urètre ; le **cancer** (zone périphérique) est perçu au toucher rectal comme un nodule dur ; le **sillon médian** est perçu entre les lobes latéraux.
+? Quelle zone donne la plupart des cancers de la prostate ? = La zone périphérique.
+? Quelle zone grossit dans l'hyperplasie bénigne de la prostate ? = La zone de transition.
+! Qu'est-ce qui sépare la prostate du rectum ? = Le fascia de Denonvilliers (rectoprostatique) | Les ligaments puboprostatiques | Le diaphragme urogénital | L'espace rétropubien = Le chirurgien dissèque en avant ou en arrière de lui.
+
+@ ex3t21 | III.21 La prostate : vascularisation
+> Sujet d'examen III.21 : La prostate : vascularisation.
+= Sujets de l'examen final, liste III, sujet 21
+# Artères
+- **Artère vésicale inférieure** (branches prostatiques), artères **rectale moyenne** et **pudendale interne** : toutes issues de l'**iliaque interne**.
+# Veines
+- Le **plexus veineux prostatique** (de Santorini), entre la capsule et la gaine, reçoit la **veine dorsale profonde du pénis** ; se draine vers les veines iliaques internes et communique avec le **plexus veineux vertébral interne (de Batson)**.
+# Lymphe
+- Nœuds **iliaques internes**, obturateurs, sacraux et iliaques externes.
+# Nerfs
+- **Plexus prostatique** (issu du plexus hypogastrique inférieur) : le sympathique contracte le muscle lisse pendant l'émission ; parasympathique (splanchniques pelviens). Les **nerfs caverneux** de l'érection cheminent en arrière et en dehors (bandelettes neurovasculaires).
+# Intérêt clinique
+- Le cancer de la prostate s'étend aux **vertèbres** par le plexus de Batson, sans valvules.
+- La prostatectomie radicale peut léser les nerfs caverneux : dysfonction érectile (chirurgie avec conservation nerveuse).
+? Avec quoi le plexus veineux prostatique communique-t-il, ce qui explique les métastases osseuses ? = Avec le plexus veineux vertébral interne (de Batson), qui n'a pas de valvules.
+? Quelles artères irriguent la prostate ? = Vésicale inférieure, rectale moyenne et pudendale interne (iliaque interne).
+! Une lésion des bandelettes neurovasculaires à côté de la prostate cause… = Une dysfonction érectile | Une rétention urinaire | Une incontinence fécale | Une perte de sensibilité de la peau du scrotum = Elles portent les nerfs caverneux.
+
+@ ex3t22 | III.22 Vésicule séminale ; conduit éjaculateur
+> Sujet d'examen III.22 : Vésicule séminale ; conduit éjaculateur.
+= Sujets de l'examen final, liste III, sujet 22
+# Vésicule séminale
+- Sac pelotonné d'environ **5 cm**, derrière la base de la vessie, en dehors de l'ampoule du conduit déférent, en avant du rectum (seule sa pointe dépasse au-dessus du cul-de-sac rectovésical).
+- Fabrique environ **60–70 % du sperme** : alcalin, riche en **fructose** et en prostaglandines.
+- Artères : vésicale inférieure et rectale moyenne.
+# Conduit éjaculateur
+- Formé par le **conduit de la vésicule séminale + l'ampoule du conduit déférent**, environ 2 cm ; traverse la prostate (zone centrale) et s'ouvre sur le **colliculus séminal** à côté de l'utricule prostatique.
+# Intérêt clinique
+- Perçue (si elle est grosse ou enflammée) au toucher rectal au-dessus de la prostate.
+- Obstruction des conduits éjaculateurs : faible volume de sperme, infertilité.
+? Qu'est-ce qui forme le conduit éjaculateur ? = Le conduit de la vésicule séminale et l'ampoule du conduit déférent.
+? Quel sucre les vésicules séminales fournissent-elles ? = Le fructose.
+! Où s'ouvrent les conduits éjaculateurs ? = Sur le colliculus séminal dans l'urètre prostatique | Dans l'urètre membraneux | Dans le trigone vésical | Dans la fosse naviculaire = À côté de l'utricule prostatique.
+
+@ ex3t23 | III.23 Le pénis : caractères, structure
+> Sujet d'examen III.23 : Le pénis : caractères, structure.
+= Sujets de l'examen final, liste III, sujet 23
+# Parties
+- **Racine** (fixe, dans l'espace périnéal superficiel) : deux **piliers** (sur les branches ischiopubiennes, recouverts par l'ischiocaverneux) et le **bulbe** (recouvert par le bulbospongieux, traversé par l'urètre).
+- **Corps** (libre) : deux **corps caverneux** (dorsaux) et un **corps spongieux** (ventral, avec l'urètre), qui s'élargit en **gland** ; couronne, col, prépuce, frein.
+# Enveloppes et structure
+- Chaque corps a une **albuginée** ; autour des trois, le **fascia profond (de Buck)** ; puis le fascia superficiel (dartos) et une peau fine.
+- Ligaments **suspenseur** (de la symphyse) et **fundiforme** (de la ligne blanche).
+- Tissu érectile : espaces vasculaires (sinusoïdes caverneux) bordés d'endothélium et de muscle lisse.
+# Intérêt clinique
+- Fracture du pénis : rupture de l'albuginée.
+- Hypospadias (méat urétral sur la face ventrale).
+? Quel corps érectile contient l'urètre ? = Le corps spongieux.
+? Citez les parties de la racine du pénis. = Les deux piliers et le bulbe.
+! Le fascia de Buck est… = Le fascia profond autour des trois corps érectiles | L'enveloppe de chaque corps | La couche superficielle du dartos | Le fascia du diaphragme urogénital = Il limite la diffusion du sang lors d'un traumatisme.
+
+@ ex3t24 | III.24 Le pénis : vascularisation, mécanismes de l'érection
+> Sujet d'examen III.24 : Le pénis : vascularisation, mécanismes de l'érection.
+= Sujets de l'examen final, liste III, sujet 24
+# Artères (toutes issues de la pudendale interne)
+- **Artère profonde du pénis** (caverneuse) : dans chaque corps caverneux ; les **artères hélicines** remplissent les sinusoïdes.
+- **Artère dorsale du pénis** : sous le fascia de Buck, vers le gland et la peau.
+- **Artère du bulbe** : corps spongieux et bulbe.
+# Veines
+- **Veine dorsale profonde** (sous le fascia de Buck, vers le plexus prostatique), veine dorsale superficielle (vers la pudendale externe), veines caverneuses.
+# Nerfs
+- **Nerf dorsal du pénis** (pudendal) : sensibilité. **Nerfs caverneux** (parasympathiques, S2–S4) : érection.
+# Érection, émission, éjaculation
+- **Érection** (« Point ») : **parasympathique** → monoxyde d'azote → GMPc → le muscle lisse se relâche, les artères hélicines s'ouvrent ; les sinusoïdes se remplissent et compriment l'écoulement veineux contre l'albuginée (veino-occlusion) ; l'ischiocaverneux et le bulbospongieux aident.
+- **Émission** (« Shoot ») : **sympathique** (L1–L2) : le conduit déférent, les vésicules séminales et la prostate se contractent ; le sphincter interne se ferme.
+- **Éjaculation** : **nerf pudendal** : contraction rythmique du bulbospongieux.
+- Détumescence : vasoconstriction sympathique.
+# Intérêt clinique
+- Dysfonction érectile d'origine vasculaire, nerveuse (prostatectomie) ou diabétique ; les inhibiteurs de la PDE5 maintiennent un GMPc élevé.
+? Quelle division du système nerveux autonome produit l'érection ? = Le parasympathique (nerfs splanchniques pelviens, S2–S4).
+? Que font les artères hélicines ? = Elles s'ouvrent pendant l'érection pour remplir les sinusoïdes caverneux.
+! L'émission du sperme est contrôlée par… = Les nerfs sympathiques (L1–L2) | Les nerfs parasympathiques (S2–S4) | Le nerf pudendal | Le nerf obturateur = « Point and shoot » : érection parasympathique, émission sympathique.
+
+@ ex3t25 | III.25 L'ovaire
+> Sujet d'examen III.25 : L'ovaire.
+= Sujets de l'examen final, liste III, sujet 25
+# Position et forme
+- En amande, environ **3 × 2 × 1 cm**, dans la **fosse ovarique** sur la paroi pelvienne latérale (entre les vaisseaux iliaques externes et internes, uretère en arrière, nerf obturateur en dehors).
+- Pôles tubaire et utérin, bords libre et mésovarique ; cicatriciel après la puberté.
+# Péritoine et ligaments
+- Non recouvert de péritoine mais d'un **épithélium de surface (germinatif)** ; fixé au ligament large par le **mésovarium** (hile).
+- **Ligament suspenseur** (infundibulopelvien, lombo-ovarien) : porte les vaisseaux ovariques depuis le détroit supérieur.
+- **Ligament propre de l'ovaire** (utéro-ovarien) : vers l'utérus, sous la trompe.
+# Structure
+- **Cortex** avec des follicles à divers stades ; **médullaire** avec les vaisseaux.
+# Intérêt clinique
+- La douleur ovarienne est projetée à la face médiale de la cuisse par le **nerf obturateur**.
+- Torsion d'ovaire, kystes, cancer (s'étend au péritoine et aux nœuds para-aortiques).
+# En cours : la fosse ovarique
+|!  | Krause | Claudius |
+| **Femme** | N'a jamais accouché | A accouché plusieurs fois |
+| **En avant** | Ligament large | Uretère et vaisseaux iliaques internes |
+| **En arrière** | Uretère et vaisseaux iliaques internes | Sacrum |
+| **Limite** | Entre les artères iliaque externe (en haut) et utérine (en bas) | Piriforme en bas |
+| **Dans le fond** | Vaisseaux et nerf obturateurs | Vaisseaux et nerf glutéaux supérieurs |
+- **Trois ligaments** : suspenseur (lombo-ovarien, avec les vaisseaux ovariques), propre (utéro-ovarien), tubo-ovarien (infundibulo-ovarien).
+? Quel ligament porte les vaisseaux ovariques ? = Le ligament suspenseur (infundibulopelvien).
+? Quel nerf se trouve en dehors de la fosse ovarique ? = Le nerf obturateur.
+? Où se trouve l'ovaire chez une femme qui a accouché plusieurs fois ? = Dans la fosse de Claudius, plus en arrière, près du sacrum.
+? Qu'est-ce qui se trouve dans le fond de la fosse ovarique de Krause ? = Les vaisseaux et le nerf obturateurs.
+! L'ovaire est recouvert par… = Un épithélium de surface, pas du péritoine | Le péritoine viscéral | La tunique vaginale | L'albuginée du testicule = C'est pourquoi les cancers de l'ovaire s'étendent dans la cavité péritonéale.
+! La fosse ovarique de Krause est typique d'une femme qui… = N'a jamais accouché | A accouché plusieurs fois | Est enceinte | A eu une hystérectomie = Après les accouchements, l'ovaire se trouve dans la fosse de Claudius.
+
+@ ex3t26 | III.26 La trompe utérine (de Fallope)
+> Sujet d'examen III.26 : La trompe utérine (de Fallope).
+= Sujets de l'examen final, liste III, sujet 26
+# Parties (environ 10 cm, dans le bord supérieur libre du ligament large, le mésosalpinx)
+|! Partie | Caractère |
+| **Infundibulum** | Entonnoir avec des **franges (fimbriae)**, l'une (frange ovarique) attachée à l'ovaire ; s'ouvre dans la cavité péritonéale |
+| **Ampoule** | La plus large, la plus longue ; **lieu de la fécondation** |
+| **Isthme** | Étroit, à paroi épaisse |
+| Partie **utérine (intramurale)** | Dans la paroi utérine, s'ouvre à l'ostium utérin |
+# Structure
+- Muqueuse très plissée (ampoule), cellules ciliées et sécrétoires (cellules intercalaires) ; musculeuse ; séreuse.
+# Intérêt clinique
+- **Grossesse extra-utérine** surtout dans l'ampoule ; sa rupture saigne dans le cul-de-sac recto-utérin.
+- La salpingite cause une infertilité ; ligature des trompes pour la stérilisation.
+- La trompe ouverte relie la cavité péritonéale à l'extérieur (voie d'infection).
+# En cours : la trompe
+- **10–12 cm**. La **frange ovarique** est la plus longue et est attachée à l'ovaire.
+- L'**ostium abdominal** s'ouvre dans la cavité péritonéale : une infection peut donc monter dans l'abdomen.
+? Où a lieu habituellement la fécondation ? = Dans l'ampoule de la trompe utérine.
+? Quel repli du ligament large contient la trompe ? = Le mésosalpinx.
+? Dans quoi s'ouvre l'ostium abdominal de la trompe utérine ? = Dans la cavité péritonéale.
+! Le siège le plus fréquent de la grossesse extra-utérine est… = L'ampoule de la trompe utérine | L'ovaire | Le col | La cavité abdominale = La plupart sont tubaires, surtout ampullaires.
+
+@ ex3t27 | III.27 Vascularisation de l'ovaire et de la trompe utérine
+> Sujet d'examen III.27 : Vascularisation de l'ovaire et de la trompe utérine.
+= Sujets de l'examen final, liste III, sujet 27
+# Artère ovarique
+- Issue de l'**aorte à L2** ; descend sur le psoas, croise l'uretère et les vaisseaux iliaques externes, entre dans le **ligament suspenseur**, atteint l'ovaire par le mésovarium.
+- Donne des **branches tubaires** ; s'**anastomose** avec les branches ovarique et tubaire de l'**artère utérine** dans le ligament large (une arcade sous la trompe).
+# Veines
+- **Plexus pampiniforme** dans le ligament large → **veine ovarique** : la droite vers la **VCI**, la gauche vers la **veine rénale gauche**.
+# Lymphe
+- Le long des vaisseaux ovariques vers les **nœuds lombaux (para-aortiques)**.
+# Intérêt clinique
+- Thrombose de la veine ovarique après l'accouchement ; syndrome de congestion pelvienne.
+- Le cancer de l'ovaire s'étend aux nœuds para-aortiques.
+# En cours : qui irrigue la trompe
+- **Tiers latéral** : artère ovarique. **Deux tiers médiaux** : artère utérine.
+? Quelle est l'origine de l'artère ovarique ? = L'aorte abdominale vers L2.
+? Avec quelle artère l'artère ovarique s'anastomose-t-elle ? = L'artère utérine (branches ovarique et tubaire).
+? Quelle artère irrigue les deux tiers médiaux de la trompe utérine ? = L'artère utérine.
+! La veine ovarique gauche se draine dans… = La veine rénale gauche | La veine cave inférieure | La veine iliaque interne gauche | La veine splénique = Comme la veine testiculaire gauche.
+
+@ ex3t28 | III.28 L'utérus : caractères, structure
+> Sujet d'examen III.28 : L'utérus : caractères, structure.
+= Sujets de l'examen final, liste III, sujet 28
+# Forme et parties (nullipare : environ 7,5 × 5 × 2,5 cm, 50–70 g)
+- **Fond** (au-dessus des trompes), **corps**, **isthme** (1 cm, segment inférieur pendant la grossesse), **col** (parties supravaginale et vaginale ; orifice externe rond chez la nullipare, en fente après un accouchement).
+- Cavité triangulaire dans le corps ; canal cervical avec orifices interne et externe.
+# Position
+- Normalement **antéversé** (col incliné en avant sur le vagin, environ 90°) et **antéfléchi** (corps fléchi en avant sur le col, environ 120–170°).
+# Paroi
+- **Endomètre** (couches fonctionnelle et basale, change au cours du cycle) ; **myomètre** (muscle lisse épais, une couche moyenne vasculaire de fibres entrecroisées, « ligatures vivantes » après l'accouchement) ; **périmètre** (séreuse) ou paramètre sur les côtés.
+# En cours : hauteur de l'utérus gravide
+|! Semaines | Niveau |
+| **12** | Bord supérieur de la symphyse pubienne |
+| **16** | À mi-chemin de l'ombilic |
+| **20** | Ombilic |
+| **24–28** | 2–3 travers de doigt au-dessus de l'ombilic |
+| **32** | À mi-chemin entre l'ombilic et l'appendice xiphoïde |
+| **36** | Près de l'appendice xiphoïde : le niveau **le plus haut** |
+| **40** | Un peu plus bas : la tête s'est engagée dans le pelvis |
+- Un **bouchon muqueux** ferme le canal cervical et protège l'utérus de l'infection.
+- L'utérus gravide peut comprimer la VCI quand la femme est couchée sur le dos ; le **décubitus latéral gauche** la libère.
+? Citez les parties de l'utérus. = Fond, corps, isthme et col.
+? Que signifie « antéversé et antéfléchi » ? = Le col s'incline en avant sur le vagin et le corps se fléchit en avant sur le col.
+? Quand l'utérus gravide est-il au niveau de l'ombilic ? = Vers 20 semaines.
+? Pourquoi le fond est-il plus bas à 40 semaines qu'à 36 ? = La tête fœtale s'est engagée dans le pelvis.
+! Quelle couche de l'utérus se contracte pour arrêter le saignement après l'accouchement ? = Le myomètre | L'endomètre | Le périmètre | Le paramètre = Sa couche moyenne comprime les vaisseaux.
+! Le fond est le plus haut vers… = 36 semaines | 40 semaines | 28 semaines | 20 semaines = Près de l'appendice xiphoïde.
+
+@ ex3t29 | III.29 L'utérus : rapports
+> Sujet d'examen III.29 : L'utérus : rapports.
+= Sujets de l'examen final, liste III, sujet 29
+# Rapports
+- **En avant** : vessie, avec le **cul-de-sac vésico-utérin** au-dessus ; le col supravaginal repose directement sur la vessie (pas de péritoine).
+- **En arrière** : **cul-de-sac recto-utérin (de Douglas)** avec l'iléum et le sigmoïde ; rectum.
+- **Sur les côtés** : ligament large, vaisseaux utérins, **uretère** (2 cm en dehors du col), paramètre.
+- **En haut** : anses intestinales, côlon sigmoïde.
+- **En bas** : le col fait saillie dans le vagin et forme les culs-de-sac (le postérieur est le plus profond).
+# Intérêt clinique
+- La vessie est menacée lors de la césarienne et de l'hystérectomie ; l'uretère près du col.
+- Un utérus augmenté de volume peut comprimer la vessie (pollakiurie) et le rectum.
+- La hauteur utérine pendant la grossesse se palpe à travers l'abdomen.
+# En cours : col et vessie
+- Le péritoine recouvre le **corps** de l'utérus mais pas l'avant du **col** : là, le col touche le **fond de la vessie**, avec seulement du tissu lâche entre eux. Cette adhérence aide aussi à soutenir l'utérus.
+- **En arrière**, il descend plus bas : corps, col supravaginal et cul-de-sac vaginal postérieur, puis remonte sur le rectum (Douglas).
+? Qu'est-ce qui se trouve directement en avant du col supravaginal ? = La vessie.
+? Qu'est-ce qui se trouve 2 cm en dehors du col ? = L'uretère, croisé par l'artère utérine.
+? Pourquoi n'y a-t-il pas de péritoine sur la face antérieure du col ? = Le péritoine passe directement du corps utérin à la vessie ; le col touche directement la vessie.
+! Le cul-de-sac vaginal le plus profond, en rapport avec le Douglas, est… = Le cul-de-sac postérieur | Le cul-de-sac antérieur | Le cul-de-sac latéral | L'orifice externe = Utilisé pour la culdocentèse.
+
