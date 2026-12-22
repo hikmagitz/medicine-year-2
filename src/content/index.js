@@ -20,6 +20,7 @@ import behaviour from './behaviour/content.js';
 import deontology from './deontology/content.js';
 import health from './health/content.js';
 import phc from './phc/content.js';
+import bacteriology from './bacteriology/content.js';
 import physio1 from './year1/physio1.js';
 import biochem2 from './year1/biochem2.js';
 import biophys from './year1/biophys.js';
@@ -51,6 +52,7 @@ const LESSONS = [
   ...deontology,
   ...health,
   ...phc,
+  ...bacteriology,
   ...physio1,
   ...biochem2,
   ...biophys,

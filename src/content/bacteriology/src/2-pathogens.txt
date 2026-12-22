@@ -1,0 +1,423 @@
+// Year 2, semester 1: Bacteriology. Pathogenic bacteria: lecture 7, Enterobacteriaceae and Neisseria.
+
+@ bacstaph | bacpath | Staphylococci
+> Describe staphylococci, the virulence factors and diseases of S. aureus, the coagulase-negative species, and how MSSA and MRSA are handled.
+= Lecture 7: Gram-positive cocci (Staphylococcus)
+# Gram-positive cocci: first clues
+- Gram-positive, **non-spore-forming**, **non-motile** cocci.
+- **Staphylococci**: grape-like **clusters**; **catalase-positive**.
+- **Streptococci and enterococci**: pairs or **chains**; **catalase-negative**.
+- Morphology alone never makes the diagnosis: species need further tests.
+# Habitat and species
+- Live on **skin and mucosae**; **nasal carriage** of S. aureus is often symptom-free.
+- **S. aureus**: pus-forming (suppurative) infections, invasive disease, toxin syndromes.
+- **S. epidermidis** and other **coagulase-negative staphylococci (CoNS)**: infections of **devices**.
+- **S. saprophyticus**: **cystitis** in young women.
+# S. aureus: virulence
+- **Adhesins**: attach to tissues and devices.
+- **Capsule** and **protein A** (binds the **Fc of IgG**) evade immunity.
+- **Coagulase**: makes **fibrin**; other enzymes help the infection spread.
+- **Biofilm**: protects the community, raises antibiotic tolerance.
+|! Toxin | Effect |
+| **α-toxin** | Damages cell membranes, destroys tissue |
+| **Exfoliative toxins** | Split the superficial epidermis: **bullous impetigo**, **staphylococcal scalded skin syndrome** |
+| **Enterotoxins** (preformed in food) | **Food poisoning**: rapid onset, vomiting |
+| **TSST-1** and some enterotoxins | **Superantigens**: toxic shock syndrome (followed by peeling of hands and feet) |
+# Skin and soft-tissue infections
+- **Folliculitis**: a hair follicle. **Furuncle**: deeper, with an abscess. **Carbuncle**: several joined furuncles.
+- **Impetigo**: S. aureus and/or S. pyogenes; the **bullous** form comes from staphylococcal toxins.
+- Pus must often be **drained**; antibiotics depend on severity and the patient.
+# Invasive infections
+- **Bacteraemia, endocarditis, pneumonia, osteomyelitis, septic arthritis**.
+- Entry through a skin focus, a **catheter** or other device.
+- S. aureus in a **blood culture** always needs prompt work-up: repeat blood cultures, **echocardiography**, search for distant foci.
+# Diagnosis
+- Sample the focus: pus or tissue, blood cultures, sterile fluids, respiratory samples.
+- Gram stain and **catalase** first; **coagulase-positive** supports **S. aureus**; confirm by validated methods such as **MALDI-TOF**.
+- **Susceptibility testing** guides treatment; methicillin resistance is screened with **cefoxitin**; **PBP2a** or **mec** gene tests confirm it.
+# MSSA and MRSA
+- **MSSA** (methicillin-susceptible): **oxacillin** or **cefazolin** for invasive infection.
+- **MRSA**: an **altered penicillin-binding protein (PBP2a)** makes most β-lactams useless; the drug depends on the site (bacteraemia or pneumonia) and susceptibility.
+- Always: **source control**, monitoring, adjustment.
+# Coagulase-negative staphylococci
+- **S. epidermidis, S. haemolyticus**: catheters, prostheses, implants.
+- **S. lugdunensis**: aggressive infections, **endocarditis**, although coagulase-negative.
+- **S. saprophyticus**: urinary infections in young women.
+- An isolate can be a **contaminant** or a real infection.
+? Which enzyme test separates staphylococci from streptococci? = Catalase: positive in staphylococci, negative in streptococci and enterococci.
+? Which test identifies S. aureus among staphylococci? = Coagulase (positive in S. aureus).
+? How does protein A protect S. aureus? = It binds the Fc region of IgG, blocking opsonisation.
+? Which toxin causes staphylococcal scalded skin syndrome? = Exfoliative toxins, which split the superficial epidermis.
+? Why does staphylococcal food poisoning start so quickly? = The enterotoxin is already formed in the food.
+? What is a carbuncle? = Several interconnected furuncles with more extensive tissue involvement.
+? What must follow a blood culture positive for S. aureus? = Prompt work-up: repeat blood cultures, echocardiography and a search for the source and distant foci.
+? What causes methicillin resistance in MRSA? = An altered penicillin-binding protein (PBP2a, coded by the mec gene).
+? Which antibiotic disc is used to screen for methicillin resistance? = Cefoxitin.
+? Which coagulase-negative staphylococcus causes aggressive endocarditis? = S. lugdunensis.
+? Which staphylococcus causes cystitis in young women? = S. saprophyticus.
+! Toxic shock syndrome toxin (TSST-1) acts as: = A superantigen | A pore-forming toxin | An exfoliative toxin | An endotoxin = It activates many T cells non-specifically.
+! S. epidermidis infections are typically linked to: = Catheters and implants | Food | Sexual contact | Animal bites = Biofilm on devices is the key factor.
+! Which drug is often used for invasive MSSA infection? = Cefazolin | Vancomycin only | Colistin | Metronidazole = Oxacillin or cefazolin, when suitable for the patient.
+! A furuncle is: = A deep follicle infection with an abscess | A superficial follicle infection | Several joined abscesses | A blistering skin infection = Folliculitis is superficial; a carbuncle is several furuncles.
+! Coagulase promotes: = Fibrin formation | Lysis of red cells | IgA cleavage | Spore formation = Fibrin walls off the infection.
+
+@ bacstrep | bacpath | Streptococci and pneumococcus
+> Classify streptococci by haemolysis and Lancefield group, and describe S. pyogenes, S. agalactiae, the viridans group and S. pneumoniae.
+= Lecture 7: Gram-positive cocci (Streptococcus)
+# Classification
+- Gram-positive, **catalase-negative** cocci in pairs or chains.
+- **Haemolysis** on blood agar gives the first clue.
+- **Lancefield** groups: cell-wall group antigens. **Group A** = S. pyogenes; **group B** = S. agalactiae. Pneumococci and viridans streptococci usually fall outside.
+|! Haemolysis | Appearance | Examples |
+| **α** | **Green** zone (haemoglobin changed) | S. pneumoniae, most viridans streptococci |
+| **β** | **Clear** zone (red cells lysed) | S. pyogenes, S. agalactiae |
+| **γ** (none) | Medium unchanged | Some streptococci, enterococci |
+# S. pyogenes (group A): virulence
+- Usually **β-haemolytic**. **M protein** and **capsule** resist phagocytosis.
+- **Streptolysins O and S** damage cells; **antistreptolysin O (ASO)** antibodies follow.
+- **Pyrogenic exotoxins** are **superantigens**: **scarlet fever** and **streptococcal toxic shock**.
+- **DNases** and **streptokinase** help spread.
+# S. pyogenes: disease
+- **Pharyngitis**: sore throat, fever, inflamed tonsils, neck lymph nodes. Symptoms alone do not prove the cause.
+- **Scarlet fever**: rash (erythrogenic toxins), **strawberry tongue**.
+- **Skin**: impetigo (pyoderma), **erysipelas**, cellulitis.
+- **Invasive**: **necrotising fasciitis**, bacteraemia, toxic shock.
+- Diagnosis of pharyngitis: **rapid antigen test**, culture and/or molecular test. In children **3 years or older**, CDC advises confirming a **negative** rapid test by **culture**.
+- **ASO** and **anti-DNase B** show a past infection when complications are suspected.
+- **Penicillin** remains first-line for confirmed pharyngitis.
+# S. agalactiae (group B, GBS)
+- Colonises gut and genital tract without symptoms; passes to the baby at birth.
+- Newborns: **sepsis, pneumonia, meningitis**. Also vulnerable adults.
+- **Screening**: vaginal and rectal swab; in **Romania at 34 to 37+6 weeks** of pregnancy.
+- **Intrapartum prophylaxis** when indicated.
+# Viridans streptococci and others
+|! Group | Lives in | Clinical relevance |
+| **Mitis and sanguinis** | Mouth | Bacteraemia, **endocarditis** |
+| **Mutans** | Dental biofilm | **Caries** |
+| **Anginosus** | Mouth and mucosae | **Abscesses**, deep infections |
+| **S. gallolyticus** | Gut | Bacteraemia, endocarditis: check the **colon** (colorectal assessment) |
+# Streptococcus pneumoniae
+- **Lancet-shaped Gram-positive diplococci**, **α-haemolytic**; colonises the **nasopharynx**.
+- **Capsule** = main virulence factor (many serotypes); **pneumolysin** damages cells; **IgA protease** helps colonisation.
+- **Pneumonia, otitis, sinusitis**, bacteraemia, **meningitis**.
+- Diagnosis: culture, molecular and antigen tests. β-lactam susceptibility is read from the **MIC**, with separate criteria for **meningitis**.
+- **Conjugate** and **polysaccharide** vaccines protect against the serotypes they contain.
+? Which streptococcus is group A, and which is group B? = Group A: S. pyogenes; group B: S. agalactiae.
+? What does α-haemolysis look like? = A green zone around the colonies, from altered haemoglobin.
+? Which proteins of S. pyogenes resist phagocytosis? = M protein (and the capsule).
+? Which antibodies show a past S. pyogenes infection? = Antistreptolysin O (ASO) and anti-DNase B.
+? What causes the rash of scarlet fever? = Pyrogenic (erythrogenic) exotoxins, which are superantigens.
+? When should a negative rapid strep test be confirmed by culture? = In symptomatic children aged 3 years or older (CDC).
+? What infections does group B streptococcus cause in newborns? = Sepsis, pneumonia and meningitis.
+? When are pregnant women screened for GBS in Romania? = At 34 to 37+6 weeks, with a vaginal and rectal swab.
+? Why must a patient with S. gallolyticus bacteraemia have the colon examined? = It is linked to colorectal disease (tumours).
+? What is the main virulence factor of S. pneumoniae? = Its polysaccharide capsule.
+? What does the mutans group cause? = Dental caries.
+! A clear zone of haemolysis around colonies is: = β-haemolysis | α-haemolysis | γ-haemolysis | Double-zone haemolysis = S. pyogenes and S. agalactiae are β-haemolytic.
+! Lancet-shaped α-haemolytic diplococci suggest: = S. pneumoniae | S. pyogenes | S. aureus | Neisseria meningitidis = Pneumococci colonise the nasopharynx.
+! Necrotising fasciitis is classically caused by: = S. pyogenes | S. agalactiae | S. mutans | S. epidermidis = It is an invasive group A disease.
+! The anginosus group is known for: = Abscesses | Caries | Neonatal meningitis | Scarlet fever = Deep infections and abscesses.
+! First-line treatment of confirmed streptococcal pharyngitis: = Penicillin | Vancomycin | Gentamicin | Colistin = S. pyogenes stays susceptible to penicillin.
+
+@ bacentero | bacpath | Enterococci and comparing Gram-positive cocci
+> Describe the enterococci and their resistance, and compare the groups of Gram-positive cocci.
+= Lecture 7: Gram-positive cocci (Enterococcus)
+# Enterococcus faecalis and E. faecium
+- A genus separate from Streptococcus; part of the **intestinal** microbiota.
+- **Urinary** and **intra-abdominal** infections, bacteraemia, **endocarditis**, often **healthcare-associated**.
+- **Intrinsically resistant to cephalosporins**.
+- **E. faecium** usually more resistant; **VRE** (vancomycin-resistant enterococci) occur.
+# Treatment
+- Treat infection, not **colonisation**.
+- **E. faecalis endocarditis**: **ampicillin + ceftriaxone** in synergy (not for E. faecium, not for all infections).
+- **High-level aminoglycoside resistance** removes synergy. VRE need specialist advice.
+# Comparison
+|! Group | First tests | Main problem |
+| Staphylococcus | **Catalase +**; coagulase, species | Abscesses, invasive infection, devices |
+| Streptococcus | **Catalase −**; haemolysis, specific tests | Pharyngitis, invasive infection, immune sequelae |
+| S. pneumoniae | **α-haemolysis**; confirmatory identification | Respiratory infection, meningitis |
+| Enterococcus | Usually catalase −; identification and susceptibility | Hospital infection, resistance |
+# Prevention and antibiotic use
+- **Hand hygiene**, wound care, **aseptic technique**.
+- Justify and care for **invasive devices**; drain foci and remove biofilms (**source control**).
+- Targeted **MRSA screening** and decolonisation; **GBS prophylaxis**; **pneumococcal vaccination**.
+- Choose the antibiotic for the syndrome and patient, then adjust to identification and susceptibility.
+? To which antibiotic class are enterococci intrinsically resistant? = Cephalosporins.
+? Which enterococcal species usually has the harder resistance profile? = E. faecium (VRE may occur).
+? Which combination is synergistic in E. faecalis endocarditis? = Ampicillin plus ceftriaxone.
+? What abolishes aminoglycoside synergy against enterococci? = High-level aminoglycoside resistance.
+? Should enterococci isolated without signs of infection be treated? = No: colonisation alone does not need antibiotics.
+! What does VRE stand for? = Vancomycin-resistant enterococci | Variable resistance enzyme | Very resistant Escherichia | Viridans-resistant enterococci = Seen mostly with E. faecium.
+! Ampicillin plus ceftriaxone synergy works against: = E. faecalis | E. faecium | MRSA | S. pneumoniae = It is not effective against E. faecium.
+! Where do enterococci normally live? = The intestine | The skin | The nasopharynx | The vagina only = They belong to the intestinal microbiota.
+
+@ bacenterob | bacpath | Enterobacteriaceae and E. coli
+> Give the general traits and taxonomy of Enterobacterales, their virulence factors and diseases, and the pathotypes of E. coli.
+= Lecture: Enterobacteriaceae
+# General traits
+- **Gram-negative rods**, no spores, mostly **facultative anaerobes**.
+- **Ferment glucose**, usually **reduce nitrate** to nitrite, mostly **oxidase-negative**.
+- Lactose fermentation, motility and other tests separate genera and species.
+# Habitat and spread
+- Gut of humans and animals, often harmless; also water, soil, plants, food, and **moist hospital surfaces**.
+- Enteric pathogens spread **fecal–oral**; opportunistic infections often come from the patient's **own** flora.
+# Taxonomy (order Enterobacterales)
+|! Family | Genera |
+| **Enterobacteriaceae** | Escherichia, Salmonella, Shigella, Klebsiella, Enterobacter, Citrobacter |
+| **Yersiniaceae** | Yersinia, Serratia |
+| **Morganellaceae** | Proteus, Morganella, Providencia |
+- **Aeromonas** belongs to **Aeromonadaceae**, outside Enterobacterales.
+# Virulence factors
+- **Adhesins and fimbriae**; some invade intestinal cells.
+- **Capsules** resist host defences; **siderophores** capture iron.
+- **Enterotoxins**, **Shiga toxins** (depending on strain); **lipid A** of LPS drives inflammation.
+# Diseases
+- **Intestinal**: watery diarrhoea, inflammatory diarrhoea, **dysentery**, **enteric fever**.
+- **Extraintestinal**: **urinary tract infection**, pneumonia, intra-abdominal and wound infection, bacteraemia, sepsis.
+- An isolate from a non-sterile site can be **colonisation**: judge the specimen, symptoms and results together.
+# Escherichia coli
+- Common gut **commensal**; usually **lactose-fermenting**, **indole-positive**, oxidase-negative.
+- Extraintestinal: **uropathogenic** strains (UTI), bacteraemia, **neonatal meningitis** (**K1** strains).
+- Diarrhoeal **pathotypes** need virulence-specific tests.
+|! Pathotype | Mechanism | Disease |
+| **EPEC** (enteropathogenic) | **Intimin**: attaching-and-effacing lesions, **microvilli lost**; typical EPEC has bundle-forming pili | Watery diarrhoea in **infants** |
+| **ETEC** (enterotoxigenic) | Colonisation factors; **heat-labile toxin ↑ cAMP**, **heat-stable toxin ↑ cGMP**; no invasion | **Travellers' diarrhoea**, children in endemic areas |
+| **EAEC** (enteroaggregative) | Aggregative adherence: **stacked-brick** pattern; biofilm, toxins | Acute or **persistent** watery diarrhoea |
+| **STEC / EHEC** (Shiga toxin-producing) | **Shiga toxins Stx1, Stx2** injure endothelium | **Bloody diarrhoea**, cramps, **haemolytic uraemic syndrome (HUS)**; O157:H7 and non-O157 |
+| **EIEC** (enteroinvasive) | **Invades colonic cells**, like Shigella | Inflammatory diarrhoea, sometimes bloody, fever |
+| **DAEC** (diffusely adherent) | Diffuse adherence | Watery diarrhoea in children |
+- STEC diagnosis: detect **Shiga toxin** or **stx genes**, not only O157.
+- EIEC and Shigella are hard to tell apart by routine biochemistry.
+? Name the four general biochemical traits of Enterobacteriaceae. = Ferment glucose, reduce nitrate to nitrite, mostly oxidase-negative, facultative anaerobes.
+? To which family do Proteus, Morganella and Providencia belong? = Morganellaceae.
+? To which family do Yersinia and Serratia belong? = Yersiniaceae.
+? Is Aeromonas an Enterobacterales? = No: it belongs to Aeromonadaceae.
+? Which E. coli strains cause neonatal meningitis? = K1 strains.
+? How do the ETEC toxins cause diarrhoea? = Heat-labile toxin raises cAMP, heat-stable toxin raises cGMP: water and salt secretion without invasion.
+? What lesion does EPEC make? = Attaching-and-effacing lesions through intimin, with loss of microvilli.
+? Which pathotype gives a stacked-brick pattern? = Enteroaggregative E. coli (EAEC).
+? Which complication makes STEC/EHEC dangerous? = Haemolytic uraemic syndrome (HUS).
+? How is STEC detected in the laboratory? = By detecting Shiga toxin or stx genes (O157:H7 and non-O157 serotypes).
+? Which E. coli pathotype behaves like Shigella? = Enteroinvasive E. coli (EIEC).
+! Travellers' diarrhoea is classically caused by: = ETEC | EHEC | EIEC | EPEC = Its toxins cause watery diarrhoea.
+! Bloody diarrhoea followed by haemolytic uraemic syndrome suggests: = Shiga toxin-producing E. coli | Enteropathogenic E. coli | Enteroaggregative E. coli | Diffusely adherent E. coli = Shiga toxins injure endothelium.
+! Most Enterobacteriaceae are: = Oxidase-negative | Oxidase-positive | Strict aerobes | Spore-forming = Oxidase-positive Gram-negative rods suggest Pseudomonas, Vibrio or Aeromonas.
+! Enteric pathogens spread mainly by the: = Fecal–oral route | Respiratory route | Sexual route | Bloodborne route = Contaminated food and water, or person to person.
+
+@ bacsalm | bacpath | Salmonella, Shigella and Yersinia
+> Describe the traits, diseases and diagnosis of Salmonella, Shigella and enteric Yersinia.
+= Lecture: Enterobacteriaceae
+# Salmonella
+- Gram-negative rods; most are **motile**, **lactose-negative** and **H₂S-producing**.
+- **Non-typhoidal** serovars (**Enteritidis**, **Typhimurium**): reservoir in **animals** and contaminated food.
+- **Typhoidal** serovars (**Typhi**, **Paratyphi**): **human** reservoir; enteric fever.
+# Non-typhoidal salmonellosis
+- Food, water, animal contact, fecal–oral spread.
+- Acute **diarrhoea**, fever, cramps, nausea; usually **self-limiting**.
+- Stool culture or molecular test; **blood culture** if invasive disease is suspected. Culture allows susceptibility testing and typing.
+# Typhoid and paratyphoid fever
+- Fecal–oral via food and water.
+- **Prolonged fever**, headache, abdominal symptoms; severe cases: **intestinal bleeding or perforation**.
+- **Blood culture** is the main diagnostic test. The **Widal** test is not specific enough for routine confirmation.
+# Shigella
+- Gram-negative, **non-motile** rods; **lactose-negative**, **H₂S-negative** (S. sonnei may ferment lactose late).
+- Species: **S. dysenteriae, S. flexneri, S. boydii, S. sonnei**.
+- **Human** reservoir and a **very low infectious dose**: easy person-to-person spread.
+- **Shigellosis**: watery or bloody diarrhoea, cramps, fever, **tenesmus**; invasion and inflammation of the **colon**. S. dysenteriae type 1 makes **Shiga toxin**.
+- Stool culture and/or molecular tests; keep the isolate for susceptibility and public health.
+# Yersinia enterocolitica and Y. pseudotuberculosis
+- Gram-negative **coccobacilli**, **urease-positive**; animal reservoirs, **pork**.
+- Enterocolitis, fever, abdominal pain; **mesenteric adenitis can mimic appendicitis**.
+- Warn the laboratory; **CIN agar**, culture, molecular tests.
+|! | Salmonella | Shigella |
+| Motility | **Motile** | **Non-motile** |
+| H₂S | **Positive** | **Negative** |
+| Lactose | Negative | Negative (S. sonnei late) |
+| Reservoir | Animals (non-typhoidal); humans (Typhi) | Humans |
+| Infectious dose | Higher | **Very low** |
+$ Diagnosis of typhoid fever | the Widal test lacks specificity and is not recommended for routine confirmation | Agrees with current guidance: blood culture (and bone marrow culture) confirm typhoid. Older textbooks still describe Widal.
+? Which Salmonella serovars cause enteric fever? = Typhi and Paratyphi (human reservoir).
+? What is the main test for typhoid fever? = Blood culture.
+? Why is the Widal test not recommended? = It lacks specificity.
+? Name two serious complications of typhoid fever. = Intestinal bleeding and perforation.
+? Name the four Shigella species. = S. dysenteriae, S. flexneri, S. boydii and S. sonnei.
+? Why does Shigella spread so easily between people? = Human reservoir and a very low infectious dose.
+? Which Shigella makes Shiga toxin? = S. dysenteriae type 1.
+? Which Yersinia infection can mimic appendicitis? = Mesenteric adenitis caused by Y. enterocolitica or Y. pseudotuberculosis.
+? Which medium is used for Yersinia? = CIN agar.
+! A motile, H₂S-positive, lactose-negative rod from stool is most likely: = Salmonella | Shigella | E. coli | Klebsiella = Shigella is non-motile and H₂S-negative.
+! Tenesmus and bloody diarrhoea from colonic invasion suggest: = Shigellosis | Cholera | Typhoid fever | Staphylococcal food poisoning = Shigella invades the colon.
+! Which food is a recognised source of enteric Yersinia? = Pork | Rice | Eggs only | Shellfish only = Animal reservoirs, notably pigs.
+! Salmonella Enteritidis is a: = Non-typhoidal serovar | Typhoidal serovar | Shigella species | Yersinia species = Enteritidis and Typhimurium are common foodborne serovars.
+
+@ backlebs | bacpath | Klebsiella, Enterobacter, Proteus and other opportunists
+> Describe the opportunistic Enterobacterales and Aeromonas, their resistance mechanisms (ESBL, carbapenemases, AmpC) and how hospital infections are prevented.
+= Lecture: Enterobacteriaceae
+# Healthcare-associated Enterobacterales
+- **Klebsiella, Enterobacter, E. coli, Serratia, Citrobacter**.
+- Risks: **devices**, intensive care, earlier antibiotics, immunosuppression, long stay.
+- Pneumonia, UTI, surgical-site infection, bacteraemia; resistant strains cause **outbreaks**.
+# Klebsiella
+- **Encapsulated, non-motile** Gram-negative rods; K. pneumoniae and K. oxytoca ferment **lactose**.
+- Large **mucoid** colonies.
+- Colonises the gut and sometimes the upper airway.
+- **K. pneumoniae**: pneumonia, UTI, bacteraemia, wound infection, neonatal infection. **Thick, blood-stained ("currant jelly") sputum** can occur but is neither frequent nor diagnostic.
+- **Hypervirulent** strains: **liver abscess** and metastatic infection; can also be resistant.
+# Resistance
+- **ESBLs** (extended-spectrum β-lactamases): break down many penicillins and **extended-spectrum cephalosporins**.
+- **Carbapenemases**: **KPC, NDM, VIM, IMP, OXA-48-like**; other mechanisms also cause carbapenem resistance.
+- Standardised susceptibility testing; characterise suspected carbapenemase producers; infection control.
+- **Inducible AmpC**: **Enterobacter cloacae complex**, **Klebsiella aerogenes** (formerly Enterobacter aerogenes), **Citrobacter freundii**: resistance can **appear during treatment** although the first result was susceptible.
+# Enterobacter
+- **Motile** rods; lactose fermentation varies.
+- UTI, respiratory infection, bacteraemia, hospital infections; gut and hospital colonisation precede infection.
+# Citrobacter
+- **C. freundii complex**: urinary, intra-abdominal, bloodstream infections; **AmpC** risk; may make **H₂S**.
+- **C. koseri**: **neonatal meningitis and brain abscess**; usually no H₂S.
+- Lactose fermentation **delayed** or variable; **citrate** use helps.
+# Serratia marcescens
+- **Motile**; lactose fermentation absent or late.
+- Some strains make the red pigment **prodigiosin** (better at lower temperature); many clinical strains are colourless.
+- Water and moist places, contaminated hospital materials.
+- UTI, pneumonia, bacteraemia, **neonatal sepsis**, rarely endocarditis; neonates, immunocompromised, catheters. Intrinsic and acquired resistance.
+# Proteus, Morganella, Providencia
+- **Proteus**: motile, **urease-positive**, lactose-negative; **swarming** on non-selective agar. **P. mirabilis indole-negative**, **P. vulgaris indole-positive**. Urease **alkalinises urine**: **struvite stones**, catheter encrustation; complicated UTI.
+- **Morganella morganii**: motile, indole-positive, urease-positive, non-lactose-fermenting; urinary, wound and bloodstream infections.
+- **Providencia** (P. stuartii, P. rettgeri): **long-term urinary catheters**, biofilm, multidrug resistance.
+# Aeromonas
+- **Aeromonadaceae**, not Enterobacterales; **fresh water**.
+- **Oxidase-positive**, glucose-fermenting, mostly motile rods: A. hydrophila, A. caviae, A. veronii.
+- Diarrhoea; **wound infection after water exposure**; bacteraemia in liver disease or immunosuppression.
+# Preventing hospital infection
+- Spread by **hands**, equipment and environment; catheters and ventilators raise risk.
+- **Hand hygiene**, device-care bundles, cleaning, infection control.
+- **Antimicrobial stewardship**: tell colonisation from infection before treating.
+? What do Klebsiella colonies look like, and why? = Large and mucoid, because of the thick polysaccharide capsule.
+? What infection is typical of hypervirulent K. pneumoniae? = Liver abscess with metastatic spread.
+? What do ESBLs destroy? = Many penicillins and extended-spectrum cephalosporins.
+? Name the main carbapenemase families. = KPC, NDM, VIM, IMP and OXA-48-like.
+? Which bacteria carry inducible AmpC, and why does it matter? = Enterobacter cloacae complex, Klebsiella aerogenes, Citrobacter freundii: resistance can emerge during β-lactam treatment.
+? What was Klebsiella aerogenes formerly called? = Enterobacter aerogenes.
+? Which Citrobacter causes neonatal meningitis and brain abscess? = C. koseri.
+? Which pigment can Serratia marcescens make? = Prodigiosin, a red pigment.
+? How does Proteus cause kidney stones? = Its urease splits urea to ammonia, alkalinising urine so struvite stones form.
+? How do P. mirabilis and P. vulgaris differ in the indole test? = P. mirabilis is indole-negative; P. vulgaris is indole-positive.
+? Which Providencia infections are typical? = Complicated UTI in patients with long-term urinary catheters.
+? How does Aeromonas differ from Enterobacterales in the oxidase test? = Aeromonas is oxidase-positive.
+! Swarming growth on agar is typical of: = Proteus | Klebsiella | Shigella | Serratia = Proteus spreads in waves over non-selective agar.
+! An encapsulated, non-motile, lactose-fermenting rod with mucoid colonies is: = Klebsiella pneumoniae | Proteus mirabilis | Serratia marcescens | Salmonella Typhi = The capsule makes colonies mucoid.
+! Which enzyme family can make resistance appear during treatment with some β-lactams? = Inducible AmpC | ESBL | KPC | Penicillinase of S. aureus = Enterobacter cloacae and K. aerogenes carry it.
+! A severe wound infection after a freshwater injury suggests: = Aeromonas | Shigella | Yersinia | Morganella = Aeromonas lives in fresh water.
+! Which genus is linked with struvite stones? = Proteus | Klebsiella | Citrobacter | Serratia = Urease alkalinises urine.
+
+@ bacgono | bacpath | Neisseria gonorrhoeae
+> Describe the gonococcus, its virulence factors, the disease in men, women and newborns, its epidemiology and treatment.
+= Lecture: Neisseria genus
+# The genus
+- **Neisseria gonorrhoeae** and **N. meningitidis**; related genera Moraxella, Kingella, Acinetobacter.
+- **Gram-negative diplococci** (coffee-bean shape), **oxidase-positive**, aerobic, fastidious.
+# Transmission
+- **Sexual** contact.
+- **Newborns** during birth: **ophthalmia neonatorum** (purulent conjunctivitis).
+# Virulence factors
+- **Pili**: attach to mucosal cells and resist phagocytosis. Piliated strains are virulent; non-piliated are not.
+- **Lipooligosaccharide (LOS)**: endotoxin activity.
+- **Outer membrane proteins**: **porin** (Por) helps invade epithelial cells; **Opa** proteins.
+- **IgA protease**: cleaves secretory IgA, which would block attachment.
+- Resistance: **plasmid β-lactamase**; **chromosomal** changes in permeability (penicillins, tetracycline, erythromycin, aminoglycosides).
+# Disease in men and women
+|! | Women | Men |
+| Risk after one exposure | **50–60%** | **35%** |
+| Symptoms | Often **asymptomatic** or atypical | Most **symptomatic** (95% acute) |
+| Main site | **Cervix** (cervicitis); vagina, urethra, rectum | **Urethra**: purulent discharge, **dysuria** after **2–5 days** |
+| Complications | Ascending infection in **10–20%**: salpingitis, tubo-ovarian abscess, **PID** → infertility, ectopic pregnancy | Rare: epididymitis, prostatitis, periurethral abscess |
+| Dissemination | More common (**1–3%**) | Very rare |
+- **Asymptomatic women** are the main **reservoir**.
+- **Disseminated gonococcal infection (DGI)**: bacteraemia with petechiae, **pustules on the limbs**, arthralgia, **tenosynovitis**, **septic arthritis**; rarely hepatitis, endocarditis, meningitis.
+- In men the main causes of urethritis are **N. gonorrhoeae** and **Chlamydia trachomatis**.
+# Epidemiology
+- Strongly **under-reported**; **humans only**.
+- **No lasting immunity**: reinfection is common (antigenic variation).
+- **Late complement component deficiency** raises the risk of disseminated disease.
+# Treatment and prevention
+- **Penicillin is no longer used**: rising MICs, plasmid β-lactamase, chromosomal resistance.
+- Uncomplicated infection (lecture): **ceftriaxone**, cefixime or a fluoroquinolone, plus doxycycline or erythromycin for possible **Chlamydia**.
+- Newborns: eye prophylaxis (1% silver nitrate, 1% tetracycline, 0.5% erythromycin ointment); ophthalmia neonatorum is treated with **ceftriaxone**.
+- Education, early detection, **partner screening**, **condoms**.
+% Infection risk after one exposure | women 50–60%, men 35%
+% Incubation in men | 2–5 days
+% Ascending infection in women | 10–20%
+% Disseminated infection | 1–3%
+$ Treatment of uncomplicated gonorrhoea | ceftriaxone, cefixime or a fluoroquinolone, with doxycycline or erythromycin for Chlamydia | Current CDC and European guidance: a single dose of ceftriaxone; fluoroquinolones are no longer recommended because resistance is widespread, and cefixime only as an alternative. Check which answer the exam expects.
+$ Eye prophylaxis of newborns | 1% silver nitrate, 1% tetracycline or 0.5% erythromycin | Silver nitrate is largely abandoned (chemical conjunctivitis); erythromycin ointment is the usual choice.
+? How do newborns acquire N. gonorrhoeae, and what disease follows? = During passage through the birth canal; ophthalmia neonatorum (purulent conjunctivitis).
+? What is the role of gonococcal pili? = Attachment to mucosal cells and resistance to phagocytosis; non-piliated strains are not virulent.
+? What does gonococcal IgA protease do? = Cleaves secretory IgA, which would otherwise block attachment to the mucosa.
+? Why is gonorrhoea often missed in women? = Infection is often asymptomatic or atypical.
+? What is the main reservoir of gonorrhoea? = Asymptomatic carriage in women.
+? Name the complications of ascending gonococcal infection in women. = Salpingitis, tubo-ovarian abscess and pelvic inflammatory disease, leading to infertility or ectopic pregnancy.
+? What are the signs of disseminated gonococcal infection? = Petechiae, pustules on the limbs, arthralgia, tenosynovitis and septic arthritis.
+? Why is there no protective immunity after gonorrhoea? = Antigenic variation of the strains.
+? Which immune defect raises the risk of disseminated neisserial disease? = Deficiency of the late complement components.
+? Why is penicillin no longer used for gonorrhoea? = Rising MICs, plasmid β-lactamase and chromosomal resistance.
+! Which two bacteria are the main causes of urethritis in men? = N. gonorrhoeae and Chlamydia trachomatis | N. gonorrhoeae and E. coli | Chlamydia and S. aureus | Treponema and Mycoplasma = Treatment covers Chlamydia too.
+! Typical incubation of gonococcal urethritis in men: = 2–5 days | 2–5 hours | 2–3 weeks | 2–3 months = Purulent discharge and dysuria follow.
+! The gonococcal component with endotoxin activity is: = Lipooligosaccharide | Pili | Opa proteins | Capsule = Neisseria have LOS rather than LPS.
+! Ophthalmia neonatorum is treated with: = Ceftriaxone | Penicillin G | Silver nitrate | Vancomycin = Silver nitrate and ointments are for prevention.
+
+@ bacmening | bacpath | Neisseria meningitidis
+> Describe the meningococcus, how it causes disease, its epidemiology, laboratory traits, treatment and prevention.
+= Lecture: Neisseria genus
+# Overview
+- **Encapsulated** small Gram-negative diplococci; **ferments glucose and maltose**; no β-lactamase; vaccines exist.
+- With S. pneumoniae, the most common cause of **community-acquired meningitis** in healthy adults; disease can progress very fast.
+- Virulence: **IgA1 protease**, **polysaccharide capsule**, **adhesins**, **LOS** endotoxin (induces **TNF-α and IL-1**).
+# Pathogenesis
+- Spread by **respiratory and throat secretions** during close contact.
+- **Pili** attach to **non-ciliated cells of the nasopharynx**; it can stay there as a commensal.
+- It crosses the epithelium into the **blood** and multiplies: **sepsis**; crossing the **blood–brain barrier** gives **meningitis**.
+- The **capsule** resists phagocytosis; toxicity comes from **excess LOS**.
+- Serogroups **A, B, C, Y, W135** cause about **90%** of infections.
+# Diseases
+- **Meningitis**; **meningococcaemia** with or without meningitis; meningoencephalitis; pneumonia; arthritis; urethritis.
+- Severe sepsis: **petechiae** merge into haemorrhagic bullae: **purpura fulminans** with **DIC**.
+# Epidemiology
+- **Humans only**; aerosol spread in **crowded** places: families, day care, barracks, prisons.
+- Highest incidence in children **under 5**, especially **under 1** (maternal antibodies fall).
+- Carriage highest in school-age children, young adults and poorer groups.
+- Incidence: under 1 per 100 000 a year in Europe and North America; up to about **1000 per 100 000** in the **African meningitis belt** (Ethiopia to Senegal), outbreaks every **5–10 years**.
+- Mortality: **70–90%** before treatment; **10–15%** today. 1996–1997 African epidemic: 300 000 cases (serogroup A), 30 000 deaths.
+# Immunity
+- After nasopharyngeal colonisation, **antibodies** form against the same serogroup.
+- **Complement bactericidal activity** is needed to clear it.
+- Cross-protection comes from related strains and from other genera of the flora.
+# Laboratory
+- **CSF**: very many (more than 10⁷ per ml) encapsulated Gram-negative diplococci (flattened sides) with **neutrophils**.
+- **Chocolate agar**, **37 °C**, **5% CO₂**: smooth, round, moist, grey glistening colonies; **oxidase-positive**; acid from **glucose and maltose** only.
+# Treatment and prevention
+- Lecture: **penicillin** with supportive care; rising MICs from altered PBPs are monitored; **chloramphenicol** or **cephalosporins** as alternatives.
+- **Chemoprophylaxis** of close contacts: **rifampicin** (or sulfadiazine if susceptible).
+- **Polyvalent vaccine A, C, Y, W135**, effective over 2 years of age, alongside chemoprophylaxis.
+- Serogroup **B** is poorly immunogenic (lecture: protection comes naturally from cross-reacting antigens).
+% Serogroups causing about 90% of disease | A, B, C, Y, W135
+% Mortality untreated | 70–90%
+% Mortality today | 10–15%
+% Meningitis belt incidence | up to about 1000 per 100 000 a year
+% Bacteria in CSF | more than 10⁷ per ml
+$ Vaccine against serogroup B | serogroup B is weakly immunogenic; protection is acquired naturally | Protein-based MenB vaccines (4CMenB, MenB-FHbp) have been licensed since 2013–2014. Conjugate MenACWY vaccines also protect children under 2, unlike the old polysaccharide vaccine.
+$ First-line treatment of meningococcal disease | penicillin, with chloramphenicol or cephalosporins as alternatives | Empirical treatment of meningitis is ceftriaxone or cefotaxime; penicillin is used once the strain is shown to be susceptible.
+$ Chemoprophylaxis of close contacts | rifampicin or sulfadiazine | Rifampicin, ciprofloxacin (single dose) or ceftriaxone (single injection); sulfadiazine is rarely used because of resistance.
+? Which sugars does N. meningitidis ferment? = Glucose and maltose.
+? How does the meningococcus spread? = Respiratory and throat secretions during close contact, especially in crowded settings.
+? What allows the meningococcus to spread through the blood? = Its antiphagocytic polysaccharide capsule.
+? Which serogroups cause about 90% of meningococcal disease? = A, B, C, Y and W135.
+? What is purpura fulminans? = Petechiae merging into haemorrhagic bullae in severe meningococcal sepsis, reflecting vascular damage and DIC.
+? Which age group has the highest incidence of meningococcal disease? = Children under 5, especially under 1 year.
+? What is the African meningitis belt? = The zone from Ethiopia to Senegal with the highest risk and outbreaks every 5–10 years.
+? What does the CSF Gram stain show in meningococcal meningitis? = Many Gram-negative diplococci with flattened adjacent sides, with neutrophils.
+? On what medium and atmosphere is N. meningitidis grown? = Chocolate agar at 37 °C in 5% CO₂.
+? Which drug is used for chemoprophylaxis of close contacts? = Rifampicin (sulfadiazine if susceptible, in the lecture).
+! Which immune mechanism is needed to clear meningococci? = Complement bactericidal activity | IgE | NK cells | Eosinophils = Late complement deficiency predisposes to neisserial disease.
+! The meningococcus attaches first to: = Non-ciliated cells of the nasopharynx | The urethral epithelium | Alveolar macrophages | The gastric mucosa = Pili mediate receptor-specific colonisation.
+! Mortality of systemic meningococcal disease today is about: = 10–15% | 70–90% | 1% | 40–50% = It was 70–90% before treatment.
+! Which serogroup is poorly immunogenic as a polysaccharide? = B | A | C | Y = Its capsule resembles host molecules.

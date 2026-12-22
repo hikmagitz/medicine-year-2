@@ -1,0 +1,557 @@
+// Year 2, semester 1: Bacteriology. General bacteriology: lectures 1 to 6.
+// Line format: see tools/mini.py. Rebuild with: python src/content/bacteriology/build.py
+
+@ bachist | bacgen | History of medical microbiology
+> Name the theories of disease before microbiology, and what Pasteur, Koch, Babeș and Cantacuzino added.
+= Lecture 1: History of medical microbiology
+# Before microbes were known
+- **Hippocrates**: disease comes from **intrinsic** factors (the patient's own make-up and condition) and **extrinsic** factors (harmful influences from the environment).
+- **Miasma theory** (Greek _miasma_, "pollution, bad air"): disease comes from foul-smelling vapours rising from decaying organic matter.
+- **Spontaneous generation**: living things, microbes included, arise from non-living matter.
+# Louis Pasteur (1822–1895)
+- **Germ theory**: microorganisms can cause infectious diseases.
+- Microorganisms are living organisms that come only from **pre-existing microorganisms**: the end of spontaneous generation.
+- **Vaccinology**: the pathogenicity and virulence of a microorganism can be changed in vitro (attenuated vaccines).
+# Robert Koch (1843–1910)
+- Founder of medical bacteriology alongside Pasteur: linked specific bacteria to specific diseases.
+# The founders of Romanian microbiology
+|! Scientist | Main contributions |
+| **Victor Babeș** (1854–1926), founder of Romanian microbiology | Studied rabies, leprosy and diphtheria; described the **Babeș–Ernst bodies** and the rabies inclusions later called **Negri bodies**; **Babesia** is named after him; described **antibiosis** in **1884** (the idea behind antibiotics); wrote with Victor André Cornil one of the first bacteriology treatises, _Les bactéries…_ (**1885**, Monthyon Prize of the Paris Academy of Sciences); introduced **serovaccination** in **1895** (passive plus active immunisation); started antidiphtheria serotherapy |
+| **Ioan Cantacuzino** (1863–1934), founder of the Romanian school of microbiology and of the **Serum and Vaccines Institute**, Bucharest | Studied the pathogenesis and immunology of tuberculosis, cholera, scarlet fever, mumps, leprosy, typhoid and paratyphoid fever; vaccines and immunisation against **typhoid** and **cholera**; built preventive medicine and vaccine production in Romania |
+# Later milestones
+- **Immersion microscope** (oil immersion), then the **electron microscope** (Ernst Ruska).
+- **1982**: Stanley B. Prusiner describes **prions**.
+- **1983**: the **polymerase chain reaction** (PCR).
+% Babeș describes antibiosis | 1884
+% Babeș and Cornil's bacteriology treatise | 1885
+% Serovaccination (Babeș) | 1895
+% Prions (Prusiner) | 1982
+% PCR | 1983
+$ Who held the theory of spontaneous generation | one slide links Hippocrates with spontaneous generation and foul vapours | Foul vapours are the miasma theory, linked to Hippocrates. Spontaneous generation goes back to Aristotle; Pasteur disproved it with his swan-neck flasks. Check how the lecturer wants it stated.
+? What are the two groups of causes of disease according to Hippocrates? = Intrinsic factors (the patient's own make-up and condition) and extrinsic factors (harmful influences from the environment).
+? What does the miasma theory say? = Disease comes from foul-smelling vapours ("bad air") rising from decaying organic matter.
+? What did Pasteur's germ theory establish? = Microorganisms can cause infectious diseases, and they arise only from pre-existing microorganisms.
+? What is the principle of vaccinology, as Pasteur showed? = The pathogenicity and virulence of a microorganism can be changed in vitro.
+? What phenomenon did Victor Babeș describe in 1884? = Antibiosis: one microbe inhibiting another, the idea behind antibiotic therapy.
+? Which institute did Ioan Cantacuzino found? = The Serum and Vaccines Institute in Bucharest.
+? What is serovaccination (Babeș, 1895)? = Combining passive immunisation (serum) with active immunisation (vaccine).
+? Which genus of parasites is named after Babeș? = Babesia.
+! Who is the founder of Romanian microbiology? = Victor Babeș | Ioan Cantacuzino | Robert Koch | Louis Pasteur = Babeș founded Romanian microbiology; Cantacuzino founded the Romanian school of microbiology and the Serum and Vaccines Institute.
+! Which theory said disease comes from bad air rising from decaying matter? = Miasma theory | Germ theory | Spontaneous generation | Antibiosis = Miasma means pollution or bad air.
+! In which year were prions described by Prusiner? = 1982 | 1983 | 1895 | 1953 = PCR followed in 1983.
+! Which inclusions of rabies are linked with Babeș? = Negri bodies | Döhle bodies | Councilman bodies | Russell bodies = Babeș studied the rabies inclusions later known as Negri bodies (and described Babeș–Ernst bodies).
+
+@ bacmorph | bacgen | Bacterial morphology and structure
+> Describe the shapes and arrangements of bacteria, the parts of the cell, and how Gram-positive and Gram-negative walls differ.
+= Lecture 1: Bacterial morphology and structure
+# What each microscope shows
+- **Optical microscope**: shape, size, motility, typical groupings, capsule, spore.
+- **Electron microscope**: fine structure.
+- All bacteria, pathogenic or saprophytic, are **unicellular** and reproduce by **binary fission**.
+# Shapes
+- **Cocci** (spherical): Staphylococcus, Streptococcus.
+- **Bacilli** (rods): Bacillus and Clostridium; long branched filaments in Actinomyces; very short **coccobacilli**.
+- **Comma-shaped**: Vibrio.
+- **Spiral**: spirilla and spirochetes (Treponema pallidum).
+- Cocci may be single (Micrococcus), in **pairs** (diplococci: coffee-bean Neisseria), in **chains** (streptococci) or in **clusters** (staphylococci); also tetrads and sarcinae.
+|! Feature | Cocci | Bacilli |
+| Shape | Spherical, oval | Rod, curved, filamentous, spindle |
+| Size | Usually 0.5–2 µm across | Usually 1–4 µm long |
+| Arrangement | Single, pairs, chains, clusters, tetrads, sarcinae | Mostly single or in chains |
+| Spores | Generally none | Bacillus and Clostridium form spores |
+| Oxygen | Several are anaerobic | Most are aerobic or facultative |
+# The four main parts of the cell
+- **Nucleoid**: no nuclear membrane; one **circular** chromosome, about **1 mm** long (molecular weight about 3 × 10⁹); **no histones** (polyamines and Mg²⁺ play a similar role).
+- **Cytoplasm**: packed with **70S ribosomes**; reserve granules (poly-β-hydroxybutyrate, polysaccharide, polymetaphosphate, **metachromatic granules**).
+- **Plasma membrane**: protein to phospholipid about **3:1**; active transport, **respiratory chain** and energy production, synthesis of phospholipids, peptidoglycan, LPS and capsule.
+- **Cell wall**: **peptidoglycan** gives the cell its shape.
+# Gram-positive and Gram-negative walls
+|! | Gram-positive | Gram-negative |
+| Peptidoglycan | **Thick** layer | **Thin** layer |
+| Layers | Simple: one thick wall outside the membrane | Three layers: inner membrane, thin peptidoglycan, **outer membrane** |
+| Special molecules | **Teichoic acids** (strongly antigenic); **lipoteichoic acids** (antigenic, cytotoxic, adhesins in S. pyogenes) | **Lipopolysaccharide (LPS)** = endotoxin; gives serological specificity |
+- **Wall-less forms**: **Mycoplasma** (only a surface membrane) and **L-forms** (Gram-positive or Gram-negative cells that lost the ability to make peptidoglycan).
+# Endospores
+- Heat-resistant, dehydrated **resting cells** formed inside the cell, with a genome, all the essential machinery and a complex **spore coat**.
+- Made by **Bacillus** and **Clostridium**.
+# Surface structures
+- **Flagella**: helical protein filaments that rotate for motility.
+|! Arrangement | Flagella |
+| Monotrichous | One at one pole |
+| Amphitrichous | One at each pole |
+| Lophotrichous | A tuft at one pole |
+| Peritrichous | All over the surface |
+- **Fimbriae**: short, numerous hairs. **Pili**: longer and fewer.
+- **Capsule**: an organised layer of polysaccharide (a glycocalyx); see the capsule stain of Pseudomonas aeruginosa.
+% Bacterial chromosome length | about 1 mm
+% Ribosomes | 70S
+% Membrane protein : phospholipid | about 3 : 1
+% Usual size of cocci | 0.5–2 µm
+? Name the four main parts of a bacterial cell. = Nucleoid, cytoplasm, cytoplasmic membrane and cell wall.
+? How does the bacterial nucleoid differ from a eukaryotic nucleus? = No nuclear membrane, one circular chromosome, no histones (polyamines and Mg²⁺ play a similar role).
+? What type of ribosomes do bacteria have? = 70S ribosomes.
+? Which two genera form endospores? = Bacillus and Clostridium.
+? Which molecule of the Gram-negative outer membrane is the endotoxin? = Lipopolysaccharide (LPS).
+? Which molecules of the Gram-positive wall are strongly antigenic? = Teichoic acids (and lipoteichoic acids, which are also cytotoxic and act as adhesins).
+? What are L-forms? = Gram-positive or Gram-negative bacteria that have lost the ability to make peptidoglycan.
+? What is a lophotrichous bacterium? = One with a tuft of flagella at one pole.
+? Which component gives the bacterial cell its shape? = The peptidoglycan of the cell wall.
+? How do fimbriae differ from pili? = Fimbriae are short and numerous; pili are longer and fewer.
+! Which bacterium naturally has no cell wall? = Mycoplasma | Staphylococcus | Clostridium | Treponema = Mycoplasma has only a surface membrane.
+! A cell with flagella all over its surface is: = Peritrichous | Monotrichous | Amphitrichous | Lophotrichous = Peri- means around.
+! Which wall has three layers with an outer membrane containing LPS? = Gram-negative | Gram-positive | Mycoplasma | Mycobacterial = Inner membrane, thin peptidoglycan, outer membrane.
+! Which genus is comma-shaped? = Vibrio | Treponema | Neisseria | Actinomyces = Vibrio cholerae is the classic comma-shaped rod.
+! Coffee-bean diplococci suggest: = Neisseria | Staphylococcus | Streptococcus | Micrococcus = Neisseria pairs have flattened adjacent sides.
+
+@ bactax | bacgen | Bacterial taxonomy and classification
+> Define taxonomy, list the levels and the traits used to identify bacteria, and place the medically important genera.
+= Lecture 2: Bacterial taxonomy
+# Definitions
+- **Taxonomy** (Greek _taxis_, arrangement; _nomos_, law): classification, nomenclature and identification of organisms.
+- **Nomenclature**: the rules for naming organisms.
+- **Classification**: ordering bacteria into groups (**taxa**, singular taxon) by shared traits and evolution.
+- **Identification**: recognising a given microorganism from its traits (the practical side).
+# History of classification
+- **17th–18th century**, Carl Linné: two kingdoms, plants and animals.
+- **19th century**: Ernst Haeckel adds **Protista** (class Monera); Ferdinand Cohn sorts bacteria into genera and species by morphology.
+- **1938**: Herbert Copeland makes **Monera** a kingdom.
+- **1990**: Carl Woese, **three domains**: Bacteria, Archaea, Eukarya.
+- **1998**: Thomas Cavalier-Smith, **6 kingdoms**: Bacteria, Protozoa, Chromista, Plantae, Fungi, Animalia.
+- **2015**: Cavalier-Smith, **7 kingdoms**: adds Archaea.
+# Below and above the species
+- **Pure culture**: all cells come from one single organism.
+- **Strain**: pure cultures from a common source, considered the same lineage.
+- **Species**: a group of closely related strains.
+- **Biotype**: biochemical properties. **Serotype**: antigens. **Phage type**: susceptibility to bacteriophages. **Colicin type**: bacteriocin production.
+- Levels, from small to large: species, genus, family, order, class, phylum, kingdom, **domain**.
+# Traits used to identify bacteria
+- **Morphology** (genus level): Gram reaction, shape, spores, capsule, motility, flagella, colonies, pigment.
+- **Growth**: oxygen needs, temperature, pH, nutrients, antibiotic resistance.
+- **Antigens** (species to serotype): cell wall, flagellar and capsular antigens. **Phage typing** for epidemiology.
+- **Biochemistry**: oxidase, amino-acid enzymes, nitrate reduction, sugar fermentation; **coagulase** for staphylococci.
+# Medically important genera
+|! Group | Genera |
+| Spirochetes (flexible, endoflagella) | Treponema, Borrelia, Leptospira |
+| Mycelial (filamentous) | Mycobacterium, Actinomyces, Nocardia, Streptomyces |
+| Obligate intracellular | Rickettsia, Coxiella, Chlamydia |
+| Gram-positive cocci | Streptococcus, Staphylococcus |
+| Gram-positive bacilli without spores | Corynebacterium, Listeria |
+| Gram-positive spore-forming bacilli | Bacillus (aerobic), Clostridium (anaerobic) |
+| Gram-negative cocci | Neisseria |
+| Gram-negative non-enteric bacilli | Spirillum (spiral); Pasteurella, Brucella, Yersinia, Francisella, Haemophilus, Bordetella, Legionella (straight) |
+| Gram-negative enteric bacilli | Escherichia, Salmonella, Shigella, Klebsiella, Proteus, Vibrio |
+| Gram-negative obligate aerobe | Pseudomonas |
+| Gram-negative obligate anaerobes | Bacteroides, Fusobacterium |
+| No cell wall | Mycoplasma |
+? What three things does taxonomy cover? = Classification, nomenclature and identification.
+? Who proposed the three domains, and which are they? = Carl Woese (1990): Bacteria, Archaea and Eukarya.
+? What is a strain? = A group of pure cultures from a common source, considered the same lineage.
+? What is a serotype? = A group within a species defined by its antigens.
+? What is phage typing? = Typing an isolate by its pattern of susceptibility to a set of bacteriophages; used in epidemiology.
+? Which test is used to identify staphylococci to species level? = The coagulase test.
+? Name three obligate intracellular bacteria. = Rickettsia, Coxiella and Chlamydia.
+? Name three spirochetes. = Treponema, Borrelia and Leptospira.
+! Which is the highest level of classification? = Domain | Kingdom | Phylum | Order = Species, genus, family, order, class, phylum, kingdom, domain.
+! Which genus is a Gram-positive anaerobic spore-forming bacillus? = Clostridium | Bacillus | Listeria | Corynebacterium = Bacillus is the aerobic spore-former.
+! Which kingdom did Cavalier-Smith add in 2015 to make seven? = Archaea | Chromista | Protozoa | Fungi = 1998: six kingdoms; 2015: Archaea added.
+! Morphological traits usually identify bacteria to which level? = Genus | Serotype | Strain | Domain = Antigens identify the species and serotype.
+
+@ bacgrowth | bacgen | Growth, nutrition and metabolism
+> Explain what bacteria need to grow, how they are grouped by temperature, pH and oxygen, the growth curve and the main pathways of energy.
+= Lecture 2: Microbial growth and nutrition; bacterial metabolism
+# Nutrition
+- **Carbon** (cell parts), **nitrogen** (proteins, nucleic acids), **energy** (ATP), **phosphorus** (nucleic acids, ATP, phospholipids), **sulfur** (amino acids), minerals and ions (Na⁺, K⁺, Mg²⁺, Ca²⁺, Fe²⁺) for enzymes and osmotic balance.
+- **Autotrophs** use CO₂ as carbon source, with energy from light or chemical reactions.
+- **Heterotrophs** use organic compounds. Bacteria of the human body are heterotrophs.
+# Environmental factors
+|! Factor | Groups |
+| pH | **Neutrophiles** 6.5–7.5; **acidophiles** below 5.5; **alkaliphiles** above 8.5 |
+| Temperature | **Psychrophiles** ≤ 15 °C; **psychrotrophs** 15–30 °C; **mesophiles** 20–45 °C; **thermophiles** 45–80 °C; **hyperthermophiles** ≥ 80 °C |
+| Oxygen | Obligate aerobes; microaerophiles (low O₂); obligate anaerobes; aerotolerant anaerobes (do not use O₂ but tolerate it); facultative anaerobes (with or without O₂) |
+| Osmotic pressure | High salt or sugar inhibits growth |
+* Most human pathogens are **mesophiles** growing best around **37 °C**.
+# Growth
+- **Binary fission**: one cell gives two genetically identical daughter cells.
+- **Generation (doubling) time**: usually **20–60 minutes** for common bacteria.
+- **Growth curve**: **lag** phase (adaptation), **exponential** (log) phase, **stationary** phase, **death** phase.
+# Energy pathways
+- **Respiration**: ATP from oxidising nutrients, with **oxygen** (aerobic) or another final electron acceptor (anaerobic respiration: NO₃⁻, SO₄²⁻, fumarate).
+- **Fermentation**: an **organic** molecule is the final electron acceptor; less ATP; supports anaerobic growth.
+- **Krebs cycle**: oxidises acetyl-CoA to CO₂ and makes NADH and FADH₂, which carry electrons to the respiratory chain.
+- **Glyoxylate cycle**: a modified Krebs cycle in some bacteria; builds cell components from acetyl-CoA from fatty acids or acetate.
+- **Electron transport and oxidative phosphorylation** in the cytoplasmic membrane (flavins, cytochromes, non-haem iron).
+- **Mitchell's chemiosmotic theory**: pumping H⁺ across the membrane makes a **proton motive force**; ATP synthase uses it to make ATP.
+- **Photosynthesis**: oxygenic or anoxygenic; carbon from CO₂ or organic compounds.
+- **Chemolithotrophy**: energy from oxidising inorganic compounds (NH₃, NO₂⁻, S, Fe²⁺) without light.
+- **Nitrogen cycle**: ammonification (a form of mineralisation), nitrification, denitrification, nitrogen fixation: mostly done by bacteria.
+- **Methanogenesis** belongs mainly to **Archaea**, not bacteria.
+% Neutrophiles | pH 6.5–7.5
+% Mesophiles | 20–45 °C, pathogens best at 37 °C
+% Generation time | usually 20–60 minutes
+? What is the difference between autotrophs and heterotrophs? = Autotrophs take carbon from CO₂; heterotrophs need organic compounds. Human-associated bacteria are heterotrophs.
+? Name the four phases of the bacterial growth curve. = Lag, exponential (log), stationary and death.
+? What is the generation time? = The time a population needs to double: usually 20–60 minutes.
+? What is the final electron acceptor in fermentation? = An organic molecule; no external acceptor is used, so less ATP is made.
+? What does Mitchell's chemiosmotic theory say? = The respiratory chain pumps protons across the membrane; the proton motive force drives ATP synthase.
+? What is an aerotolerant anaerobe? = A bacterium that does not use oxygen but survives in its presence.
+? What do NADH and FADH₂ do? = They carry electrons and their energy from the Krebs cycle to the respiratory chain.
+! Most human pathogens are: = Mesophiles | Psychrophiles | Thermophiles | Hyperthermophiles = They grow best around 37 °C.
+! In which phase of the growth curve do cells divide fastest? = Exponential phase | Lag phase | Stationary phase | Death phase = Cells adapt in the lag phase and divide at a constant fast rate in the log phase.
+! Bacteria that need low oxygen concentrations are: = Microaerophiles | Obligate aerobes | Facultative anaerobes | Aerotolerant anaerobes = Campylobacter and Helicobacter are examples.
+! Methanogenesis is carried out mainly by: = Archaea | Enterobacteria | Clostridia | Cyanobacteria = The lecture corrects this: methane production belongs to Archaea.
+
+@ bacgenet | bacgen | Bacterial genetics
+> Describe DNA structure and replication in bacteria, the three ways bacteria exchange genes, plasmids, transposons and mutations.
+= Lecture 3: Bacterial genetics
+# DNA and RNA
+- Nucleotide: **phosphate**, **pentose** (deoxyribose in DNA, ribose in RNA) and a **base**.
+- DNA: purines **A** and **G**, pyrimidines **C** and **T**; double helix; **A–T (2 hydrogen bonds)**, **G–C (3 hydrogen bonds)**.
+- RNA: **uracil** instead of thymine; usually single-stranded.
+- **Phosphodiester bonds** link the 3′-OH of one nucleotide to the 5′-phosphate of the next. The strands are **antiparallel**.
+- Watson and Crick proposed the double helix in **1953**. Bacterial genome size is usually given in millions of base pairs (Mbp).
+# Replication
+- **Semiconservative**: each daughter molecule keeps one parental strand and one new strand.
+- Starts at the **origin of replication (oriC)** and runs **bidirectionally** (two replication forks).
+- **Initiation**: **helicase** unwinds the helix using ATP. **Elongation**: **DNA polymerase** builds 5′ → 3′; **leading** strand continuous, **lagging** strand in **Okazaki fragments**. **Termination**: the forks meet.
+- Accuracy comes from base pairing, **proofreading** by DNA polymerase and DNA repair. Errors that escape become mutations.
+- After replication the chromosomes separate into the two daughter cells (**binary fission**): **clones**, no recombination.
+# Horizontal gene transfer
+|! Mechanism | How DNA moves |
+| **Transformation** | Uptake of **free DNA** from the environment |
+| **Transduction** | Carried by a **bacteriophage** |
+| **Conjugation** | Direct **cell-to-cell contact** through a pilus |
+- It spreads **antibiotic resistance** and **virulence**.
+- **Transduction**: a phage injects its DNA; bacterial DNA is cut up and phage DNA copied; some new phages package bacterial DNA by mistake; they inject it into a new host, where it can join the chromosome by **homologous recombination**.
+- **Conjugation**: an **F⁺** donor (with F plasmid and a pilus) attaches to an **F⁻** recipient; one strand of the F plasmid passes through; both cells become F⁺.
+# Plasmids and transposons
+- **Plasmids**: extrachromosomal DNA that **replicates independently**; usually circular double-stranded DNA, but **linear** in Borrelia and Streptomyces; carry resistance, virulence or metabolic genes; some move by conjugation.
+- **Transposons** ("jumping genes"): move within DNA, by **cut-and-paste** or **copy-and-paste**; can move resistance genes from chromosome to plasmid.
+# Mutations
+|! Type | Effect |
+| Silent | Same amino acid |
+| Missense | One amino acid changed |
+| Nonsense | Premature **stop codon**: shortened protein |
+| Insertion / deletion | Nucleotides added or lost |
+| **Frameshift** | Insertion or deletion of a number **not divisible by 3**: the reading frame shifts |
+| Large-scale | Large segments (inversions, deletions) affecting one or more genes |
+% A–T pairing | 2 hydrogen bonds
+% G–C pairing | 3 hydrogen bonds
+% Double helix model | Watson and Crick, 1953
+? Why is DNA replication called semiconservative? = Each new DNA molecule keeps one parental strand and one newly made strand.
+? Where does bacterial chromosome replication start? = At the origin of replication, oriC, then proceeds in both directions.
+? Why is the lagging strand made in Okazaki fragments? = DNA polymerase only builds 5′ → 3′, so the strand running the other way is made in short pieces.
+? Name the three mechanisms of horizontal gene transfer. = Transformation (free DNA), transduction (by phage) and conjugation (cell contact through a pilus).
+? What happens to an F⁻ cell after conjugation with an F⁺ cell? = It receives a copy of the F plasmid and becomes F⁺ (a new donor).
+? What is a plasmid? = Extrachromosomal DNA that replicates independently, often carrying resistance or virulence genes.
+? What is a frameshift mutation? = An insertion or deletion of a number of nucleotides not divisible by three, which shifts the reading frame.
+? What does a nonsense mutation do? = Creates a premature stop codon, giving a shortened protein.
+? Which bacteria have linear plasmids? = Borrelia and Streptomyces.
+! Transfer of bacterial DNA by a bacteriophage is: = Transduction | Transformation | Conjugation | Transposition = Phages that package bacterial DNA by mistake carry it to a new host.
+! Which enzyme unwinds the double helix during replication? = Helicase | DNA polymerase | Ligase | Primase = Helicase breaks the hydrogen bonds using ATP.
+! A point mutation that changes one amino acid is: = Missense | Silent | Nonsense | Frameshift = Silent keeps the amino acid; nonsense makes a stop codon.
+! How many hydrogen bonds join guanine and cytosine? = 3 | 2 | 1 | 4 = A–T pairs have 2.
+
+@ bacsteril | bacgen | Cleaning, disinfection and sterilization
+> Tell cleaning, disinfection and sterilization apart, classify instruments by infection risk, and list sterilization methods and how they are checked.
+= Lecture 4: Disinfection and sterilization
+# Definitions
+|! Process | What it does |
+| **Cleaning** | Removes dirt, organic matter and microbes (water and detergent or enzyme cleaner). Always comes **first** |
+| **Disinfection** | Kills most pathogens but **not necessarily spores** |
+| **Sterilization** | Kills **all** microbial life, **spores included** |
+- Disinfectants: alcohols, chlorine compounds, hydrogen peroxide, quaternary ammonium compounds (also aldehydes, iodophors, peracetic acid, phenolics).
+- **Contact time**: the minimum time a disinfectant must stay on a surface to work.
+- **-cidal** agents kill (bactericidal, sporicidal, tuberculocidal, virucidal); **-static** agents only stop growth (bacteriostatic, fungistatic).
+# Surfaces and instruments
+- **Clean first, then disinfect**, respect the contact time, let dry. Clinical contact surfaces: low- or intermediate-level disinfectant.
+- Sharps go straight into **puncture-resistant containers**; handle contaminated instruments with gloves.
+- **Single-use** items are never reused.
+- Reusable instruments: **clean** (washer-disinfector, ultrasonic cleaner, or by hand with long-handled brushes), **package** (pouches, wraps, cassettes the sterilant can penetrate), **sterilize**.
+- Blood spills: follow the facility's infection-control protocol.
+# CDC (Spaulding) classification of instruments
+|! Category | Contact | Minimum processing | Examples |
+| **Critical** | Sterile tissue or blood vessels | **Sterilization** | Surgical instruments, implants, intravascular catheters |
+| **Semi-critical** | Mucous membranes or broken skin | **High-level disinfection** | Some endoscopes, laryngoscope blades, respiratory equipment |
+| **Noncritical** | Intact skin only | **Low-level disinfection** | Blood pressure cuffs, stethoscopes, bedpans, crutches |
+# Sterilization methods
+|! Method | Details |
+| **Steam (autoclave)** | Saturated steam under pressure, **121 °C or 134 °C**; kills spores |
+| Chemical vapour | Heated chemical vapour (formaldehyde-containing) |
+| **Dry heat** | Hot air **160–180 °C**; longer times; for heat-resistant, moisture-sensitive items |
+| **Ethylene oxide** gas | Low temperature, for heat- and moisture-sensitive devices; needs **aeration** (toxic residues) |
+| Liquid chemical sterilants | Full immersion for the validated time, then rinse (sterile water) |
+# Good practice and monitoring
+- Do not overload; let the sterilant circulate; follow time, temperature and pressure; packages must come out **dry and intact** (wet packs can draw in bacteria).
+- Failure causes: **overloading**, low temperature or pressure, too short a time, interrupted cycle, faulty equipment.
+- Sterile items stay sterile while the pack is intact, clean and dry; damaged, wet or opened packs are reprocessed.
+- **Biological indicators**: highly resistant **non-pathogenic spores** processed with the load, then incubated: no growth means success. The reference method.
+- **Chemical indicators** change colour under the right conditions: outside every pack and inside; they show errors but **do not prove sterility**.
+% Autoclave temperatures | 121 °C or 134 °C
+% Dry heat | 160–180 °C
+? What is the difference between disinfection and sterilization? = Disinfection kills most pathogens but not necessarily spores; sterilization kills all microbial life, spores included.
+? What must always come before disinfection or sterilization? = Cleaning, to remove dirt and organic matter.
+? What is contact time? = The minimum time a disinfectant must stay in contact with a surface to inactivate microorganisms.
+? What does -static mean, as in bacteriostatic? = It stops growth or multiplication without necessarily killing.
+? What level of processing do critical items need, and give examples. = Sterilization: surgical instruments, implants, intravascular catheters.
+? What level of processing do semi-critical items need? = At least high-level disinfection (they touch mucous membranes or broken skin).
+? Which sterilization method suits heat- and moisture-sensitive devices, and what does it need afterwards? = Ethylene oxide gas; controlled aeration to remove toxic residues.
+? How does biological monitoring of a sterilizer work? = Resistant non-pathogenic spores go through the cycle and are incubated; no growth means sterilization worked.
+? Do chemical indicators prove sterility? = No: they detect processing errors but do not guarantee sterility.
+? Name four causes of sterilization failure. = Overloading, wrong temperature or pressure, too short exposure, interrupted cycle (or equipment fault).
+! A stethoscope is classified as: = Noncritical | Critical | Semi-critical | Single-use = It touches intact skin only: low-level disinfection.
+! A laryngoscope blade is: = Semi-critical | Critical | Noncritical | Sporicidal = It touches mucous membranes: high-level disinfection at least.
+! Which is the reference method of checking a sterilizer? = Biological indicators with spores | External tape indicators | Checking the packs are dry | Reading the pressure gauge = Chemical indicators help but do not prove sterility.
+! Which process kills bacterial spores? = Sterilization | Disinfection | Cleaning | Antisepsis = Disinfection does not reliably kill spores.
+! Usual autoclave temperatures are: = 121 or 134 °C | 100 or 110 °C | 160 or 180 °C | 37 or 56 °C = 160–180 °C is dry heat.
+
+@ bacabx | bacgen | Antibiotics: sites of action
+> Name the targets of antimicrobial drugs and give the drugs that act on each.
+= Lecture 4: Sites of action of antimicrobial agents
+# The five targets
+|! Target | Drugs |
+| **Cell wall synthesis** | β-lactams, vancomycin |
+| **Cell membrane** | Polymyxins, daptomycin (antifungals: polyenes, azoles) |
+| **Nucleic acid synthesis** | Quinolones, rifampicin |
+| **Protein synthesis** (ribosome) | Aminoglycosides, tetracyclines (30S); macrolides, chloramphenicol, linezolid (50S) |
+| **Metabolic pathways** | Sulfonamides, trimethoprim (folate); isoniazid (mycolic acid) |
+# Cell wall
+- **β-lactams** (penicillins, cephalosporins) bind **penicillin-binding proteins (PBPs)** and block peptidoglycan **cross-linking**.
+- **Vancomycin** binds peptidoglycan **precursors** so they cannot be added to the wall.
+- A weak wall leads to lysis and death.
+# Membranes
+- **Polymyxins** (polymyxin B, **colistin**) make the membrane leaky.
+- **Daptomycin** disturbs the membrane of Gram-positive bacteria.
+- Fungi: **polyenes** (amphotericin B) bind **ergosterol**; **azoles** (fluconazole) block ergosterol synthesis.
+# Nucleic acids and folate
+- **Quinolones** (ciprofloxacin) inhibit **DNA gyrase** and **topoisomerase IV**: replication stops.
+- **Rifampicin** inhibits **DNA-dependent RNA polymerase**: transcription stops.
+- **Sulfonamides** block folic acid synthesis; **trimethoprim** blocks a later step of the same pathway.
+# Protein synthesis
+|! Drug | Subunit | Action |
+| **Aminoglycosides** (gentamicin, streptomycin, amikacin) | **30S** | Misreading of mRNA: abnormal proteins |
+| **Tetracyclines** | 30S | Block binding of aminoacyl-tRNA |
+| **Chloramphenicol** | **50S** | Blocks peptide bond formation (peptidyltransferase) |
+| **Macrolides** (erythromycin, azithromycin, clarithromycin) | 50S | Block elongation of the peptide chain |
+| **Linezolid** | 50S | Blocks the initiation complex |
+? How do β-lactams kill bacteria? = They bind penicillin-binding proteins and block peptidoglycan cross-linking; the weakened wall lyses.
+? How does vancomycin act? = It binds peptidoglycan precursors, so they cannot be built into the wall.
+? What is the target of quinolones? = DNA gyrase and topoisomerase IV.
+? What is the target of rifampicin? = DNA-dependent RNA polymerase (transcription).
+? Which antibiotics cause misreading of mRNA? = Aminoglycosides, binding the 30S subunit.
+? How do sulfonamides and trimethoprim work together? = Both block folate synthesis, at two successive steps of the pathway.
+? Which ribosomal subunit do macrolides and chloramphenicol bind? = The 50S subunit.
+? What do polyenes like amphotericin B bind? = Ergosterol in fungal membranes.
+! Which antibiotic damages the cell membrane of Gram-negative bacteria? = Colistin | Vancomycin | Rifampicin | Gentamicin = Polymyxins make the membrane leaky.
+! Which drug acts on the 30S subunit? = Gentamicin | Erythromycin | Chloramphenicol | Linezolid = Aminoglycosides and tetracyclines bind 30S.
+! Isoniazid blocks the synthesis of: = Mycolic acid | Peptidoglycan | Folate | Ergosterol = Mycolic acid is in the mycobacterial wall.
+! Penicillin-binding proteins are the target of: = β-lactams | Quinolones | Macrolides | Sulfonamides = PBPs cross-link peptidoglycan.
+
+@ bacflora | bacgen | Normal microbiota of the human body
+> Describe the normal microbiota, where it lives and what it contains, and tell commensal, opportunistic and pathogenic organisms apart.
+= Lecture 5: Normal bacterial flora of the human body
+# What it is
+- Microorganisms that normally live on the **skin** and **mucosae**: mouth, conjunctiva, respiratory, gastrointestinal and genitourinary tracts.
+- Bacteria and archaea, fungi (yeasts), viruses (mostly **bacteriophages**), some protozoa.
+- Fairly stable but changes with age; most members are harmless or helpful; some can become opportunistic pathogens.
+- Shaped by **physical and chemical** factors (pH, temperature, moisture, nutrients, oxygen) and **host** factors (peristalsis, saliva, lysozyme, immunoglobulins).
+# Relationships with the host
+|! Term | Meaning |
+| **Saprophytes** | Feed on dead and decaying matter with extracellular enzymes; recycle organic matter |
+| **Commensals** | Benefit from the host without harming it ("eating at the same table") |
+| **Opportunists** | Harmless in healthy people; cause infection when defences are weak (immunosuppressive drugs, genetic immune defects, infections of immune cells) |
+| **Pathogens** | Cause disease |
+- **Virulence**: the degree of pathogenicity (how severe the disease is).
+- **Pathogenesis**: how an infection develops and causes disease.
+# Gastrointestinal tract
+|! Site | Microbiota |
+| Oesophagus | Few residents; mostly transient organisms from the mouth |
+| Stomach | Few, because of **acid** and enzymes: streptococci, lactobacilli, **Helicobacter pylori** in some people |
+| Small intestine | Numbers rise from duodenum to **ileum**: enterococci, lactobacilli, streptococci, Bacteroides, Prevotella |
+| Colon | The **highest** numbers, about **10¹⁰–10¹¹ CFU/g** of feces; **strict anaerobes** dominate: Bifidobacterium, Bacteroides, Eubacterium, Fusobacterium, Clostridium; also lactobacilli, enterococci, Enterobacteriaceae |
+# Urogenital tract
+- **Female**: the vaginal microbiota changes with age and **oestrogen**. In the reproductive years oestrogen puts **glycogen** in the epithelium, which feeds **lactobacilli**; their **lactic acid** keeps the pH acidic and protective. Others: coagulase-negative staphylococci, S. agalactiae, Gardnerella vaginalis, Mycoplasma, Ureaplasma, Mobiluncus, enterococci.
+- Before menarche and after menopause: fewer lactobacilli; staphylococci, streptococci, enterococci, Enterobacteriaceae.
+- **Male**: the urinary tract is sterile except the distal **1–2 cm** of the anterior urethra (coagulase-negative staphylococci, streptococci, lactobacilli).
+% Colon | 10¹⁰–10¹¹ CFU per gram of feces
+% Colonised part of the male urethra | distal 1–2 cm
+? What is the normal microbiota? = The microorganisms that normally live on the skin and mucosal surfaces of the body.
+? What is a commensal? = An organism that benefits from living on the host without harming it ("eating at the same table").
+? What is an opportunistic microorganism? = One that is harmless in healthy people but causes infection when the host's defences are weakened.
+? What is the difference between virulence and pathogenesis? = Virulence is the degree of pathogenicity; pathogenesis is how the infection develops and causes disease.
+? Why does the stomach hold few bacteria? = Gastric acid and digestive enzymes.
+? Which bacteria dominate the colon? = Strict anaerobes (Bacteroides, Bifidobacterium, Eubacterium, Fusobacterium, Clostridium).
+? How do lactobacilli protect the vagina? = Oestrogen-driven glycogen feeds them; they make lactic acid that keeps the pH acidic.
+? Which part of the male urinary tract has a normal microbiota? = Only the distal 1–2 cm of the anterior urethra.
+! Which part of the gut has the highest number of bacteria? = Colon | Stomach | Duodenum | Oesophagus = About 10¹⁰–10¹¹ CFU/g of feces.
+! Organisms that feed on dead and decaying matter are: = Saprophytes | Commensals | Opportunists | Parasites = They recycle organic matter with extracellular enzymes.
+! Which hormone favours lactobacilli in the vagina? = Oestrogen | Progesterone | Prolactin | Testosterone = It makes epithelial cells store glycogen.
+! Which bacterium may be found in the stomach of some people and causes gastric disease? = Helicobacter pylori | Bacteroides fragilis | Enterococcus faecalis | Bifidobacterium = It tolerates gastric acid.
+
+@ bacvir | bacgen | Virulence factors and bacterial toxins
+> List the kinds of virulence factors, compare invasive and toxigenic bacteria, and compare exotoxins with endotoxins.
+= Lecture 5: Bacterial virulence factors and toxins
+# Virulence factors
+- Structures or products that help bacteria **adhere**, **invade** and **evade** host defences.
+|! Category | Examples |
+| **Toxins** | Exotoxins and endotoxins |
+| **Adherence** factors: pili (fimbriae), adhesins | Vibrio cholerae, E. coli, N. gonorrhoeae, N. meningitidis, S. pyogenes, Salmonella |
+| **Invasion** factors | Obligate intracellular: Rickettsia, Chlamydia. Facultative intracellular: Salmonella, Shigella, Yersinia |
+# Invasive and toxigenic bacteria
+- **Invasive**: enter tissues and multiply outside or inside cells; damage by enzymes, direct injury and the immune response (inflammation, cytokines). Salmonella enterica, Shigella, Listeria monocytogenes.
+- **Toxigenic**: damage through **toxins**, often with little invasion; toxins can act far from the infection. Corynebacterium diphtheriae, Vibrio cholerae.
+- Many exotoxins are **A–B toxins**: the **B** subunit **binds** receptors; the **A** subunit is the **active enzyme** inside the cell.
+# Exotoxins and endotoxins
+|! | Exotoxins | Endotoxins |
+| Nature | **Proteins** secreted or released at lysis | **LPS or LOS** of the Gram-negative **outer membrane** |
+| Toxic part | Specific enzymatic or binding activity | **Lipid A** |
+| Release | Secretion or lysis | Division, lysis and membrane vesicles |
+| Effect | Specific damage to cells | Inflammation, fever, shock |
+# Special exotoxins
+- **Heat-stable enterotoxins**: small peptides of some E. coli (**STa** of **ETEC**); water and salt secretion: watery diarrhoea.
+- **Pore-forming toxins**: insert into membranes and make pores: haemolysins, leukocidins.
+- **Superantigens**: non-specific activation of many **T cells**: cytokine storm, **toxic shock**. S. aureus and S. pyogenes.
+? Name the three things virulence factors help bacteria do. = Adhere to and colonise the host, invade tissues, and evade host defences.
+? What are the two subunits of an A–B toxin? = B binds a receptor on the host cell; A is the enzyme that acts inside the cell.
+? Which part of LPS is responsible for endotoxin toxicity? = Lipid A.
+? What is the chemical nature of exotoxins? = Proteins, secreted or released when the cell lyses.
+? What does a superantigen do? = Activates large numbers of T cells non-specifically, causing massive cytokine release and possibly toxic shock.
+? Give two examples of toxigenic bacteria. = Corynebacterium diphtheriae and Vibrio cholerae.
+? Name three facultative intracellular bacteria. = Salmonella, Shigella and Yersinia.
+! Endotoxin is found in: = The outer membrane of Gram-negative bacteria | The wall of Gram-positive bacteria | The capsule | Bacterial spores = It is LPS (or LOS).
+! Haemolysins and leukocidins are: = Pore-forming toxins | Superantigens | Endotoxins | Heat-stable enterotoxins = They make pores in host membranes.
+! Which is an obligate intracellular bacterium? = Chlamydia | Salmonella | Shigella | Listeria = Rickettsia and Chlamydia multiply only inside cells.
+! The heat-stable toxin STa is made by: = Enterotoxigenic E. coli | Vibrio cholerae | Staphylococcus aureus | Shigella dysenteriae = It causes watery diarrhoea.
+
+@ bacinnate | bacgen | Innate immunity
+> Describe the barriers, phagocytosis, complement, inflammation and cytokines of innate immunity, and where immune cells come from.
+= Lectures 5–6: Immunity
+# Two arms of immunity
+- **Innate**: present from birth, **fast**, recognises common microbial patterns without previous exposure. Barriers, phagocytosis, complement, inflammation.
+- **Adaptive**: **specific** to an antigen, made by B and T lymphocytes, builds **memory**. The two work together.
+# Barriers
+- **Skin**: stratum corneum, acidic pH, sebum, sweat, antimicrobial molecules, desquamation.
+- **Respiratory tract**: mucus, **cilia**, cough, alveolar macrophages.
+- **Gut and urogenital tracts**: gastric acid, enzymes, secretions and the resident microbiota. **Fever** helps systemic defence.
+# Recognition
+- The innate system recognises microbial surface proteins, glycolipids and **LPS**.
+- **Sentinel cells** (monocytes, macrophages, dendritic cells) carry **pattern recognition receptors (PRRs)** such as **Toll-like receptors (TLRs)**.
+# Phagocytosis
+- Cells: **neutrophils**, **monocytes**, **macrophages** (and dendritic cells, which also present antigen).
+- Steps: **chemotaxis** → **opsonisation** (IgG or **C3b** coat the microbe) → **engulfment** with pseudopods (**phagosome**) → fusion with lysosomes (**phagolysosome**) → killing by enzymes and reactive oxygen species. Some pathogens block these steps.
+# Complement
+- Plasma proteins activated in **proteolytic cascades**.
+|! Pathway | Started by |
+| **Classical** | Antibody (IgG or IgM) bound to a microbe |
+| **Lectin** | Mannose-binding lectin recognising microbial sugars |
+| **Alternative** | Microbial surfaces directly, no antibody |
+- Effects: **C3b** opsonisation; **C3a and C5a** inflammation and chemotaxis; **membrane attack complex C5b–C9** lyses microbes.
+# Inflammation
+- Signs: redness, heat, swelling, pain, loss of function.
+- Phases: **vascular** (vasodilation, permeability) → **cellular** (leukocytes adhere, migrate, phagocytose) → **resolution** and repair. Persistent injury: chronic inflammation.
+# Cytokines
+- **Interleukins** (between immune cells), **interferons** (antiviral), **TNF and IL-1** (inflammation and fever), **chemokines** (guide migration).
+# Origin of immune cells
+- All come from **haematopoietic stem cells** in the bone marrow.
+- **Myeloid** line: red cells, platelets, monocytes, macrophages, neutrophils, eosinophils, basophils.
+- **Lymphoid** line: B cells, T cells (adaptive) and **NK cells** (innate).
+? How does innate immunity differ from adaptive immunity? = Innate is present from birth, fast and non-specific, without memory; adaptive is antigen-specific, slower at first, and has memory.
+? Which receptors let sentinel cells recognise microbes? = Pattern recognition receptors, such as Toll-like receptors.
+? List the steps of phagocytosis. = Chemotaxis, opsonisation, engulfment (phagosome), fusion with lysosomes (phagolysosome), killing.
+? Which two molecules are the main opsonins? = IgG and the complement fragment C3b.
+? What starts each complement pathway? = Classical: antibody bound to antigen; lectin: mannose-binding lectin on microbial sugars; alternative: microbial surfaces directly.
+? What is the membrane attack complex? = C5b–C9, which forms a pore that lyses susceptible microbes.
+? Which cytokines cause fever and inflammation? = TNF and IL-1.
+? To which lineage do NK cells belong, and to which arm of immunity? = Lymphoid lineage, but innate immunity.
+! C3a and C5a mainly cause: = Inflammation and chemotaxis | Opsonisation | Cell lysis | Antibody production = C3b opsonises; C5b–C9 lyses.
+! Which complement pathway needs no antibody and no lectin? = Alternative | Classical | Lectin | Terminal = It starts on microbial surfaces.
+! Neutrophils come from the: = Myeloid lineage | Lymphoid lineage | Thymus | Spleen = Lymphoid cells are B, T and NK cells.
+! The first phase of acute inflammation is: = Vascular | Cellular | Resolution | Chronic = Vasodilation and increased permeability come first.
+
+@ bacadapt | bacgen | Antigens, lymphocytes and antibodies
+> Define antigenicity and immunogenicity, explain how B and T cells recognise antigen, and give the structure, classes and functions of antibodies.
+= Lecture 6: Immunity
+# Antigens
+- **Antigen**: recognised specifically by antibodies, BCRs or TCRs.
+- **Antigenicity** = being **recognised**. **Immunogenicity** = being able to **induce a response**.
+- Immunogenicity depends on size, chemical complexity, **foreignness**, dose, route and host. **Proteins** are the most immunogenic.
+- **Epitope**: the part of the antigen recognised; linear or conformational.
+- **Haptens**: small molecules that bind antibody but need a **carrier protein** to induce a response (some drugs).
+- Antigens can be exogenous or endogenous, **T-dependent** or **T-independent**, or autoantigens.
+# Bacterial antigens
+|! Antigen | Structure |
+| **O** | LPS |
+| **H** | Flagella |
+| **K** | Capsule |
+- Used for **serotyping** and epidemiology.
+- **Superantigens** activate many T cells outside normal specificity: staphylococcal and streptococcal toxic shock.
+# Humoral and cellular immunity
+- **Humoral**: B cells → plasma cells → antibodies. Against **extracellular** pathogens and toxins.
+- **Cellular**: T cells. Against **intracellular** pathogens, virus-infected cells, tumour cells.
+- **BCR** binds **native** antigen. **TCR** sees **processed peptides on MHC**.
+|! T cell | Sees peptide on | Peptide comes from | Role |
+| **CD4⁺ helper** | **MHC II** (on antigen-presenting cells) | Outside the cell | Th1 activates macrophages; Th2 helps antibody responses; Th17 recruits neutrophils |
+| **CD8⁺ cytotoxic** | **MHC I** (on most nucleated cells) | Inside the cell | Kill infected cells |
+- **Regulatory T cells** stop excessive responses.
+- **Antigen-presenting cells**: dendritic cells (the main activators of naive T cells), macrophages, B cells.
+- Thymus: T cells mature (primary organ). Spleen: responses to blood-borne antigens (secondary organ).
+# B-cell activation
+- Antigen binds the BCR; in T-dependent responses helper T cells give signals → **clonal expansion**, **class switching**, **affinity maturation**.
+- Result: **plasma cells** (secrete antibody) and **memory B cells**.
+- **Primary** response starts with **IgM**; the **secondary** response is faster, with higher-affinity class-switched antibody (IgG).
+# Antibody structure
+- Y-shaped glycoprotein: **two identical heavy** and **two identical light** chains joined by **disulfide bonds**.
+- **Variable** regions form the antigen-binding site (**paratope**) on the **Fab**; the **Fc** binds Fc receptors and complement. The heavy chain sets the class.
+# Antibody classes
+|! Class | Main role |
+| **IgG** | Main serum antibody; neutralises, opsonises, **crosses the placenta**, some complement activation |
+| **IgM** | **First** in the primary response; strong agglutination and complement activation |
+| **IgA** | **Mucosal** secretions |
+| **IgE** | Immediate hypersensitivity (allergy), helminths |
+| **IgD** | Receptor on naive B cells |
+# What antibodies do
+- **Neutralisation** of toxins and pathogens; **opsonisation**; **complement activation** (IgG, IgM); **agglutination** of particles; precipitation of soluble antigen; **ADCC** (NK cells kill antibody-coated cells).
+? What is the difference between antigenicity and immunogenicity? = Antigenicity is being recognised by antibodies or receptors; immunogenicity is being able to trigger an immune response.
+? What is a hapten? = A small molecule that binds antibody but needs a carrier protein to induce a response.
+? What do the O, H and K antigens correspond to? = O: LPS; H: flagella; K: capsule.
+? Which MHC class presents to CD8⁺ T cells? = MHC class I, on most nucleated cells, presenting peptides from inside the cell.
+? Which cells present antigen to CD4⁺ T cells? = Professional antigen-presenting cells (dendritic cells, macrophages, B cells) on MHC II.
+? Which antibody appears first in a primary response? = IgM.
+? Which antibody crosses the placenta? = IgG.
+? What is the Fc region for? = Binding Fc receptors on cells (opsonisation, ADCC) and, for some classes, complement.
+? What is ADCC? = Antibody-dependent cellular cytotoxicity: NK cells kill cells coated with antibody.
+? What is the main role of Th1, Th2 and Th17 cells? = Th1 activates macrophages; Th2 helps antibody responses; Th17 recruits neutrophils.
+! Which antibody protects mucosal surfaces? = IgA | IgE | IgD | IgM = Secretory IgA is in mucosal secretions.
+! The antigen-binding site of an antibody is the: = Paratope | Epitope | Fc region | Hinge = The epitope is the part of the antigen it binds.
+! Which cell is most important for activating naive T cells? = Dendritic cell | Neutrophil | Plasma cell | NK cell = Dendritic cells link innate and adaptive immunity.
+! A TCR recognises: = Peptide presented on MHC | Native protein in solution | LPS directly | Free haptens = BCRs bind native antigen.
+! Which class mediates allergy and defence against helminths? = IgE | IgG | IgA | IgM = IgE binds mast cells.
+
+@ bacsero | bacgen | Antigen–antibody reactions in diagnosis
+> Explain the principles of antigen–antibody binding and the classical and modern serological tests.
+= Lecture 6: Antigen–antibody reactions
+# Principles
+- Binding depends on the fit between **epitope** and **paratope**.
+- It is **non-covalent** and **reversible**; it depends on **affinity** (one site), **avidity** (all sites together), concentration and conditions.
+- A positive antibody result can mean **current** or **past** infection or **vaccination**: always interpret with the clinical picture.
+# Classical reactions
+|! Reaction | Principle |
+| **Precipitation** | **Soluble** antigen + antibody → insoluble complexes (immunodiffusion) |
+| **Agglutination** | **Particles** (bacteria, red cells, latex beads) clump visibly |
+| **Neutralisation** | Antibody blocks a toxin or virus |
+| **Complement fixation** | Antigen–antibody complexes use up complement, so the indicator red cells are **not** lysed (no haemolysis = positive) |
+# Modern methods
+- **Immunofluorescence**: antibodies labelled with a fluorochrome.
+- **ELISA**: enzyme-labelled detection of microbial antigens or host antibodies.
+- **Immunoblot**: detects specific proteins with antibodies.
+- **Immunochromatographic rapid tests**.
+- **Chemiluminescence** immunoassays: light from a chemical reaction.
+- Test performance, timing of the sample and the epidemiological context affect interpretation.
+? What kind of bonds hold antigen and antibody together? = Non-covalent, reversible bonds.
+? What is the difference between affinity and avidity? = Affinity is the strength of one binding site; avidity is the overall strength of all sites together.
+? What is the difference between precipitation and agglutination? = Precipitation involves soluble antigens; agglutination involves particles (bacteria, red cells, latex).
+? In complement fixation, what does the absence of haemolysis mean? = Complement was used up by antigen–antibody complexes: a positive result.
+? What does a positive antibody test mean? = Current or past infection, or vaccination: interpret it with the clinical picture.
+? What does ELISA use for detection? = An enzyme-labelled reagent that gives a measurable colour change.
+! Latex-bead clumping is an example of: = Agglutination | Precipitation | Neutralisation | Complement fixation = Particles clump; soluble antigens precipitate.
+! Immunodiffusion is a type of: = Precipitation | Agglutination | Neutralisation | ELISA = Soluble antigens and antibodies meet in a gel.
+! Fluorochrome-labelled antibodies are used in: = Immunofluorescence | Chemiluminescence | Complement fixation | Agglutination = The target glows under UV light.

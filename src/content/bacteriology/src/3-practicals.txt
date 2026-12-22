@@ -1,0 +1,412 @@
+// Year 2, semester 1: Bacteriology. Practical sessions (PA).
+
+@ bacspecimen | baclab | Specimen collection
+> Collect, label, store and transport microbiology specimens correctly, site by site.
+= Practical: Specimen collection for laboratory testing
+# Avoiding errors
+- Errors at any step lead to **rejection**, wrong results or delayed treatment.
+- Check the patient's identity with **at least two identifiers**.
+- **Label immediately**, in front of the patient: full name and ID number, **date and time**, specimen type and site, collector. **Barcodes** reduce errors.
+# Materials and volume
+- Check containers and transport media for **expiry**, sterility and integrity.
+- Microbiology: **sterile** containers, transport medium when needed. Stool: **Cary-Blair** for bacterial culture, **SAF** for parasites. Urine: sterile container.
+- Do not transfer specimens between containers.
+- Collect the **recommended volume** (especially blood cultures).
+# Transport and storage
+- Seal tightly; leak-proof secondary packaging; **UN3373** (Biological Substance, Category B) when shipping.
+- **2–8 °C** for many urine and stool specimens if processing is delayed.
+- **Room temperature** for **blood culture bottles**. Do not freeze unless asked.
+- Deliver **within 2 hours** ideally.
+- Log every step; report non-conformities; quality standard **ISO 15189**.
+# Respiratory specimens
+- **Throat swab**: tonsils and posterior pharyngeal wall, avoiding tongue, teeth and cheeks.
+- **Nasal swab**: anterior nares; used to screen **S. aureus carriage**.
+- **Nasopharyngeal swab**: flexible swab along the nasal floor, **parallel to the palate**, to the posterior nasopharynx; rotate gently, withdraw.
+- **Sputum**: **deep cough**, not saliva; in the **morning** after rinsing the mouth with water; send within 1–2 hours or refrigerate; can be **induced** with nebulised hypertonic saline.
+- **Pleural fluid**: by thoracentesis, aseptically; send immediately.
+# Eye, ear and CSF
+- **Eye**: a separate swab for **each eye** and each site; pull down the lower lid and swab the conjunctiva, avoiding cornea and lashes.
+- **Ear**: discharge from the external canal.
+- **CSF**: **lumbar puncture**, aseptic, into sterile tubes; send **immediately**.
+# Urine and stool
+- **Urine**: **clean-catch midstream** into a sterile container; send within 1–2 hours or refrigerate at 2–8 °C.
+- **Stool**: into a clean dry receptacle, not touching urine or toilet water; transfer a portion into the container.
+# Genital specimens
+|! Site | Indications | Collection |
+| **Vaginal swab** | Bacterial vaginosis, candidiasis, trichomoniasis, some STIs | Secretions from the vaginal walls |
+| **Urethral** | Gonorrhoea and other urethritis | Visible discharge on a swab; **first-catch urine** preferred for chlamydia and gonorrhoea molecular tests in men |
+# Blood culture
+- For suspected **bacteraemia, sepsis, endocarditis**.
+- Disinfect skin and bottle tops; **peripheral venipuncture**, **before antibiotics**; adults: **at least two sets** (aerobic and anaerobic bottles).
+- Positive results: separate real infection from **contamination**.
+# Wounds and abscesses
+- **Superficial wounds**: clean with sterile saline, then swab the affected tissue, not the skin around.
+- **Deep wounds and abscesses**: **aspirated pus or tissue** is better than a swab.
+% Ideal transport time | within 2 hours
+% Refrigerated storage | 2–8 °C
+% Blood cultures in adults | at least two sets
+? How many identifiers are needed to identify the patient? = At least two.
+? Which transport medium is used for stool bacterial culture? = Cary-Blair.
+? At what temperature are blood culture bottles kept before processing? = Room temperature.
+? How is a good sputum sample obtained? = A deep-cough specimen in the morning after rinsing the mouth with water, not saliva.
+? Which sample is used to screen for S. aureus carriage? = A nasal swab of the anterior nares.
+? How is a nasopharyngeal swab inserted? = Along the nasal floor, parallel to the palate, to the posterior nasopharynx.
+? Why use a separate swab for each eye? = To avoid carrying infection from one eye to the other and to tell the sites apart.
+? When should blood cultures be taken, and how many sets? = Before antibiotics; at least two sets (aerobic and anaerobic) in adults.
+? Which sample is preferred for an abscess? = Aspirated pus or tissue, not a superficial swab.
+? Which specimen is preferred for gonorrhoea and chlamydia molecular tests in men? = First-catch urine.
+! Urine for culture should be collected as: = A clean-catch midstream sample | The first drops of urine | A 24-hour collection | Urine from the toilet bowl = The first portion washes out urethral flora.
+! Which sample must be sent to the laboratory immediately? = CSF | Stool in Cary-Blair | Refrigerated urine | A nasal swab in transport medium = CSF is precious and its organisms are fragile.
+! Delayed urine and stool specimens are kept at: = 2–8 °C | Room temperature | −20 °C | 37 °C = Freezing is avoided unless indicated.
+! A throat swab should touch: = Tonsils and posterior pharyngeal wall | Tongue and cheeks | Teeth and gums | Anterior nares = Avoid the mouth's own flora.
+
+@ bacstain | baclab | Staining techniques
+> Perform and read the Gram, capsule, spore and Ziehl–Neelsen stains.
+= Practical: Differential staining techniques
+# Gram stain
+|! Step | Reagent | Gram-positive | Gram-negative |
+| 1. Primary stain | **Crystal violet** | Purple | Purple |
+| 2. Mordant | **Gram's iodine** (crystal violet–iodine complex) | Purple | Purple |
+| 3. Decolouriser | **Alcohol** and/or **acetone**, quickly | Stays purple (thick peptidoglycan) | Loses colour (thin peptidoglycan, outer membrane) |
+| 4. Counterstain | **Safranin** | Purple | **Pink-red** |
+- Read the **shape** and **arrangement**: single, diplococci, tetrads, **clusters** (Staphylococcus), **chains** (Streptococcus); rods thick or thin, short or long, curved, with **terminal, subterminal or central spores** (Bacillus, Clostridium).
+- Not all organisms stain: **Mycobacterium, Mycoplasma, Chlamydia**.
+* The Gram stain is a fast **screening** test: confirm by culture or molecular tests.
+# Capsule stain (Congo red)
+- Mix culture into a drop of **Congo red**, spread thinly, **air-dry**. **No heat fixation**: it destroys the capsule.
+- Fix with **acid-alcohol** about 15 seconds, rinse; **acid fuchsin** 1–5 minutes stains the cells; rinse, dry; oil immersion.
+- **Capsules = clear halos** around stained cells on a coloured background.
+- Used for **Klebsiella pneumoniae, Streptococcus pneumoniae, Cryptococcus neoformans**.
+# Spore stain (Schaeffer–Fulton, malachite green)
+- **Malachite green with heat** drives the dye into the spore coat.
+- A **water** rinse removes it from vegetative cells; spores keep it.
+- **Safranin** counterstain: **vegetative cells pink-red, spores green**.
+- For **Bacillus** and **Clostridium**.
+# Ziehl–Neelsen stain (acid-fast)
+- For bacteria the Gram stain cannot colour: **Mycobacterium, Nocardia**, with waxy **mycolic acid** walls.
+- **Carbol fuchsin + heat** → **acid-alcohol** decolourises non-acid-fast cells only → **methylene blue** counterstain.
+- **Acid-fast**: **red/pink**. Others: **blue**.
+? List the four steps of the Gram stain with their reagents. = Crystal violet (primary stain), Gram's iodine (mordant), alcohol/acetone (decolouriser), safranin (counterstain).
+? Why do Gram-negative bacteria lose the crystal violet? = Their peptidoglycan is thin and the outer membrane is dissolved by the decolouriser, so the dye complex washes out.
+? What colour are Gram-positive and Gram-negative bacteria? = Gram-positive purple; Gram-negative pink-red.
+? Name three organisms the Gram stain cannot assess well. = Mycobacterium, Mycoplasma and Chlamydia.
+? Why is the capsule smear not heat-fixed? = Heat distorts or destroys the capsule.
+? How do capsules appear in the Congo red stain? = As clear, unstained halos around the stained cells.
+? In the Schaeffer–Fulton stain, what colour are spores and vegetative cells? = Spores green, vegetative cells pink-red.
+? Which bacteria are acid-fast? = Mycobacterium and Nocardia (mycolic acid–rich walls).
+? What colour are acid-fast bacteria in the Ziehl–Neelsen stain? = Red-pink; non-acid-fast cells are blue.
+! The mordant in the Gram stain is: = Gram's iodine | Crystal violet | Safranin | Acetone = It fixes crystal violet as a complex.
+! Malachite green is used to stain: = Endospores | Capsules | Flagella | Acid-fast bacilli = Schaeffer–Fulton method.
+! In Ziehl–Neelsen staining, the counterstain is: = Methylene blue | Safranin | Malachite green | Crystal violet = Acid-fast bacteria stay red with carbol fuchsin.
+! Which organism is shown with a capsule stain? = Klebsiella pneumoniae | Mycobacterium tuberculosis | Clostridium tetani | Treponema pallidum = Also S. pneumoniae and Cryptococcus.
+
+@ bacmedia | baclab | Culture media and culture methods
+> Explain why bacteria are cultured, what they need, how to streak for isolation and what each culture method is for.
+= Practical: Culture media, culture methods
+# Why culture bacteria
+- Definitive **identification** and characterisation.
+- Grow every organism present; decide which is the **cause** and which is a contaminant or coloniser.
+- Get enough growth for **antimicrobial susceptibility testing**, follow-up, typing, and storing strains (vaccines).
+# Growth requirements
+- **Physical**: temperature, pH, osmotic pressure, moisture.
+- **Chemical**: carbon, nitrogen, sulfur, phosphorus, oxygen.
+# Culture methods
+|! Method | Used for |
+| **Streak** culture | **Isolating** a pure culture from a specimen |
+| **Lawn** culture | **Disc diffusion** susceptibility testing, phage typing |
+| Liquid culture | Growing organisms in broth |
+| **Stroke** culture | Pure growth for slide agglutination and biochemical tests |
+| **Stab** culture | Keeping **stock cultures** |
+| **Pour-plate** culture | **Counting** bacteria in liquids, urine |
+# Pure cultures
+- In theory each **colony** (about 10⁷ bacteria) comes from **one** bacterium: a pure **clone**.
+- Best obtained on **solid** media.
+# Streaking a plate (four-quadrant isolation)
+- Sterilise the loop in the flame; take the inoculum; lift the lid only a little.
+- Streak a line, then **zig-zag** over the first third; keep the loop flat and **do not dig** into the agar.
+- **Flame and cool** the loop; turn the plate **90°**; drag from the first area into the second; repeat for the third.
+- Close, **invert** the plate, incubate.
+- Result: growth along the lines and **isolated colonies** in the last area.
+# Common media (from the lectures)
+- **Blood agar**: haemolysis. **Chocolate agar**: Neisseria, Haemophilus. **MacConkey**: lactose fermentation. **Mueller–Hinton**: susceptibility testing. **Thayer–Martin**, **TCBS**, **CIN**, **XLD**, **SS**: selective media (see the diagnosis practicals).
+% Bacteria in one colony | about 10⁷
+? Why is a plate streaked in quadrants? = To dilute the inoculum so that isolated colonies, each from a single cell, grow in the last area.
+? Why is the loop flamed between quadrants? = To kill the remaining bacteria so that each area holds fewer cells.
+? Why are plates incubated upside down? = So condensation does not drip onto the agar surface.
+? What is lawn culture used for? = Disc diffusion susceptibility testing and phage typing.
+? What is a pour plate used for? = Counting bacteria in liquids such as urine.
+? What is a stab culture used for? = Keeping stock cultures.
+? What does one colony represent? = A pure clone, in theory from a single bacterium (about 10⁷ cells).
+! Which method isolates a pure culture from a clinical specimen? = Streak culture | Stab culture | Lawn culture | Liquid culture = Streaking separates the cells.
+! Pure cultures are best obtained in: = Solid media | Liquid media | Semisolid media | Transport media = Liquid cultures cannot separate colonies.
+! While streaking, the loop should: = Stay flat on the surface | Dig into the agar | Touch the lid | Stay hot = Digging damages the agar and spoils isolation.
+
+@ bacgpcdx | baclab | Diagnosis of staphylococci and streptococci
+> Identify staphylococci and streptococci in the laboratory with catalase, coagulase, haemolysis, grouping, bacitracin, CAMP and optochin.
+= Practical: Microbiological diagnosis of staphylococci and streptococci
+# Staphylococci
+- **Gram stain**: Gram-positive cocci 0.5–1.5 µm, in **grape-like clusters** (also single, pairs, short chains).
+- Incubation **18–24 h at 37 °C**.
+- **Nutrient agar**: **golden-yellow**, opaque, smooth, shiny, round, convex colonies 2–4 mm (non-diffusible golden pigment).
+- **Blood agar**: round raised opaque colonies 1–2 mm, typically **β-haemolytic**.
+- **Broth**: uniform turbidity.
+- **MacConkey** (course): small pink colonies from lactose fermentation.
+# Key tests
+|! Test | Principle | Result |
+| **Catalase** | Bubbles with **hydrogen peroxide** | **Staphylococci positive**, streptococci negative |
+| **Slide coagulase** | Detects **bound** coagulase (**clumping factor**) | Clumping = S. aureus |
+| **Tube coagulase** | Detects **free** coagulase | Clot in plasma = S. aureus |
+| **Latex test** (Staphyloslide) | Latex detects clumping factor and **protein A** | Agglutination = S. aureus |
+# Streptococci: haemolysis
+- **β**: complete lysis, clear zone (stronger under anaerobic incubation).
+- **α**: partial, **green** zone (haemoglobin oxidised to **methaemoglobin**).
+- **γ**: no haemolysis.
+# Streptococcal grouping and tests
+- **Latex grouping**: latex beads with antibodies against groups **A, B, C, D, F, G**; clumping identifies the group.
+|! Test | Method | Identifies |
+| **Bacitracin** (A disc) | Disc on blood agar, 18–24 h at 35 °C; look for a zone | **S. pyogenes** (group A) is **susceptible** |
+| **CAMP** | Streak at right angles to a β-haemolytic S. aureus line; 35 °C, 18–24 h | **S. agalactiae** (group B): **arrowhead of enhanced haemolysis** where the CAMP factor meets the staphylococcal β-haemolysin |
+| **Optochin** | Disc on blood agar | **S. pneumoniae**: zone **≥ 14 mm** with a 6 mm disc |
+- Identification path: Gram-positive cocci → **catalase** → haemolysis → **bacitracin** or **optochin**.
+$ Staphylococci on MacConkey agar | small pink colonies from lactose fermentation | MacConkey with crystal violet inhibits most Gram-positive bacteria; S. aureus grows poorly or not at all on it. Check what the practical exam expects.
+? Which test separates staphylococci from streptococci? = Catalase: bubbles with hydrogen peroxide in staphylococci.
+? What does the slide coagulase test detect? = Bound coagulase (clumping factor).
+? What does the tube coagulase test detect? = Free coagulase.
+? What does the Staphyloslide latex test detect? = Clumping factor and protein A of S. aureus.
+? What do S. aureus colonies look like on nutrient agar? = Golden-yellow, opaque, smooth, shiny, round, convex, 2–4 mm.
+? Why is α-haemolysis green? = Haemoglobin is oxidised to methaemoglobin.
+? Which streptococcus is bacitracin-susceptible? = S. pyogenes (group A).
+? What is a positive CAMP test, and which organism gives it? = Enhanced arrowhead haemolysis where the streak meets the S. aureus line; S. agalactiae (group B).
+? What optochin zone identifies S. pneumoniae? = 14 mm or more around a 6 mm disc.
+? Which Lancefield groups does the latex test identify? = A, B, C, D, F and G.
+! A catalase-positive Gram-positive coccus in clusters that clumps plasma is: = S. aureus | S. epidermidis | S. pyogenes | E. faecalis = Coagulase-positive.
+! A β-haemolytic streptococcus with a positive CAMP test is: = S. agalactiae | S. pyogenes | S. pneumoniae | E. faecium = CAMP factor of group B.
+! An α-haemolytic streptococcus with an optochin zone of 18 mm is: = S. pneumoniae | S. mitis | S. pyogenes | S. agalactiae = Viridans streptococci are optochin-resistant.
+! Which test identifies group A streptococci? = Bacitracin susceptibility | Optochin | Coagulase | CAMP = S. pyogenes is inhibited by bacitracin.
+
+@ bacast | baclab | Antibiotic susceptibility testing
+> Describe disc diffusion, MIC and MBC by dilution, the E-test and automated systems, and interpret the MBC/MIC ratio.
+= Practical: Antibiotic susceptibility testing
+# Kirby–Bauer disc diffusion
+- **Mueller–Hinton agar**, inoculum standardised to **0.5 McFarland**, spread as a lawn.
+- Antibiotic discs; after incubation each makes a **zone of inhibition**.
+- Zone diameters are compared with standards: **susceptible, intermediate, resistant**.
+- Simple, reproducible, routine.
+# MIC and MBC by broth dilution
+- The isolate grows in **decreasing** concentrations of antibiotic; microdilution uses 0.05–0.1 ml wells in microtitre plates.
+- **MIC** (minimum inhibitory concentration): the **lowest concentration with no visible growth**.
+- **MBC** (minimum bactericidal concentration): the lowest concentration that **kills 99.9%**: subculture the clear wells on blood agar for 24 h at 35–37 °C; MBC = lowest with no colonies.
+- MBC matters in **severe** infections: **endocarditis**, **osteomyelitis**, immunocompromised patients.
+|! Ratio | Meaning | Examples |
+| **MBC ≤ 4 × MIC** | **Bactericidal** | β-lactams |
+| **MBC > 4 × MIC** | **Bacteriostatic** | Macrolides, tetracyclines |
+# E-test
+- Strip with a continuous **gradient** of antibiotic on Mueller–Hinton (0.5 McFarland).
+- After 18–24 h an **elliptical** zone forms; the **MIC** is read where the ellipse crosses the scale.
+- For **fastidious** bacteria, fungi, or drugs disc diffusion cannot test; precision close to broth microdilution.
+# Automated systems
+- **VITEK 2, Phoenix, MicroScan**, miniApi: plates with several concentrations; read turbidity, colour or fluorescence.
+- MICs for **15–20 antibiotics in 6–12 hours**; fast, standardised, traceable, linked to the lab information system.
+- Weaker for some mechanisms (carbapenemases); dearer. **ESBL, AmpC, MBL** phenotypes need **manual confirmation**.
+% Inoculum standard | 0.5 McFarland
+% MBC kills | 99.9% of the inoculum
+% Bactericidal | MBC ≤ 4 × MIC
+% Automated systems | 15–20 antibiotics in 6–12 hours
+? Which medium and inoculum are used for disc diffusion? = Mueller–Hinton agar with a 0.5 McFarland suspension.
+? What is the MIC? = The lowest antibiotic concentration that prevents visible growth.
+? What is the MBC? = The lowest concentration that kills 99.9% of the inoculum.
+? How is the MBC found after the MIC? = Clear wells are subcultured on blood agar; the MBC is the lowest concentration with no colonies.
+? When is an antibiotic considered bactericidal from the MBC/MIC ratio? = When the MBC is at most 4 times the MIC.
+? In which infections does the MBC matter most? = Severe infections such as endocarditis and osteomyelitis, and in immunocompromised patients.
+? How is the MIC read on an E-test? = Where the edge of the elliptical inhibition zone crosses the printed scale.
+? Which resistance phenotypes need manual confirmation after automated testing? = ESBL, AmpC and MBL (metallo-β-lactamase).
+! An antibiotic with MIC 1 mg/L and MBC 32 mg/L is: = Bacteriostatic | Bactericidal | Inactive | Synergistic = 32 is more than 4 × MIC.
+! The E-test gives: = A quantitative MIC | Only susceptible or resistant | The MBC directly | Serotype = It uses an antibiotic gradient.
+! Which is an automated susceptibility system? = VITEK 2 | MALDI-TOF | ELISA | Ziehl–Neelsen = Also Phoenix and MicroScan.
+! Kirby–Bauer results are given as: = Susceptible, intermediate or resistant | MIC in mg/L | MBC/MIC ratio | Colony counts = Zone diameters are read against standards.
+
+@ bacgpbdx | baclab | Corynebacterium, Bacillus and Clostridium
+> Identify Corynebacterium diphtheriae, Bacillus and the clinically important clostridia in the laboratory.
+= Practical: Microbiological diagnosis of Corynebacterium, Bacillus, Clostridium
+# Corynebacterium diphtheriae
+|! Medium | Colonies |
+| Blood agar | Small grey-white; haemolysis varies |
+| **Tellurite** blood agar | **Grey to black** (tellurite reduced) |
+| **Tinsdale** medium | Dark colonies with a **brown-black halo** (cystinase) |
+- Old **biovars**: **gravis, mitis, intermedius**; biovar does **not** predict toxin production.
+- **Microscopy**: pleomorphic **club-shaped** Gram-positive rods in **palisades** or **V and L shapes** ("Chinese letters"); **metachromatic granules** with special stains.
+- Identify by MALDI-TOF or validated methods; **tox gene PCR** shows the potential to make toxin; the **Elek test** confirms toxin is produced.
+# Bacillus
+- **Large** Gram-positive or Gram-variable rods; **endospores**; aerobic or facultative.
+- **B. anthracis**: anthrax (send to a **reference laboratory** at once). **B. cereus**: food poisoning. **B. subtilis**: environmental.
+# Clostridium perfringens
+- **Large, rectangular** Gram-positive rods with blunt ends, **non-motile**; spores rarely seen in smears.
+- Anaerobic; **gas gangrene** (myonecrosis), soft-tissue infection, food poisoning.
+- **Double-zone haemolysis** on blood agar: inner complete zone (**perfringolysin O**, theta toxin), outer incomplete zone (**alpha toxin**).
+- **Nagler reaction**: **lecithinase** (alpha toxin, phospholipase C) makes egg-yolk medium **opaque**; specific **antitoxin blocks** it on half the plate.
+- Stool **enterotoxin** test in foodborne outbreaks.
+# Clostridium tetani
+- Slender Gram-positive rods (Gram-variable in old cultures) with round **terminal** spores: **drumstick** or tennis-racket look.
+- **Tetanospasmin**: rigidity, **trismus**, painful spasms.
+- **Tetanus is a clinical diagnosis**: microscopy and culture cannot confirm or rule it out.
+# Clostridium botulinum
+- Anaerobic spore-forming rods, spores usually **oval, subterminal**.
+- **Botulinum neurotoxin**: **descending flaccid paralysis**, starting with cranial nerves.
+- Reference labs detect the toxin or toxigenic organisms; **never delay treatment**.
+# Clostridioides difficile
+- Gram-positive anaerobic rods with oval subterminal spores (formerly Clostridium difficile).
+- Test **unformed stool** from **symptomatic** patients only: **GDH** and **toxin A/B** immunoassays, with **NAAT** as needed; interpret with the clinical picture.
+? Which media are used for C. diphtheriae, and what do colonies look like? = Tellurite blood agar (grey-black colonies) and Tinsdale medium (dark colonies with a brown-black halo).
+? What does C. diphtheriae look like under the microscope? = Pleomorphic club-shaped Gram-positive rods in palisades or V shapes, with metachromatic granules.
+? Which test confirms that C. diphtheriae produces toxin? = The Elek test (tox gene PCR shows only the potential).
+? Does the biovar predict toxin production? = No: toxigenicity must be tested.
+? What causes the double zone of haemolysis of C. perfringens? = Inner complete zone: perfringolysin O (theta toxin); outer incomplete zone: alpha toxin.
+? What does the Nagler reaction detect? = Lecithinase (alpha toxin) of C. perfringens: opacity in egg-yolk medium, blocked by specific antitoxin.
+? What do C. tetani spores look like? = Round terminal spores giving a drumstick or tennis-racket appearance.
+? How is tetanus diagnosed? = Clinically: microscopy and culture cannot confirm or exclude it.
+? What paralysis does botulinum toxin cause? = Descending flaccid paralysis, beginning with the cranial nerves.
+? Which stool samples are tested for C. difficile? = Unformed stool from symptomatic patients.
+! Drumstick-shaped Gram-positive rods suggest: = Clostridium tetani | Clostridium perfringens | Bacillus cereus | Corynebacterium diphtheriae = Round terminal spores.
+! Large rectangular non-motile Gram-positive rods from gas gangrene: = Clostridium perfringens | Clostridium botulinum | Clostridioides difficile | Bacillus subtilis = Double-zone haemolysis supports it.
+! Food poisoning by a Bacillus species is usually caused by: = B. cereus | B. anthracis | B. subtilis | B. megaterium = B. subtilis is environmental.
+! Tests for C. difficile include: = GDH and toxin A/B immunoassays | Nagler reaction | Elek test | CAMP test = NAAT is added when needed.
+
+@ bacgnrdx | baclab | Haemophilus, Pseudomonas, Vibrio, Campylobacter and Helicobacter
+> Identify Haemophilus, Pseudomonas, Vibrio, Campylobacter and Helicobacter in the laboratory.
+= Practical: Microbiological diagnosis of Haemophilus, Pseudomonas, Vibrio, Campylobacter, Helicobacter
+# Haemophilus
+- Meningitis cannot be told apart clinically or by routine CSF changes (neutrophils, **low glucose, high protein**).
+- **CSF Gram stain**: small **pleomorphic Gram-negative coccobacilli**, sometimes inside neutrophils.
+- **Blood cultures** often positive in invasive disease (meningitis, **epiglottitis**, sepsis).
+- **Chocolate agar**; needs **X factor (haemin)** and **V factor (NAD)**; 35–37 °C in **CO₂**.
+- **Satellite phenomenon**: grows around **S. aureus** on blood agar (which supplies V factor).
+- **Capsular antigen** detection in CSF (latex, counter-immunoelectrophoresis), useful after antibiotics.
+- Capsulated **type b** strains cause the severe invasive disease.
+# Pseudomonas aeruginosa
+- **Opportunist**: hospital infection, **ventilator-associated pneumonia**, bacteraemia, UTI, **burns** and wounds; ICU, immunocompromised, **cystic fibrosis**, devices.
+- Slender Gram-negative rods.
+- Blood agar and **MacConkey** (**non-lactose fermenter**): flat colonies with **metallic sheen**, **blue-green pigment (pyocyanin)**, **fruity, grape-like smell**.
+- **Oxidase-positive**, **strict aerobe**, **non-fermenter**; biofilm; **intrinsic multidrug resistance**.
+# Vibrio cholerae
+- Profuse watery diarrhoea (**rice-water stools**), fast dehydration, shock.
+- Fresh stool or rectal swab.
+- **Curved (comma) Gram-negative rods**; **dark-field**: darting **"shooting star"** motility.
+- **TCBS agar** (thiosulfate–citrate–bile salts–sucrose): **yellow** colonies (sucrose fermented).
+- **Oxidase-positive**, **string test positive**; agglutination with **O1** and **O139** antisera.
+- Fast identification for outbreak control.
+# Campylobacter
+- **Gull-wing** shape in the Gram stain; faecal leukocytes common.
+- Grows at 25, 37 or **42–43 °C**; **hippurate hydrolysis** positive in **C. jejuni**; susceptibility to nalidixic acid and cephalothin.
+# Helicobacter pylori
+- **Gastric biopsy** (gastroscopy) for **histology** (gastritis; special stains show curved organisms) and **culture**.
+- **Rapid urease test**: biopsy in urea medium with indicator; urease raises pH and changes colour.
+- **Urea breath test** (¹³C or ¹⁴C urea): labelled CO₂ in breath; positive only in **current** infection; sensitivity and specificity **94–98%**.
+- **Stool antigen**: shows active infection; its disappearance confirms **cure**.
+- **Serology**: limited, antibodies **persist after eradication**.
+% Urea breath test accuracy | 94–98%
+% Vibrio serogroups tested | O1 and O139
+? Which growth factors does Haemophilus need? = X factor (haemin) and V factor (NAD).
+? What is the satellite phenomenon? = Haemophilus growing around S. aureus colonies on blood agar, which release V factor.
+? What does the CSF Gram stain show in Haemophilus meningitis? = Small pleomorphic Gram-negative coccobacilli, sometimes inside neutrophils.
+? How do Pseudomonas aeruginosa colonies look and smell? = Flat with a metallic sheen, blue-green pyocyanin pigment, fruity grape-like smell.
+? What are the key biochemical traits of Pseudomonas? = Oxidase-positive, strict aerobe, non-fermenter.
+? Which medium is used for Vibrio, and what colour are V. cholerae colonies? = TCBS agar; yellow colonies (sucrose fermentation).
+? Which motility does Vibrio show in dark-field microscopy? = Fast darting "shooting star" motility.
+? What shape is Campylobacter in a Gram stain? = Gull-wing (curved) rods.
+? Which test separates C. jejuni from other Campylobacter? = Hippurate hydrolysis (positive).
+? How does the urea breath test work? = Labelled urea is swallowed; H. pylori urease releases labelled CO₂, detected in the breath.
+? Which test confirms the cure of H. pylori? = The stool antigen test (or breath test) becoming negative; serology stays positive.
+! Rice-water stools and comma-shaped rods suggest: = Vibrio cholerae | Shigella | Campylobacter | Pseudomonas = Confirm on TCBS and with O1/O139 antisera.
+! Why is serology poor for H. pylori follow-up? = Antibodies persist after eradication | It is too expensive | It needs a biopsy | It only detects urease = Use breath or stool antigen tests.
+! Blue-green pigment on agar suggests: = Pseudomonas aeruginosa | Serratia marcescens | Staphylococcus aureus | Klebsiella pneumoniae = Pyocyanin; Serratia is red.
+! Haemophilus grows on chocolate agar because it supplies: = X and V factors | Bile salts | Sucrose | Tellurite = Lysed blood releases haemin and NAD.
+
+@ bacentdx | baclab | Identifying Enterobacteriaceae: media and biochemical tests
+> Read MacConkey and the selective enteric media, TSI, MIU, lysine decarboxylase, citrate and IMViC, and identify the main enteric genera.
+= Practical and lecture: laboratory diagnosis of Enterobacteriaceae
+# Specimens and steps
+- Urine, stool, blood, respiratory or wound specimens, chosen by syndrome.
+- Colonies give clues; confirm species by biochemistry or **MALDI-TOF**; molecular tests when needed; serotyping or virulence genes where indicated; **AST** for significant isolates; report to public health when required.
+# MacConkey and selective media
+- **MacConkey**: **bile salts and crystal violet** inhibit Gram-positives; lactose fermenters make acid and turn **pink-red** (**neutral red** indicator); non-fermenters are pale.
+- **XLD** and **SS** agar: recognise suspicious **Salmonella and Shigella**; **H₂S** gives **black centres**.
+- **Bismuth sulfite** and **brilliant green** agar: special media for Salmonella.
+- **EMB**: E. coli has a **metallic green sheen**.
+- Colony appearance never proves species, serovar or pathogenicity.
+# TSI (triple sugar iron) agar
+- **0.1% glucose**, **1% lactose**, **1% sucrose**; **phenol red** (yellow acid, red alkaline); iron salts and **thiosulfate** for H₂S (black **FeS**).
+- Incubate 18–24 h at 35–37 °C.
+|! Result | Meaning |
+| **K/K** or K/NC (red/red) | No sugar fermented |
+| **K/A** (red slant, yellow butt) | **Glucose only** |
+| **A/A** (yellow/yellow) | Glucose plus lactose and/or sucrose |
+| Cracks, bubbles, lifted agar | **Gas** |
+| Black butt | **H₂S**; a black butt counts as acid |
+# MIU (motility–indole–urea) medium
+- **Urease**: urea → ammonia → **pink** (phenol red). Separates **Proteus** from other lactose non-fermenters.
+- **Motility**: diffuse growth away from the stab line.
+- **Indole**: tryptophanase; **Kovac's reagent** gives a **red ring**.
+# Lysine decarboxylase and citrate
+- **LDC**: glucose fermentation first turns the medium **yellow**; lysine → **cadaverine** (alkaline) turns it back **purple**. **Purple = positive** (most Salmonella); **yellow = negative** (Shigella).
+- **Simmons citrate**: citrate as only carbon source; **bromothymol blue** turns **green → blue**; growth alone also counts as positive. Positive: Klebsiella pneumoniae, most Salmonella. Negative: E. coli, Shigella.
+# The main genera
+|! Genus | Lactose | Key traits |
+| **E. coli** | + | Indole +, **IMViC + + − −**; EMB green sheen |
+| **Klebsiella** | + (mucoid) | Non-motile, capsule, **urease +**, indole − (K. pneumoniae), citrate +; screen for ESBL and carbapenemases |
+| **Enterobacter** | + (pale pink) | Motile; **IMViC − − + +**; AmpC |
+| **Citrobacter** | **Late** | H₂S + (C. freundii), citrate +; AmpC |
+| **Proteus** | − | **Swarming**, **urease strongly +**, H₂S + |
+| **Salmonella** | − | **H₂S +**, **motile**, LDC +; serotyping by O and H antigens |
+| **Shigella** | − | **Non-motile**, **H₂S −**, LDC −; very low infectious dose |
+| **Serratia** | − | Red **prodigiosin** (some), **DNase +**, motile |
+| **Yersinia** | − | **Bipolar** ("safety pin") staining, grows at **25–28 °C**, **CIN agar bull's-eye** colonies; pork, raw milk |
+? What makes MacConkey agar selective and what makes it differential? = Selective: bile salts and crystal violet inhibit Gram-positives. Differential: lactose fermenters turn pink with neutral red.
+? What does a K/A reaction on TSI mean? = Red slant, yellow butt: only glucose was fermented.
+? What does A/A mean on TSI? = Yellow slant and butt: glucose plus lactose and/or sucrose fermented.
+? What does a black butt in TSI mean? = H₂S production (iron sulfide); the butt is counted as acid.
+? How is indole detected in MIU? = Kovac's reagent gives a red ring at the surface.
+? Why does the LDC medium turn yellow first, then purple? = Glucose fermentation acidifies it (yellow); lysine decarboxylation makes alkaline cadaverine (purple).
+? Which of Salmonella and Shigella is LDC-positive? = Salmonella (purple); Shigella is negative (yellow).
+? What is the IMViC pattern of E. coli? = Indole +, methyl red +, Voges–Proskauer −, citrate −.
+? What is the IMViC pattern of Enterobacter? = Indole −, methyl red −, Voges–Proskauer +, citrate +.
+? How does Yersinia look on CIN agar? = Bull's-eye colonies.
+? What colour does Simmons citrate turn when positive? = Blue (from green).
+? Which genus is DNase-positive and may make a red pigment? = Serratia.
+! A non-lactose fermenter, urease strongly positive, swarming: = Proteus | Shigella | Salmonella | Yersinia = Urease is the quick separator.
+! A non-motile, H₂S-negative, LDC-negative lactose non-fermenter: = Shigella | Salmonella | Proteus | Citrobacter = Salmonella is motile and H₂S-positive.
+! A metallic green sheen on EMB agar is typical of: = E. coli | Klebsiella | Proteus | Salmonella = Strong lactose fermentation.
+! Red slant, red butt on TSI means: = No sugar fermented | Glucose only | All sugars fermented | H₂S produced = K/K: alkaline throughout.
+! Bipolar safety-pin staining and growth at 25–28 °C suggest: = Yersinia | Klebsiella | Enterobacter | Serratia = Use CIN agar.
+
+@ bacneisdx | baclab | Identifying Neisseria
+> Identify N. gonorrhoeae and N. meningitidis from specimens, and know what Thayer–Martin medium contains.
+= Practical: Microbiological diagnosis of Neisseria meningitidis and N. gonorrhoeae
+# The genus
+- **Gram-negative diplococci** with adjacent concave sides (**coffee-bean**); non-motile, no spores, **strictly aerobic**, **fastidious**.
+# Steps
+- **Direct Gram stain**: Gram-negative diplococci **inside neutrophils** give a rapid presumptive diagnosis, especially **N. gonorrhoeae in urethral or cervical** pus.
+- **Culture** on selective and/or non-selective media, **24–48 h** at **35–37 °C** in **3–5% CO₂**.
+- Typical colonies → Gram stain → **oxidase-positive**, **catalase-positive** (presumptive).
+- **Definitive**: biochemical (sugars), serological, chromogenic or **nucleic acid** tests. Inconclusive results are re-tested by another method.
+# Modified Thayer–Martin medium
+- **Selective chocolate agar** for **N. gonorrhoeae** from sites with commensal flora.
+|! Antibiotic | Inhibits |
+| **Vancomycin** | Gram-positive bacteria |
+| **Colistin** | Most Gram-negative bacilli |
+| **Trimethoprim** | Proteus (swarming) |
+| **Nystatin** | Fungi |
+- The gonococcus is very sensitive to changes in **temperature and pH**: process quickly.
+# Telling them apart
+|! | N. gonorrhoeae | N. meningitidis |
+| Sugars | **Glucose** only | **Glucose and maltose** |
+| Vaccine | None | Yes: serogroups A, C, Y, W135 (polysaccharide capsule) |
+| Typical specimen | Urethral, cervical, eye | CSF, blood |
+? What is the presumptive Gram stain finding in gonorrhoea? = Gram-negative diplococci inside neutrophils in urethral or cervical secretions.
+? What atmosphere and time do Neisseria need? = 3–5% CO₂ at 35–37 °C for 24–48 hours.
+? Which two quick tests support a presumptive identification of Neisseria? = Oxidase-positive and catalase-positive.
+? What is modified Thayer–Martin medium? = Selective chocolate agar for N. gonorrhoeae from specimens with commensal flora.
+? What do the four antimicrobials of Thayer–Martin inhibit? = Vancomycin: Gram-positives; colistin: Gram-negative bacilli; trimethoprim: Proteus; nystatin: fungi.
+? How do the sugar reactions of the two pathogenic Neisseria differ? = Gonococcus: glucose only; meningococcus: glucose and maltose.
+! Which agent in Thayer–Martin medium inhibits fungi? = Nystatin | Colistin | Vancomycin | Trimethoprim = Nystatin is an antifungal.
+! Neisseria are: = Strictly aerobic | Strictly anaerobic | Microaerophilic | Aerotolerant anaerobes = They grow best with added CO₂.
+! A Gram-negative diplococcus fermenting glucose and maltose is: = N. meningitidis | N. gonorrhoeae | Moraxella | Acinetobacter = The gonococcus ferments glucose only.

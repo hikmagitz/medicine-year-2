@@ -19,6 +19,18 @@ export default {
   "groups": {},
   "about": "Your own course notes. Add your PDF below and read it here, next to your lessons."
  },
+ "bacteriology": {
+  "name": "Bacteriology",
+  "groups": {
+   "bacgen": "General bacteriology and immunity",
+   "bacpath": "Pathogenic bacteria",
+   "baclab": "Laboratory practicals"
+  },
+  "source": "From",
+  "said": "The lecture",
+  "about": "Lectures 1 to 7, Enterobacteriaceae and Neisseria, and the practical sessions: structure, growth, genetics, sterilization, antibiotics, flora, immunity, the main pathogens and how the laboratory identifies them.",
+  "term": "y2s1"
+ },
  "histology": {
   "name": "Histology",
   "groups": {

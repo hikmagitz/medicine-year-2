@@ -11,7 +11,7 @@ import { SYNC } from './sync.js';
   // Years and semesters, newest first; each lists its subjects in menu and home page order.
   const TERMS = { y2s1: 'Year 2 · Semester 1', y1s2: 'Year 1 · Semester 2', y1s1: 'Year 1 · Semester 1' };
   const ORDER = {
-    y2s1: ['anatomy', 'behaviour', 'deontology', 'health', 'histology', 'microbio', 'phc', 'physiology', 'sleepcourse'],
+    y2s1: ['anatomy', 'bacteriology', 'behaviour', 'deontology', 'health', 'histology', 'microbio', 'phc', 'physiology', 'sleepcourse'],
     y1s2: ['anat2', 'biochem2', 'biophys', 'firstaid', 'history', 'medcomm', 'physio1'],
     y1s1: ['anat1', 'biochem1', 'cellbio', 'genetics', 'stats']
   };
