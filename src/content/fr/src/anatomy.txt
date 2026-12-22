@@ -1697,3 +1697,624 @@ $ Fundus à 24 semaines | donne 2–3 travers de doigt au-dessus de l'ombilic, p
 ? De quelles artères naissent les artères ombilicales ? = Des artères iliaques internes.
 ! La « corona mortis » est une… anormale = Artère obturatrice naissant de l'épigastrique inférieure | Artère glutéale supérieure | Artère utérine | Artère sacrale médiane = Elle croise la branche supérieure du pubis.
 
+@ ex1t45 | I.45 Topographie du périnée
+> Sujet d'examen I.45 : Topographie du périnée.
+= Sujets de l'examen final, liste I, sujet 45
+# Le périnée
+- Région en losange sous le diaphragme pelvien, limitée par la **symphyse pubienne**, les **branches ischiopubiennes**, les **tubérosités ischiatiques**, les **ligaments sacrotubéraux** et le **coccyx**.
+- Une ligne entre les **tubérosités ischiatiques** le divise en **triangle urogénital** (en avant) et **triangle anal** (en arrière).
+# Couches du triangle urogénital (depuis la peau)
+- Peau → graisse superficielle → **couche membraneuse (fascia de Colles)** → **espace périnéal superficiel** → **membrane périnéale** → **espace périnéal profond** → diaphragme pelvien.
+# Le triangle anal
+- Canal anal, sphincter externe de l'anus, **fosses ischio-anales** (graisse), **canal pudendal**.
+# Le centre tendineux du périnée
+- Au centre, entre les deux triangles : insertion du sphincter externe de l'anus, du bulbospongieux, des muscles transverses superficiel et profond du périnée, de l'élévateur de l'anus.
+# Vaisseaux et nerfs
+- Artère **pudendale interne** et **nerf pudendal (S2–S4)** : nerfs rectal inférieur, périnéal et dorsal du pénis ou du clitoris.
+# Intérêt clinique
+- Déchirures obstétricales et épisiotomie ; abcès périnéal ; infiltration d'urine ; bloc pudendal.
+? Quelle ligne divise le périnée en deux triangles ? = La ligne entre les tubérosités ischiatiques.
+? Quel nerf innerve le périnée ? = Le nerf pudendal (S2–S4).
+! La couche membraneuse du fascia superficiel du périnée s'appelle… = Fascia de Colles | Fascia de Scarpa | Fascia de Buck | Fascia de Denonvilliers = Elle se continue avec le fascia de Scarpa sur la paroi abdominale.
+
+@ ex2t01 | II.1 Zones faibles des parois abdominale et pelvienne
+> Sujet d'examen II.1 : Zones faibles des parois abdominale et pelvienne (avec intérêt clinique).
+= Sujets de l'examen final, liste II, sujet 1
+# Zones faibles de la paroi antérieure
+- **Ombilic** : hernie ombilicale ; chez l'adulte souvent para-ombilicale, à travers la ligne blanche à côté de l'ombilic.
+- **Ligne blanche** au-dessus de l'ombilic : hernie épigastrique ; l'écartement des muscles droits est le **diastasis des grands droits** (grossesse, obésité).
+- **Ligne semi-lunaire (de Spiegel)**, sous la ligne arquée : hernie de Spiegel.
+- **Canal inguinal** et **triangle inguinal** (de Hesselbach) : hernies inguinales indirectes et directes.
+- **Anneau fémoral** : hernie fémorale (crurale), sous le ligament inguinal, plus fréquente chez la femme, s'étrangle souvent.
+# Zones faibles des parois postérieure et pelvienne
+- **Triangles lombaires** : inférieur (de Petit : crête iliaque, grand dorsal, oblique externe) et supérieur (de Grynfeltt : 12ᵉ côte, oblique interne, carré des lombes).
+- **Canal obturateur** : hernie obturatrice, douleur à la face médiale de la cuisse (signe de Howship–Romberg), femmes âgées et maigres.
+- **Diaphragme** : hernie hiatale (par glissement ou para-œsophagienne), hernies de Bochdalek (postérolatérale, congénitale) et de Morgagni (rétrosternale).
+- Les hernies périnéales et ischiatiques sont rares.
+* Une hernie a un sac (péritoine), un collet au point faible, et un contenu ; un collet étroit (fémorale) signifie un risque plus élevé d'**étranglement**.
+# En cours : les portes du pelvis
+|! Orifice | Ce qui passe |
+| **Canal obturateur** | Vaisseaux et nerf obturateurs ; le reste du foramen est fermé par la membrane obturatrice |
+| **Orifice suprapiriforme** | Vaisseaux et nerf glutéaux supérieurs |
+| **Orifice infrapiriforme** | Vaisseaux et nerf glutéaux inférieurs, nerf ischiatique, nerf cutané postérieur de la cuisse, vaisseaux pudendaux internes, nerf pudendal |
+| **Petit foramen ischiatique** | Tendon de l'obturateur interne ; vaisseaux pudendaux internes et nerf pudendal qui entrent dans le périnée |
+- Le **piriforme** divise le grand foramen ischiatique en deux orifices.
+- **Limites de la cavité abdominopelvienne** : diaphragme respiratoire en haut, diaphragme pelvien en bas ; le détroit supérieur sépare ses deux parties continues.
+# D'après les livres : les hernies de l'enfant
+- **Ombilicale** : se ferme souvent seule. **Inguinale** : ne se ferme pas, peut s'étrangler, s'opère.
+- **Meckel** et **Bochdalek** appartiennent à la même liste de « portes restées ouvertes ».
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 79–80</p>
+? Limites du triangle inguinal (de Hesselbach) ? = Vaisseaux épigastriques inférieurs latéralement, bord latéral du droit de l'abdomen médialement, ligament inguinal en bas.
+? Quelle hernie se trouve en dessous et en dehors du tubercule pubien ? = La hernie fémorale.
+? Limites du triangle lombaire inférieur (de Petit) ? = Crête iliaque, grand dorsal, oblique externe.
+? Quelle hernie de l'enfant se ferme habituellement seule ? = La hernie ombilicale.
+? Quel muscle divise le grand foramen ischiatique ? = Le piriforme.
+? Qu'est-ce qui passe au-dessus du piriforme ? = Les vaisseaux et le nerf glutéaux supérieurs.
+! Quelle hernie a le plus grand risque d'étranglement ? = Fémorale | Inguinale directe | Épigastrique | Diastasis des grands droits = L'anneau fémoral est étroit et rigide.
+! Quelle structure quitte le pelvis SOUS le piriforme ? = Le nerf ischiatique | Le nerf glutéal supérieur | Le nerf obturateur | Le nerf fémoral = Il utilise l'orifice infrapiriforme.
+
+@ ex2t02 | II.2 Le diaphragme (m. diaphragma thoracoabdominalis)
+> Sujet d'examen II.2 : Le diaphragme (m. diaphragma thoracoabdominalis) (avec intérêt clinique).
+= Sujets de l'examen final, liste II, sujet 2
+# Forme et parties
+- Lame musculotendineuse en dôme entre thorax et abdomen ; coupole droite plus haute (foie), atteignant le **4ᵉ–5ᵉ espace intercostal** en expiration.
+- Parties musculaires : **sternale** (appendice xiphoïde), **costale** (côtes 7–12), **lombaire** (piliers droit et gauche, ligaments arqués médial et latéral).
+- Terminaison : le **centre tendineux** (en trèfle), fusionné avec le péricarde fibreux.
+# Les orifices
+|! Niveau | Orifice | Ce qui passe |
+| T8 | Orifice de la veine cave (centre tendineux) | Veine cave inférieure, branches du nerf phrénique droit |
+| T10 | Hiatus œsophagien (pilier droit) | Œsophage, troncs vagaux, branches gastriques gauches |
+| T12 | Hiatus aortique (derrière le ligament arqué médian) | Aorte, conduit thoracique, veine azygos |
+- Aussi : nerfs splanchniques à travers les piliers, tronc sympathique derrière le ligament arqué médial, vaisseaux épigastriques supérieurs par le triangle sternocostal.
+# Nerfs, vaisseaux, fonction
+- Moteur : **nerf phrénique (C3–C5)**, « C3, 4, 5 keeps the diaphragm alive ». Sensitif : phrénique au centre (douleur projetée à l'**épaule**), nerfs intercostaux à la périphérie.
+- Artères : péricardiacophrénique, musculophrénique, phréniques supérieure et inférieure.
+- Principal muscle inspirateur ; aide à augmenter la pression abdominale (défécation, accouchement) et le retour veineux.
+# Intérêt clinique
+- Hernie hiatale, hernies congénitales (Bochdalek, habituellement gauche), paralysie après lésion du nerf phrénique (mouvement paradoxal), douleur projetée à l'épaule d'un abcès sous-phrénique.
+# En cours : fibres et zones faibles
+- **Convexe en haut, concave en bas.** La coupole droite est plus haute à cause du foie.
+- **Fibres sternales** (petites, de l'appendice xiphoïde), **fibres costales** (grandes, côtes 7–12), **fibres lombaires** (deux piliers et les ligaments arqués).
+- **Ligaments arqués** : médian devant l'aorte, médial sur le grand psoas, latéral sur le carré des lombes.
+- **Piliers** : le droit de L1–L3 (plus long), le gauche de L1–L2. Leurs fibres se croisent en **8** et forment deux orifices.
+|! Orifice | Bord | Conséquence |
+| **Hiatus aortique** (T12) | Tendon solide | L'aorte n'est pas comprimée |
+| **Hiatus œsophagien** (T10) | Muscle du pilier droit | Une hernie hiatale est possible |
+| **Orifice de la veine cave** (T8) | Centre tendineux | Il s'élargit à l'inspiration et aide le retour veineux |
+- **Triangle sternocostal** (de Larrey, Morgagni) : vaisseaux épigastriques supérieurs. **Triangle lombocostal** (de Bochdalek) : seulement de la graisse entre le rein et la base du poumon.
+- **Centre tendineux** : un **trèfle** à trois folioles ; la moyenne est fusionnée avec le péricarde fibreux, un « oreiller pour le cœur ».
+# D'après les livres : douleur de l'épaule venant du diaphragme
+- **Centre** : nerf phrénique (C3–C5) : douleur à la **pointe de l'épaule**. **Périphérie** : nerfs intercostaux inférieurs : douleur dans la paroi abdominale.
+- **Signe de Kehr** : douleur de l'épaule gauche due au sang sous le diaphragme après une **rupture de rate**.
+< <p class="src">Pour en savoir plus : <i>Screening Notes (Rehabilitation Specialist)</i>, p. 11, 16 ; <i>Pain Medicine: Just the Facts</i>, p. 190</p>
+? Niveaux vertébraux des trois principaux orifices ? = VCI T8, œsophage T10, aorte T12.
+? Nerf moteur du diaphragme ? = Le nerf phrénique, C3–C5.
+? Pourquoi un abcès sous-phrénique cause-t-il une douleur de l'épaule ? = Le nerf phrénique (C3–C5) partage ses segments avec la peau de l'épaule (nerfs supraclaviculaires, C3–C4).
+? Qu'évoque une douleur à la pointe de l'épaule gauche après un coup sur l'abdomen ? = Une rupture de rate (signe de Kehr).
+? Pourquoi l'aorte n'est-elle pas comprimée quand le diaphragme se contracte ? = Son hiatus a un bord tendineux (ligament arqué médian), pas musculaire.
+? Que devient l'orifice de la veine cave à l'inspiration ? = Il s'élargit, ce qui aide le retour veineux.
+! Quelle structure passe par le hiatus œsophagien ? = Les troncs vagaux | Le conduit thoracique | La veine azygos | La veine cave inférieure = Le conduit thoracique et la veine azygos passent par le hiatus aortique.
+! Quels vaisseaux passent par le triangle sternocostal ? = Les vaisseaux épigastriques supérieurs | Les vaisseaux pudendaux internes | Les vaisseaux gastriques gauches | Les vaisseaux phréniques inférieurs = C'est aussi le siège de la hernie de Morgagni.
+
+@ ex2t03 | II.3 Paroi abdominale antérolatérale : division en quatre quadrants et en neuf régions
+> Sujet d'examen II.3 : Paroi abdominale antérolatérale : division en quatre quadrants et en neuf régions.
+= Sujets de l'examen final, liste II, sujet 3
+# Quatre quadrants
+- Une ligne verticale (plan médian) et une ligne horizontale (**plan transombilical**, L3/L4) donnent les quadrants supérieurs et inférieurs droits et gauches.
+- Utilisés au quotidien pour décrire en clinique les douleurs et les masses.
+# Neuf régions
+- Deux **lignes médioclaviculaires** verticales et deux plans horizontaux : **subcostal** (point le plus bas du 10ᵉ cartilage costal, L3) et **intertuberculaire** (tubercules des crêtes iliaques, L5). Certains textes utilisent le plan transpylorique au-dessus.
+| Rangée supérieure | Hypochondre droit | Épigastre | Hypochondre gauche |
+| Rangée moyenne | Flanc droit (lombaire) | Région ombilicale | Flanc gauche |
+| Rangée inférieure | Fosse iliaque droite (inguinale) | Hypogastre (pubienne) | Fosse iliaque gauche |
+# Ce qui se trouve où (principaux organes)
+- Hypochondre droit : foie, vésicule biliaire. Épigastre : estomac, lobe gauche du foie, pancréas. Hypochondre gauche : rate, fundus gastrique, angle colique gauche.
+- Région ombilicale : intestin grêle, côlon transverse. Fosse iliaque droite : cæcum, appendice. Fosse iliaque gauche : côlon sigmoïde. Hypogastre : vessie, utérus.
+- **Plan transpylorique** (L1, à mi-chemin entre l'incisure jugulaire et la symphyse pubienne) : pylore, col du pancréas, hiles rénaux, origine de l'AMS, fundus de la vésicule biliaire.
+# En cours : la gaine des droits
+|!  | Au-dessus de la ligne arquée | Au-dessous de la ligne arquée |
+| **En avant du droit** | Aponévrose de l'oblique externe + feuillet antérieur de l'aponévrose de l'oblique interne | Les trois aponévroses |
+| **En arrière du droit** | Feuillet postérieur de l'oblique interne + aponévrose du transverse, puis fascia transversalis et péritoine | Seulement le fascia transversalis et le péritoine |
+- Les vaisseaux **épigastriques supérieurs** descendent et les **épigastriques inférieurs** montent derrière le droit ; ils s'anastomosent dans la gaine.
+? Quels sont les deux plans qui divisent l'abdomen en neuf régions ? = Les plans subcostal et intertuberculaire, avec les deux lignes médioclaviculaires.
+? Qu'y a-t-il au niveau du plan transpylorique (L1) ? = Pylore, col du pancréas, hiles rénaux, origine de l'AMS, fundus de la vésicule biliaire.
+? Qu'y a-t-il derrière le muscle droit sous la ligne arquée ? = Seulement le fascia transversalis et le péritoine pariétal.
+! L'appendice se trouve normalement dans la… = Fosse iliaque droite | Région ombilicale | Région hypogastrique | Flanc droit = Dans l'appendicite, la douleur s'y déplace depuis la région ombilicale.
+! Au-dessus de la ligne arquée, l'aponévrose de l'oblique interne… = Se divise en deux feuillets autour du droit | Passe seulement en avant | Passe seulement en arrière | S'arrête à la ligne semi-lunaire = Un feuillet rejoint l'avant de la gaine, l'autre l'arrière.
+
+@ ex2t04 | II.4 Étage sus-mésocolique de la cavité péritonéale
+> Sujet d'examen II.4 : Étage sus-mésocolique de la cavité péritonéale.
+= Sujets de l'examen final, liste II, sujet 4
+# Définition
+- La partie de la grande cavité **au-dessus du mésocôlon transverse** : l'« étage glandulaire » (foie, estomac, rate, vésicule biliaire).
+# Les espaces
+- **Espace sous-phrénique droit** : entre le lobe droit du foie et le diaphragme, fermé en arrière par le ligament coronaire, séparé du gauche par le ligament falciforme.
+- **Espace sous-phrénique gauche** : autour du lobe gauche, du fundus gastrique et de la rate.
+- **Espace sous-hépatique** (droit) : sous le foie ; sa partie postérieure est le **récessus hépatorénal (poche de Morison)**, la partie la plus basse de l'abdomen en décubitus au-dessus du pelvis.
+- **Espace sous-hépatique gauche** : en avant, la zone devant le petit omentum ; en arrière se trouve la bourse omentale.
+# Intérêt clinique
+- Le liquide se collecte dans la poche de Morison en décubitus (l'échographie FAST y regarde d'abord).
+- **Abcès sous-phrénique** après une péritonite ou une chirurgie ; plus souvent à droite.
+- La gouttière paracolique droite relie la poche de Morison à la fosse iliaque droite : le pus peut aller dans les deux sens.
+# En cours : coupe de l'abdomen supérieur
+- De droite à gauche : **foie** avec son **area nuda** entre les feuillets du ligament coronaire, **estomac**, **rate**. Le **ligament falciforme** sépare les récessus sous-phréniques droit et gauche.
+- Le **petit omentum**, les ligaments **gastrosplénique** et **pancréaticosplénique (splénorénal)** séparent la grande cavité de la **bourse omentale**, qui se trouve derrière l'estomac et en avant du pancréas.
+? Où se trouve la poche de Morison ? = Entre le lobe droit du foie et le rein droit : le récessus hépatorénal.
+? Qu'est-ce qui sépare l'étage sus-mésocolique de l'étage sous-mésocolique ? = Le mésocôlon transverse.
+? Quel ligament sépare les récessus sous-phréniques droit et gauche ? = Le ligament falciforme.
+! Quel espace est le point le plus bas de l'étage sus-mésocolique chez un patient en décubitus ? = Le récessus hépatorénal | L'espace sous-phrénique gauche | Le vestibule de la bourse omentale | Le cul-de-sac recto-utérin = Le liquide se collecte dans la poche de Morison.
+
+@ ex2t05 | II.5 Étage sous-mésocolique de la cavité péritonéale
+> Sujet d'examen II.5 : Étage sous-mésocolique de la cavité péritonéale.
+= Sujets de l'examen final, liste II, sujet 5
+# Définition
+- La partie de la grande cavité **sous le mésocôlon transverse** et au-dessus du détroit supérieur, l'« étage intestinal ».
+# Les espaces
+- La **racine du mésentère** (de l'angle duodénojéjunal, L2 à gauche, à l'articulation sacro-iliaque droite) le divise en un **espace sous-mésocolique droit** (fermé, triangulaire) et un **espace sous-mésocolique gauche** (ouvert sur le pelvis).
+- **Gouttières paracoliques** en dehors du côlon ascendant et descendant : la **gouttière droite** communique avec la poche de Morison ; la gauche est bloquée en haut par le **ligament phrénicocolique**.
+# Récessus (sièges de hernies internes)
+- Autour de l'angle duodénojéjunal : récessus duodénaux supérieur et inférieur, paraduodénal.
+- Autour du cæcum : récessus iléocæcaux supérieur et inférieur et rétrocæcal.
+- **Récessus intersigmoïdien** à la racine du mésocôlon sigmoïde (l'uretère gauche passe derrière).
+# Intérêt clinique
+- Le liquide de l'espace droit y reste ; le liquide gauche coule dans le pelvis.
+- Un intestin piégé dans un récessus est une **hernie interne**.
+# En cours : coupe de l'abdomen inférieur
+- Le **mésentère proprement dit** quitte la paroi postérieure devant le rachis et l'aorte. À sa droite se trouve l'**espace (sinus) mésentéricocolique droit**, à sa gauche le **gauche**.
+- En dehors du côlon ascendant et descendant se trouvent les **gouttières paracoliques droite et gauche**.
+- Cet étage est fait pour l'intestin grêle, qui est **mobile** : anses intestinales encadrées par le côlon.
+? Qu'est-ce qui divise l'étage sous-mésocolique en espaces droit et gauche ? = La racine du mésentère.
+? Quelle gouttière paracolique communique librement avec l'espace sous-phrénique ? = La gouttière paracolique droite.
+? Comment s'appellent en cours les espaces de chaque côté du mésentère ? = Les espaces (sinus) mésentéricocoliques droit et gauche.
+! Qu'est-ce qui se trouve derrière le récessus intersigmoïdien ? = L'uretère gauche | L'uretère droit | La veine cave inférieure | Le rein gauche = C'est un repère de l'uretère gauche.
+
+@ ex2t06 | II.6 Étage pelvien de la cavité péritonéale
+> Sujet d'examen II.6 : Étage pelvien de la cavité péritonéale.
+= Sujets de l'examen final, liste II, sujet 6
+# Forme
+- Le péritoine quitte la paroi antérieure, recouvre le dôme de la vessie, (l'utérus chez la femme) et la face antérieure du haut rectum.
+# Les culs-de-sac
+- Homme : **cul-de-sac rectovésical**, le point le plus bas de la cavité péritonéale masculine.
+- Femme : **cul-de-sac vésico-utérin** (peu profond) et **cul-de-sac recto-utérin (de Douglas)**, le point le plus bas de la cavité féminine, séparé du vagin seulement par le **cul-de-sac vaginal postérieur**.
+- Latéralement : fosses paravésicales et pararectales ; chez la femme, le **ligament large** divise le pelvis.
+# Le rectum et le péritoine
+- Tiers supérieur : recouvert en avant et sur les côtés. Tiers moyen : seulement en avant. Tiers inférieur : sous le péritoine.
+# Intérêt clinique
+- Le pus ou le sang se collecte dans le cul-de-sac de Douglas : perçu au toucher rectal ou vaginal ; drainé ou ponctionné à travers le cul-de-sac vaginal postérieur (**culdocentèse**).
+- Une grossesse extra-utérine rompue le remplit de sang.
+# En cours : les culs-de-sac
+- **Homme** : un seul cul-de-sac, **rectovésical**, entre vessie et rectum.
+- **Femme** : **vésico-utérin** en avant et **recto-utérin (de Douglas)** en arrière, le point le plus profond : liquide, sang ou pus s'y collectent.
+? Point le plus bas de la cavité péritonéale féminine ? = Le cul-de-sac recto-utérin (de Douglas).
+? Quelle partie du rectum n'a pas de péritoine ? = Le tiers inférieur.
+? Combien de culs-de-sac péritonéaux a le pelvis féminin, et lequel est le plus profond ? = Deux : vésico-utérin et recto-utérin (Douglas) ; Douglas est le plus profond.
+! Le liquide du cul-de-sac recto-utérin peut être atteint par… = Le cul-de-sac vaginal postérieur | Le cul-de-sac vaginal antérieur | Le canal inguinal | Le canal obturateur = Seule une mince paroi les sépare.
+
+@ ex2t07 | II.7 Bourse omentale ; vestibule de la bourse omentale
+> Sujet d'examen II.7 : Bourse omentale ; vestibule de la bourse omentale.
+= Sujets de l'examen final, liste II, sujet 7
+# La bourse omentale (arrière-cavité des épiploons)
+- Un espace aplati **derrière l'estomac et le petit omentum**, en avant du pancréas ; permet à l'estomac de bouger.
+- Ne s'ouvre dans la grande cavité que par le **foramen omental (épiploïque) de Winslow**.
+# Le vestibule
+- La première partie étroite juste après le foramen, derrière le petit omentum ; contient la saillie du **lobe caudé** et l'**artère gastrique gauche** dans un repli (repli gastropancréatique).
+- Le **repli gastropancréatique** (artère gastrique gauche) et le **repli hépatopancréatique** (artère hépatique commune) forment l'**orifice de la bourse omentale** qui mène du vestibule à la cavité principale.
+# Les parois de la cavité principale
+- En avant : petit omentum, estomac, ligament gastrocolique. En arrière : pancréas, rein et surrénale gauches, aorte. En haut : récessus supérieur derrière le lobe caudé. En bas : récessus inférieur entre les feuillets du grand omentum. À gauche : récessus splénique (ligaments gastrosplénique et splénorénal).
+# Les limites du foramen omental
+| En avant | Bord libre du ligament hépatoduodénal (veine porte, artère hépatique, cholédoque) |
+| En arrière | Veine cave inférieure |
+| En haut | Processus caudé du foie |
+| En bas | Première partie du duodénum |
+# En cours : le péritoine vu de profil
+- La bourse est **derrière l'estomac et le petit omentum**, en avant du pancréas, et au-dessus du mésocôlon transverse.
+- **Grand omentum** = ligament gastrocolique + partie libre, à partir de la grande courbure. **Petit omentum** : de la petite courbure au foie.
+? Citez la seule communication naturelle de la bourse omentale avec la grande cavité. = Le foramen omental (de Winslow).
+? Qu'est-ce qui se trouve derrière le foramen omental ? = La veine cave inférieure.
+? Quelle artère soulève le repli gastropancréatique ? = L'artère gastrique gauche.
+? Citez les deux parties du grand omentum dessinées en cours. = Le ligament gastrocolique et la partie libre.
+! Qu'est-ce qui forme la limite antérieure du foramen omental ? = Le ligament hépatoduodénal | La veine cave inférieure | Le lobe caudé | Le duodénum = Il porte la triade portale (manœuvre de Pringle).
+
+@ ex2t08 | II.8 Voies d'accès à la bourse omentale
+> Sujet d'examen II.8 : Voies d'accès à la bourse omentale (avec intérêt clinique).
+= Sujets de l'examen final, liste II, sujet 8
+# Les voies d'accès
+- **Naturelle** : par le foramen omental de Winslow (un doigt peut passer ; la manœuvre de Pringle comprime le ligament hépatoduodénal pour arrêter un saignement hépatique).
+- **À travers le petit omentum** (pars flaccida) : au-dessus de la petite courbure.
+- **À travers le ligament gastrocolique** : la voie chirurgicale la plus fréquente, entre l'arcade gastro-épiploïque et le côlon.
+- **À travers le mésocôlon transverse** (zone avasculaire à gauche de l'artère colique moyenne), par en dessous.
+- Rarement, après avoir décollé le grand omentum du côlon (décollement colo-épiploïque), ce qui donne une large vue.
+# Intérêt clinique
+- Accès à la face postérieure de l'estomac, au pancréas (pancréatite, pseudokystes) et à l'artère splénique.
+- Les **pseudokystes du pancréas** et le liquide d'un ulcère gastrique postérieur perforé se collectent dans la bourse.
+- La hernie interne par le foramen omental est rare.
+? Voie chirurgicale la plus fréquente vers la bourse omentale ? = À travers le ligament gastrocolique.
+? Qu'est-ce que la manœuvre de Pringle ? = Comprimer le ligament hépatoduodénal à travers le foramen omental pour contrôler un saignement du foie.
+! Un ulcère perforé de la face postérieure de l'estomac se déverse d'abord dans… = La bourse omentale | L'espace sous-phrénique droit | Le cul-de-sac rectovésical | La gouttière paracolique gauche = La face postérieure de l'estomac forme l'avant de la bourse.
+
+@ ex2t09 | II.9 L'œsophage abdominal
+> Sujet d'examen II.9 : L'œsophage abdominal.
+= Sujets de l'examen final, liste II, sujet 9
+# Trajet
+- Environ **1,25–2 cm** de long ; entre dans l'abdomen par le hiatus œsophagien à **T10**, se dirige à gauche et se termine au **cardia (T11)**, à gauche de la ligne médiane.
+- Repose dans la **gouttière œsophagienne** du lobe gauche du foie ; recouvert de péritoine en avant.
+# Rapports
+- En avant : **tronc vagal antérieur** (surtout le vague gauche), lobe gauche du foie. En arrière : **tronc vagal postérieur** (vague droit), pilier gauche, aorte.
+- Le ligament phréno-œsophagien le fixe au hiatus.
+# Vaisseaux
+- Artères : **gastrique gauche** (branches œsophagiennes), phrénique inférieure gauche.
+- Veines : vers la **veine gastrique gauche** (porte) et vers les veines œsophagiennes (azygos, systémique) : une **anastomose porto-cave**.
+- Lymphe : nœuds gastriques gauches.
+# Intérêt clinique
+- Sphincter inférieur de l'œsophage (physiologique) : reflux gastro-œsophagien s'il est faible ; achalasie s'il ne se relâche pas.
+- **Varices œsophagiennes** dans l'hypertension portale ; hernie hiatale par glissement.
+# D'après les livres : brûlure d'estomac ou cœur ?
+- Les fibres de la douleur du bas œsophage entrent dans la moelle à **T5–T8** : douleur en regard du cœur ou de l'épigastre, facilement prise pour un **angor**.
+< <p class="src">Pour en savoir plus : <i>Pain Medicine: Just the Facts</i>, p. 192</p>
+? Où se termine l'œsophage abdominal ? = Au cardia, vers T11, à gauche de la ligne médiane.
+? Quel tronc vagal se trouve en avant de l'œsophage abdominal ? = Le tronc antérieur, surtout issu du vague gauche (l'estomac tourne).
+? Avec quelle maladie cardiaque la douleur œsophagienne est-elle facilement confondue ? = L'angor.
+! Les veines du bas œsophage rejoignent quels deux systèmes ? = Gastrique gauche (porte) et azygos (cave) | Splénique et rénal | Rectales supérieure et inférieure | Para-ombilical et épigastrique = C'est pourquoi des varices s'y forment dans l'hypertension portale.
+
+@ ex2t10 | II.10 L'estomac : configuration externe, ligaments
+> Sujet d'examen II.10 : L'estomac : configuration externe, ligaments.
+= Sujets de l'examen final, liste II, sujet 10
+# Forme et parties
+- En J ; **cardia**, **fundus** (au-dessus de l'incisure cardiale, contient de l'air), **corps**, **partie pylorique** (antre, canal, **pylore** à L1 sur le plan transpylorique).
+- Deux faces (antérieure, postérieure), deux courbures : **petite** (avec l'incisure angulaire) et **grande** ; l'**incisure cardiale** entre l'œsophage et le fundus.
+# Ligaments (péritonéaux)
+- De la petite courbure : **hépatogastrique** (petit omentum, avec les artères gastriques gauche et droite).
+- De la grande courbure : **gastrocolique** (grand omentum, artères gastro-épiploïques), **gastrosplénique** (artères gastriques courtes et gastro-épiploïque gauche), **gastrophrénique**.
+- **Replis gastropancréatiques** en arrière (artère gastrique gauche).
+# Intérêt clinique
+- L'air du fundus forme la poche à air gastrique sur une radiographie debout (sous la coupole gauche).
+- Les ulcères sont fréquents sur la petite courbure et dans la partie pylorique.
+# En cours : parties et incisures
+- **Orifice du cardia** à T11 ; **incisure cardiale** entre l'œsophage et le **fornix (fundus)**.
+- **Petite courbure** : incisure angulaire. **Grande courbure** : genou gastrique et incisure prépylorique. Les lignes entre elles délimitent l'**antre** (A) et le **canal pylorique**.
+- **Pylore** : la **veine prépylorique (de Mayo)** le croise en avant et montre au chirurgien où finit l'estomac.
+- **Pars digestoria** = fornix et corps. **Pars egestoria** = région pylorique.
+# En cours : les ligaments
+- Vers le **diaphragme** : gastrophrénique. Vers la **rate** : gastrosplénique (gastroliénal). Vers le **côlon transverse** : gastrocolique, puis la partie libre du grand omentum.
+- Vers le **foie** : ligament hépatogastrique, la mince **pars flaccida** du petit omentum.
+# D'après les livres : l'estomac du bébé
+- Il est **horizontal** et ne contient qu'environ **30 ml** à la naissance, environ 500 ml à un an.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 75</p>
+? Quel ligament porte les artères gastriques courtes ? = Le ligament gastrosplénique.
+? Citez les quatre parties de l'estomac. = Cardia, fundus, corps, partie pylorique.
+? Combien l'estomac contient-il à la naissance ? = Environ 30 ml.
+? Quelle veine marque le pylore pour le chirurgien ? = La veine prépylorique (de Mayo).
+? Quelles sont les parties digestive et évacuatrice de l'estomac ? = Pars digestoria : fornix et corps. Pars egestoria : région pylorique.
+! À quel niveau vertébral trouve-t-on habituellement le pylore ? = L1 | T10 | L3 | T8 = Le plan transpylorique.
+! Quel ligament appartient au PETIT omentum ? = Hépatogastrique | Gastrosplénique | Gastrocolique | Gastrophrénique = Les trois autres partent de la grande courbure.
+
+@ ex2t11 | II.11 Structure de l'estomac
+> Sujet d'examen II.11 : Structure de l'estomac.
+= Sujets de l'examen final, liste II, sujet 11
+# Les couches de la paroi
+- **Muqueuse** : plis gastriques, aires et cryptes gastriques ; glandes avec cellules pariétales (HCl, facteur intrinsèque), principales (pepsinogène), à mucus et cellules G (gastrine, dans l'antre).
+- **Sous-muqueuse** : vaisseaux et plexus sous-muqueux (de Meissner).
+- **Musculeuse** : **trois couches** — oblique interne, circulaire moyenne, longitudinale externe ; la couche circulaire s'épaissit pour former le **sphincter pylorique**. Plexus myentérique (d'Auerbach) entre elles.
+- **Séreuse** : péritoine viscéral.
+# Plis et canaux
+- Le long de la petite courbure, des plis longitudinaux forment le **canal gastrique (Magenstrasse)**, qui conduit les liquides vers le pylore.
+# Intérêt clinique
+- **Sténose hypertrophique du pylore** du nourrisson : muscle circulaire épaissi, vomissements en jet, masse en olive.
+- La perte des cellules pariétales (gastrite atrophique) cause un déficit en vitamine B12.
+? Citez les trois couches de la musculeuse de l'estomac. = Oblique interne, circulaire moyenne, longitudinale externe.
+? Quelles cellules fabriquent le facteur intrinsèque ? = Les cellules pariétales.
+! Le sphincter pylorique est un épaississement de quelle couche ? = Le muscle circulaire | Le muscle longitudinal | Le muscle oblique | La musculaire muqueuse = Son hypertrophie chez le nourrisson cause la sténose du pylore.
+
+@ ex2t12 | II.12 L'estomac : rapports
+> Sujet d'examen II.12 : L'estomac : rapports (avec intérêt clinique).
+= Sujets de l'examen final, liste II, sujet 12
+# Rapports antérieurs
+- Lobe gauche du foie, diaphragme (coupole gauche), paroi abdominale antérieure dans le **triangle de Labbé** (rebord costal gauche, bord du foie, ligne transversale passant par les 9ᵉ cartilages costaux) : là où l'estomac touche directement la paroi.
+- **Espace de Traube** : bas du thorax gauche, tympanique à la percussion à cause du fundus.
+# Rapports postérieurs : le lit de l'estomac
+- À travers la bourse omentale : **pancréas**, **rein gauche** et **surrénale gauche**, **rate**, **artère splénique**, mésocôlon transverse, pilier gauche du diaphragme.
+# Autres rapports
+- En haut : coupole diaphragmatique gauche, œsophage. Grande courbure : côlon transverse (ligament gastrocolique). Petite courbure : foie (petit omentum).
+# Intérêt clinique
+- Un ulcère postérieur peut éroder le pancréas ou l'**artère splénique** (ou l'artère gastroduodénale dans le duodénum) et saigner massivement.
+- Le cancer gastrique s'étend au pancréas et au côlon transverse.
+? Qu'est-ce qui forme le lit de l'estomac ? = Pancréas, rein et surrénale gauches, rate, artère splénique, mésocôlon transverse, pilier gauche du diaphragme.
+? Qu'est-ce que le triangle de Labbé ? = La zone où l'estomac touche la paroi abdominale antérieure.
+! Un ulcère gastrique postérieur érode le plus probablement… = L'artère splénique | L'artère mésentérique supérieure | L'artère rénale droite | La veine cave inférieure = Elle chemine le long du bord supérieur du pancréas dans le lit de l'estomac.
+
+@ ex2t13 | II.13 Estomac : vascularisation et drainage lymphatique
+> Sujet d'examen II.13 : Estomac : vascularisation et drainage lymphatique (avec intérêt clinique).
+= Sujets de l'examen final, liste II, sujet 13
+# Artères (toutes issues du tronc cœliaque)
+| Petite courbure | Gastrique gauche (tronc cœliaque) + gastrique droite (hépatique commune ou propre) |
+| Grande courbure | Gastro-épiploïque droite (gastroduodénale) + gastro-épiploïque gauche (splénique) |
+| Fundus | Artères gastriques courtes (splénique) |
+| Paroi postérieure | Artère gastrique postérieure (splénique), si elle existe |
+# Veines
+- Suivent les artères vers le **système porte** : gastriques gauche et droite directement dans la veine porte ; gastro-épiploïque droite dans la VMS ; gastro-épiploïque gauche et gastriques courtes dans la veine splénique.
+- La veine gastrique gauche (coronaire stomachique) s'anastomose avec les veines œsophagiennes.
+# Lymphe
+- Quatre territoires : nœuds gastriques gauches et droits, gastro-épiploïques droits et gauches, spléniques, pyloriques ; tous aboutissent aux **nœuds cœliaques**.
+# Intérêt clinique
+- Cancer gastrique : extension lymphatique aux nœuds cœliaques et au **nœud sus-claviculaire gauche (Virchow, signe de Troisier)**.
+- Ulcère hémorragique de la petite courbure : artère gastrique gauche.
+# En cours : les deux arcades
+- **Arcade de la petite courbure** : gastrique gauche (tronc cœliaque) + gastrique droite (hépatique propre).
+- **Arcade de la grande courbure** : gastro-omentale droite (gastroduodénale) + gastro-omentale gauche (splénique).
+- **Artères gastriques courtes** (2–3 au tableau), de l'artère splénique vers le fornix.
+? Quelles artères forment l'arcade de la grande courbure ? = Les artères gastro-épiploïques droite et gauche.
+? Origine de l'artère gastro-épiploïque droite ? = L'artère gastroduodénale.
+? Quelles deux artères forment l'arcade artérielle de la petite courbure ? = Les artères gastriques gauche et droite.
+! Les artères gastriques courtes naissent de… = L'artère splénique | L'artère gastrique gauche | L'artère hépatique commune | L'artère mésentérique supérieure = Elles irriguent le fundus par le ligament gastrosplénique.
+
+@ ex2t14 | II.14 Première partie (supérieure) du duodénum : caractères, rapports
+> Sujet d'examen II.14 : Première partie (supérieure) du duodénum : caractères, rapports.
+= Sujets de l'examen final, liste II, sujet 14
+# Caractères
+- Environ **5 cm**, à **L1** ; commence au pylore et se dirige à droite, en haut et en arrière.
+- Les 2 premiers cm, le **bulbe duodénal**, sont mobiles et recouverts de péritoine (ligament hépatoduodénal en haut, grand omentum en bas) ; le reste est rétropéritonéal.
+# Rapports
+- En avant : col de la vésicule biliaire, lobe carré du foie.
+- En arrière : **artère gastroduodénale**, cholédoque, veine porte, VCI.
+- En haut : foramen omental (épiploïque). En bas : tête du pancréas.
+# Intérêt clinique
+- La plupart des **ulcères duodénaux** siègent dans le bulbe ; un ulcère postérieur érode l'**artère gastroduodénale** (hémorragie grave), un ulcère antérieur perfore dans la cavité péritonéale.
+- Des calculs peuvent passer de la vésicule biliaire dans le duodénum (iléus biliaire).
+? Quelle artère se trouve derrière la première partie du duodénum ? = L'artère gastroduodénale.
+? Quelle partie du duodénum est intrapéritonéale ? = Les 2 premiers cm (le bulbe duodénal).
+! Une hémorragie grave d'un ulcère duodénal postérieur vient de… = L'artère gastroduodénale | L'artère gastrique gauche | L'artère splénique | L'artère colique moyenne = Elle passe directement derrière le bulbe.
+
+@ ex2t15 | II.15 Deuxième partie (descendante) du duodénum : caractères, rapports
+> Sujet d'examen II.15 : Deuxième partie (descendante) du duodénum : caractères, rapports.
+= Sujets de l'examen final, liste II, sujet 15
+# Caractères
+- **7–10 cm**, descend de L1 à L3 à droite des vertèbres ; rétropéritonéale.
+- Sur sa paroi postéromédiale : la **grande papille duodénale** (de Vater), où s'ouvrent le **cholédoque et le conduit pancréatique principal** par l'ampoule hépatopancréatique (sphincter d'Oddi), à environ 8–10 cm du pylore ; la **petite papille** (conduit accessoire) 2 cm au-dessus.
+# Rapports
+- En avant : côlon transverse et racine du mésocôlon, vésicule biliaire, foie.
+- En arrière : **rein droit** (hile), vaisseaux rénaux droits, uretère droit, psoas.
+- En dedans : **tête du pancréas**, cholédoque. En dehors : angle colique droit.
+# Intérêt clinique
+- Un calcul enclavé dans l'ampoule cause un ictère et une pancréatite.
+- La CPRE (ERCP) passe par la grande papille.
+- Peut être lésée lors d'une néphrectomie droite ou d'une colectomie droite.
+? Qu'est-ce qui s'ouvre à la grande papille duodénale ? = Le cholédoque et le conduit pancréatique principal (par l'ampoule hépatopancréatique).
+? Qu'est-ce qui se trouve derrière la deuxième partie du duodénum ? = Le hile du rein droit, les vaisseaux rénaux, l'uretère droit.
+! Dans quelle partie du duodénum se trouve la grande papille ? = Descendante (deuxième) | Supérieure (première) | Horizontale (troisième) | Ascendante (quatrième) = À environ 8–10 cm du pylore.
+
+@ ex2t16 | II.16 Troisième partie (horizontale) du duodénum : caractères, rapports
+> Sujet d'examen II.16 : Troisième partie (horizontale) du duodénum : caractères, rapports.
+= Sujets de l'examen final, liste II, sujet 16
+# Caractères
+- **10–12 cm**, de l'angle duodénal inférieur, croisant la ligne médiane à **L3**, de droite à gauche ; rétropéritonéale.
+# Rapports
+- En avant : **artère et veine mésentériques supérieures** et la racine du mésentère.
+- En arrière : psoas droit, uretère droit, **VCI**, **aorte**, veine mésentérique inférieure.
+- En haut : tête du pancréas. En bas : anses jéjunales.
+# Intérêt clinique
+- **Syndrome de l'artère mésentérique supérieure** : le duodénum est comprimé dans la pince aortomésentérique (perte de poids rapide), d'où des vomissements.
+- Exposée aux traumatismes fermés contre le rachis (lésion par ceinture de sécurité).
+? Qu'est-ce qui croise en avant la troisième partie du duodénum ? = Les vaisseaux mésentériques supérieurs.
+? Qu'est-ce que le syndrome de l'artère mésentérique supérieure ? = La compression de la troisième partie du duodénum entre l'AMS et l'aorte.
+! À quel niveau se trouve la troisième partie du duodénum ? = L3 | L1 | T12 | L5 = Elle croise l'aorte et la VCI.
+
+@ ex2t17 | II.17 Quatrième partie (ascendante) du duodénum ; angle duodénojéjunal : caractères, rapports
+> Sujet d'examen II.17 : Quatrième partie (ascendante) du duodénum ; angle duodénojéjunal : caractères, rapports.
+= Sujets de l'examen final, liste II, sujet 17
+# Caractères
+- Environ **5 cm** ; monte à gauche de l'aorte jusqu'à **L2**, se termine à l'**angle duodénojéjunal**.
+# L'angle
+- Maintenu par le **muscle suspenseur du duodénum (ligament de Treitz)**, issu du pilier droit du diaphragme : repère du début du jéjunum et de la limite entre hémorragies digestives hautes et basses.
+- Récessus voisins : duodénaux supérieur et inférieur, paraduodénal (veine mésentérique inférieure dans son repli).
+# Rapports
+- En avant : mésocôlon transverse, anses jéjunales. En arrière : psoas gauche, tronc sympathique gauche, vaisseaux rénaux et gonadiques gauches. À droite : aorte, racine du mésentère. À gauche : rein gauche, uretère gauche.
+# Intérêt clinique
+- Un saignement au-dessus du ligament de Treitz est une **hémorragie digestive haute**.
+- Hernies paraduodénales (hernies internes).
+# D'après les livres : angle et rotation
+- Sur un transit opaque, l'**angle duodénojéjunal** doit être à **gauche** du rachis, à hauteur du pylore. Sinon : **malrotation**.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 123–124</p>
+? Quelle structure suspend l'angle duodénojéjunal ? = Le muscle suspenseur (ligament de Treitz).
+? Pourquoi le ligament de Treitz compte-t-il en clinique ? = Il sépare les hémorragies digestives hautes des basses.
+? Où doit se trouver l'angle duodénojéjunal ? = À gauche du rachis, à peu près au niveau du pylore (L2).
+! La veine du repli paraduodénal gauche est… = La veine mésentérique inférieure | La veine mésentérique supérieure | La veine splénique | La veine rénale gauche = Elle est menacée dans les hernies paraduodénales.
+
+@ ex2t18 | II.18 Vascularisation du duodénum
+> Sujet d'examen II.18 : Vascularisation du duodénum.
+= Sujets de l'examen final, liste II, sujet 18
+# Artères
+- Au-dessus de la papille (intestin antérieur) : **artères pancréaticoduodénales supérieures**, antérieure et postérieure, issues de la **gastroduodénale** (tronc cœliaque) ; aussi des branches supraduodénales et rétroduodénales.
+- Au-dessous de la papille (intestin moyen) : **artère pancréaticoduodénale inférieure**, branches antérieure et postérieure, issue de la **mésentérique supérieure**.
+- Les deux systèmes forment des **arcades antérieure et postérieure** autour de la tête du pancréas : une anastomose tronc cœliaque–AMS.
+# Veines et lymphe
+- Les veines suivent les artères vers la veine porte et la veine mésentérique supérieure.
+- Lymphe : nœuds pancréaticoduodénaux, puis nœuds cœliaques et mésentériques supérieurs.
+# Intérêt clinique
+- Les arcades permettent au sang de passer entre les territoires cœliaque et mésentérique supérieur quand l'un est bouché.
+- L'opération de Whipple enlève ensemble le duodénum et la tête du pancréas parce qu'ils partagent ces vaisseaux.
+# En cours : les deux arcades pancréaticoduodénales
+- **Arcade antérieure** : antérosupérieure (gastroduodénale) + antéro-inférieure (AMS).
+- **Arcade postérieure** : postérosupérieure (gastroduodénale) + postéro-inférieure (AMS).
+- Ensemble, elles relient le **tronc cœliaque** à l'**artère mésentérique supérieure**.
+? Quelles deux artères forment les arcades pancréaticoduodénales ? = Pancréaticoduodénale supérieure (gastroduodénale, tronc cœliaque) et pancréaticoduodénale inférieure (AMS).
+? Pourquoi enlève-t-on ensemble la tête du pancréas et le duodénum ? = Ils partagent la même vascularisation.
+? Quelles deux grandes artères les arcades pancréaticoduodénales relient-elles ? = Le tronc cœliaque et l'artère mésentérique supérieure.
+! Sous la grande papille, le duodénum est irrigué surtout par… = L'artère mésentérique supérieure | Le tronc cœliaque | L'artère mésentérique inférieure | L'artère rénale droite = La papille marque la jonction intestin antérieur–intestin moyen.
+
+@ ex2t19 | II.19 Jéjunum et iléum
+> Sujet d'examen II.19 : Jéjunum et iléum.
+= Sujets de l'examen final, liste II, sujet 19
+# Jéjunum et iléum
+- Environ **6 m** au total : le jéjunum forme les deux cinquièmes proximaux (en haut à gauche), l'iléum les trois cinquièmes distaux (en bas à droite, pelvis) ; se termine à la jonction iléocæcale.
+|! Caractère | Jéjunum | Iléum |
+| Paroi et calibre | Épaisse, large | Mince, plus étroit |
+| Plis circulaires | Hauts, nombreux | Rares, bas |
+| Couleur | Rouge foncé | Plus pâle |
+| Arcades artérielles | 1–2, vasa recta longs | 3–5, vasa recta courts |
+| Graisse mésentérique | Peu, avec des fenêtres | Beaucoup |
+| Tissu lymphoïde | Peu de nodules | **Plaques de Peyer** |
+# Vaisseaux et nerfs
+- Branches jéjunales et iléales de l'**artère mésentérique supérieure** ; veines vers la VMS ; lymphe vers les nœuds mésentériques supérieurs.
+- Le sympathique (T8–T10) ralentit ; le vague accélère le péristaltisme ; la douleur est projetée à la région **ombilicale**.
+# Intérêt clinique
+- **Diverticule de Meckel** : iléum, règle des 2 (2 % des personnes, à 2 pieds — environ 60 cm — de la valve iléocæcale, 2 pouces — 5 cm — de long), peut contenir de la muqueuse gastrique et saigner.
+- Ischémie par occlusion de l'AMS ; maladie de Crohn de l'iléum terminal (absorption de la B12).
+# En cours : l'anse intestinale
+- **Une anse** = une branche ascendante, une branche descendante et un pied fixé au mésentère.
+- **Dans quel sens va-t-elle ?** Le chirurgien attend l'**onde péristaltique**, qui va vers la valve iléocæcale, ou suit le mésentère jusqu'à sa racine.
+- Les **anses jéjunales** sont plutôt horizontales, les **anses iléales** verticales.
+- **Plexus de la paroi** : sous-muqueux (de Meissner) pour la sécrétion, myentérique (d'Auerbach) pour le mouvement.
+# En cours : les deux bords
+- **Bord mésentérique** : les vaisseaux arrivent entre les feuillets du mésentère.
+- **Bord libre (antimésentérique)** : **peu vascularisé**, car les artères droites terminales ne s'anastomosent pas. Le chirurgien ouvre l'intestin ici.
+- Les vaisseaux forment un réseau : une résection emporte donc un **coin de mésentère** avec l'anse qu'il irrigue.
+# En cours : rapports et paroi
+- **En avant** : grand omentum et paroi antérieure. **En arrière** : D3, D4, partie basse de la tête du pancréas, moitié inférieure du rein gauche, uretères, aorte, VCI, vaisseaux gonadiques. **En haut** : mésocôlon transverse. **En bas** : organes pelviens.
+- Chaque **villosité** a un vaisseau lymphatique central (**chylifère**) pour les graisses. Les **cryptes de Lieberkühn** se trouvent entre les villosités.
+- Le **jéjunum** absorbe la plupart des aliments ; l'iléum terminal réabsorbe la **vitamine B12 et les sels biliaires**.
+# D'après les livres : l'intestin grêle de l'enfant
+- Chez le jeune enfant, l'intestin atteint à peine le pelvis avant environ **2 ans**, et les plis sont difficiles à voir sur les radiographies.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 75</p>
+? Deux caractères qui distinguent le jéjunum de l'iléum ? = Jéjunum : vasa recta longs, peu d'arcades, paroi épaisse ; iléum : nombreuses arcades, vasa recta courts, plaques de Peyer, plus de graisse.
+? Quelle est la règle des 2 du diverticule de Meckel ? = 2 % des personnes, à 2 pieds (60 cm) de la valve iléocæcale, 2 pouces (5 cm) de long.
+? Quel bord de l'intestin grêle le chirurgien ouvre-t-il, et pourquoi ? = Le bord libre (antimésentérique) : les artères droites ne s'y anastomosent pas, il saigne peu.
+? Comment le chirurgien trouve-t-il le sens d'une anse ? = En observant l'onde péristaltique (vers la valve iléocæcale) ou en suivant le mésentère jusqu'à sa racine.
+? Qu'est-ce qui est absorbé surtout dans l'iléum terminal ? = La vitamine B12 et les sels biliaires.
+! Les plaques de Peyer sont typiques… = De l'iléum | Du jéjunum | Du duodénum | Du cæcum = Nodules lymphoïdes agrégés.
+! Des vasa recta longs et seulement 1–2 arcades sont typiques… = Du jéjunum | De l'iléum | Du cæcum | Du côlon sigmoïde = L'iléum a 4–5 arcades et des vasa recta courts.
+
+@ ex2t20 | II.20 Le mésentère proprement dit
+> Sujet d'examen II.20 : Le mésentère proprement dit.
+= Sujets de l'examen final, liste II, sujet 20
+# Le mésentère proprement dit
+- Double feuillet de péritoine en éventail qui fixe le jéjunum et l'iléum à la paroi postérieure.
+- **Racine** : environ **15 cm**, de l'angle duodénojéjunal (à gauche de L2) obliquement jusqu'à l'**articulation sacro-iliaque droite** ; le bord intestinal mesure environ 6 m, d'où ses plis.
+# Ce que croise la racine (de gauche à droite, de haut en bas)
+- Troisième partie du duodénum, **aorte**, **VCI**, **uretère** droit, **psoas** droit, vaisseaux gonadiques droits.
+# Contenu
+- Branches de l'artère et de la veine mésentériques supérieures, nœuds lymphatiques (100–200), chylifères, nerfs autonomes, graisse.
+# Intérêt clinique
+- Divise l'étage sous-mésocolique en espaces droit et gauche.
+- Le volvulus de l'intestin grêle se tord autour du mésentère ; déchirures mésentériques lors des traumatismes.
+# En cours : trois portions de la racine
+- En forme d'**éventail** : racine fixe d'environ 15 cm, bord libre de 6–7 m.
+- **1ʳᵉ, oblique** : peu vascularisée, avant l'entrée de l'artère mésentérique supérieure.
+- **2ᵉ, verticale** : en avant de D3, de l'aorte et de la VCI.
+- **3ᵉ, oblique** : vers la fosse iliaque droite, croisant le psoas droit, l'uretère droit et les vaisseaux gonadiques droits.
+- Elle garde les anses horizontales ; sans elle, l'onde péristaltique devrait pousser les aliments vers le haut contre la pesanteur.
+? Par où passe la racine du mésentère ? = De l'angle duodénojéjunal (L2, à gauche) à l'articulation sacro-iliaque droite.
+? Citez trois structures croisées par la racine du mésentère. = Troisième partie du duodénum, aorte, VCI, uretère droit, psoas droit.
+? Quelle portion de la racine du mésentère est peu vascularisée ? = La première, oblique, avant l'entrée de l'artère mésentérique supérieure.
+! Quelle est la longueur de la racine du mésentère ? = Environ 15 cm | Environ 6 m | Environ 2 cm | Environ 50 cm = Le bord intestinal mesure environ 6 m, il se plie donc comme un éventail.
+! La deuxième portion (verticale) de la racine passe en avant de… = D3, l'aorte et la VCI | Le rein gauche | Le psoas et l'uretère droits | Le côlon sigmoïde = Le psoas et l'uretère droits sont croisés par la troisième portion.
+
+@ ex2t21 | II.21 Cæcum et valve iléocæcale (jonction iléocolique)
+> Sujet d'examen II.21 : Cæcum et valve iléocæcale (jonction iléocolique).
+= Sujets de l'examen final, liste II, sujet 21
+# Cæcum
+- Cul-de-sac sous la jonction iléocæcale, dans la **fosse iliaque droite** ; environ 6 cm.
+- Habituellement recouvert tout autour de péritoine mais sans méso ; **récessus rétrocæcal** en arrière.
+- Les **bandelettes coliques (taeniae coli)** commencent ici et se rejoignent à la base de l'appendice.
+- Rapports : en avant, paroi abdominale, anses iléales ; en arrière, iliaque, psoas, nerf fémoral et nerf cutané latéral de la cuisse.
+# Valve iléocæcale (jonction iléocolique)
+- L'iléum pénètre dans la paroi médiale ; deux lèvres (supérieure et inférieure) et des freins ; en radiographie ou en coloscopie, une papille (papille iléale).
+- Ralentit le passage vers le côlon et limite le reflux.
+# Vaisseaux
+- **Artère iléocolique** (AMS) : artères cæcales antérieure et postérieure, artère appendiculaire.
+# Intérêt clinique
+- Le cæcum est la partie la plus large du côlon : dans une occlusion distale avec une valve continente, il peut perforer (occlusion en anse fermée).
+- Le cancer du cæcum se révèle par une anémie plutôt que par une occlusion.
+# En cours : replis et récessus
+|! Récessus | Son repli |
+| **Iléocæcal supérieur** | Repli vasculaire du cæcum, avec l'artère cæcale antérieure |
+| **Iléocæcal inférieur** | Entre le repli iléocæcal (avasculaire) et le méso-appendice |
+| **Rétrocæcal** | Derrière le cæcum, entre les replis pariétocæcaux ; l'appendice peut s'y cacher |
+# En cours : les artères
+- La terminaison de l'AMS s'unit à l'artère iléocolique en une boucle ; à l'intérieur se trouve l'**aire avasculaire de Treves**.
+- **Tronc iléo-colo-bicæco-appendiculaire** : donne l'artère **colique ascendante**, les artères **cæcales antérieure et postérieure**, l'artère **appendiculaire** et une branche **iléale récurrente**.
+# En cours : la valve et ses voisins
+- La valve a une **lèvre supérieure et une lèvre inférieure** unies par les **freins**. Ses couches musculaires sont doublées : elle fonctionne comme un sphincter et empêche le reflux dans l'iléum.
+- **Derrière le cæcum** : iliopsoas et nerfs du plexus lombal. Un appendice enflammé peut irriter le nerf **fémoral** ou le **nerf cutané latéral de la cuisse** : douleur à l'avant ou sur le côté de la cuisse.
+# D'après les livres : l'invagination intestinale
+- Un segment d'intestin glisse dans le suivant, habituellement l'**iléum dans le cæcum**. Âge **6–18 mois** : crises de pleurs jambes repliées, masse en boudin, selles **gelée de groseille**.
+- Échographie ; un **lavement à l'air** la réduit jusqu'à 85 % des cas.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 77</p>
+$ Péritoine du cæcum | Extrapéritonéal, avec environ 30 % intrapéritonéal | Habituellement recouvert tout autour de péritoine, sans méso
+? Quelle artère irrigue le cæcum ? = L'artère iléocolique, branche de l'AMS.
+? Où se rejoignent les trois bandelettes coliques ? = À la base de l'appendice.
+? Où commence habituellement l'invagination intestinale ? = Dans la région iléocæcale.
+? Citez les cinq branches du tronc iléo-colo-bicæco-appendiculaire. = Colique ascendante, cæcale antérieure, cæcale postérieure, appendiculaire et iléale récurrente.
+? Qu'est-ce que l'aire avasculaire de Treves ? = La zone de mésentère à l'intérieur de la boucle entre l'artère iléocolique et la terminaison de l'AMS.
+! Pourquoi le cæcum perfore-t-il en premier dans une occlusion du gros intestin ? = Il a le plus grand diamètre (loi de Laplace) | Il n'a pas de bandelettes | Il est rétropéritonéal | Il n'a pas de vascularisation = La tension pariétale augmente avec le rayon.
+! Un nourrisson de 9 mois a des crises de pleurs et des selles gelée de groseille. Pensez à… = Une invagination intestinale | Une sténose du pylore | Une hernie ombilicale | Une maladie de Hirschsprung = L'iléum glisse dans le cæcum.
+! Le repli vasculaire du cæcum contient… = L'artère cæcale antérieure | L'artère cæcale postérieure | L'artère appendiculaire | L'artère colique droite = Il recouvre le récessus iléocæcal supérieur.
+
+@ ex2t22 | II.22 L'appendice vermiforme
+> Sujet d'examen II.22 : L'appendice vermiforme.
+= Sujets de l'examen final, liste II, sujet 22
+# Caractères
+- Tube étroit, **6–10 cm**, issu de la face postéromédiale du cæcum, environ 2 cm sous la jonction iléocæcale.
+- A son propre méso (**méso-appendice**) qui porte l'**artère appendiculaire** (issue de l'iléocolique).
+- Riche en tissu lymphoïde chez le jeune.
+# Positions
+- **Rétrocæcale** (la plus fréquente, environ deux tiers), **pelvienne** (environ un tiers), sous-cæcale, pré-iléale, rétro-iléale.
+# Projection
+- La base se projette au **point de McBurney** (voir sujet II.23).
+# Intérêt clinique
+- **Appendicite** : obstruction de la lumière, puis infection. Douleur précoce autour de l'ombilic (viscérale, T10), puis douleur vive de la fosse iliaque droite quand le péritoine pariétal est atteint.
+- Un appendice rétrocæcal irrite le psoas (signe du psoas) ; un appendice pelvien irrite l'obturateur interne (signe de l'obturateur) et la vessie ou le rectum.
+- L'artère appendiculaire est terminale : gangrène et perforation.
+# En cours : trouver l'appendice
+- Trois segments : **base, corps, pointe**. La base est **2–3 cm sous** la valve iléocæcale, là où **les trois bandelettes se rejoignent** : suivez une bandelette pour la trouver.
+- **Positions** : rétrocæcale environ 65 %, pelvienne environ 25 %, pré-iléale ou rétro-iléale environ 5 %.
+- Sa couche musculaire longitudinale est **complète** (pas de bandelettes) et la sous-muqueuse est pleine de follicules lymphoïdes.
+- L'**artère appendiculaire** chemine dans le bord libre du méso-appendice. C'est une **artère terminale** : l'inflammation peut causer une gangrène.
+# D'après les livres : signes selon la position de l'appendice
+- **Derrière le cæcum** : **signe du psoas** (l'extension de la hanche droite fait mal), peu de sensibilité abdominale.
+- **Dans le pelvis** : **signe de l'obturateur** (la rotation interne de la hanche fléchie fait mal), diarrhée ou signes vésicaux, douleur au toucher rectal.
+< <p class="src">Pour en savoir plus : <i>Screening Notes (Rehabilitation Specialist)</i>, p. 99</p>
+? Position la plus fréquente de l'appendice ? = Rétrocæcale.
+? Quelle artère irrigue l'appendice ? = L'artère appendiculaire, issue de l'artère iléocolique.
+? Que suggère un signe du psoas positif sur l'appendice ? = Il est derrière le cæcum, sur le psoas.
+? Comment le chirurgien trouve-t-il la base de l'appendice ? = En suivant les bandelettes du cæcum jusqu'à leur point de rencontre.
+! La douleur périombilicale précoce de l'appendicite est due… = Aux afférences viscérales qui entrent à T10 | À l'irritation du nerf phrénique | Au nerf obturateur | Au péritoine pariétal de la fosse iliaque = Elle se déplace vers la fosse iliaque droite quand le péritoine pariétal s'enflamme.
+
+@ ex2t23 | II.23 Points douloureux appendiculaires (zones de douleur)
+> Sujet d'examen II.23 : Points douloureux appendiculaires (zones de douleur).
+= Sujets de l'examen final, liste II, sujet 23
+# Points
+- **Point de McBurney** : à l'union du tiers latéral et des deux tiers médiaux de la ligne allant de l'**épine iliaque antérosupérieure droite à l'ombilic** : base de l'appendice, le point douloureux classique.
+- **Point de Lanz** : sur la ligne qui joint les deux épines iliaques antérosupérieures, à l'union du tiers droit et du tiers moyen (appendice pelvien).
+- **Point de Morris** : sur la ligne ombilico-spinale, à environ 4 cm de l'ombilic, là où elle croise le bord latéral du droit de l'abdomen droit.
+- **Point de Sonnenburg** : là où la ligne qui joint les deux épines iliaques antérosupérieures croise le bord latéral du droit de l'abdomen droit.
+# Signes
+- **Blumberg** (douleur à la décompression) : douleur au relâchement de la pression, irritation péritonéale.
+- **Rovsing** : appuyer sur la fosse iliaque gauche cause une douleur à droite.
+- Signe du **psoas** (rétrocæcal) et signe de l'**obturateur** (pelvien).
+- Toucher rectal ou vaginal : douleur à droite dans un appendice pelvien.
+# En cours : six points douloureux
+|! Point | Où |
+| **McBurney 1** | Ligne spino-ombilicale droite, union du tiers latéral et des deux tiers médiaux |
+| **McBurney 2** | Milieu de la ligne spino-ombilicale droite |
+| **Monro** | Ligne spino-ombilicale droite, aux deux tiers depuis l'épine, au tiers depuis l'ombilic |
+| **Morris** | Ligne spino-ombilicale droite × ligne pararectale droite |
+| **Lanz** | Ligne bispinale, union du tiers droit et des deux tiers gauches |
+| **Sonnenburg** | Ligne bispinale × ligne pararectale droite |
+- **Triangle de Iacobovici** : entre la ligne spino-ombilicale, la ligne bispinale et la ligne pararectale droite.
+- **Manœuvre de Jaworski–Lapinski** : appuyer sur le cæcum pendant que le patient lève la jambe droite tendue. Une douleur suggère un appendice **rétrocæcal** comprimé par le psoas.
+- Le point de Sonnenburg est aussi le **point urétéral moyen droit** : la douleur à cet endroit peut venir de l'appendice ou de l'uretère.
+# D'après les livres : l'examen
+- **Point de McBurney** : au **tiers** du trajet de l'**EIAS** droite à l'ombilic.
+- **Signe de Blumberg** : douleur quand la main est **relâchée brusquement** : péritoine irrité.
+- **Signe de Rovsing** : appuyer sur la fosse iliaque **gauche** fait mal à droite.
+< <p class="src">Pour en savoir plus : <i>Screening Notes (Rehabilitation Specialist)</i>, p. 11, 99</p>
+? Où se trouve le point de McBurney ? = Au tiers du trajet de l'épine iliaque antérosupérieure droite à l'ombilic.
+? Qu'est-ce que le signe de Rovsing ? = Une pression dans la fosse iliaque gauche cause une douleur dans la fosse iliaque droite.
+? Où se trouve le point de McBurney ? = Au tiers du trajet de l'EIAS droite à l'ombilic.
+? Quelles trois lignes forment le triangle de Iacobovici ? = Ligne spino-ombilicale droite, ligne bispinale, ligne pararectale droite.
+? Où se trouve le point de Sonnenburg ? = Ligne bispinale × ligne pararectale droite.
+? Que recherche la manœuvre de Jaworski–Lapinski ? = Un appendice rétrocæcal, comprimé par le psoas quand on lève la jambe tendue.
+! Une douleur au relâchement de la pression sur l'abdomen est… = Le signe de Blumberg | Le signe de Rovsing | Le signe de Murphy | Le signe du psoas = La douleur à la décompression montre une irritation péritonéale.
+! Une douleur au relâchement brusque de la main s'appelle… = Le signe de Blumberg | Le signe de Murphy | Le signe de Kehr | Le signe du psoas = Elle montre une irritation du péritoine pariétal.
+! Le point de Lanz se trouve sur… = La ligne bispinale, à son tiers droit | La ligne spino-ombilicale, en son milieu | La ligne ombilicale | La ligne pararectale gauche = McBurney, Monro et Morris sont sur la ligne spino-ombilicale.
+
