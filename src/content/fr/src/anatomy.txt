@@ -1,1 +1,678 @@
-// French lessons: anatomy. Format: see fr/build.py.
+@ walls | Parois de l'abdomen, diaphragme et canal inguinal
+> Décrire les parois de l'abdomen, leurs points faibles et ce qui passe par chaque orifice.
+= Travaux pratiques des 7 et 9 octobre ; sujets d'examen II.1–3 et III.43–45
+# Neuf régions
+Deux lignes verticales médioclaviculaires et deux lignes horizontales (subcostale et transtuberculaire) divisent l'abdomen. Touchez une région pour voir ce qui s'y projette.
+# Le diaphragme
+Il sépare le thorax de l'abdomen et c'est le principal muscle inspirateur. Il est **convexe vers le haut**, vers le thorax. Son centre est un **centre tendineux** (centre phrénique) en forme de trèfle.
+- **Partie sternale** : deux petits faisceaux.
+- **Partie costale** : les six dernières côtes.
+- **Partie lombaire** : pilier droit (L1–L3), pilier gauche (L1–L2) et les ligaments arqués (arcades).
+|! Orifice | Niveau | Ce qui passe |
+| Orifice de la veine cave, dans le centre tendineux | T8 | Veine cave inférieure, nerf phrénique droit |
+| Hiatus œsophagien, dans le muscle | T10 | Œsophage, troncs vagaux |
+| Hiatus aortique, en arrière du diaphragme | T12 | Aorte, conduit thoracique |
+* Moyen mnémotechnique anglais : vena cava (8 lettres) T8, oesophagus (10) T10, aortic hiatus (12) T12.
+**Nerfs :** le nerf phrénique (C3–C5) est moteur et sensitif pour le centre. Les nerfs intercostaux inférieurs innervent la périphérie.
+# Les points faibles
+|! Lieu | Hernie |
+| Hiatus œsophagien | Hiatale |
+| Triangle sternocostal | De Morgagni |
+| Triangle lombocostal | De Bochdalek, habituellement à gauche |
+| Anneau inguinal profond | Inguinale indirecte |
+| Triangle inguinal (de Hesselbach) | Inguinale directe |
+| Anneau fémoral | Fémorale (crurale) |
+| Ombilic, ligne blanche | Ombilicale, épigastrique |
+| Canal obturateur | Obturatrice |
+| Grand foramen ischiatique, au-dessus et au-dessous du piriforme | Ischiatique |
+# Le canal inguinal
+Environ 4 cm de long, oblique, au-dessus de la moitié médiale du ligament inguinal.
+|! Paroi | Formée par |
+| Antérieure | Aponévrose de l'oblique externe, avec l'oblique interne latéralement |
+| Postérieure | Fascia transversalis, avec le tendon conjoint médialement |
+| Toit | Fibres arciformes de l'oblique interne et du transverse |
+| Plancher | Ligament inguinal |
+**Anneaux :** l'anneau profond est un orifice du fascia transversalis. L'anneau superficiel est un orifice de l'aponévrose de l'oblique externe.
+**Contenu :** le cordon spermatique chez l'homme, le ligament rond de l'utérus chez la femme, et le nerf ilio-inguinal.
+# Hernie directe ou indirecte
+|!  | Indirecte | Directe |
+| Rapport avec les vaisseaux épigastriques inférieurs | Latérale | Médiale |
+| Trajet | Anneau profond, tout le canal | À travers la paroi postérieure |
+| Patient typique | Jeune | Plus âgé |
+% Orifice de la veine cave | T8
+% Hiatus œsophagien | T10
+% Hiatus aortique | T12
+% Longueur du canal inguinal | environ 4 cm
+$ Forme du diaphragme | noté « concave sup et convexe inf??? ». | c'est l'inverse : convexe vers le haut, concave vers le bas.
+$ Piliers | disent que le pilier gauche atteint T12. | le pilier droit naît de L1–L3 et le gauche de L1–L2. Ils se rejoignent devant l'aorte à T12, et des fibres du pilier droit entourent habituellement l'œsophage.
+? Qu'est-ce qui passe par le hiatus œsophagien ? = L'œsophage et les troncs vagaux, à T10.
+? Quel nerf fait bouger le diaphragme ? = Le nerf phrénique, C3–C5.
+? Comment distinguer les hernies inguinales directe et indirecte ? = Par les vaisseaux épigastriques inférieurs : l'indirecte est latérale, la directe médiale.
+? Que contient le canal inguinal chez la femme ? = Le ligament rond de l'utérus et le nerf ilio-inguinal.
+? Qu'est-ce qui forme le plancher du canal inguinal ? = Le ligament inguinal.
+? Par où passe une hernie de Bochdalek ? = Par le triangle lombocostal, habituellement à gauche.
+! Quelle structure traverse le diaphragme à T8 ? = La veine cave inférieure | L'aorte | L'œsophage | Le conduit thoracique = L'orifice de la veine cave se trouve dans le centre tendineux.
+! L'anneau inguinal profond est un orifice : = Du fascia transversalis | De l'aponévrose de l'oblique externe | Du ligament inguinal | De la gaine des droits = L'anneau superficiel est dans l'aponévrose de l'oblique externe.
+! Une hernie médiale aux vaisseaux épigastriques inférieurs est : = Inguinale directe | Inguinale indirecte | Fémorale | Ombilicale = Elle passe à travers le triangle inguinal.
+! Qu'est-ce qui accompagne l'aorte dans le hiatus aortique ? = Le conduit thoracique | Les troncs vagaux | Le nerf phrénique droit | L'artère gastrique gauche = Tous deux passent derrière le ligament arqué médian.
+! La douleur du centre du diaphragme est conduite par : = Le nerf phrénique | Le nerf vague | Le nerf subcostal | Le nerf ilio-hypogastrique = C'est pourquoi elle peut être ressentie à l'épaule.
+
+@ peritoneum | Péritoine et bourse omentale
+> Dire comment chaque organe se rapporte au péritoine et trouver son chemin vers la bourse omentale.
+= Travaux pratiques des 7 et 14 octobre ; sujets d'examen I.1–3 et II.4–8
+# Les feuillets
+Le péritoine **pariétal** tapisse les parois. Le péritoine **viscéral** recouvre les organes. La cavité péritonéale entre eux n'est qu'un espace virtuel avec un peu de liquide. Elle est close chez l'homme et s'ouvre par les trompes utérines chez la femme.
+# Rapport des organes au péritoine
+|! Groupe | Organes |
+| Intrapéritonéaux | Estomac, première partie du duodénum, foie, rate, jéjunum, iléon, côlon transverse et sigmoïde |
+| Rétropéritonéaux primaires | Reins, surrénales, uretères, aorte, veine cave inférieure |
+| Rétropéritonéaux secondaires | Reste du duodénum, pancréas (sauf la queue), côlon ascendant et descendant |
+Les organes secondaires avaient un méso qui a fusionné avec la paroi postérieure. La ligne de fusion est le **fascia d'accolement de Toldt**, un plan avasculaire pour le chirurgien.
+# Les étages
+Le **mésocôlon transverse** divise la cavité.
+- **Sus-mésocolique** : foie, estomac, rate, bourse omentale.
+- **Sous-mésocolique** : jéjunum, iléon et côlon. La racine du mésentère le divise en espaces droit et gauche ; les gouttières paracoliques sont sur les côtés.
+- **Pelvien** : cul-de-sac recto-utérin (de Douglas) et cul-de-sac vésico-utérin chez la femme, cul-de-sac rectovésical chez l'homme.
+* Le cul-de-sac recto-utérin est le point le plus bas de la femme debout : le liquide s'y collecte.
+# La bourse omentale
+Elle se trouve derrière l'estomac et le petit omentum.
+|! Paroi | Structures |
+| Antérieure | Petit omentum, estomac, ligament gastrocolique |
+| Postérieure | Pancréas, rein et surrénale gauches |
+| Gauche | Hile de la rate avec ses ligaments |
+| Inférieure | Mésocôlon transverse |
+**Foramen omental (hiatus de Winslow) :** en avant, le ligament hépatoduodénal avec le conduit cholédoque, l'artère hépatique et la veine porte ; en arrière, la veine cave inférieure ; au-dessus, le lobe caudé ; au-dessous, la première partie du duodénum.
+# Les voies d'accès à la bourse
+Par le foramen omental, le petit omentum, le ligament gastrocolique (la voie chirurgicale habituelle), le mésocôlon transverse ou le ligament gastrosplénique.
+% Racine du mésentère | environ 15 cm
+% Étages | 3
+? Quels organes sont rétropéritonéaux primaires ? = Les reins, les surrénales, les uretères, l'aorte et la veine cave inférieure.
+? Qu'est-ce qui sépare les étages sus- et sous-mésocolique ? = Le mésocôlon transverse.
+? Qu'est-ce qui se trouve en avant du foramen omental ? = Le ligament hépatoduodénal : cholédoque, artère hépatique, veine porte.
+? Qu'est-ce qui se trouve en arrière du foramen omental ? = La veine cave inférieure.
+? Quelle est la voie chirurgicale habituelle vers la bourse omentale ? = À travers le ligament gastrocolique.
+? Quel est le point péritonéal le plus bas chez la femme debout ? = Le cul-de-sac recto-utérin.
+! Quel organe est rétropéritonéal secondaire ? = Le côlon ascendant | Le rein | Le côlon sigmoïde | La rate = Son méso a fusionné avec la paroi postérieure.
+! Quel organe se trouve derrière la bourse omentale ? = Le pancréas | Le côlon transverse | La vésicule biliaire | Le rein droit = Le lit de l'estomac comprend le pancréas.
+! Comprimer le ligament hépatoduodénal arrête le flux dans : = La veine porte et l'artère hépatique | La veine cave inférieure | L'artère splénique | L'artère mésentérique supérieure = C'est la manœuvre de Pringle.
+! Quelle partie du duodénum est intrapéritonéale ? = La première | La deuxième | La troisième | Tout le duodénum = Seul son premier segment est mobile.
+! Pourquoi une infection peut-elle atteindre la cavité péritonéale de la femme depuis l'extérieur ? = Les trompes utérines s'y ouvrent | La vessie s'y ouvre | Le rectum n'a pas de séreuse | Le vagin est rétropéritonéal = Chez l'homme, la cavité est close.
+
+@ stomach | Œsophage, estomac et duodénum
+> Décrire les parties, les rapports et la vascularisation du tube digestif supérieur.
+= Sujets d'examen II.9–18 ; travaux pratiques des 16 et 23 octobre
+# L'œsophage abdominal
+Court, environ 1–2 cm. Il entre par le hiatus à T10 et rejoint l'estomac au cardia, à T11. Le tronc vagal antérieur est surtout gauche, le postérieur surtout droit.
+# L'estomac
+**Parties :** cardia, fundus (grosse tubérosité), corps, partie pylorique (antre, canal, pylore). La petite courbure regarde à droite, la grande courbure à gauche.
+**Ligaments :** petit omentum vers le foie ; grand omentum avec ses parties gastrocolique, gastrosplénique et gastrophrénique.
+**Musculeuse :** trois couches, de dehors en dedans : longitudinale, circulaire, oblique.
+|! Face | Rapports |
+| Antérieure | Lobe gauche du foie, diaphragme, paroi abdominale |
+| Postérieure (lit de l'estomac) | Pancréas, rate, rein et surrénale gauches, mésocôlon transverse |
+* Un ulcère de la face postérieure peut s'ouvrir dans la bourse omentale ou éroder l'artère splénique.
+# Les artères de l'estomac
+|! Artère | Naît de | Irrigue |
+| Gastrique gauche | Tronc cœliaque | Petite courbure |
+| Gastrique droite | Hépatique propre (souvent) | Petite courbure |
+| Gastro-omentale gauche | Splénique | Grande courbure |
+| Gastro-omentale droite | Gastroduodénale | Grande courbure |
+| Gastriques courtes | Splénique | Fundus |
+Les **veines** se drainent dans le système porte. La **lymphe** va aux nœuds le long des artères, puis aux nœuds cœliaques.
+# Le duodénum
+En forme de C, environ 25 cm, autour de la tête du pancréas.
+|! Partie | Niveau | Point clé |
+| Supérieure | L1 | Vésicule biliaire en avant, artère gastroduodénale en arrière |
+| Descendante | L1–L3 | Grande papille : conduits cholédoque et pancréatique ; en avant du rein droit |
+| Horizontale | L3 | Croisée en avant par les vaisseaux mésentériques supérieurs ; aorte en arrière |
+| Ascendante | L3–L2 | Se termine à l'angle duodénojéjunal, tenu par le ligament de Treitz |
+**Vascularisation :** artères pancréaticoduodénales supérieures (de la gastroduodénale) et inférieures (de la mésentérique supérieure). C'est là que l'intestin antérieur rejoint l'intestin moyen.
+% Longueur du duodénum | environ 25 cm
+% Niveau du cardia | T11
+% Niveau du pylore | L1
+? Quelle artère irrigue le fundus ? = Les artères gastriques courtes, branches de l'artère splénique.
+? Qu'est-ce qui se trouve derrière la première partie du duodénum ? = L'artère gastroduodénale, le cholédoque et la veine porte.
+? Qu'est-ce qui s'ouvre dans la deuxième partie du duodénum ? = Le cholédoque et le conduit pancréatique principal, à la grande papille.
+? Quels vaisseaux croisent la troisième partie du duodénum ? = L'artère et la veine mésentériques supérieures.
+? Qu'est-ce qui tient l'angle duodénojéjunal ? = Le ligament de Treitz.
+? Citez les couches musculaires de l'estomac de dehors en dedans. = Longitudinale, circulaire, oblique.
+! Un ulcère postérieur de la première partie du duodénum peut éroder : = L'artère gastroduodénale | L'artère splénique | L'artère gastrique gauche | L'artère mésentérique inférieure = Elle passe juste derrière.
+! L'artère gastrique gauche naît : = Du tronc cœliaque | De l'artère splénique | De l'artère mésentérique supérieure | De l'artère hépatique propre = C'est l'une des trois branches du tronc.
+! Lequel se trouve dans le lit de l'estomac ? = Le pancréas | La vésicule biliaire | Le rein droit | Le cæcum = La bourse est entre eux.
+! Une compression entre l'artère mésentérique supérieure et l'aorte touche quelle partie du duodénum ? = La troisième | La première | La deuxième | La quatrième = Elle passe dans l'angle entre elles.
+! L'artère gastro-omentale gauche est une branche : = De l'artère splénique | De l'artère gastroduodénale | De l'artère gastrique gauche | De l'artère hépatique commune = La droite vient de la gastroduodénale.
+
+@ liver | Foie, voies biliaires, pancréas et rate
+> Expliquer les segments du foie, le trajet de la bile, et les rapports du pancréas et de la rate.
+= Sujets d'examen II.33–45 et I.18–20 ; travaux pratiques des 28 et 30 octobre
+# Le foie : faces et ligaments
+Faces : diaphragmatique et viscérale. L'**area nuda** touche le diaphragme sans péritoine.
+**Ligaments :** falciforme (avec le ligament rond, ancienne veine ombilicale), coronaire, triangulaires droit et gauche, et le petit omentum.
+**Hile (porta hepatis) :** conduit, artère, veine d'avant en arrière.
+**Rapports viscéraux :** œsophage, estomac, duodénum, angle colique droit, rein et surrénale droits, vésicule biliaire.
+# Les segments
+Couinaud décrit **huit segments**. Chacun a sa propre branche de veine porte, d'artère hépatique et de conduit biliaire : un chirurgien peut retirer un segment isolément. Les veines hépatiques passent **entre** les secteurs.
+- La ligne fonctionnelle (de Cantlie) va de la vésicule biliaire à la veine cave inférieure, pas le long du ligament falciforme.
+- Le segment I est le lobe caudé. Le foie gauche comprend II–IV, le droit V–VIII.
+**Microstructure :** lobules avec une veine centrale, espaces portes (triades) aux angles, sinusoïdes entre les travées d'hépatocytes. Le sang va vers le centre, la bile vers la périphérie.
+# La bile
+Conduits hépatiques droit et gauche → conduit hépatique commun + conduit cystique → **cholédoque** → grande papille, avec le sphincter d'Oddi.
+**Triangle cystohépatique (de Calot) :** conduit cystique, conduit hépatique commun et foie ; il contient l'artère cystique.
+# Le pancréas
+|! Partie | Rapports |
+| Tête | Dans le cadre duodénal ; cholédoque en arrière ; processus unciné derrière les vaisseaux mésentériques supérieurs |
+| Col | La veine porte se forme derrière lui |
+| Corps | Derrière la bourse omentale ; artère splénique sur son bord supérieur |
+| Queue | Atteint le hile de la rate |
+* Une tumeur de la tête bloque le cholédoque et cause un ictère sans douleur.
+**Vascularisation :** artères pancréaticoduodénales pour la tête, branches spléniques pour le corps et la queue. **Microstructure :** acini séreux et îlots de Langerhans.
+# La rate
+Hypochondre gauche, le long des côtes 9 à 11, intrapéritonéale. Faces : diaphragmatique et viscérale, au contact de l'estomac, du rein gauche, du côlon et de la queue du pancréas. Ligaments : gastrosplénique (vaisseaux gastriques courts) et splénorénal (vaisseaux spléniques et queue du pancréas). La pulpe blanche est lymphoïde, la pulpe rouge filtre le sang.
+# La veine porte
+Formée par les **veines mésentérique supérieure et splénique** derrière le col du pancréas, à L1–L2. La veine mésentérique inférieure rejoint habituellement la veine splénique.
+% Segments du foie | 8
+% Côtes de la rate | 9–11
+% Part portale du sang hépatique | environ 75 %
+? Quelles sont les deux veines qui forment la veine porte ? = Les veines mésentérique supérieure et splénique.
+? Quel est l'ordre dans le hile du foie d'avant en arrière ? = Conduit, artère, veine.
+? Que contient le triangle de Calot ? = L'artère cystique.
+? Quelle ligne sépare le foie droit et le foie gauche fonctionnels ? = La ligne de la vésicule biliaire à la veine cave inférieure (Cantlie).
+? Quelles côtes recouvrent la rate ? = Les côtes 9 à 11, à gauche.
+? Quel ligament porte les vaisseaux spléniques ? = Le ligament splénorénal.
+! Où se forme la veine porte ? = Derrière le col du pancréas | Derrière la queue du pancréas | Dans le hile du foie | Devant le duodénum = Les veines mésentérique supérieure et splénique s'y rejoignent.
+! Une tumeur de la tête du pancréas bloque typiquement : = Le cholédoque | La veine splénique | L'uretère gauche | L'artère cystique = Le conduit passe dans ou derrière la tête.
+! Quels vaisseaux passent entre les segments du foie ? = Les veines hépatiques | Les branches de la veine porte | Les branches de l'artère hépatique | Les artères cystiques = Les triades portes entrent dans chaque segment.
+! Quelle partie du pancréas peut être blessée lors d'une splénectomie ? = La queue | La tête | Le col | Le processus unciné = Elle se trouve dans le ligament splénorénal.
+! Le ligament rond du foie est un reste : = De la veine ombilicale | De l'artère ombilicale | Du conduit veineux | Du conduit vitellin = Le conduit veineux devient le ligament veineux.
+
+@ intestine | Intestin grêle, cæcum, appendice et côlon
+> Distinguer jéjunum et iléon, reconnaître le côlon, et expliquer la douleur appendiculaire.
+= Cours des 5 et 11 novembre ; sujets d'examen II.19–29
+# Jéjunum et iléon
+Ensemble environ 6–7 m. Ils pendent au **mésentère proprement dit**, comme un éventail. Sa racine mesure environ 15 cm et va de l'angle duodénojéjunal à la fosse iliaque droite.
+|!  | Jéjunum | Iléon |
+| Position | En haut à gauche, anses surtout horizontales | En bas à droite, anses surtout verticales |
+| Paroi et lumière | Plus épaisse, plus large | Plus mince, plus étroite |
+| Plis circulaires | Nombreux, hauts | Peu nombreux |
+| Arcades artérielles | Peu nombreuses, avec de longs vaisseaux droits | Nombreuses, avec des vaisseaux droits courts |
+| Tissu lymphoïde | Nodules isolés | Plaques de Peyer |
+Le bord mésentérique reçoit les vaisseaux. Le bord libre est le côté le moins vascularisé.
+# Ce qui fait reconnaître le côlon
+Les **ténias** (libre, mésocolique, omental), les **haustrations** et les **appendices omentaux** (épiploïques). Les trois ténias convergent à la base de l'appendice : suivez-en un pour le trouver.
+# Cæcum et valve iléocæcale
+Le cæcum se trouve dans la fosse iliaque droite, sous la valve, en avant de l'iliaque et du psoas. Il est habituellement recouvert de péritoine et mobile, mais peut être fixé en arrière. La valve a deux lèvres et limite le reflux.
+# L'appendice
+Environ 8–10 cm, avec son propre **méso-appendice** et l'artère appendiculaire, branche de l'iléocolique. La base est constante, mais la pointe varie : la position **rétrocæcale** est la plus fréquente, puis pelvienne.
+|! Point | Où |
+| McBurney | Entre les tiers latéral et moyen de la ligne de l'épine iliaque antéro-supérieure droite à l'ombilic |
+| Lanz | Entre les tiers droit et moyen de la ligne joignant les deux épines iliaques antéro-supérieures |
+- Un appendice rétrocæcal repose sur le psoas : l'extension de la cuisse fait mal.
+- La douleur commence autour de l'ombilic (T10), puis se déplace vers la fosse iliaque droite quand le péritoine pariétal est touché.
+# Le côlon
+|! Partie | Péritoine | Artère |
+| Ascendant | Rétropéritonéal secondaire | Colique droite, iléocolique |
+| Transverse | Mésocôlon transverse | Colique moyenne |
+| Descendant | Rétropéritonéal secondaire | Colique gauche |
+| Sigmoïde | Mésocôlon sigmoïde | Artères sigmoïdiennes |
+* Les deux tiers droits du côlon transverse appartiennent à l'intestin moyen : artère mésentérique supérieure et vague. Le tiers gauche appartient à l'intestin postérieur : artère mésentérique inférieure et S2–S4.
+% Jéjunum et iléon | environ 6–7 m
+% Ténias | 3
+% Longueur de l'appendice | environ 8–10 cm
+$ Direction des anses | disent jéjunum vertical et iléon horizontal. | la plupart décrivent des anses jéjunales surtout horizontales et des anses iléales surtout verticales.
+$ Manœuvre « Yavor ske yepinski » | écrit comme entendu. | c'est probablement le signe de Jaworski–Lapinski : lever la jambe droite tendue pendant qu'on appuie sur le cæcum provoque une douleur.
+? Quels sont les trois signes du gros intestin ? = Les ténias, les haustrations et les appendices omentaux.
+? Comment trouver l'appendice pendant une opération ? = Suivre un ténia jusqu'à l'endroit où les trois se rejoignent.
+? Quelle est la position la plus fréquente de l'appendice ? = Rétrocæcale.
+? Où se trouve le point de McBurney ? = Entre les tiers latéral et moyen de la ligne de l'épine iliaque antéro-supérieure droite à l'ombilic.
+? Lequel a de longs vaisseaux droits et peu d'arcades ? = Le jéjunum.
+? Où l'intestin moyen devient-il l'intestin postérieur ? = À la jonction des deux tiers droits et du tiers gauche du côlon transverse.
+! Les plaques de Peyer sont typiques : = De l'iléon | Du jéjunum | Du duodénum | Du côlon sigmoïde = Elles se trouvent sur le bord opposé au mésentère.
+! L'artère appendiculaire naît : = De l'artère iléocolique | De l'artère colique droite | De l'artère colique moyenne | De l'artère colique gauche = Elle chemine dans le méso-appendice.
+! Quelle partie du côlon a un méso ? = Le sigmoïde | L'ascendant | Le descendant | Aucune = Le côlon transverse en a aussi un.
+! Pourquoi la douleur de l'appendicite débutante est-elle ressentie près de l'ombilic ? = Les fibres viscérales entrent dans la moelle à T10 | L'appendice commence là | Le vague la conduit | L'ombilic est enflammé = Le cerveau la projette sur le dermatome T10.
+! Une douleur à l'extension de la cuisse évoque un appendice : = Rétrocæcal | Pelvien | Pré-iléal | Sous-hépatique = Il touche le muscle psoas.
+
+@ vessels | Rectum, artères digestives et anastomoses porto-caves
+> Dessiner de mémoire les trois artères digestives et expliquer pourquoi l'hypertension portale cause des saignements.
+= Sujets d'examen I.13–16 et II.30–32, 43–45 ; travaux pratiques des 21 octobre et 18 novembre
+# Les trois artères digestives
+Chaque branche impaire de l'aorte irrigue une partie de l'intestin primitif. Touchez une artère pour voir ses branches.
+L'**artère marginale (de Drummond)** relie les artères mésentériques supérieure et inférieure le long du côlon. L'angle colique gauche est un point faible de la vascularisation.
+# Le rectum
+De S3 à la jonction anorectale, environ 12–15 cm. Il n'a ni ténias, ni haustrations, ni méso. Le tiers supérieur a du péritoine en avant et sur les côtés, le tiers moyen seulement en avant, le tiers inférieur aucun.
+|! Rapport | Homme | Femme |
+| En avant | Vessie, vésicules séminales, conduits déférents, prostate | Utérus et vagin |
+| En arrière | Sacrum, coccyx, plexus sacral | Les mêmes |
+# Les vaisseaux du rectum
+|! Artère | Naît de |
+| Rectale supérieure | Mésentérique inférieure |
+| Rectale moyenne | Iliaque interne |
+| Rectale inférieure | Pudendale interne |
+**Ligne pectinée :** au-dessus, muqueuse cylindrique et nerfs viscéraux ; au-dessous, revêtement malpighien et nerfs somatiques, donc douleur vive. Les hémorroïdes internes sont au-dessus, les externes au-dessous.
+**Lymphe :** au-dessus de la ligne vers les nœuds mésorectaux, mésentériques inférieurs et iliaques internes ; au-dessous vers les nœuds inguinaux superficiels.
+# Les anastomoses porto-caves
+Quand la pression portale augmente, le sang cherche un autre chemin vers le système cave.
+|! Lieu | Côté porte | Côté cave | Signe |
+| Bas œsophage | Veine gastrique gauche | Veines azygos | Varices, hématémèse |
+| Rectum | Veine rectale supérieure | Veines rectales moyennes et inférieures | Varices rectales |
+| Ombilic | Veines para-ombilicales | Veines épigastriques | Tête de méduse |
+| Paroi postérieure | Veines coliques | Veines lombaires | Habituellement muettes |
+* Les varices œsophagiennes sont les plus dangereuses.
+# Les anastomoses cavo-caves
+Les veines caves supérieure et inférieure sont reliées par le système azygos, les veines épigastriques et thoraco-épigastriques, et le plexus veineux vertébral.
+% Tronc cœliaque | T12
+% Artère mésentérique supérieure | L1
+% Artère mésentérique inférieure | L3
+% Début du rectum | S3
+? Citez les trois branches du tronc cœliaque. = Les artères gastrique gauche, splénique et hépatique commune.
+? À quel niveau naît l'artère mésentérique inférieure ? = L3.
+? Quelles veines se rejoignent dans les varices œsophagiennes ? = La veine gastrique gauche et les veines azygos.
+? Qu'est-ce que la tête de méduse ? = Des veines dilatées autour de l'ombilic dans l'hypertension portale.
+? D'où vient l'artère rectale inférieure ? = De l'artère pudendale interne.
+? Quels nœuds drainent la peau sous la ligne pectinée ? = Les nœuds inguinaux superficiels.
+! Quelle artère irrigue l'intestin moyen ? = La mésentérique supérieure | Le tronc cœliaque | La mésentérique inférieure | L'iliaque interne = Le tronc irrigue l'intestin antérieur, la mésentérique inférieure l'intestin postérieur.
+! L'artère rectale supérieure est la terminaison : = De l'artère mésentérique inférieure | De l'artère mésentérique supérieure | De l'artère iliaque interne | De l'artère pudendale interne = Elle croise les vaisseaux iliaques communs gauches.
+! Pourquoi les hémorroïdes externes font-elles mal ? = Elles ont des nerfs somatiques | Elles ont des nerfs vagaux | Elles reposent sur l'os | Elles n'ont pas de nerfs = Sous la ligne pectinée, les nerfs sont somatiques.
+! Laquelle n'est pas une branche du tronc cœliaque ? = L'artère colique moyenne | L'artère splénique | L'artère gastrique gauche | L'artère hépatique commune = La colique moyenne vient de la mésentérique supérieure.
+! Le tiers inférieur du rectum est recouvert de péritoine : = Pas du tout | Sur toutes ses faces | Seulement en avant | Seulement en arrière = Il se trouve sous le péritoine pelvien.
+
+@ kidney | Rein et glande surrénale
+> Décrire la position, les enveloppes, les rapports, les segments du rein et le néphron.
+= Cours des 18 et 25 novembre ; sujets d'examen III.1–8 et I.21
+# Position et enveloppes
+Rétropéritonéal, de T12 à L3. Le rein droit est un peu plus bas à cause du foie.
+De dedans en dehors : capsule fibreuse, **graisse périrénale**, **fascia rénal** (Gerota en avant, Zuckerkandl en arrière), **graisse pararénale**. La graisse périrénale soutient le rein : une forte perte de poids peut le faire descendre.
+# Rapports
+|!  | Droit | Gauche |
+| En avant | Surrénale, foie, deuxième partie du duodénum, angle colique droit, intestin grêle | Surrénale, estomac, rate, queue du pancréas, angle colique gauche, jéjunum |
+| En arrière (les deux) | Diaphragme, côtes 11 et 12 ; psoas, carré des lombes et transverse | Les mêmes |
+# Le hile
+D'avant en arrière : **veine, artère, bassinet**.
+|!  | Droit | Gauche |
+| Artère rénale | Plus longue, derrière la veine cave inférieure | Plus courte |
+| Veine rénale | Plus courte | Plus longue, devant l'aorte ; reçoit les veines surrénale et gonadique gauches |
+* La veine gonadique gauche entre dans la veine rénale à angle droit, une des raisons pour lesquelles la varicocèle est plus fréquente à gauche.
+# Cinq segments
+Supérieur (apical), antérosupérieur, antéro-inférieur, inférieur et **postérieur**. Les artères segmentaires sont terminales. Ordre : rénale → segmentaire → interlobaire → arquée → interlobulaire → artériole afférente → glomérule → artériole efférente.
+# L'intérieur du rein
+Cortex avec les colonnes rénales ; médullaire avec environ 8–18 pyramides. Papille → petit calice → grand calice → bassinet → uretère.
+# Le néphron
+Touchez une partie pour voir ce qu'elle fait. Chaque rein contient environ un million de néphrons. Environ 85 % sont corticaux à anse courte ; 15 % sont juxtamédullaires à anse longue, qui concentrent l'urine.
+**Barrière de filtration :** endothélium fenêtré, membrane basale, fentes des podocytes. L'urine primitive est du plasma sans grosses protéines, environ 125 ml/min.
+# La glande surrénale
+Au-dessus de chaque rein, dans le fascia rénal avec sa propre loge. La droite est pyramidale, la gauche en croissant. **Trois artères :** supérieure (phrénique inférieure), moyenne (aorte), inférieure (rénale). Une veine : à droite vers la veine cave inférieure, à gauche vers la veine rénale gauche.
+# Noms faciles à mal écrire
+|! Souvent mal écrit | Nom correct | Ce que c'est |
+| Malpidi, Malpighi | Malpighi | Pyramides et corpuscules rénaux |
+| Begtin | Bertin | Colonnes rénales |
+| Foreign, phren, ferren pyramid | Ferrein | Rayons médullaires dans le cortex |
+| Belin | Bellini | Conduits papillaires |
+| Verhein | Verheyen | Veines étoilées sous la capsule |
+| Bawman | Bowman | Capsule glomérulaire |
+| Vasa recta spurea, verra | Vasa recta spuria, vera | Vaisseaux droits de la médullaire |
+| Luto | Lieutaud | Trigone vésical |
+% Niveau du rein | T12–L3
+% Segments rénaux | 5
+% Débit de filtration | environ 125 ml/min
+% Artères surrénaliennes | 3
+$ Où la rénine est produite | suggèrent le tubule contourné proximal. | la rénine vient des cellules juxtaglomérulaires de la paroi de l'artériole afférente.
+$ Glucose dans l'urine | l'associent au diabète de type 2. | il apparaît dès que la glycémie dépasse le seuil rénal, environ 10 mmol/L, dans tout type de diabète, et parfois en cas de maladie tubulaire.
+? Quel est l'ordre au hile du rein d'avant en arrière ? = Veine, artère, bassinet.
+? Quelle artère rénale est la plus longue ? = La droite ; elle passe derrière la veine cave inférieure.
+? Qu'est-ce qui compose la barrière de filtration ? = L'endothélium fenêtré, la membrane basale et les fentes des podocytes.
+? Dans quelle veine se jette la veine gonadique gauche ? = Dans la veine rénale gauche.
+? Qu'y a-t-il entre le fascia rénal et le rein ? = La graisse périrénale.
+? Quels néphrons concentrent l'urine ? = Les néphrons juxtamédullaires, à longue anse de Henle.
+! Quel organe se trouve en avant du rein droit ? = La deuxième partie du duodénum | La rate | L'estomac | La queue du pancréas = Les autres sont en avant du rein gauche.
+! Quelles cellules sécrètent la rénine ? = Les cellules juxtaglomérulaires de l'artériole afférente | Les podocytes | Les cellules du tubule proximal | Les cellules du tube collecteur = La macula densa leur envoie des signaux.
+! Quelle artère suit l'artère interlobaire ? = L'arquée | La segmentaire | L'afférente | L'efférente = Elle s'incurve sur la base de la pyramide.
+! La veine surrénale droite se jette dans : = La veine cave inférieure | La veine rénale droite | La veine azygos | La veine porte = La gauche entre dans la veine rénale gauche.
+! Pourquoi l'obstruction d'une artère segmentaire peut-elle détruire un segment ? = C'est une artère terminale | Elle est très longue | Elle n'a pas de nerf | Elle transporte du sang veineux = Les artères segmentaires ne s'anastomosent pas utilement entre elles.
+
+@ bladder | Uretère, vessie et urètre
+> Suivre l'urine du bassinet jusqu'à l'extérieur et expliquer le fonctionnement de la miction.
+= Laboratoire du 4 décembre ; sujets d'examen III.9–14
+# L'uretère
+Environ 25–30 cm. Il chemine sur le psoas, croise les vaisseaux iliaques, entre dans le pelvis et s'ouvre obliquement dans la vessie, ce qui empêche le reflux.
+|! Rétrécissement | Pourquoi il compte |
+| Jonction pyélo-urétérale | Les calculs s'y arrêtent |
+| Croisement des vaisseaux iliaques | Les calculs s'y arrêtent |
+| Traversée de la paroi vésicale | Le plus étroit |
+* « L'eau sous le pont » (water under the bridge) : l'uretère passe **sous** l'artère utérine chez la femme et sous le conduit déférent chez l'homme.
+# Points urétéraux douloureux
+|! Point | Où |
+| Supérieur | Au bord du muscle droit, au niveau de l'ombilic |
+| Moyen | Là où la ligne entre les épines iliaques antéro-supérieures croise la verticale passant par le tubercule pubien |
+| Inférieur | Perçu par le toucher rectal ou vaginal |
+# La vessie
+**Parties :** apex, corps, fundus (base), col. Vide, elle est dans le pelvis. Pleine, elle monte entre le péritoine et la paroi abdominale : on peut la palper et la drainer au-dessus du pubis sans traverser le péritoine.
+**Trigone (de Lieutaud) :** zone lisse entre les deux orifices urétéraux et l'orifice interne de l'urètre.
+|!  | Homme | Femme |
+| En arrière | Rectum, vésicules séminales | Vagin, col utérin |
+| En bas | Prostate | Plancher pelvien |
+**Artères :** vésicales supérieure et inférieure (vaginale chez la femme), branches de l'iliaque interne.
+# Nerfs et miction
+|! Nerf | Effet |
+| Parasympathique, S2–S4 | Contracte le détrusor : miction |
+| Sympathique, T11–L2 | Relâche le détrusor, ferme le col : remplissage |
+| Pudendal, S2–S4 | Sphincter externe volontaire |
+Le premier besoin apparaît vers 150 ml ou plus. Le cortex peut retarder la miction.
+# L'urètre
+- **Femme** : environ 4 cm, rectiligne. L'infection atteint facilement la vessie.
+- **Homme** : environ 18–20 cm : préprostatique, prostatique, membraneux (étroit et fixe), spongieux.
+% Longueur de l'uretère | 25–30 cm
+% Urètre féminin | environ 4 cm
+% Urètre masculin | 18–20 cm
+% Centre de la miction | S2–S4
+$ Érections matinales | les expliquent par une vessie pleine comprimant la veine dorsale. | elles sont surtout liées au sommeil paradoxal et à ses changements d'activité autonome.
+? Citez les trois rétrécissements de l'uretère. = La jonction pyélo-urétérale, le croisement des vaisseaux iliaques et la paroi vésicale.
+? Qu'est-ce qui croise l'uretère au-dessus de lui dans le pelvis féminin ? = L'artère utérine.
+? Qu'est-ce qui limite le trigone ? = Les deux orifices urétéraux et l'orifice interne de l'urètre.
+? Quels nerfs contractent le détrusor ? = Les nerfs splanchniques pelviens, S2–S4.
+? Quel nerf contrôle le sphincter externe de l'urètre ? = Le nerf pudendal.
+? Pourquoi les infections de la vessie sont-elles plus fréquentes chez la femme ? = L'urètre est court, environ 4 cm.
+! Pendant une hystérectomie, quelle structure est menacée près de l'artère utérine ? = L'uretère | Le nerf vague | Le nerf fémoral | L'appendice = Il passe juste sous l'artère.
+! Quelle est la partie la plus étroite de l'uretère ? = La partie dans la paroi vésicale | Le milieu de sa partie abdominale | Le bassinet | La partie sur le psoas = Les petits calculs s'y arrêtent souvent.
+! La stimulation sympathique fait que le détrusor : = Se relâche | Se contracte | Se déchire | Perd sa sensibilité = Elle favorise le remplissage.
+! Quelle partie de l'urètre masculin traverse la membrane périnéale ? = Membraneuse | Prostatique | Spongieuse | Préprostatique = Elle est courte et fixe : un traumatisme du bassin peut la rompre.
+! Pourquoi peut-on drainer une vessie pleine au-dessus du pubis ? = Elle soulève le péritoine | Elle n'a pas de nerfs | Elle devient rétropéritonéale | Elle se déplace à gauche = L'aiguille reste hors de la cavité péritonéale.
+
+@ male | Organes génitaux masculins
+> Suivre les spermatozoïdes du testicule à l'urètre et relier chaque organe à sa vascularisation.
+= Sujets d'examen III.15–24 et I.30–31
+# Le trajet des spermatozoïdes
+Tubes séminifères → tubes droits → rete testis → cônes efférents → **épididyme** (tête, corps, queue) → **conduit déférent** → **conduit éjaculateur** → urètre prostatique.
+* Moyen mnémotechnique anglais SEVEN UP : Seminiferous tubules, Epididymis, Vas deferens, Ejaculatory duct, (Nothing), Urethra, Penis.
+# Le testicule
+Recouvert par l'**albuginée** et en partie par la vaginale, un reste de péritoine.
+- **Artère** : testiculaire, de l'aorte à L2.
+- **Veine** : plexus pampiniforme ; à droite vers la veine cave inférieure, à gauche vers la veine rénale gauche.
+- **Lymphe** : nœuds lombaires (latéro-aortiques), car le testicule s'est développé dans l'abdomen. La peau du scrotum se draine vers les nœuds inguinaux.
+# Le cordon spermatique
+|! Enveloppe | Vient de |
+| Fascia spermatique externe | Oblique externe |
+| Crémaster | Oblique interne |
+| Fascia spermatique interne | Fascia transversalis |
+**Contenu :** conduit déférent, artères testiculaire, crémastérique et déférentielle, plexus pampiniforme, lymphatiques, branche génitale du nerf génitofémoral et nerfs sympathiques.
+# Le scrotum
+Peau, dartos, puis les trois fascias spermatiques et la vaginale. Le dartos et le crémaster règlent la température.
+# Vésicule séminale et prostate
+Le conduit de la vésicule séminale rejoint le conduit déférent pour former le conduit éjaculateur.
+|! Zone de la prostate | Importance |
+| Périphérique | La plupart des cancers ; palpée au toucher rectal |
+| De transition | Hypertrophie bénigne ; comprime l'urètre |
+| Centrale | Autour des conduits éjaculateurs |
+Vascularisation : artères vésicale inférieure et rectale moyenne.
+# Le pénis
+Deux **corps caverneux** et un **corps spongieux**, qui contient l'urètre. Vascularisation : artère pudendale interne.
+L'**érection** est parasympathique (S2–S4) : les artères s'ouvrent, les espaces se remplissent, les veines sont comprimées. L'**émission** est sympathique. L'**éjaculation** utilise le nerf pudendal.
+% Origine de l'artère testiculaire | L2
+% Corps érectiles | 3
+% Centre de l'érection | S2–S4
+? Suivez les spermatozoïdes du testicule à l'urètre. = Tubes, rete testis, cônes efférents, épididyme, conduit déférent, conduit éjaculateur, urètre prostatique.
+? Qu'est-ce qui forme le conduit éjaculateur ? = Le conduit déférent et le conduit de la vésicule séminale.
+? Où va la lymphe du testicule ? = Aux nœuds lombaires (latéro-aortiques).
+? Quelle enveloppe du cordon vient de l'oblique interne ? = Le crémaster.
+? Quelle zone de la prostate donne la plupart des cancers ? = La zone périphérique.
+? Quel corps érectile contient l'urètre ? = Le corps spongieux.
+! Le cancer du testicule s'étend d'abord à quels nœuds ? = Latéro-aortiques | Inguinaux superficiels | Inguinaux profonds | Sacraux = La lymphe suit les vaisseaux testiculaires.
+! Quelle zone grossit dans l'hypertrophie bénigne de la prostate ? = De transition | Périphérique | Stroma antérieur | Vésicule séminale = Elle entoure l'urètre.
+! La veine testiculaire gauche se jette dans : = La veine rénale gauche | La veine cave inférieure | La veine iliaque commune gauche | La veine porte = La droite entre dans la veine cave inférieure.
+! Quels nerfs déclenchent l'érection ? = Parasympathiques S2–S4 | Sympathiques T12–L2 | Le vague | L'obturateur = Moyen anglais « point and shoot » : parasympathique, puis sympathique.
+! Le fascia spermatique interne vient : = Du fascia transversalis | De l'oblique externe | De l'oblique interne | Du péritoine = Le cordon le prend à l'anneau profond.
+
+@ female | Organes génitaux féminins
+> Décrire l'ovaire, la trompe, l'utérus et le vagin avec leurs ligaments, leurs vaisseaux et leur lymphe.
+= Cours du 12 novembre ; sujets d'examen III.25–34 et I.32–33
+# L'ovaire
+Dans la fossette ovarique, sur la paroi latérale du pelvis.
+|! Ligament | Relie à | Contient |
+| Ligament suspenseur de l'ovaire | Paroi pelvienne | Vaisseaux ovariques |
+| Ligament propre de l'ovaire | Utérus | Pas de vaisseau principal |
+| Mésovarium | Ligament large | Petits vaisseaux |
+**Vascularisation :** artère ovarique de l'aorte (L2) et une branche de l'artère utérine.
+# La trompe utérine
+Infundibulum avec les **franges** (fimbriae) → **ampoule** (lieu habituel de la fécondation) → isthme → partie utérine. Elle s'ouvre dans la cavité péritonéale par l'ostium abdominal.
+# L'utérus
+Fundus, corps, isthme, col. Position normale : **antéversé et antéfléchi**. Paroi : périmétrium, myomètre épais, endomètre.
+**En avant :** vessie et cul-de-sac vésico-utérin. **En arrière :** rectum et cul-de-sac recto-utérin. **Sur les côtés :** ligament large et uretère.
+# Ce qui tient l'utérus
+|! Ligament | Rôle |
+| Cardinal (cervical transverse) | Principal soutien latéral ; l'artère utérine y passe |
+| Utérosacral | Tire le col en arrière |
+| Pubocervical | Soutien antérieur |
+| Ligament rond | Passe par le canal inguinal jusqu'à la grande lèvre |
+| Ligament large | Repli de péritoine, faible soutien |
+* Le diaphragme pelvien est le principal soutien par en dessous.
+# Vaisseaux et lymphe
+L'**artère utérine** vient de l'iliaque interne et croise **au-dessus** de l'uretère, à environ 2 cm du col.
+|! Partie | La lymphe va aux |
+| Ovaire, trompe, fundus | Nœuds latéro-aortiques |
+| Corps | Nœuds iliaques externes |
+| Col | Nœuds iliaques internes et externes, sacraux |
+| Près du ligament rond | Nœuds inguinaux superficiels |
+# Vagin et vulve
+Le vagin se trouve entre la vessie et l'urètre en avant et le rectum en arrière. Le **cul-de-sac vaginal postérieur** touche le cul-de-sac recto-utérin : le liquide qui s'y trouve peut être prélevé à travers lui. La vulve comprend le mont du pubis, les lèvres, le clitoris, le vestibule et les glandes de Bartholin ; son nerf est surtout le pudendal.
+% Artère utérine – col | environ 2 cm
+% Origine de l'artère ovarique | L2
+% Lieu habituel de la fécondation | Ampoule
+? Quel ligament porte les vaisseaux ovariques ? = Le ligament suspenseur de l'ovaire.
+? Où se fait habituellement la fécondation ? = Dans l'ampoule de la trompe utérine.
+? Quelle est la position normale de l'utérus ? = Antéversé et antéfléchi.
+? Quel ligament porte l'artère utérine ? = Le ligament cardinal.
+? Qu'est-ce qui touche le cul-de-sac vaginal postérieur ? = Le cul-de-sac recto-utérin.
+? Où va la lymphe de l'ovaire ? = Aux nœuds latéro-aortiques.
+! Quel ligament traverse le canal inguinal ? = Le ligament rond de l'utérus | Le ligament utérosacral | Le ligament cardinal | Le ligament suspenseur de l'ovaire = Il se termine dans la grande lèvre.
+! L'artère utérine est une branche : = De l'artère iliaque interne | De l'aorte | De l'artère iliaque externe | De l'artère mésentérique inférieure = L'artère ovarique vient de l'aorte.
+! Qu'est-ce qui se trouve directement en avant de l'utérus ? = La vessie | Le rectum | Le sacrum | L'appendice = Le cul-de-sac vésico-utérin les sépare.
+! Quel est le principal ligament qui soutient le col par le côté ? = Cardinal | Large | Rond | Propre de l'ovaire = Le ligament large n'est qu'un repli péritonéal.
+! Par quelle structure peut-on prélever du liquide dans le cul-de-sac recto-utérin ? = Le cul-de-sac vaginal postérieur | Le cul-de-sac vaginal antérieur | La vessie | Le canal inguinal = Seule une mince paroi les sépare.
+
+@ pelvis | Plancher pelvien, périnée, vaisseaux et nerfs
+> Expliquer le plancher pelvien, les triangles du périnée, et les principaux vaisseaux et nerfs.
+= Sujets d'examen I.35–45 et III.35–42
+# Le diaphragme pelvien
+**Élévateur de l'anus** (puborectal, pubococcygien, iliococcygien) et **coccygien**. Il soutient les organes et résiste à la pression venue d'en haut. Le puborectal forme une sangle qui maintient l'angle anorectal. Nerfs : S3–S4 et pudendal.
+# Le périnée
+Un losange entre la symphyse pubienne, les tubérosités ischiatiques et le coccyx, divisé en deux triangles.
+|! Triangle | Contenu |
+| Urogénital, en avant | Urètre, vagin chez la femme, corps érectiles, espaces périnéaux |
+| Anal, en arrière | Canal anal, fosses ischio-anales |
+**Fosse ischio-anale :** graisse à côté du canal anal. Le **canal pudendal (d'Alcock)** dans sa paroi latérale contient les vaisseaux pudendaux internes et le nerf pudendal. Les abcès peuvent y passer derrière l'anus vers l'autre côté.
+**Muscles superficiels :** ischiocaverneux, bulbospongieux, transverse superficiel du périnée. Ils se rejoignent avec l'élévateur de l'anus au **centre tendineux du périnée** (noyau fibreux), qui peut se déchirer à l'accouchement.
+# Le nerf pudendal
+S2–S4. Il sort par le grand foramen ischiatique, contourne l'**épine ischiatique** et revient par le petit foramen ischiatique. L'épine est le repère du bloc pudendal.
+# Pelvimétrie
+|! Diamètre | Valeur |
+| Conjugué anatomique | environ 11,5 cm |
+| Conjugué obstétrical | environ 10,5–11 cm, le plus petit du détroit supérieur |
+| Conjugué diagonal | environ 12,5 cm, mesuré au toucher vaginal |
+| Entre les épines ischiatiques | environ 10–10,5 cm, le plus étroit |
+* Conjugué obstétrical = conjugué diagonal moins environ 1,5–2 cm.
+# Les espaces
+L'**espace rétropubien (de Retzius)** se trouve derrière le pubis, en avant de la vessie. L'**espace sous-péritonéal** se trouve entre le péritoine pelvien et le plancher pelvien et contient vaisseaux, nerfs et le fascia viscéral.
+# Aorte, vaisseaux iliaques et veine cave
+L'aorte se divise à **L4** en artères iliaques communes, qui se divisent au niveau de l'articulation sacro-iliaque. La veine cave inférieure commence à **L5**, à droite de l'aorte.
+|! Branches de l'iliaque interne | Exemples |
+| Tronc postérieur | Iliolombale, sacrale latérale, glutéale supérieure |
+| Tronc antérieur, viscérales | Ombilicale, vésicales, utérine, vaginale, rectale moyenne |
+| Tronc antérieur, pariétales | Obturatrice, pudendale interne, glutéale inférieure |
+# Les nerfs autonomes
+|! Plexus | Reçoit | Va vers |
+| Cœliaque | Nerfs grands splanchniques, vague | Intestin antérieur, reins, surrénales |
+| Mésentérique supérieur | Nerfs petits splanchniques, vague | Intestin moyen |
+| Mésentérique inférieur | Nerfs splanchniques lombaires | Intestin postérieur |
+| Hypogastrique inférieur | Nerfs hypogastriques, S2–S4 | Organes pelviens |
+Une lésion du plexus hypogastrique inférieur en chirurgie pelvienne touche les fonctions vésicale et sexuelle.
+% Division de l'aorte | L4
+% Début de la veine cave | L5
+% Nerf pudendal | S2–S4
+% Diamètre bi-épineux | environ 10 cm
+? Quels muscles forment le diaphragme pelvien ? = L'élévateur de l'anus et le coccygien.
+? Quel est le repère d'un bloc du nerf pudendal ? = L'épine ischiatique.
+? Que contient le canal pudendal ? = Les vaisseaux pudendaux internes et le nerf pudendal.
+? Comment estimer le conjugué obstétrical ? = Conjugué diagonal moins environ 1,5–2 cm.
+? À quel niveau l'aorte se divise-t-elle ? = L4.
+? Quel plexus innerve les organes pelviens ? = Le plexus hypogastrique inférieur.
+! Quel muscle maintient l'angle anorectal ? = Le puborectal | Le coccygien | L'obturateur interne | Le piriforme = Il fait une boucle derrière la jonction.
+! Quel est le diamètre le plus étroit de la filière pelvienne ? = Le bi-épineux | Le conjugué diagonal | Le transverse du détroit supérieur | Le bi-ischiatique = Les épines ischiatiques marquent le détroit moyen.
+! L'espace de Retzius se trouve : = Entre pubis et vessie | Entre vessie et utérus | Entre rectum et sacrum | Autour du rein = On l'appelle aussi rétropubien.
+! L'artère pudendale interne est une branche : = De l'artère iliaque interne | De l'artère iliaque externe | De l'artère fémorale | De l'artère mésentérique inférieure = Elle suit le nerf pudendal.
+! Qu'est-ce qui est menacé dans une épisiotomie ou une déchirure médiane ? = Le centre tendineux du périnée | Le ligament inguinal | Le ligament rond | L'uretère = Il ancre les muscles du périnée.
+
+@ embryogut | Développement du tube digestif et des cavités du corps
+> Associer chaque partie de l'intestin primitif à ses dérivés, son artère et son anomalie typique.
+= Sujets d'examen I.1–12
+# Cavités du corps et diaphragme
+Le cœlome intraembryonnaire forme les cavités péricardique, pleurales et péritonéale. Les **canaux péricardo-péritonéaux** les relient jusqu'à ce que des membranes les ferment.
+**Diaphragme, quatre origines :** septum transversum (centre tendineux), membranes pleuropéritonéales, mésentère dorsal de l'œsophage (piliers) et muscle de la paroi. Si une membrane pleuropéritonéale ne se ferme pas, il en résulte une **hernie de Bochdalek**.
+# L'intestin primitif
+|! Partie | Dérivés dans l'abdomen | Artère |
+| Intestin antérieur | Bas œsophage, estomac, duodénum jusqu'à la papille, foie, vésicule biliaire, pancréas | Tronc cœliaque |
+| Intestin moyen | Reste du duodénum jusqu'aux deux tiers droits du côlon transverse | Mésentérique supérieure |
+| Intestin postérieur | Tiers gauche du côlon transverse jusqu'au canal anal supérieur | Mésentérique inférieure |
+La rate n'est **pas** du tube digestif : elle vient du mésoderme du mésogastre dorsal.
+# Estomac et bourse omentale
+L'estomac tourne de **90° dans le sens horaire** autour de son grand axe. Le côté gauche devient antérieur : le vague gauche se termine en avant. Le mésogastre dorsal bombe et forme la bourse omentale et le grand omentum.
+# L'intestin moyen
+1. L'anse grandit plus vite que l'abdomen.
+2. **Semaine 6** : hernie physiologique dans le cordon ombilical, avec une rotation de 90° antihoraire.
+3. **Semaine 10** : elle revient, avec encore 180°. Au total **270° antihoraire** autour de l'artère mésentérique supérieure.
+4. Le cæcum descend et certains mésos fusionnent avec la paroi postérieure.
+# Anomalies
+|! Anomalie | Cause |
+| Sténose du pylore | Muscle pylorique épais ; vomissements en jet sans bile |
+| Atrésie duodénale | Échec de la reperméabilisation de la lumière ; associée à la trisomie 21 |
+| Pancréas annulaire | Rotation anormale du bourgeon ventral |
+| Omphalocèle | Les anses ne reviennent pas ; recouvertes d'une membrane |
+| Laparoschisis (gastroschisis) | Défaut de paroi, habituellement à droite de l'ombilic ; pas de membrane |
+| Diverticule de Meckel | Reste du conduit vitellin |
+| Malrotation | Rotation incomplète ; risque de volvulus |
+| Maladie de Hirschsprung | Les cellules de la crête neurale n'atteignent pas le côlon distal |
+| Imperforation anale | Division défectueuse du cloaque |
+* Meckel, règle des 2 : 2 % des personnes, à 2 pieds (60 cm) de la valve iléocæcale, 2 pouces (5 cm) de long.
+# Foie, pancréas et veine porte
+Le bourgeon hépatique pousse de l'intestin antérieur dans le septum transversum. Le pancréas a un bourgeon **dorsal** et un bourgeon **ventral** ; le ventral donne le processus unciné et le bas de la tête, et la majeure partie du conduit principal près de la papille. La veine porte vient des **veines vitellines**.
+% Rotation de l'intestin moyen | 270° antihoraire
+% Rotation de l'estomac | 90° horaire
+% Hernie physiologique | semaines 6–10
+? Quelle artère irrigue chaque partie de l'intestin ? = Intestin antérieur : tronc cœliaque. Intestin moyen : mésentérique supérieure. Intestin postérieur : mésentérique inférieure.
+? De combien tourne l'intestin moyen, et dans quel sens ? = 270° dans le sens antihoraire autour de l'artère mésentérique supérieure.
+? En quoi omphalocèle et laparoschisis diffèrent-ils ? = L'omphalocèle a une membrane qui la recouvre, à l'ombilic. Le laparoschisis n'en a pas et se trouve à côté.
+? Qu'est-ce qu'un diverticule de Meckel ? = Un reste du conduit vitellin sur l'iléon.
+? Quel tissu forme la rate ? = Le mésoderme du mésogastre dorsal.
+? Quelles cellules manquent dans la maladie de Hirschsprung ? = Les cellules ganglionnaires entériques, issues de la crête neurale.
+! Quelle structure vient de l'intestin moyen ? = L'appendice | L'estomac | Le côlon sigmoïde | La vésicule biliaire = L'intestin moyen va jusqu'aux deux tiers droits du côlon transverse.
+! Le centre tendineux du diaphragme vient surtout : = Du septum transversum | Des membranes pleuropéritonéales | Du mésentère dorsal | De la crête neurale = Les membranes ferment les canaux en arrière.
+! Des vomissements en jet sans bile chez un nourrisson de quelques semaines évoquent : = Une sténose du pylore | Une atrésie duodénale sous la papille | Un diverticule de Meckel | Une imperforation anale = L'obstacle est au-dessus de l'arrivée de la bile.
+! Quelle veine donne naissance à la veine porte ? = Vitelline | Ombilicale | Cardinale | Azygos = La veine ombilicale gauche devient le ligament rond.
+! Le processus unciné du pancréas vient : = Du bourgeon ventral | Du bourgeon dorsal | Du bourgeon hépatique | De l'anse intestinale moyenne = Il tourne derrière le duodénum avec le cholédoque.
+
+@ embryouro | Développement des appareils urinaire et génital
+> Expliquer comment un même plan initial devient masculin ou féminin, et d'où viennent les anomalies.
+= Sujets d'examen I.22–26 et I.29–34
+# Trois reins
+Tous viennent du **mésoderme intermédiaire**.
+1. **Pronéphros** : semaine 4, disparaît.
+2. **Mésonéphros** : fonctionne brièvement ; son conduit (de Wolff) persiste chez l'homme.
+3. **Métanéphros** : le rein définitif, dès la semaine 5.
+|! Origine | Donne |
+| Bourgeon urétéral | Uretère, bassinet, calices, tubes collecteurs |
+| Blastème métanéphrogène | Néphron, de la capsule de Bowman au tubule distal |
+Le rein monte ensuite du pelvis à la région lombaire.
+# Le cloaque
+Le septum urorectal le divise en **sinus urogénital** en avant et **canal anorectal** en arrière. Le sinus forme l'essentiel de la vessie et l'urètre. L'allantoïde devient l'ouraque, puis le **ligament ombilical médian**.
+# Les gonades
+Les cellules germinales primordiales migrent de la paroi de la vésicule vitelline vers la crête génitale. Jusqu'à la semaine 6, la gonade est indifférenciée.
+- **SRY** sur le chromosome Y : testicule. Les cellules de Sertoli font l'hormone antimüllérienne, les cellules de Leydig la testostérone.
+- Sans SRY : ovaire.
+# Deux paires de conduits
+|! Conduit | Homme | Femme |
+| Mésonéphrique (de Wolff) | Épididyme, conduit déférent, vésicule séminale, conduit éjaculateur | Petits vestiges |
+| Paramésonéphrique (de Müller) | Petits vestiges | Trompes utérines, utérus, haut du vagin |
+* L'hormone antimüllérienne élimine le conduit de Müller. La testostérone maintient le conduit de Wolff.
+La **prostate** et le bas du vagin viennent du sinus urogénital.
+# La descente des gonades
+Le **gubernaculum** les guide. Le testicule passe le canal inguinal vers le 7ᵉ mois et atteint le scrotum vers la naissance, précédé par le **processus vaginal**. Chez la femme, le gubernaculum devient le ligament propre de l'ovaire et le ligament rond.
+# Anomalies
+|! Anomalie | Cause |
+| Agénésie rénale | Échec du bourgeon urétéral |
+| Rein en fer à cheval | Fusion des pôles inférieurs ; arrêté par l'artère mésentérique inférieure |
+| Rein pelvien | Absence de montée |
+| Uretère double | Division précoce du bourgeon urétéral |
+| Fistule de l'ouraque | L'allantoïde reste ouverte ; urine à l'ombilic |
+| Cryptorchidie | Le testicule ne descend pas |
+| Hernie indirecte, hydrocèle | Le processus vaginal reste ouvert |
+| Hypospadias | Les replis urétraux ne se ferment pas |
+| Utérus bicorne ou double | Les conduits de Müller ne fusionnent pas complètement |
+% Début du rein définitif | semaine 5
+% Gonade indifférenciée jusqu'à | environ la semaine 6
+% Testicule dans le canal inguinal | vers le 7ᵉ mois
+? Que forme le bourgeon urétéral ? = L'uretère, le bassinet, les calices et les tubes collecteurs.
+? Que forme le blastème métanéphrogène ? = Le néphron, de la capsule de Bowman au tubule distal.
+? Que forme le conduit de Müller ? = Les trompes utérines, l'utérus et le haut du vagin.
+? Que forme le conduit de Wolff chez l'homme ? = L'épididyme, le conduit déférent, la vésicule séminale et le conduit éjaculateur.
+? Qu'est-ce qui empêche un rein en fer à cheval de monter ? = L'artère mésentérique inférieure.
+? Que reste-t-il de l'ouraque ? = Le ligament ombilical médian.
+! Quelle hormone élimine les conduits de Müller ? = L'hormone antimüllérienne | La testostérone | Les œstrogènes | La progestérone = Les cellules de Sertoli la fabriquent.
+! Les tubes collecteurs viennent : = Du bourgeon urétéral | Du blastème métanéphrogène | Du cloaque | Du pronéphros = Les néphrons viennent du blastème et s'y raccordent.
+! Une fuite d'urine par l'ombilic évoque l'ouverture : = De l'ouraque | Du conduit vitellin | Du processus vaginal | De la veine ombilicale = Un conduit vitellin ouvert laisserait fuir du contenu intestinal.
+! La prostate se développe à partir : = Du sinus urogénital | Du conduit mésonéphrique | Du conduit paramésonéphrique | Du bourgeon urétéral = Elle bourgeonne à partir de l'épithélium urétral.
+! Un processus vaginal ouvert peut causer : = Une hernie inguinale indirecte | Une hernie inguinale directe | Un rein en fer à cheval | Un hypospadias = L'intestin peut suivre l'ancien tube péritonéal.
+
+@ uterus | L'utérus : moyens de fixité et croissance pendant la grossesse
+> Nommer tout ce qui tient l'utérus et estimer le mois de grossesse d'après sa hauteur.
+= Cours du 16 décembre
+# Forme et position
+Fundus, corps, isthme et col. L'utérus penche en avant sur la vessie (**antéversion**) et se plie en avant à l'isthme (**antéflexion**).
+Le col a une partie **supravaginale** et une partie **intravaginale**. Un **bouchon muqueux** ferme son canal pendant la grossesse.
+Le **péritoine** recouvre le corps, mais <i>pas</i> la face antérieure du col, qui touche directement la vessie. Le chirurgien peut les séparer à cet endroit.
+# Deux systèmes de soutien
+|! Suspension par le haut | Soutien par le bas |
+| Ligament large | Diaphragme pelvien : élévateur de l'anus et coccygien |
+| Ligament rond | Centre tendineux du périnée |
+|  | Vagin |
+|  | Ligaments cardinaux (de Mackenrodt) et sacro-génitaux |
+|  | Arc tendineux du fascia pelvien |
+|  | Vessie attachée au col |
+* Les ligaments larges et ronds ne font que guider la position. Les muscles et les ligaments cardinaux portent le poids. Quand ils cèdent après des accouchements, l'utérus descend : **prolapsus**.
+# Les vaisseaux
+- L'**artère utérine** donne des branches au corps, au col, au vagin et à la trompe, et s'anastomose avec l'artère ovarique. Elle s'élargit beaucoup pendant la grossesse.
+- Elle croise **au-dessus de l'uretère** près du col. C'est le point dangereux de l'hystérectomie.
+- **Veine ovarique droite** → veine cave inférieure. **Veine ovarique gauche** → veine rénale gauche.
+# La lymphe
+|! Voie | De | Vers |
+| Supérieure, avec les vaisseaux ovariques | Fundus, trompe, ovaire | Nœuds latéro-aortiques |
+| Latérale, avec les vaisseaux utérins | Corps, col | Nœuds iliaques |
+| Antérieure, avec le ligament rond | Près de la trompe | Nœuds inguinaux superficiels |
+# Hauteur du fundus pendant la grossesse
+|! Semaines | Niveau du fundus |
+| 8 | Encore dans le pelvis |
+| 12 | Bord supérieur de la symphyse |
+| 16 | À mi-chemin de l'ombilic |
+| 20 | À l'ombilic |
+| 24 | 2–3 travers de doigt au-dessus |
+| 28 | Environ 3 travers de doigt au-dessus |
+| 32 | À mi-chemin de l'appendice xiphoïde |
+| 36 | Près de l'appendice xiphoïde : le plus haut |
+| 40 | Plus bas de nouveau : la tête s'engage dans le pelvis |
+Entre 20 et 36 semaines, la hauteur en centimètres au-dessus de la symphyse est proche du nombre de semaines.
+% Fundus à la symphyse | 12 semaines
+% Fundus à l'ombilic | 20 semaines
+% Fundus le plus haut | 36 semaines
+$ Nom du ligament cardinal | écrit « Macernau ». | ligament de Mackenrodt.
+$ Fundus à 24 semaines | donne 2–3 travers de doigt au-dessus de l'ombilic, presque comme à 28 semaines. | beaucoup de livres donnent 1–2 travers de doigt à 24 semaines et 3 à 28.
+? À quelle semaine le fundus est-il à l'ombilic ? = Semaine 20.
+? À quelle semaine le fundus atteint-il le haut de la symphyse ? = Semaine 12.
+? Pourquoi le fundus est-il plus bas à 40 semaines qu'à 36 ? = La tête du bébé s'engage dans le pelvis.
+? Quelle partie de l'utérus n'a pas de péritoine en avant ? = Le col.
+? Dans quelle veine se jette la veine ovarique gauche ? = La veine rénale gauche.
+? Quel ligament s'appelle aussi ligament de Mackenrodt ? = Le ligament cardinal (cervical transverse).
+? Quels muscles soutiennent l'utérus par en dessous ? = L'élévateur de l'anus et le coccygien, le diaphragme pelvien.
+! Le fundus est palpé à l'ombilic. La grossesse est d'environ : = 20 semaines | 12 semaines | 28 semaines | 36 semaines = C'est un repère fixe utile.
+! Pendant une hystérectomie, quelle structure est lésée quand l'artère utérine est liée sans précaution ? = L'uretère | L'urètre | Le rectum | L'ovaire = L'artère croise au-dessus de lui, près du col.
+! Quelle structure porte l'essentiel du poids des organes pelviens ? = Le diaphragme pelvien | Le ligament rond | Le ligament large | Le ligament propre de l'ovaire = Les autres maintiennent surtout la position.
+! La face antérieure du col est en contact direct avec : = La vessie | Le rectum | L'intestin grêle | Le sacrum = Il n'y a pas de péritoine entre eux.
+! Un cancer de l'utérus près du ligament rond peut s'étendre : = Aux nœuds inguinaux superficiels | Aux nœuds axillaires | Aux nœuds poplités | Aux nœuds cœliaques = La lymphe suit le ligament à travers le canal inguinal.
+! Un fundus plus haut que prévu à 20 semaines peut signifier : = Des jumeaux ou une erreur de dates | Un résultat normal à 12 semaines | Une vessie vide | Un engagement précoce = Un excès de liquide en est une autre cause.
+
