@@ -1,6 +1,7 @@
 import { DRAWINGS, FIGS, LESSONS, SUBJECTS, WIDGETS } from './content/index.js';
 import { NOTES } from './notes.js';
 import { SYNC } from './sync.js';
+import { startAccounts } from './signin.js';
 import { LANG, FR, T, setLang } from './lang.js';
 
 (async () => {
@@ -92,8 +93,19 @@ import { LANG, FR, T, setLang } from './lang.js';
   theme(S.theme || document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
   $('#theme').onclick = () => { S.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; theme(S.theme); save(); };
 
+  // The account line at the bottom of the home page. acc: accounts (null when turned off); who: the signed-in student.
+  let acc = null, who = null;
   function syncNote() {
-    if ($('#sync')) $('#sync').textContent = synced === 'on' ? T('Your progress is saved to your account and follows you to your other devices.', 'Votre progression est enregistrée dans votre compte et vous suit sur vos autres appareils.') : synced === 'error' ? T('Your progress is saved on this device. Syncing is not working right now.', 'Votre progression est enregistrée sur cet appareil. La synchronisation ne fonctionne pas pour le moment.') : T('Your progress is saved on this device.', 'Votre progression est enregistrée sur cet appareil.');
+    const el = $('#sync'), here = T('Your progress is saved on this device.', 'Votre progression est enregistrée sur cet appareil.');
+    if (!el) return;
+    if (!acc) { el.textContent = here; return; }
+    if (!who) {
+      el.innerHTML = `${here} <button class="quiet" data-signin>${T('Sign in to keep it on all your devices', 'Connectez-vous pour la garder sur tous vos appareils')}</button>`;
+      el.querySelector('[data-signin]').onclick = acc.open;
+      return;
+    }
+    el.innerHTML = `${T('Signed in as', 'Connecté en tant que')} <b>${esc(who.email || who.name)}</b>. ${synced === 'on' ? T('Your progress is saved to your account and follows you to your other devices.', 'Votre progression est enregistrée dans votre compte et vous suit sur vos autres appareils.') : synced === 'error' ? T('Your progress is saved on this device. Syncing is not working right now.', 'Votre progression est enregistrée sur cet appareil. La synchronisation ne fonctionne pas pour le moment.') : T('Syncing…', 'Synchronisation…')} <button class="quiet" data-signout>${T('Sign out', 'Se déconnecter')}</button>`;
+    el.querySelector('[data-signout]').onclick = () => acc.signOut();
   }
 
   /* ---------- Navigation ---------- */
@@ -577,9 +589,10 @@ import { LANG, FR, T, setLang } from './lang.js';
   $('.skip').onclick = e => { e.preventDefault(); main.focus(); };
   route();
   loadNotes().then(() => { if (!notes.length) return; if (/^#notes/.test(location.hash) || SUB[here]?.notes || here === '' && !$('#search').value) route(); else nav(here); });
-  SYNC.connect({
+  startAccounts({
     get: () => S,
     put: p => { S = { ...p, theme: S.theme }; store(); if (here === '' && !$('#search').value) { const y = scrollY; home(); scrollTo(0, y); } nav(here); },
-    status: v => { synced = v; syncNote(); }
-  }).then(f => { changed = f; f(); });
+    status: v => { synced = v; syncNote(); },
+    onUser: u => { who = u; syncNote(); }
+  }).then(a => { if (!a) return; acc = a; changed = a.changed; syncNote(); });
 })();

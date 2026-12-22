@@ -36,7 +36,7 @@ export const SYNC = (() => {
     const clear = () => { if (timer) timers.clearTimeout(timer); timer = 0; };
     return {
       changed() { if (stopped) return; pending = true; arm(); },
-      flush() { clear(); run(); },
+      flush() { clear(); return run(); },
       stop() { stopped = true; pending = false; clear(); }
     };
   }

@@ -194,3 +194,9 @@ nav details.term>summary::before{content:"▸";display:inline-block;width:16px;c
 @media(max-width:860px){.pick.terms{display:flex}.pick.terms button{flex:1;padding:6px 4px;font-size:15px}.topicgroup>summary{display:grid;grid-template-columns:10px 1fr 18px;gap:2px 12px}.topicgroup .note{grid-area:2/2}.topicgroup>summary::after{grid-area:1/3}.topics{columns:1}}
 /* My notes */
 .own.reader{display:block;max-width:1100px}.own.reader .row{align-items:flex-end;flex-wrap:wrap;margin:12px 0}.own.reader label{margin:0}#nfile{display:block;margin-top:8px;max-width:100%}.reader .pick{flex:1 1 280px;max-width:560px;min-width:0}.reader .pick select{width:100%}.reader .npage{flex:0 0 130px}.reader #nframe{height:82vh;min-height:480px;margin-top:14px}.reader iframe{width:100%;height:100%;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+/* Sign-in box (src/signin.js) */
+#account{max-width:11em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#signin{position:fixed;width:min(400px,94vw);padding:22px 22px 14px}#signin form{display:block;max-width:none}#signin h2{margin:0 0 4px;padding-right:30px}
+#signin .close{position:absolute;top:8px;right:8px;min-height:36px;padding:4px 12px;font-size:22px;line-height:1}#signin .wide{width:100%;margin:6px 0 0}
+#signin .or{display:flex;align-items:center;gap:10px;color:var(--soft);margin:14px 0}#signin .or::before,#signin .or::after{content:"";flex:1;border-top:1px solid var(--line)}
+#signin .two{display:flex;gap:8px}#signin .two button{flex:1}#signin [role=alert]{min-height:1.3em;margin:0 0 10px;color:#d9534f}#signin [role=alert]:empty{min-height:0}#signin .quiet{margin-top:10px}#signin button:disabled{opacity:.5;cursor:default}

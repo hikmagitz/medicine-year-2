@@ -50,6 +50,8 @@ if (profileError) {
   ok(profileError({ year: 0, birth: '2006-05-01' }, today) === 'year' && profileError({ year: 7, birth: '2006-05-01' }, today) === 'year', 'profile: year must be 1 to 6');
   ok(profileError({ year: 2, birth: '' }, today) === 'birth' && profileError({ year: 2, birth: '2015-01-01' }, today) === 'birth' && profileError({ year: 2, birth: '1930-01-01' }, today) === 'birth' && profileError({ year: 2, birth: '2006-02-30' }, today) === 'birth', 'profile: date of birth must be a real date, age 15 to 80');
 }
+const page = fs.readFileSync(at('index.html'), 'utf8');
+ok(page.includes('id="account"') && page.includes('id="signin"'), 'index.html: sign-in button or dialog missing');
 const count = k => LESSONS.reduce((n, l) => n + l[k].length, 0);
 console.log(`${LESSONS.length} lessons, ${count('cards')} cards, ${count('quiz')} questions, ${count('checks')} checks, ${Object.keys(FIGS).length} pictures, ${bad} failures`);
 process.exitCode = bad ? 1 : 0;
