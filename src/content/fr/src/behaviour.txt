@@ -1,1 +1,430 @@
-// French lessons: behaviour. Format: see fr/build.py.
+@ bsnotions | Notions sur le comportement humain
+> Connaître les trois grandes théories du comportement et les trois processus psychologiques qui le façonnent.
+= Cours 1 : notions sur le comportement humain
+%% Noms et dates
+# Ce qu'est le comportement
+Le comportement est la face la plus visible de la personnalité : la plus facile à observer et la plus ouverte à l'interprétation.
+# Trois théories
+|! Théorie | Le comportement vient de | Noms clés |
+| **Psychanalytique** | Le conflit entre le **ça, le moi et le surmoi** (id, ego, superego). Le comportement normal suit le **principe de réalité** : le plan qui a le plus de chances de réussir. | Freud, 1920 |
+| **Apprentissage individuel** | Tout comportement a été appris un jour parce qu'il servait à quelque chose ; il dure tant que ses bénéfices durent. |  |
+| **Apprentissage social** | Façonné dès le plus jeune âge par des facteurs socioculturels. Chaque culture a un « comportement de base » et une **personnalité de base**. | Bandura, 1977 ; Kardiner et Linton, 1939 |
+L'apprentissage social aide à expliquer les troubles mentaux et à adapter la psychothérapie à la culture du patient.
+# Trois processus psychologiques
+|! Processus | Rôle |
+| **Cognitif** | Se représenter la réalité intérieurement et l'organiser, consciemment ou non. Fait intervenir l'hypothalamus, le thalamus, l'aire septale, l'amygdale, l'hippocampe, les noyaux gris centraux et les cortex frontal et temporal. S'appuie sur l'apprentissage, la mémoire et la **pensée**, qui permet l'abstraction et la conscience de soi. |
+| **Affectif** (émotions, sentiments) | « Énergise » le comportement : le déclenche et l'entretient. Fonctionne dans les deux sens : un comportement peut signaler une émotion (anxiété → agitation) ou la rechercher (boire pour le plaisir). L'affect colore la cognition et la motivation, d'où son rôle central. |
+| **Motivationnel-volitif** | Déclenche le comportement et le maintient dans le temps. Atteindre un but apporte une satisfaction, d'autant plus grande que le but est complexe et l'effort intense. |
+% Principe de réalité | Freud, 1920
+% Apprentissage social | Bandura, 1977
+% Personnalité de base | Kardiner et Linton, 1939
+? Citez les trois théories du comportement du cours. = Psychanalytique (ça, moi, surmoi), apprentissage individuel, apprentissage social.
+? Qu'est-ce que le principe de réalité ? = Suivre le plan d'action qui a le plus de chances de réussir dans les conditions données (Freud).
+? Qui a décrit l'apprentissage social ? = Bandura, 1977.
+? Les trois processus psychologiques du comportement ? = Cognitif, affectif, motivationnel-volitif.
+? Quel rôle jouent les processus affectifs ? = Ils énergisent le comportement : le déclenchent et l'entretiennent.
+? Quel processus rend possible la conscience de soi ? = La pensée, un processus cognitif.
+! « Tout comportement persiste parce qu'il apporte encore un bénéfice » relève de… = La théorie de l'apprentissage individuel | La psychanalyse | La théorie de l'apprentissage social | La génétique du comportement = La théorie de l'apprentissage explique la persistance par la persistance des bénéfices.
+! Quel processus déclenche et maintient surtout le comportement dans le temps ? = Motivationnel-volitif | Cognitif | Perceptif | Mnésique = L'affect énergise ; la motivation maintient le comportement vers un but.
+! L'idée d'une « personnalité de base » façonnée par la culture vient de… = Kardiner et Linton | Freud | Bandura | Pavlov = 1939, dans la perspective de l'apprentissage social.
+
+@ bsgenetics | Génétique du comportement
+> Utiliser la logique des études de jumeaux et d'adoption, et connaître les syndromes et risques génétiques qui façonnent le comportement et l'intelligence.
+= Cours 2 : éléments de génétique du comportement
+%% Chiffres
+# Méthodes
+La génétique du comportement étudie le lien entre hérédité et comportement. Deux « expériences naturelles » :
+- **Études de jumeaux** : les jumeaux monozygotes (MZ) partagent tous leurs gènes ; les dizygotes (DZ) en partagent 50 %, comme les autres frères et sœurs. Si les paires MZ se ressemblent davantage, les gènes comptent.
+- **Études d'adoption** : ressemblance avec les parents biologiques = gènes ; ressemblance avec les parents adoptifs = environnement.
+# Déficience intellectuelle
+Le QI moyen est de **100**, écart-type 15 : environ 95 % des gens ont entre 70 et 130.
+|! Niveau (DSM-IV TR) | QI |
+| Léger (85 % des cas) | 50–70 |
+| Moyen | 35–50 |
+| Grave | 20–35 |
+| Profond | moins de 20 |
+Plus de 100 maladies génétiques la comportent. Classique : la **phénylcétonurie** (récessive, gène de la phénylalanine hydroxylase sur le chromosome 12). Première cause génétique : la **trisomie 21** (syndrome de Down) ; deuxième : l'**X fragile**.
+# Syndromes chromosomiques
+|! Syndrome | Caryotype | Fréquence | Comportement et psychisme |
+| **Trisomie 21** (Down) | 47, +21 | 1 sur 600–700 naissances ; augmente avec l'âge maternel | QI moyen d'environ 55 ; démence (de type Alzheimer) fréquente après 40–45 ans |
+| **X fragile** | Site fragile Xq27, gène **FMR-1** ; première mutation dynamique connue | 1 homme sur 1250, 1 femme sur 2500 | 4–8 % des hommes avec déficience intellectuelle |
+| **Klinefelter** | 47, XXY | 2 garçons sur 1000 | Grand, répartition gynoïde des graisses, gynécomastie, petits testicules, stérile ; déficit intellectuel dans environ 25 % ; troubles du langage et de la lecture |
+| **Turner** | 45, X | 1 fille sur 2500 | Petite taille, cou palmé, stérile ; QI verbal proche de la normale, faibles capacités spatiales |
+| **Triple X** | 47, XXX | 1 femme sur 1000 | Physiquement normale mais cognition la plus faible ; orthophonie nécessaire |
+| **XYY** | 47, XYY | 1 homme sur 1000 ; 4–5 fois plus fréquent en prison | Grand ; impulsif ; surtout de petits délits (vols). Le lien avec la violence n'est **pas confirmé** et pourrait refléter un QI plus bas. |
+# Empreinte génomique : chromosome 15q11–13
+La même région agit différemment selon le parent dont elle vient (méthylation) : c'est l'empreinte génomique (genomic imprinting).
+|!  | Angelman | Prader–Willi |
+| Copie perdue | **Maternelle** | **Paternelle** |
+| Fréquence | 1 sur 25 000 | 1 sur 15 000 |
+| Signes | Déficience intellectuelle, langage pauvre, convulsions, ataxie ; joyeux, rit sans raison, hyperactif | Hypotonie néonatale, **hyperphagie et obésité**, petites mains et petits pieds, hypogonadisme, crises de colère |
+| Disomie uniparentale | Paternelle (environ 2 %) | Maternelle (environ 30 %) |
+* Moyen mnémotechnique : **P**rader–Willi = copie **P**aternelle manquante.
+# Intelligence : gènes et environnement
+- Corrélation du QI : jumeaux MZ élevés ensemble jusqu'à **0,90**, séparés jusqu'à 0,80 ; frères et sœurs moins de 0,50.
+- Part génétique d'environ **35 % dans l'enfance, 75 % à l'âge adulte** : les adultes choisissent leur environnement, ce qui laisse les gènes s'exprimer.
+- Les enfants adoptés ressemblent de plus en plus à leurs parents biologiques avec l'âge.
+- **Effet Flynn** : les scores de QI augmentent d'environ 3 points par décennie, grâce aux meilleures conditions de vie et à l'éducation.
+- Rang de naissance : l'aîné un peu plus haut (théorie de la confluence : plus de stimulation parentale).
+- **Intelligence émotionnelle** : connaître et gérer ses émotions, se motiver, lire les émotions des autres, gérer les relations. Environ 40 % génétique, 60 % environnement : elle peut donc s'entraîner.
+# Troubles mentaux : risque familial
+|! Apparenté | Schizophrénie | Trouble bipolaire |
+| Population générale | 1 % | 1 % |
+| Apparenté du premier degré | 10 % | 20 % |
+| Les deux parents atteints | 40 % | 60 % |
+| Jumeau monozygote | 50 % | 75 % |
+- **Schizophrénie** : modèle diathèse–stress ; le risque suit le parent biologique, pas le parent adoptif. Les familles à **émotion exprimée** élevée (expressed emotion) déclenchent des rechutes.
+- **Dépression** : un parent atteint de dépression majeure donne un risque de 10–13 % ; jumeau MZ 50 %.
+- **Alcoolisme** : 4 fois plus fréquent chez les enfants biologiques d'alcooliques ; concordance MZ deux fois celle des DZ.
+- **Dyslexie** : concordance MZ 66 %, DZ 40 %.
+- **Maladie d'Alzheimer** : concordance chez les jumeaux d'environ 60 % MZ, 30 % DZ. Formes familiales précoces : chromosomes 21 (précurseur de l'amyloïde), 14 (préséniline 1) et 1 (préséniline 2). Forme tardive : l'**ApoE4** sur le chromosome 19 augmente le risque (40 % des patients la portent contre 15 % des témoins) ; l'ApoE2 protège.
+- **Personnalité antisociale** : environ 1 % des femmes et 4 % des hommes. Les études d'adoption montrent une influence génétique sur la délinquance **contre les biens** plus que sur la délinquance violente, avec une interaction gènes–environnement.
+% QI moyen (écart-type) | 100 (15)
+% Trisomie 21 | 1 sur 600–700
+% X fragile (hommes) | 1 sur 1250
+% Klinefelter | 2 garçons sur 1000
+% Turner | 1 sur 2500
+% Part génétique du QI | 35 % enfant → 75 % adulte
+% Effet Flynn | +3 points de QI par décennie
+$ Espérance de vie dans la trisomie 21 | donne une moyenne d'environ 16 ans. | elle est aujourd'hui d'environ **60 ans** dans les pays à revenu élevé, grâce à la chirurgie cardiaque et à de meilleurs soins.
+$ Classification de la déficience intellectuelle | utilise le DSM-IV TR et le terme « retard mental ». | le DSM-5 (2013) parle de **déficience intellectuelle** (intellectual disability) et gradue la sévérité selon le **fonctionnement adaptatif**, pas seulement le QI.
+? Que comparent les études de jumeaux ? = À quel point se ressemblent les jumeaux monozygotes (100 % de gènes partagés) et dizygotes (50 %).
+? Fourchettes de QI des déficiences légère, moyenne, grave et profonde ? = 50–70, 35–50, 20–35, moins de 20.
+? Première et deuxième causes génétiques de déficience intellectuelle ? = La trisomie 21, puis l'X fragile.
+? Gène et site dans l'X fragile ? = FMR-1 en Xq27.
+? Caryotype du syndrome de Klinefelter ? = 47, XXY.
+? Angelman ou Prader–Willi : quelle copie parentale manque ? = Angelman : maternelle. Prader–Willi : paternelle.
+? Qu'est-ce que l'empreinte génomique ? = Des gènes exprimés différemment selon le parent d'origine, par méthylation.
+? Part génétique du QI dans l'enfance et à l'âge adulte ? = Environ 35 % et 75 %.
+? Qu'est-ce que l'effet Flynn ? = L'augmentation des scores de QI d'environ 3 points par décennie, due à l'environnement.
+? Risque de schizophrénie pour le jumeau monozygote d'un patient ? = Environ 50 %.
+? Quel allèle augmente le risque de maladie d'Alzheimer tardive ? = L'ApoE4 sur le chromosome 19.
+! Un enfant hypotonique à la naissance, puis hyperphage et obèse, a perdu la copie 15q11–13 venant… = Du père (Prader–Willi) | De la mère (Angelman) | De l'un ou l'autre parent | D'aucun : c'est une trisomie = Prader–Willi = délétion paternelle.
+! En grandissant, le QI des enfants adoptés ressemble de plus en plus à celui… = De leurs parents biologiques | De leurs parents adoptifs | De leurs frères et sœurs adoptifs | De la moyenne de la population = Les gènes s'expriment davantage quand on façonne son propre environnement.
+! Un homme est grand, a une gynécomastie, de petits testicules et est stérile. Caryotype ? = 47, XXY | 47, XYY | 45, X | 47, XXX = Syndrome de Klinefelter.
+! Si les deux parents sont atteints, le risque de trouble bipolaire de l'enfant est d'environ… = 60 % | 20 % | 10 % | 1 % = Schizophrénie avec les deux parents atteints : environ 40 %.
+! Le caryotype XYY et la violence : le cours conclut que… = Le lien n'est pas confirmé | XYY cause la délinquance violente | XYY protège de la délinquance | Les hommes XYY sont plus intelligents = Les délits sont surtout mineurs ; un QI plus bas pourrait expliquer le lien.
+! L'intelligence émotionnelle est à peu près… = 40 % génétique, 60 % environnement | 90 % génétique | 75 % génétique | Entièrement génétique = Elle peut donc s'apprendre et s'entraîner.
+
+@ bsbrain | Le cerveau derrière l'alimentation, la sexualité et l'émotion
+> Localiser les centres de la faim, de la satiété, du comportement sexuel et de l'émotion, et suivre un comportement de la pulsion au mouvement.
+= Cours 3 : éléments de neuroanatomie et de neurophysiologie du comportement
+%% Noms et valeurs
+# Quelles structures déclenchent le comportement
+Le comportement peut naître dans des structures de l'**émotion** (système limbique, paléocortex), de l'**intégration végétative** (hypothalamus) ou de la **volonté** (lobe frontal). Les comportements simples utilisent surtout des structures sous-corticales ; les complexes y ajoutent le cortex associatif. L'IRMf et la TEP (PET) montrent cette activité en direct.
+Les neurotransmetteurs en excès ou en défaut modifient le comportement : dopamine et addiction, noradrénaline et agitation.
+# L'alimentation
+|! Centre | Siège | Stimulé | Détruit |
+| **Faim** | Hypothalamus **latéral** ; des neurones glucosensibles déchargent quand le glucose passe sous 80–90 mg/dl | Faim intense, obésité | Anorexie, cachexie, mort |
+| **Satiété** | Noyau **ventromédian** ; décharge quand les réserves augmentent | Arrête l'alimentation | Hyperphagie, obésité |
+* Lésion latérale = maigreur ; lésion ventromédiane = obésité.
+Trajet de l'acte : hypothalamus avec le système limbique (l'amygdale donne sa valeur émotionnelle à un aliment, l'hippocampe se souvient de son goût) → plan finalisé par les cortex cingulaire, orbitofrontal et insulaire → plan moteur par le néocortex → ajusté par le **cervelet** et les **noyaux gris centraux** → motoneurones de la moelle. Le retour d'information passe par le thalamus. La déglutition et la digestion sont des réflexes qui se bouclent dans le tronc cérébral et l'hypothalamus.
+# Le comportement sexuel
+- Commence quand les organes génitaux sont matures et que les hormones sexuelles atteignent un niveau suffisant.
+- La motivation vient du système limbique ; le **système de récompense** siège dans la partie septale du faisceau médian du télencéphale.
+- Vue : aires visuelles secondaires 18 et 19 ; odorat : aires olfactives limbiques ; toucher : faisceau spinothalamique vers le cortex somesthésique ; parole : aire de **Wernicke**.
+- Des faisceaux d'association relient les lobes : longitudinal supérieur (frontal–occipital), longitudinal inférieur (occipital–temporal), unciné (frontal–temporal).
+- Une atteinte du **lobe temporal** chez le singe donne un comportement sexuel anormal (**Klüver–Bucy**, 1937). L'**amygdale** le module.
+- L'arc réflexe se boucle dans la moelle **sacrée**. Le succès ou l'échec influence positivement l'acte suivant.
+# L'émotion
+Les émotions produisent trois types de comportement (Pribram et Melges, 1969) : **sthénique** (plaisir, joie : rechercher et garder le stimulus), **asthénique** (tristesse, peur, colère : fuir ou supprimer le stimulus), et **indifférent**.
+Le **circuit de Papez** (1937), pour l'émotion et la mémoire : hippocampe → fornix → corps mamillaires → faisceau mamillothalamique (de Vicq d'Azyr) → noyaux antérieurs du thalamus → gyrus cingulaire → retour à l'hippocampe.
+L'**amygdale** est au centre de la peur, de l'apprentissage et de la mémoire émotionnels, des interactions sociales et de l'adaptation. Le lobe frontal interprète les émotions et les intègre aux décisions et à la personnalité.
+# Anxiété et dépression
+Elles se situent entre les émotions simples et les traits de personnalité. Causes : stress aigu (choc, traumatisme), stress chronique (épuisement professionnel, burnout, chez les médecins), ou causes **organiques** : épilepsie temporale, intoxication, sevrage médicamenteux, hypothyroïdie, hypoparathyroïdie. L'anxiété s'accompagne souvent de symptômes corporels : douleur thoracique, serrement de la gorge ou de la poitrine, crampes digestives.
+% Glycémie qui déclenche la faim | moins de 80–90 mg/dl
+% Circuit de Papez | 1937
+% Klüver–Bucy | 1937
+% L'arc réflexe sexuel se boucle dans | la moelle sacrée
+? Où se trouve le centre de la faim et que cause sa destruction ? = Hypothalamus latéral ; anorexie et cachexie.
+? Où se trouve le centre de la satiété et que cause sa destruction ? = Noyau ventromédian de l'hypothalamus ; hyperphagie et obésité.
+? Décrivez le circuit de Papez. = Hippocampe, fornix, corps mamillaires, faisceau mamillothalamique, noyaux antérieurs du thalamus, gyrus cingulaire.
+? Quelle structure est au centre de la peur ? = L'amygdale.
+? Où se boucle l'arc réflexe du rapport sexuel ? = Dans la moelle épinière sacrée.
+? Comportement sthénique ou asthénique ? = Sthénique : émotions agréables, on recherche le stimulus. Asthénique : émotions désagréables, on l'évite ou on le supprime.
+? Citez deux causes organiques d'anxiété. = Épilepsie temporale, intoxication, sevrage, hypothyroïdie, hypoparathyroïdie.
+! Une lésion de l'hypothalamus ventromédian cause… = Hyperphagie et obésité | Anorexie | Insomnie | Seulement une hypersexualité = C'est le centre de la satiété.
+! Lequel ne fait PAS partie du circuit de Papez ? = Le cervelet | Le fornix | Les corps mamillaires | Le gyrus cingulaire = Le cervelet ajuste le mouvement.
+! Le comportement sexuel anormal après lésions temporales bilatérales chez le singe a été décrit par… = Klüver et Bucy | Papez | Pribram | Wernicke = 1937.
+! Quelle structure ajuste le plan moteur à la posture et aux obstacles ? = Le cervelet | L'hypothalamus | L'amygdale | L'hippocampe = Par les fibres cortico-ponto-cérébelleuses.
+
+@ bschem | Neurotransmetteurs et comportement
+> Relier chaque neurotransmetteur aux comportements, troubles et effets des médicaments qu'il explique.
+= Cours 4 : bases neurochimiques du comportement
+%% Faits clés
+# Trois classes
+- **Amines biogènes** : catécholamines (adrénaline, noradrénaline, dopamine), sérotonine, acétylcholine, histamine
+- **Acides aminés** : GABA et glycine (inhibent), glutamate (excite)
+- **Peptides** : endorphines, enképhalines ; fabriqués dans le corps cellulaire, pas dans la terminaison
+Après leur libération, les transmetteurs sont éliminés passivement (diffusion) ou activement : **recapture** par le neurone présynaptique, ou dégradation par la **monoamine oxydase** ou l'**acétylcholinestérase**. Les variations du nombre et de l'affinité des récepteurs = **plasticité neuronale**.
+# Modifications dans les troubles
+|! Trouble | Modification | Où |
+| **Dépression** | ↓ noradrénaline, sérotonine, dopamine | Cortex préfrontal gauche, système limbique |
+| **Manie** | ↑ dopamine, ↓ GABA | Préfrontal droit, limbique |
+| **Psychose** | ↑ dopamine et sérotonine ; glutamate variable | Les deux cortex préfrontaux, limbique |
+| **Anxiété** | ↓ GABA et sérotonine, ↑ noradrénaline | Locus coeruleus, préfrontal, gyrus parahippocampique droit |
+| **Démence** | ↓ acétylcholine, ↑ glutamate | Hippocampe, noyau basal de Meynert |
+# Acétylcholine et histamine
+- L'acétylcholine est indispensable à la **cognition** ; sa perte sous-tend la maladie d'Alzheimer (elle est aussi liée à la trisomie 21, aux troubles du mouvement et du sommeil).
+- Les récepteurs **muscariniques** comptent davantage pour le comportement. Bloqués par les antipsychotiques et les tricycliques : bouche sèche, constipation, vision floue, rétention urinaire, hypotension orthostatique.
+- Les antidépresseurs tricycliques agissent après 2–3 semaines avec beaucoup d'effets indésirables : ils sont donc aujourd'hui en deuxième intention après les **ISRS** (SSRI).
+- Le blocage des récepteurs de l'**histamine** : sédation, appétit et prise de poids.
+# La dopamine : trois voies
+|! Voie | Trajet | Trop peu | Trop / bloquée |
+| **Nigrostriée** | Substance noire → noyau caudé et putamen | Maladie de **Parkinson** (améliorée par la lévodopa) | Son blocage par les antipsychotiques donne un syndrome parkinsonien |
+| **Mésolimbique** | Noyau accumbens, amygdale, hippocampe, cingulaire | Symptômes négatifs de la schizophrénie (selon le cours) | Hyperactive : **symptômes positifs** (hallucinations, délire) ; sous-tend aussi l'**addiction** |
+| **Tubéro-infundibulaire** | Hypothalamus → hypophyse ; la dopamine inhibe la prolactine |  | Le blocage D2 augmente la **prolactine** : galactorrhée, aménorrhée, gynécomastie, troubles sexuels |
+# Noradrénaline et sérotonine
+- **Noradrénaline** (fabriquée à partir de la dopamine par la β-hydroxylase) : combat ou fuite, humeur (↑ manie, ↓ dépression), anxiété, éveil.
+- **Sérotonine** : inhibe le cortex, excite le système limbique. Sérotonine basse : dépression, mauvais contrôle des impulsions, violence, alcoolisme, douleur chronique, troubles du sommeil et anxieux (anxiété généralisée, TOC).
+- Les **ISRS** sont en première intention dans la dépression : meilleurs humeur et sommeil, mais orgasme retardé.
+- Sommeil : la sérotonine induit le sommeil lent ; l'acétylcholine, la dopamine et la noradrénaline induisent le sommeil paradoxal (REM).
+# Acides aminés et peptides
+- **GABA** : principal transmetteur inhibiteur. Benzodiazépines et barbituriques augmentent son affinité, le chlore entre, le neurone s'hyperpolarise : moins d'anxiété. Le GABA est 3 fois plus élevé pendant le sommeil qu'à l'éveil.
+- **Glutamate** : principal transmetteur excitateur ; épilepsie, mémoire, neurodégénérescence, schizophrénie (les bloqueurs **NMDA** provoquent une psychose). En excès, il laisse le calcium envahir les neurones et les tuer ; la **mémantine** bloque les récepteurs NMDA dans la maladie d'Alzheimer.
+- **Glycine** : inhibitrice ; régule le glutamate.
+- **Opioïdes endogènes** : diminuent la douleur et l'anxiété, régulent l'humeur, jouent un rôle dans l'addiction. L'**effet placebo** utilise les opioïdes et la dopamine ; la naloxone le bloque.
+% Délai des tricycliques | 2–3 semaines
+% Antidépresseur de première intention | ISRS
+% GABA pendant le sommeil | 3 fois le niveau d'éveil
+$ Symptômes négatifs de la schizophrénie | les relie à une voie mésolimbique hypoactive. | la plupart des manuels relient les symptômes négatifs et cognitifs à une voie **mésocorticale** hypoactive (vers le cortex préfrontal) ; la voie mésolimbique est hyperactive dans les symptômes positifs.
+? Trois classes de neurotransmetteurs ? = Amines biogènes, acides aminés, peptides.
+? Modifications des neurotransmetteurs dans la dépression ? = Noradrénaline, sérotonine et dopamine basses.
+? Modifications des neurotransmetteurs dans la démence ? = Acétylcholine basse, glutamate élevé.
+? Quelle voie dopaminergique est atteinte dans la maladie de Parkinson ? = La voie nigrostriée.
+? Pourquoi les antipsychotiques causent-ils une galactorrhée ? = Ils bloquent les récepteurs D2 de la voie tubéro-infundibulaire, donc la prolactine monte.
+? Comment les benzodiazépines diminuent-elles l'anxiété ? = Elles augmentent l'affinité du récepteur GABA, le chlore entre et les neurones s'hyperpolarisent.
+? Comment agit la mémantine ? = Elle bloque les récepteurs glutamatergiques NMDA et empêche la surcharge calcique.
+? Qu'est-ce qui bloque l'effet placebo ? = La naloxone, un antagoniste des récepteurs opioïdes.
+? Effets indésirables du blocage muscarinique ? = Bouche sèche, constipation, vision floue, rétention urinaire, hypotension orthostatique, sédation.
+! Un patient sous antipsychotique développe un tremblement et une rigidité. Quelle voie est bloquée ? = Nigrostriée | Mésolimbique | Tubéro-infundibulaire | Mésocorticale = Le syndrome parkinsonien vient du blocage D2 nigrostrié.
+! Les hallucinations et le délire sont liés à… = Une hyperactivité dopaminergique mésolimbique | Une sérotonine basse | Un GABA élevé | Une acétylcholine basse = Symptômes positifs de la schizophrénie.
+! Le principal neurotransmetteur excitateur du SNC est… = Le glutamate | Le GABA | La glycine | La sérotonine = Le GABA est le principal inhibiteur.
+! La prise de poids et la sédation sous antipsychotiques viennent surtout du blocage… = Des récepteurs de l'histamine | Des récepteurs dopaminergiques D2 | Des récepteurs NMDA | Des récepteurs opioïdes = Le blocage histaminique augmente aussi l'appétit.
+! Quelle modification est typique de l'anxiété ? = GABA et sérotonine bas, noradrénaline élevée | Dopamine élevée, GABA bas | Acétylcholine basse, glutamate élevé | Sérotonine élevée = Surtout dans le locus coeruleus et le cortex préfrontal.
+
+@ bsendo | Hormones et comportement
+> Reconnaître le tableau psychiatrique de chaque trouble endocrinien.
+= Cours 5 : facteurs psycho-neuro-endocriniens qui modèlent le comportement
+%% Chiffres
+# La psychoneuroendocrinologie
+Elle étudie les liens entre les systèmes nerveux et endocrinien, avec l'**hypothalamus** comme unité clé. Les signaux nerveux sont rapides et « numériques » ; les hormones sont plus lentes, « analogiques », et maintiennent les effets stables dans le temps.
+# Les surrénales
+- **Médullosurrénale** : adrénaline et noradrénaline dans le stress aigu, combat ou fuite.
+- **Corticosurrénale** : l'axe CRH–ACTH–cortisol s'élève dans le stress physique et psychologique ; ses troubles mènent avant tout à la **dépression**.
+- **Hypercorticisme** (Cushing) : dépression dans 2/3 des cas ; manie dans les formes induites par les corticoïdes ; altération de l'odorat et du goût. Une psychose sous corticoïdes peut obliger à les arrêter.
+- **Hypocorticisme** : asthénie ; dans les formes sévères, confusion et psychose organique.
+# Les hormones sexuelles
+- **Excès de testostérone** : euphorie, énergie, excitation sexuelle, irritabilité, hostilité, colère. **Déficit** : dépression, anxiété, faiblesse, insomnie, impuissance, baisse de la libido (pas toujours proportionnelles au taux).
+- La **progestérone** se lie aux récepteurs GABA sur un site distinct. Son effet le plus visible est l'anxiété, même si certains métabolites (prégnénolone, alloprégnanolone) calment et font dormir. Un déséquilibre œstrogènes–progestérone donne des symptômes anxio-dépressifs.
+# La thyroïde
+|! Hyperthyroïdie | Hypothyroïdie |
+| Dysphorie, labilité émotionnelle, insomnie avec cauchemars ; troubles de la concentration (souvent le premier signe) ; agitation ; **attaques de panique** nocturnes avec palpitations ; rarement psychose ou manie | Pensée ralentie, troubles de l'attention et de la mémoire, maladresse ; **dépression** résistante aux antidépresseurs ; chez l'enfant, lésions cérébrales irréversibles (crétinisme) |
+| La **thyrotoxicose apathique** du sujet âgé imite une dépression : apathie, léthargie, amaigrissement, sans tachycardie ni sueurs | 95 % primaire, surtout **Hashimoto** ; aussi carence en iode, lithium, interféron, chirurgie, iode radioactif. Souvent après 50 ans, confondue avec le vieillissement, la ménopause ou une dépression ; la thyroïdite du post-partum imite une dépression du post-partum |
+Environ **10 %** des patients déprimés ont une hypothyroïdie infraclinique. Une TSH élevée prédit une dépression récidivante, plus longue, résistante au traitement, et des antécédents de tentatives de suicide.
+# Autres hormones
+- **Prolactine** : reproduction et soins au nourrisson. Augmentée par les antipsychotiques (blocage dopaminergique) : galactorrhée, aménorrhée, gynécomastie, plus tard ostéoporose.
+- **Mélatonine** (épiphyse) : rythme circadien. Des taux bas expliquent les troubles du sommeil dans l'anxiété et la dysthymie ; les **chronobiotiques** recalent l'horloge et améliorent l'humeur.
+- **Parathyroïdes** : l'hyperparathyroïdie donne une dépression ou une psychose organique selon la calcémie ; l'hypoparathyroïdie aiguë donne une tétanie avec panique ; les formes chroniques, dans un tiers des cas, un déclin mental et des convulsions par calcifications cérébrales.
+- Excès d'**insuline** : le cerveau ne stocke pas de glycogène, donc l'hypoglycémie entraîne labilité émotionnelle, comportements étranges voire suicide, confusion, somnolence, anxiété, coma.
+% Dépression dans le Cushing | 2 patients sur 3
+% Hypothyroïdie primaire | 95 % des cas
+% Patients déprimés avec hypothyroïdie infraclinique | environ 10 %
+? Quel trouble psychiatrique suit le plus souvent un dérèglement de l'axe du stress (axe HHS) ? = La dépression.
+? Tableau psychiatrique de l'hypercorticisme ? = Dépression dans deux tiers des cas ; manie sous corticothérapie.
+? Qu'est-ce que la thyrotoxicose apathique ? = Une hyperthyroïdie du sujet âgé qui imite une dépression, sans tachycardie ni sueurs.
+? Signe psychique précoce de l'hyperthyroïdie ? = Les troubles de la concentration.
+? Cause la plus fréquente d'hypothyroïdie primaire ? = La thyroïdite de Hashimoto (auto-immune).
+? Quels médicaments peuvent causer une hypothyroïdie ? = Le lithium et l'interféron.
+? Pourquoi les antipsychotiques augmentent-ils la prolactine ? = Ils bloquent la dopamine, qui inhibe normalement la prolactine.
+? Signe psychiatrique de l'hypoparathyroïdie aiguë ? = Une tétanie avec panique et anxiété.
+! Un patient de 80 ans apathique, amaigri, sans tachycardie. Pensez à… = Une thyrotoxicose apathique | Une maladie de Basedow classique | Un hypocorticisme | Une hyperprolactinémie = Elle imite une dépression chez le sujet âgé.
+! Des attaques de panique nocturnes avec palpitations évoquent… = Une hyperthyroïdie | Une hypothyroïdie | Une hypoparathyroïdie | Une testostérone basse = Les paniques nocturnes récidivantes sont typiques.
+! Une dépression résistante aux antidépresseurs : quel examen vaut la peine ? = La TSH | La prolactine | La testostérone | La mélatonine = Une TSH élevée prédit une mauvaise réponse aux antidépresseurs.
+! Les chronobiotiques améliorent l'humeur en… = Recalant l'horloge biologique | Bloquant la dopamine | Augmentant le cortisol | Baissant la calcémie = Ils agissent sur la mélatonine et le rythme circadien.
+
+@ bsstress | Le stress psychosocial
+> Expliquer les théories du stress, ses effets sur l'organisme, les personnalités de type A, C et D et les façons d'y faire face.
+= Cours 6 : stress psychosocial ; diapositives sur le lien corps–esprit
+%% Scores et chiffres
+# Stress et stresseurs
+**Selye** : le stress est la **réaction**, en grande partie non spécifique, de l'organisme ; la cause est le **stresseur** (stressor). Les stresseurs peuvent être physiques (traumatisme, chaleur, bruit), chimiques, biologiques (infection, maladie prurigineuse) ou psychiques (paroles, émotions fortes).
+* « Ce n'est pas ce qui vous arrive qui compte, mais la façon dont vous y réagissez. » (Selye)
+# Trois théories
+|! Théorie | Idée |
+| **Adaptation** : syndrome général d'adaptation (Selye) | Réponses physiologiques, psychologiques et culturelles. Organisme : l'axe hypothalamo-hypophyso-surrénalien augmente l'adrénaline, la noradrénaline, l'ACTH, le cortisol, l'insuline, la β-endorphine, la dopamine ; les leucocytes augmentent tandis que les lymphocytes et les éosinophiles baissent. |
+| **Cognitive** (Lazarus et Folkman, 1984) | La réponse dépend de la façon dont la personne évalue l'événement, qui varie selon les gens et au cours de la vie. |
+| **Événements de vie** (Holmes et Rahe, 1967) | Les événements heureux et malheureux stressent tous deux. Scores : décès du conjoint 100, divorce 75, prison 65, blessure 50, réconciliation 50, changement d'emploi 45, Noël 15. Sur un an : 0–150 pas de problème majeur, 201–300 crise modérée, plus de 300 crise majeure, prédictive de maladie. |
+**Phases psychologiques de l'anxiété** : 1. légère (attention et apprentissage plus vifs ; soulagée en mangeant, en fumant, en riant, en pleurant) ; 2. modérée (mécanismes de défense : sublimation, compensation, rationalisation) ; 3. sévère (fixation sur un détail menaçant, illusions et hallucinations possibles, maladie chronique).
+# Eustress et détresse
+|! Eustress | Détresse (distress) |
+| Agréable, stimulant (musique, retrouvailles, amour, match). Catécholamines et cortisol modérés, plus d'endorphines. Un eustress fréquent **renforce l'immunité** et la longévité. | Un déséquilibre entre exigences et ressources. Catécholamines et cortisol élevés ; durable ; diminue la résistance aux infections et au cancer, favorise les maladies cardiovasculaires. |
+Situations stressantes (Sells) : menace, frustration, conflit, surprise sans préparation, enjeux très élevés, sentiments négatifs persistants, **surcharge** et **sous-charge** (monotonie, privation sensorielle).
+# Ce que le stress fait à l'organisme
+- **Hormones** : la réponse du cortisol s'efface en premier quand le stresseur n'est plus nouveau ; les catécholamines persistent. La vigilance et l'anxiété augmentent les catécholamines ; la nouveauté augmente le cortisol. Les hormones sexuelles baissent (aménorrhée de stress, impuissance psychogène) ; les hormones thyroïdiennes chutent lors d'un choc émotionnel.
+- **Cerveau** : hippocampe plus petit, neurones préfrontaux atrophiés, moins de glie dans l'amygdale et le gyrus denté, moins de neurogenèse.
+- **Immunité** : l'immunité cellulaire et les **cellules NK** sont déprimées ; plus d'infections virales, de récidives de zona ; cancer du sein plus fréquent après un veuvage.
+- **Organes** : crises réversibles (poussée hypertensive) ou événements irréversibles (infarctus, AVC) ; **maladies psychosomatiques** : maladie coronarienne, hypertension, asthme, ulcère gastroduodénal, côlon irritable, rectocolite hémorragique, polyarthrite rhumatoïde.
+# Types de personnalité
+|! Type | Traits | Risque pour la santé |
+| **A** (Rosenman et Friedman, 1964) | Agressif, impatient, pressé, compétitif, hostile, avide de reconnaissance | **Maladie coronarienne** (×2), hypertension (+84 %) ; mauvaise observance, consultation tardive |
+| **C** (« répressif », 1985) | Réprime ses émotions, surtout la colère ; calme, trop patient, docile, évite les conflits, vit pour les autres | **Cancer** (sein) par baisse de l'activité NK ; maladies auto-immunes |
+| **D** (« en détresse », distressed) | Affectivité négative (anxiété, irritabilité, dépression) + **inhibition sociale** | Mauvaise adaptation à la maladie, douleur chronique, pronostic cardiovasculaire plus sombre |
+# Faire face (coping)
+**Coping** (Lazarus et Folkman) : l'effort cognitif et comportemental pour réduire, maîtriser ou tolérer des exigences qui dépassent nos ressources.
+- **Lieu de contrôle** (locus of control, Rotter, 1966) : **interne** = ma réussite ou mon échec dépend de moi ; **externe** = du destin ou des autres. Tend à passer de l'interne à l'externe avec l'âge ; varie selon les cultures.
+- **Auto-efficacité** (self-efficacy) : la croyance en sa capacité à réussir. Élevée = centrée sur le problème, meilleure immunité ; basse = anxiété, dépression.
+- **Endurance psychologique** (hardiness) : contrôle interne + engagement + changement vu comme un défi.
+**Habitudes antistress** : hiérarchiser ses objectifs, planifier son temps, un moment calme chaque jour, quelque chose pour le plaisir, équilibre travail–loisirs, assez de sommeil, relaxation, donner et recevoir de l'affection, parler de ses problèmes, humour, exercice, passer à quelque chose d'intéressant.
+% Décès du conjoint | 100 points
+% Divorce | 75 points
+% Crise de vie majeure | plus de 300 points par an
+% Type A et maladie coronarienne | risque ×2
+% Type A et hypertension | risque +84 %
+? Stress ou stresseur (Selye) ? = Le stress est la réaction de l'organisme ; le stresseur en est la cause.
+? Trois théories du stress ? = Adaptation (syndrome général d'adaptation), cognitive (Lazarus et Folkman), événements de vie (Holmes et Rahe).
+? Score de Holmes et Rahe pour une crise de vie majeure ? = Plus de 300 points en un an.
+? Eustress ou détresse ? = Eustress : agréable, stimulant, renforce l'immunité. Détresse : les exigences dépassent les ressources, nocive.
+? Quelle réponse hormonale au stress s'efface en premier ? = Celle du cortisol, quand le stresseur n'est plus nouveau.
+? Personnalité de type A et sa maladie ? = Impatient, compétitif, hostile ; maladie coronarienne.
+? Personnalité de type C et sa maladie ? = Réprime ses émotions, surtout la colère ; cancer (sein) par baisse de l'activité NK.
+? Personnalité de type D ? = Affectivité négative plus inhibition sociale.
+? Lieu de contrôle interne ou externe ? = Interne : les résultats dépendent de moi. Externe : du destin ou des autres.
+? Trois composantes de l'endurance psychologique ? = Contrôle interne, engagement, changement vu comme un défi.
+! Un homme est impatient, compétitif et hostile. À quelle maladie est-il le plus exposé ? = La maladie coronarienne | Le cancer du sein | Seulement l'asthme | La schizophrénie = Personnalité de type A.
+! Un patient qui ne montre jamais de colère et fait passer les autres d'abord correspond au type… = C | A | D | B = Le type C est lié au cancer.
+! Quel événement de vie vaut 100 sur l'échelle de Holmes–Rahe ? = Le décès du conjoint | Le divorce | La prison | Le changement d'emploi = Divorce 75, prison 65, changement d'emploi 45.
+! « Mes résultats aux examens dépendent de mon propre travail » montre… = Un lieu de contrôle interne | Un lieu de contrôle externe | Une faible auto-efficacité | Une personnalité de type D = Rotter, 1966.
+! Quelles cellules immunitaires sont nettement déprimées par le stress chronique ? = Les cellules NK | Les neutrophiles | Seulement les éosinophiles | Les plaquettes = Une baisse de l'activité NK est liée au risque de cancer.
+! La monotonie et la privation sensorielle sont des situations stressantes de… = Sous-charge | Surcharge | Conflit | Menace = Sells citait à la fois la surcharge et la sous-charge.
+
+@ bsaddiction | Addiction et usage de substances
+> Expliquer le circuit de la récompense, appliquer les critères du DSM-5 et reconnaître l'intoxication et le sevrage pour chaque substance.
+= Cours 8 : comportements nocifs pour la santé : troubles de l'usage de substances
+%% Chiffres
+# Le circuit de la récompense
+Les neurones dopaminergiques de l'**aire tegmentale ventrale** se projettent sur le **noyau accumbens**, relié au cortex préfrontal et à l'amygdale. Les drogues y augmentent la dopamine, ce qui donne une récompense qui renforce l'usage. Le soulagement du manque le renforce aussi. Le glutamate (NMDA) et la sérotonine aident à entretenir l'addiction ; l'**acamprosate** diminue le craving.
+Une exposition prolongée modifie les récepteurs, d'où la **tolérance** (plus de produit pour le même effet) et l'usage compulsif. Ces modifications persistent après le sevrage, ce qui explique les rechutes et le craving face aux indices liés à la drogue.
+# Causes
+- Les **gènes** comptent peut-être plus que les facteurs sociaux. Le **déficit en aldéhyde déshydrogénase**, fréquent dans les populations asiatiques, protège : l'alcool provoque nausées et vomissements.
+- **Psychosociales** : imitation des amis, faire face au stress familial, attirer l'attention, l'alcool comme signe d'entrée dans l'âge adulte.
+La dépendance chimique touche 10–15 % des Américains à un moment de leur vie.
+# Le continuum et les limites sûres
+Usage à risque → abus de substance → addiction (5–10 % des adultes). L'abus et l'addiction diffèrent par la fréquence, la persistance et l'étendue des problèmes. Les personnes dépendantes cachent les faits et réagissent avec hostilité.
+|!  | Hommes | Femmes |
+| Consommation modérée | 14 verres par semaine | 7 verres par semaine |
+| Par occasion | pas plus de 4 | pas plus de 3 |
+Les sédatifs, hypnotiques ou antalgiques pris plus de 3 mois sont aussi « à risque ».
+# Le trouble de l'usage d'une substance selon le DSM-5
+Au moins **2 critères sur 11** en **12 mois** : **léger 2–3, moyen 4–5, sévère 6 ou plus**.
+- **Perte de contrôle** : plus ou plus longtemps que prévu ; efforts infructueux pour diminuer ; beaucoup de temps consacré ; **craving** (envie impérieuse).
+- **Altération sociale** : échecs au travail, à l'école, à la maison ; poursuite malgré les problèmes sociaux ; abandon d'activités.
+- **Usage risqué** : dans des situations physiquement dangereuses ; malgré un problème physique ou psychologique connu.
+- **Critères pharmacologiques** : **tolérance** ; **sevrage**.
+Le DSM-5 a abandonné le mot « addiction » comme diagnostic, à cause de sa définition floue et de la stigmatisation.
+# Intoxication et sevrage
+|! Classe | Intoxication | Sevrage |
+| **Sédatifs** : alcool, benzodiazépines, barbituriques | Euphorie, moins d'anxiété, sédation, désinhibition, dépression respiratoire (barbituriques) | Anxiété, insomnie, **délire, crises tonico-cloniques (grand mal)**, collapsus cardiovasculaire : peut tuer |
+| **Opioïdes** : héroïne, morphine, méthadone, codéine | Euphorie, analgésie, sédation, **dépression respiratoire, myosis**, constipation | Pseudo-grippal (sueurs, rhinorrhée, larmoiement, courbatures), chair de poule, crampes, diarrhée, **mydriase** ; disparaît en 5–7 jours |
+| **Stimulants** : cocaïne, amphétamines | Euphorie, insomnie, perte d'appétit, tachycardie, hypertension, **mydriase**, paranoïa, hallucinations tactiles (« insectes de la cocaïne », formication) ; AVC, infarctus | Dépression, léthargie, fatigue, puis faim |
+| **Hallucinogènes** : LSD, PCP, psilocybine, mescaline, cannabis | Illusions, hallucinations, hypertension, sueurs, tremblements, ataxie, nystagmus (PCP) | Insignifiant |
+* Pupilles en tête d'épingle = intoxication aux opioïdes. Pupilles dilatées = stimulants, LSD, ou sevrage des opioïdes.
+# Évolution et complications
+- Tabac : 95 % de ceux qui fument encore à 20 ans deviennent fumeurs quotidiens ; 45 % parviennent à arrêter. Le manque culmine les jours 1 à 4 et s'efface surtout en 3–4 semaines ; la faim et la prise de poids durent 6 mois ou plus.
+- Opioïdes : mortalité de 2 % par an ; 20–30 % deviennent abstinents à long terme. 20 % des personnes dépendantes à l'alcool arrêtent définitivement, souvent après un événement de vie majeur.
+- Le cannabis pourrait être une « drogue d'entrée » (gateway drug).
+- Complications : malnutrition, blessures, perforation de la cloison nasale, mort subite cardiaque, VIH, hépatites, endocardite par les aiguilles, violence, **suicide (10 %)**, syndrome d'alcoolisation fœtale, syndrome de sevrage néonatal ; problèmes familiaux, professionnels, judiciaires et financiers.
+# Traitement
+- Éducation et thérapie visant l'abstinence et la prévention des rechutes ; accompagnement ; groupes d'entraide fondés sur le modèle des **12 étapes** (Alcooliques anonymes, Narcotiques anonymes).
+- **Sevrage** (détoxification) : les sédatifs sont diminués progressivement ou remplacés pour stabiliser les neurones ; les stimulants relèvent surtout du soutien et du traitement d'une psychose ou d'une dépression ; les opioïdes sont remplacés par la **méthadone, la buprénorphine** (Suboxone), ou bloqués par la naltrexone. Aux urgences : clonidine, carbamazépine, benzodiazépines, hydratation, vitamines.
+- Traiter tôt la dépression et l'anxiété : elles augmentent le risque d'addiction.
+% Seuil du DSM-5 | 2 critères sur 11 en 12 mois
+% Sévérité | léger 2–3, moyen 4–5, sévère 6+
+% Consommation modérée | hommes 14/semaine, femmes 7/semaine
+% Durée du sevrage des opioïdes | 5–7 jours
+% Suicide dans l'addiction | 10 %
+? Où se trouve le circuit de la récompense ? = Les neurones dopaminergiques de l'aire tegmentale ventrale qui se projettent sur le noyau accumbens.
+? Pourquoi le déficit en aldéhyde déshydrogénase protège-t-il de l'alcoolisme ? = L'alcool provoque nausées et vomissements.
+? Seuil et degrés de sévérité du DSM-5 ? = Au moins 2 critères sur 11 en 12 mois ; léger 2–3, moyen 4–5, sévère 6 ou plus.
+? Définissez la tolérance. = Avoir besoin de plus de substance pour le même effet, ou obtenir moins d'effet avec la même dose.
+? Quel sevrage peut être mortel avec convulsions et délire ? = Le sevrage des sédatifs (alcool, benzodiazépines, barbituriques).
+? Pupilles dans l'intoxication et le sevrage aux opioïdes ? = Myosis dans l'intoxication ; mydriase dans le sevrage.
+? Que sont les « insectes de la cocaïne » ? = Des hallucinations tactiles d'insectes sous la peau dans l'intoxication aux stimulants.
+? Médicaments de substitution aux opioïdes ? = Méthadone, buprénorphine (Suboxone).
+? Limites de consommation modérée d'alcool ? = Hommes 14 verres par semaine, 4 par occasion ; femmes 7 par semaine, 3 par occasion.
+! Un patient a des pupilles en tête d'épingle, respire lentement et est somnolent. Le plus probable… = Intoxication aux opioïdes | Intoxication à la cocaïne | Sevrage alcoolique | Intoxication au LSD = Myosis et dépression respiratoire.
+! Bâillements, rhinorrhée, chair de poule, crampes et pupilles dilatées évoquent… = Un sevrage des opioïdes | Une intoxication aux stimulants | Une intoxication aux sédatifs | Un sevrage du cannabis = Il disparaît en 5–7 jours sans traitement.
+! Une personne remplit 5 critères du DSM-5. Sévérité ? = Moyenne | Légère | Sévère | Pas de trouble = Léger 2–3, moyen 4–5, sévère 6+.
+! Quel sevrage peut causer des crises tonico-cloniques ? = Alcool et benzodiazépines | Opioïdes | Cannabis | LSD = Le sevrage des sédatifs est le plus dangereux.
+! Quel neurotransmetteur est au centre de la récompense des drogues ? = La dopamine | Le GABA | L'histamine | La glycine = Libérée dans le noyau accumbens.
+! Quelles classes n'ont pas de sevrage notable ? = Hallucinogènes et solvants inhalés | Opioïdes et alcool | Stimulants | Benzodiazépines = Selon la classification du cours.
+
+@ bsillness | Le comportement dans la maladie, placebo et nocebo
+> Décrire comment les patients se représentent la maladie et y réagissent, et expliquer les effets placebo, nocebo et pseudo-placebo.
+= Cours 7 : le comportement humain dans la maladie
+%% Chiffres
+# La maladie comme inconfort et impasse
+La maladie apporte un inconfort **somatique** (douleur, vomissements, ou symptômes mineurs que le patient lit comme un signe d'aggravation), un inconfort **psychique** (insomnie due à l'asthme nocturne, dépression due à l'alitement forcé, effets indésirables des médicaments) et une **impasse existentielle** : perte du travail et des rôles sociaux, argent, hôpital au lieu de la maison, relations modifiées.
+# Deux modèles de la maladie
+|!  | Biomédical | Bio-psycho-social |
+| Touche | Le corps seulement | Le corps, l'esprit et la vie sociale |
+| Causes | Peu nombreuses (biologiques, physiques, chimiques) | Multiples, y compris psychologiques et sociales |
+| Diagnostic | Précis | Complexe |
+| Traitement | Unique, en général un médicament | Plusieurs : médicaments, kinésithérapie, psychothérapie |
+Le modèle bio-psycho-social : **Engel, 1977** ; facteurs écologiques-existentiels ajoutés par Ikemi (1995), spirituels par Pöldinger (1999).
+# Comment les patients pensent la maladie (Leventhal)
+Modèle d'autorégulation (Leventhal, Nerenz et Steele, 1985) : 1. **représentation cognitive** → 2. **coping** → 3. **évaluation** du résultat, en boucle.
+La représentation a **5 dimensions** :
+1. **Identité** : le nom et les symptômes
+2. **Cause** : interne ou externe, stable ou non, contrôlable ou non
+3. **Évolution dans le temps** (timeline) : aiguë, chronique, épisodique
+4. **Conséquences** : physiques, sociales, émotionnelles, financières
+5. **Contrôle ou guérison**
+Le **coping** peut être **centré sur le problème** (actif, souple, rationnel) ou **centré sur l'émotion**. Le déni aide un temps mais échoue à long terme. L'optimisme, l'estime de soi, l'auto-efficacité, l'endurance psychologique, l'humour et le sentiment de cohérence favorisent l'adaptation.
+# Significations et attitudes
+La maladie peut signifier : un danger, une punition (méritée ou non), un échec (honte, dissimulation), une libération (un refuge contre les problèmes), une **stratégie** (bénéfices secondaires : attention, arrêt de travail), une perte, une valeur (réévaluer sa vie), ou une situation de vie à accepter et à laquelle s'adapter.
+|! Façon d'accepter | Typique chez |
+| Acceptation réaliste | Les personnes équilibrées |
+| Exagération | Les personnalités anxieuses ou histrioniques |
+| Ignorance | Faible littératie en santé, démence, psychose, anosognosie, type A |
+| Déni | Report dans l'espoir, ou illusion sur soi (cancer suspecté) |
+La réticence à consulter vient de la peur de la maladie, du médecin, de l'hôpital, et de la perte de revenus et de temps.
+# Changements de comportement dans la maladie
+- **Régression** : égocentrisme, dépendance, éclats, agressivité, anxiété, dépression
+- **Fuite** dans la maladie : retrait légitime ou « névrotique » de ses obligations
+- **Exaltation du moi** : fierté d'être un cas intéressant
+- **Contagion informationnelle** : attraper les symptômes des autres dans la salle d'attente
+- **Isolement**, qui nourrit la dépression
+Aider le patient à s'adapter : contrôler les symptômes et les effets indésirables, renforcer l'estime de soi, corriger la représentation par une information exacte, restructurer les croyances irrationnelles, détecter une **dépression masquée**, améliorer l'observance, impliquer la famille, groupes de soutien.
+# Le placebo
+Une forme médicamenteuse identique au vrai médicament mais sans substance active. Il agit chez **30–35 %** des patients, jusqu'à **80 %** avec une confiance maximale. L'effet est symptomatique, bref, non spécifique, et débute plus vite qu'un vrai médicament ne pourrait agir.
+- **Mécanismes démontrés** : suggestion et conditionnement dans la relation médecin–patient ; il faut un patient conscient (aucun effet sous anesthésie ou pendant le sommeil) ; **endorphines** (la naloxone bloque l'analgésie placebo).
+- **Trois modèles** : opioïde, réflexe conditionné (blouse blanche, cabinet), attente.
+- **Répondeurs** : suggestibles, attentes élevées, plus souvent des femmes et des maladies légères ; cela peut changer. Non-répondeurs : rigides, agressifs.
+- **Médecin** : prestige, optimisme, chaleur, explication claire, autorité acceptée.
+- **Médicament** : nouveau, injecté, attrayant, goût et odeur agréables ; couleur : vert pour l'anxiété, jaune pour la dépression, bleu ou vert pour l'irritabilité.
+**Utilisation** : excellente relation ; symptômes sans traitement actif ; sevrage d'un médicament inutile ; réduction d'une dose toxique. **Ne pas utiliser** : s'il existe un médicament actif sûr, si la relation est mauvaise, de façon répétée, ou dans une maladie grave.
+# Nocebo, pseudo-placebo et effets indésirables
+- **Nocebo** : l'effet inverse, des symptômes nocifs, quand la confiance ou l'espoir manquent ou après avoir lu les effets indésirables de la notice (prophétie autoréalisatrice, impuissance par exemple).
+- **Pseudo-placebo** : un médicament actif soulage aussitôt des symptômes sur lesquels il ne peut pas agir (antibiotiques dans un rhume viral, vitamines pour l'appétit).
+- **Effet indésirable** (OMS, 1966) : toute réponse nocive et non voulue aux doses normales. La peur des effets indésirables diminue l'observance : le patient met en balance le bénéfice et le coût. Une bonne communication et la décision partagée aident.
+- **Allergie médicamenteuse** : une réponse immunitaire au médicament. Plus fréquente chez les femmes, les personnes âgées, en cas d'insuffisance hépatique ou rénale, de VIH, de lupus, de réactions antérieures, d'associations médicamenteuses, d'automédication ; le risque est plus élevé pour les médicaments protéiques (vaccins, sérums) et la voie intraveineuse. L'atopie n'augmente pas le risque mais rend les réactions plus sévères.
+% Répondeurs au placebo | 30–35 % (jusqu'à 80 %)
+% Modèle bio-psycho-social | Engel, 1977
+% Modèle d'autorégulation | Leventhal, 1985
+% Dimensions de la représentation de la maladie | 5
+? Qui a proposé le modèle bio-psycho-social ? = Engel, 1977.
+? Cinq dimensions de la représentation de la maladie (Leventhal) ? = Identité, cause, évolution dans le temps, conséquences, contrôle/guérison.
+? Coping centré sur le problème ou sur l'émotion ? = Centré sur le problème : on change activement la situation ; centré sur l'émotion : on gère ses sentiments.
+? Qu'est-ce que la « maladie comme stratégie » ? = Utiliser la maladie pour des bénéfices secondaires comme l'attention ou un arrêt de travail.
+? Quelle part des patients répond au placebo ? = 30–35 %, jusqu'à 80 % avec une confiance maximale.
+? Preuve que les endorphines médient l'analgésie placebo ? = La naloxone la supprime.
+? Définissez le nocebo. = Des effets nocifs après un médicament ou un placebo, dus à des attentes négatives.
+? Définissez le pseudo-placebo. = Un médicament actif soulage aussitôt des symptômes sur lesquels il ne peut pas agir pharmacologiquement.
+? Citez deux contre-indications du placebo. = Un médicament actif sûr existe ; maladie grave ; mauvaise relation ; usage répété.
+! Un patient se sent mieux quelques minutes après avoir pris un antibiotique pour un rhume viral. C'est… = Un effet pseudo-placebo | Un effet nocebo | Un vrai effet du médicament | Une contagion informationnelle = Un médicament actif agit sur des symptômes qu'il ne peut pas modifier.
+! Après avoir lu la notice, un patient développe tous les effets indésirables cités. C'est… = Un nocebo | Un placebo | Un pseudo-placebo | Une allergie = Des attentes négatives produisent des symptômes.
+! Un placebo ne peut pas agir… = Sous anesthésie générale | Chez la femme | Dans une maladie légère | Quand le médecin est chaleureux = Il faut un patient conscient.
+! Laquelle n'est PAS une des cinq dimensions de Leventhal ? = L'hérédité | L'identité | L'évolution dans le temps | Les conséquences = Les cinq sont identité, cause, évolution dans le temps, conséquences, contrôle.
+! Un patient attrape les symptômes des autres dans la salle d'attente. C'est… = Une contagion informationnelle | Une régression | Une exaltation du moi | Un déni = Suggestibilité accrue dans la maladie.
+! Quelle couleur de placebo aiderait les patients anxieux ? = Vert | Rouge | Jaune | Noir = Jaune pour la dépression ; bleu ou vert pour l'irritabilité.

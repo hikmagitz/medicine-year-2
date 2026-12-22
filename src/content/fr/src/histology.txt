@@ -1,1 +1,701 @@
-// French lessons: histology. Format: see fr/build.py.
+@ cell | La cellule
+> Relier chaque organite à sa fonction, pour prévoir ce que fait une cellule d'après son aspect.
+= Cours 1 : introduction, biologie cellulaire
+# Les organites et leur fonction
+|! Structure | Fonction principale |
+| Membrane plasmique | Bicouche de phospholipides avec cholestérol et protéines (mosaïque fluide) ; transport, signalisation, adhérence |
+| Noyau | Stocke l'ADN ; le nucléole fabrique l'ARN ribosomique |
+| Ribosomes libres | Protéines du cytoplasme |
+| RE rugueux (réticulum endoplasmique granulaire) | Protéines sécrétées, membranaires et lysosomales ; première glycosylation |
+| RE lisse | Lipides et stéroïdes, détoxification, stockage du calcium |
+| Golgi | Modifie, trie et emballe les protéines |
+| Mitochondries | ATP ; aussi apoptose et espèces réactives de l'oxygène |
+| Lysosomes | Digestion par des enzymes hydrolytiques, autophagie |
+| Peroxysomes | Oxydation des acides gras ; la catalase dégrade le peroxyde d'hydrogène |
+* L'euchromatine est claire et active. L'hétérochromatine est sombre et inactive. Un noyau clair avec un nucléole net signale une cellule très active.
+# Le cytosquelette
+|! Filament | Protéine | Fonction |
+| Microfilaments | Actine | Mouvement, contraction, cytodiérèse |
+| Filaments intermédiaires | Kératine, vimentine, desmine, neurofilaments | Résistance mécanique |
+| Microtubules | Tubuline | Transport, fuseau mitotique, cils |
+- Les filaments intermédiaires identifient un tissu : **cytokératine** = épithélium, **vimentine** = tissu conjonctif, **desmine** = muscle.
+# Cycle cellulaire et mort cellulaire
+L'interphase comprend G1 (croissance), S (réplication de l'ADN) et G2 (préparation). La phase M est la mitose et la cytodiérèse. Les points de contrôle se situent en G1/S, G2/M et au fuseau.
+|! Type | Caractéristique clé |
+| Apoptose | Programmée, caspases, pas d'inflammation |
+| Nécrose | Incontrôlée, avec inflammation |
+| Autophagie | Recyclage en situation de stress |
+| Ferroptose | Peroxydation lipidique dépendante du fer |
++ Phases du cycle cellulaire
+# Les quatre tissus fondamentaux
+- **Épithélium** : nappes de cellules jointives qui recouvrent, tapissent et forment des glandes.
+- **Tissu conjonctif** : soutien et métabolisme ; surtout de la matrice.
+- **Muscle** : se contracte.
+- **Tissu nerveux** : reçoit, traite et transmet des signaux.
+% Tissus fondamentaux | 4
+% Phases du cycle cellulaire | G1, S, G2, M
+% Enzyme du peroxysome | Catalase
+? Quel organite fabrique les protéines de sécrétion ? = Le réticulum endoplasmique rugueux.
+? Quel organite stocke le calcium et fabrique les stéroïdes ? = Le réticulum endoplasmique lisse.
+? Quel filament intermédiaire marque l'épithélium, le tissu conjonctif et le muscle ? = Cytokératine, vimentine et desmine.
+? Que se passe-t-il en phase S ? = La réplication de l'ADN.
+? En quoi l'apoptose et la nécrose diffèrent-elles ? = L'apoptose est programmée, utilise les caspases et ne cause pas d'inflammation. La nécrose est incontrôlée et inflammatoire.
+? Que fabrique le nucléole ? = L'ARN ribosomique.
+! Une cellule a un RE rugueux abondant et un gros Golgi. Que fait-elle probablement ? = Elle sécrète des protéines | Elle stocke des graisses | Elle fabrique des stéroïdes | Elle se contracte = Le RE rugueux fabrique les protéines de sécrétion et le Golgi les emballe.
+! Quelle protéine forme les microtubules ? = La tubuline | L'actine | La desmine | La kératine = L'actine forme les microfilaments ; la desmine et la kératine sont des filaments intermédiaires.
+! Quel type de mort cellulaire utilise les caspases sans causer d'inflammation ? = L'apoptose | La nécrose | La ferroptose | L'autophagie = L'apoptose est la forme programmée et « propre ».
+! La vimentine est un marqueur de quel tissu ? = Le tissu conjonctif | L'épithélium | Seulement le muscle squelettique | Les neurones = L'épithélium exprime plutôt la cytokératine.
+! Quelle chromatine est active pour la transcription ? = L'euchromatine | L'hétérochromatine | Les deux également | Aucune = L'euchromatine est ouverte et claire.
+
+@ stains | Lames et colorations
+> Nommer dans l'ordre les étapes de préparation et choisir la bonne coloration pour une cible.
+= TP 1 : les colorations en histologie
+# Du tissu à la lame
+1. **Prélèvement** : biopsie ou autopsie.
+2. **Fixation** : le formaldéhyde arrête l'autolyse et conserve la structure.
+3. **Lavage**, avec décalcification pour l'os et la dent.
+4. **Déshydratation** dans des alcools de concentration croissante.
+5. **Éclaircissement** (clearing) dans le xylène ou le toluène, miscibles à la fois à l'alcool et à la paraffine.
+6. **Inclusion en paraffine**.
+7. **Coupe** au microtome, environ 5 µm.
+8. **Coloration** et montage.
+* L'alcool remplace l'eau, le xylène remplace l'alcool, la paraffine remplace le xylène.
+# Réactions aux colorants
+|! Terme | Sens | Exemple |
+| Basophilie | Fixe le colorant basique (hématoxyline), bleu-violet | Noyau, RE rugueux, corps de Nissl |
+| Acidophilie | Fixe le colorant acide (éosine), rose | Cytoplasme, collagène |
+| Métachromasie | Change la couleur du colorant | Granules des mastocytes au bleu de toluidine |
++ Peau en hématoxyline-éosine
+# Choisir la coloration
+Choisissez ce que vous voulez voir.
++ Trichrome de Masson : muscle rouge, collagène bleu
++ Réaction PAS
++ L'orcéine montre les fibres élastiques
+# Tableau des colorations
+|! Coloration | Montre |
+| Hématoxyline-éosine (HE) | Noyaux bleu-violet, cytoplasme rose |
+| Trichrome de Masson | Muscle rouge, collagène bleu |
+| Trichrome de Gömöri | Muscle rouge, collagène vert |
+| PAS | Glycogène, glycoprotéines, membrane basale : magenta |
+| Bleu Alcian | Mucines acides et glycosaminoglycanes : bleu |
+| Mucicarmin | Mucus : rouge |
+| Imprégnation argentique | Fibres de réticuline, neurofibrilles : noir |
+| Orcéine | Fibres élastiques : brun-rouge |
+| Soudan III | Lipides : rouge orangé |
+| May-Grünwald Giemsa | Cellules du sang et de la moelle |
+| Papanicolaou | Frottis cytologiques |
+# Colorations par anticorps
+L'immunohistochimie utilise des anticorps, et le produit de la DAB est **brun**. La cytokératine marque l'épithélium, l'actine le muscle et les cellules myoépithéliales, le collagène IV les membranes basales, la chromogranine A les cellules neuroendocrines et le PSA la prostate.
+% Épaisseur de coupe | environ 5 µm
+% Fixateur habituel | Formaldéhyde
+% Couleur de la DAB | Brun
+$ Métachromasie au bleu de toluidine | cite les mucines non sulfatées comme métachromatiques. | la métachromasie est typique des molécules fortement acides, surtout sulfatées, comme l'héparine des mastocytes.
+? Quelles sont les trois étapes entre la fixation et le bloc de paraffine ? = Déshydratation dans l'alcool, éclaircissement dans le xylène, inclusion en paraffine.
+? Que signifie basophile ? = Qui fixe les colorants basiques comme l'hématoxyline et paraît bleu-violet.
+? Quelle coloration montre les fibres élastiques ? = L'orcéine.
+? Quelle coloration montre les fibres de réticuline ? = L'imprégnation argentique.
+? Que colore le PAS ? = Le glycogène et les glycoprotéines, y compris les membranes basales.
+? De quelle couleur est le collagène au trichrome de Masson et de Gömöri ? = Bleu avec Masson, vert avec Gömöri.
+! Pourquoi utilise-t-on le xylène entre l'alcool et la paraffine ? = Il est miscible aux deux | Il colore les noyaux | Il élimine le calcium | Il fixe les protéines = La paraffine ne se mélange pas à l'alcool : le xylène fait le lien.
+! Quelle structure est basophile ? = Les corps de Nissl | Les fibres de collagène | Les hématies | Les granules des éosinophiles = Les corps de Nissl sont du RE rugueux, riche en ARN.
+! Quelle coloration choisiriez-vous pour le mucus des cellules caliciformes ? = Le bleu Alcian | L'orcéine | Le Soudan III | L'argent = Les mucines fixent le bleu Alcian, le PAS et le mucicarmin.
+! En immunohistochimie avec la DAB, une cellule positive est : = Brune | Verte | Bleue | Rouge = La DAB donne un produit brun.
+! L'os doit être traité par un acide avant la coupe pour : = Éliminer le calcium | Arrêter l'autolyse | Colorer le collagène | Éliminer les graisses = C'est la décalcification.
+
+@ epithelium | Épithélium de revêtement
+> Nommer tout épithélium de revêtement d'après ses couches et la forme de ses cellules superficielles, et dire où il se trouve.
+= Cours 1 et TP 2 : tissu épithélial
+# Caractères communs à tous les épithéliums
+- Cellules serrées avec très peu de matrice.
+- **Polarisées** : domaines apical, latéral et basal.
+- Reposent sur une **membrane basale**.
+- **Avasculaires**, nourris par diffusion à partir du tissu conjonctif, mais innervés.
+- Se renouvellent vite à partir de cellules souches proches de la base.
+Ils proviennent des trois feuillets embryonnaires.
++ Polarité des cellules épithéliales
+# Nommer l'épithélium
+Choisissez la disposition et la forme des cellules superficielles.
+# Types et localisations
+|! Type | Où | Fonction |
+| Pavimenteux simple | Endothélium, mésothélium, alvéoles, feuillet pariétal de la capsule de Bowman | Diffusion, filtration |
+| Cubique simple | Tubules rénaux, surface de l'ovaire, petits canaux, thyroïde | Sécrétion, absorption |
+| Prismatique (cylindrique) simple | Estomac, intestin, vésicule biliaire ; cilié dans la trompe utérine | Absorption, sécrétion |
+| Pseudostratifié cilié | Trachée, voies aériennes supérieures | Déplace le mucus |
+| Pseudostratifié à stéréocils | Épididyme | Absorption |
+| Pavimenteux stratifié kératinisé | Épiderme | Protection, sec |
+| Pavimenteux stratifié non kératinisé | Bouche, œsophage, vagin | Protection, humide |
+| Cubique stratifié | Canaux des glandes sudoripares | Revêtement des canaux |
+| Prismatique stratifié | Conjonctive, gros canaux salivaires | Protection |
+| Transitionnel (urothélium) | Bassinet, uretère, vessie | Distension |
+* On nomme un épithélium stratifié d'après ses cellules superficielles, jamais d'après ses cellules basales.
+**Épiderme, de la profondeur à la surface :** couches basale, épineuse, granuleuse, claire, cornée.
++ Épithélium pavimenteux simple : endothélium
++ Épithélium cubique simple : surface de l'ovaire
++ Épithélium prismatique simple
++ Couches de la peau épaisse
++ Épithélium transitionnel (urothélium)
++ Épithélium pseudostratifié des voies aériennes
+# Différenciations apicales
+|! Structure | Axe | Localisation |
+| Microvillosités | Actine | Intestin grêle, tube proximal |
+| Stéréocils | Actine, longs | Épididyme, cellules ciliées de l'oreille interne |
+| Cils | Microtubules, avec corpuscules basaux | Voies aériennes, trompe utérine |
++ Microvillosités, stéréocils et cils
+# Jonctions
+|! Jonction | Liée à | Fonction |
+| Serrée (zonula occludens) | La plus apicale | Scelle ; contrôle la voie paracellulaire |
+| Zonula adherens | Actine | Ceinture d'adhérence |
+| Desmosome (macula adherens) | Filaments intermédiaires | Résistance ponctuelle |
+| Jonction communicante (gap) | Canaux | Laisse passer ions et petites molécules |
+| Hémidesmosome, contact focal | Face basale | Ancre la cellule à la matrice |
++ Jonctions d'ancrage
+# Métaplasie
+Un type cellulaire adulte est remplacé par un autre. Elle est réversible, mais si le stimulus persiste elle peut évoluer vers une dysplasie et une néoplasie.
+|! Siège | De | Vers | Cause |
+| Bas œsophage | Pavimenteux stratifié | Prismatique avec cellules caliciformes | Reflux |
+| Voies aériennes | Pseudostratifié cilié | Pavimenteux stratifié | Tabac |
+| Col utérin | Glandulaire | Pavimenteux stratifié | pH bas |
+| Vessie | Urothélium | Pavimenteux stratifié | Calculs, parasites |
+% Lame basale | 20–100 nm
+% Couches de l'épiderme | 5
+% Collagène principal de la membrane basale | Type IV
+$ Taille des cils | donne un diamètre de 0,25 mm et une longueur de 5–10 mm. | l'unité est le micromètre : 0,25 µm sur 5–10 µm.
+$ Feuillet d'origine de l'œsophage | range l'œsophage parmi les épithéliums ectodermiques. | le revêtement de l'œsophage vient de l'endoderme (intestin antérieur).
+$ Membrane basale et microscope optique | dit qu'elle n'est visible qu'en microscopie électronique. | la lame basale exige la microscopie électronique, mais la membrane basale entière se voit au PAS ou à l'argent.
+? Comment nomme-t-on un épithélium ? = D'abord le nombre de couches, puis la forme des cellules superficielles.
+? Où trouve-t-on l'épithélium transitionnel ? = Dans les voies urinaires : bassinet, uretère et vessie.
+? Pourquoi l'épithélium de la trachée est-il dit pseudostratifié ? = Les noyaux sont à des hauteurs différentes, mais toutes les cellules touchent la membrane basale.
+? Quelle jonction est liée aux filaments intermédiaires ? = Le desmosome.
+? Quel est l'axe d'une microvillosité et d'un cil ? = De l'actine dans une microvillosité, des microtubules dans un cil.
+? Énumérez les couches de l'épiderme de la profondeur à la surface. = Basale, épineuse, granuleuse, claire, cornée.
+? Quelle métaplasie le tabac provoque-t-il dans les voies aériennes ? = Du pseudostratifié cilié au pavimenteux stratifié.
+! Qu'est-ce qui tapisse les vaisseaux sanguins ? = Un épithélium pavimenteux simple | Un épithélium cubique simple | Un épithélium transitionnel | Un épithélium pavimenteux stratifié = Ce revêtement est l'endothélium.
+! Quel épithélium tapisse l'œsophage ? = Pavimenteux stratifié non kératinisé | Prismatique simple | Pseudostratifié cilié | Pavimenteux stratifié kératinisé = Il résiste aux frottements et reste humide.
+! Quelle jonction contrôle le passage paracellulaire ? = La zonula occludens | Le desmosome | La jonction communicante | L'hémidesmosome = Les jonctions serrées scellent l'espace entre les cellules.
+! Comment les cellules épithéliales reçoivent-elles leurs nutriments ? = Par diffusion à partir du tissu conjonctif | Par leurs propres capillaires | Par les lymphatiques | Par les cils = L'épithélium est avasculaire.
+! On trouve un épithélium pseudostratifié à stéréocils dans : = L'épididyme | La trachée | La vessie | La vésicule biliaire = La trachée a de vrais cils.
+! Le reflux transforme le bas œsophage en : = Épithélium prismatique avec cellules caliciformes | Épithélium transitionnel | Épithélium pavimenteux kératinisé | Épithélium cubique simple = C'est la métaplasie de Barrett.
+
+@ glands | Épithélium glandulaire
+> Classer une glande d'après son canal, son unité sécrétrice, son produit et son mode de sécrétion.
+= Cours 2 et TP 3 : les glandes
+# Exocrine ou endocrine
+Les glandes **exocrines** déversent leur produit sur une surface par un canal. Les glandes **endocrines** n'ont pas de canal et libèrent des hormones dans le sang. La sécrétion a quatre phases : assimilation, synthèse, stockage, sécrétion.
++ Formation des glandes exocrines et endocrines
+# Forme
+Simple = canal non ramifié. Composée = canal ramifié.
+|! Type de glande | Exemple |
+| Unicellulaire | Cellule caliciforme |
+| Tubuleuse simple | Glandes de Lieberkühn |
+| Tubuleuse simple pelotonnée | Glande sudoripare |
+| Tubuleuse simple ramifiée | Glandes gastriques |
+| Alvéolaire simple ramifiée | Glande sébacée |
+| Tubuleuse composée | Glandes de Brunner |
+| Acineuse composée | Parotide, pancréas exocrine |
+| Tubulo-acineuse composée | Sous-mandibulaire, sublinguale |
+| Tubulo-alvéolaire composée | Prostate |
++ Glandes tubuleuses simples du côlon
++ Glandes tubuleuses simples ramifiées de l'estomac
+# Acini séreux et muqueux
+|!  | Séreux | Muqueux |
+| Noyau | Rond, basal | Aplati, refoulé à la base |
+| Cytoplasme | Sombre, grains à l'apex | Clair |
+| Lumière | Étroite | Large |
+| Produit | Aqueux, enzymes | Épais, glycoprotéines |
+| Colorations spéciales | – | PAS et bleu Alcian positifs |
+| Exemple | Parotide, pancréas | Glandes de Brunner |
+Les **acini mixtes** ont des cellules muqueuses au centre et un croissant de cellules séreuses, le **croissant de Gianuzzi** (serous demilune).
++ Acini séreux du pancréas
++ Croissants séreux autour de cellules muqueuses
+# Comment le produit sort
+|! Type | Ce qui est perdu | Exemple |
+| Mérocrine | Rien, exocytose | Pancréas, la plupart des glandes sudoripares |
+| Apocrine | Une partie du cytoplasme apical | Glande mammaire |
+| Holocrine | La cellule entière | Glande sébacée |
+* Méro = seulement une partie du produit, apo = le sommet, holo = la cellule entière.
++ Sécrétion apocrine dans la glande mammaire
++ Sécrétion holocrine dans la glande sébacée
+# Organisations endocrines
+- **Follicules** : thyroïde, qui stocke son produit hors des cellules.
+- **Cordons** : corticosurrénale.
+- **Amas** (nids) : antéhypophyse.
+- **Îlots** : pancréas endocrine.
+- **Cellules isolées** : système neuroendocrinien diffus.
++ Follicules thyroïdiens
+% Phases de la sécrétion | 4
+% Produit de la cellule caliciforme | Mucine
+% Seul stockage hormonal extracellulaire | Follicule thyroïdien
+$ Glande lacrymale | la classe comme acineuse simple. | la plupart la décrivent comme une glande tubulo-acineuse composée, séreuse.
+$ Glande sous-mandibulaire | une diapositive la légende comme muqueuse. | elle est mixte, à acini surtout séreux.
+? En quoi les glandes simples et composées diffèrent-elles ? = Une glande simple a un canal non ramifié ; une glande composée a un canal ramifié.
+? Qu'est-ce qu'un croissant séreux ? = Un croissant de cellules séreuses autour d'un acinus muqueux, dans une glande mixte.
+? Quelle glande sécrète en détruisant ses cellules ? = La glande sébacée (holocrine).
+? Donnez un exemple de sécrétion apocrine. = La glande mammaire.
+? Où se trouve le noyau d'une cellule muqueuse ? = Aplati contre la base.
+? Quelle glande endocrine est organisée en follicules ? = La thyroïde.
+! Un acinus sombre, à noyaux ronds basaux et lumière étroite, est : = Séreux | Muqueux | Mixte | Sébacé = Les cellules séreuses sont riches en RE rugueux et en grains d'enzymes.
+! Quelle glande est purement séreuse ? = La parotide | La sous-mandibulaire | La sublinguale | Les glandes de Brunner = Sous-mandibulaire et sublinguale sont mixtes ; les glandes de Brunner sont muqueuses.
+! La glande sudoripare est : = Tubuleuse simple pelotonnée | Acineuse composée | Alvéolaire simple ramifiée | Unicellulaire = Son canal unique mène à un tube pelotonné.
+! La sécrétion mérocrine se fait par : = Exocytose | Perte de l'apex | Mort cellulaire | Diffusion par une jonction communicante = Aucun cytoplasme n'est perdu.
+! La thyroïde stocke son produit : = Hors des cellules, dans des follicules | Dans des croissants séreux | Dans les noyaux | Dans un canal = C'est l'exception parmi les glandes endocrines.
+
+@ ctcells | Tissu conjonctif : les cellules
+> Reconnaître chaque cellule du tissu conjonctif et dire si elle est résidente ou de passage.
+= Cours 3 et TP 4 : tissu conjonctif
+# Caractères généraux
+- Origine : **mésoderme**, par le mésenchyme.
+- Plus de matrice que de cellules, et aucun contact avec une surface libre.
+- Innervé et vascularisé. **Le cartilage fait exception** : il n'a pas de vaisseaux.
+- Composants : cellules, fibres et substance fondamentale.
++ Composants du tissu conjonctif
+# Les cellules résidentes
+|! Cellule | Aspect | Fonction |
+| Fibroblaste | Fusiforme ou étoilé, noyau clair, basophile | Fabrique les fibres et la substance fondamentale |
+| Fibrocyte | Fin, noyau sombre, acidophile | Fibroblaste au repos |
+| Adipocyte blanc | Une grosse gouttelette, noyau aplati en périphérie (en chaton de bague) | Stocke l'énergie |
+| Adipocyte brun | Nombreuses gouttelettes, noyau central, nombreuses mitochondries | Produit de la chaleur |
+| Macrophage | Grand, noyau réniforme, lysosomes | Phagocytose |
+| Mastocyte | Noyau central, granules métachromatiques, près des vaisseaux | Histamine et héparine ; allergie de type I |
+| Cellule réticulaire | Étoilée | Fabrique les fibres de réticuline des organes lymphoïdes |
+| Mélanocyte | Ramifié, grains de mélanine | Pigment |
++ Fibroblastes du derme
++ Les adipocytes blancs paraissent vides en HE
++ Mastocytes au bleu de toluidine
+# Les cellules de passage
+Plasmocytes, lymphocytes, granulocytes et monocytes arrivent du sang. Un **plasmocyte** a un cytoplasme basophile, un halo clair près du noyau et un noyau excentré « en rayons de roue » (clock-face). Il dérive d'un lymphocyte B et fabrique les anticorps.
++ Plasmocytes
+# La famille des macrophages
+|! Lieu | Nom |
+| Tissu conjonctif | Histiocyte |
+| Foie | Cellule de Kupffer |
+| Poumon | Macrophage alvéolaire (cellule à poussières) |
+| Os | Ostéoclaste |
+| Cerveau | Microglie |
+| Épiderme | Cellule de Langerhans |
+Tous sont liés au monocyte ou à des précurseurs mononucléés.
+# Les suffixes
+**-blaste** construit, **-cyte** entretient, **-claste** détruit.
+% Cellule la plus fréquente | Fibroblaste
+% Longueur du fibroblaste | environ 20 µm
+% Adipocyte blanc | environ 100 µm
+$ Taille des plasmocytes et des mastocytes | le TP donne 30 µm pour un plasmocyte ; les mastocytes font 20–30 µm dans le cours mais 7–20 µm dans le TP. | les plasmocytes font environ 10–20 µm, et les mastocytes environ 7–20 µm.
+? Quelle cellule fabrique les fibres du tissu conjonctif ? = Le fibroblaste.
+? Comment reconnaître un plasmocyte ? = Cytoplasme basophile, halo clair et noyau excentré en rayons de roue.
+? Que contiennent les granules des mastocytes ? = De l'histamine et de l'héparine.
+? Pourquoi la graisse brune est-elle brune ? = Elle a de nombreuses mitochondries et une riche vascularisation.
+? Comment s'appelle le macrophage du foie ? = La cellule de Kupffer.
+? Quelle différence entre une cellule réticulaire et un réticulocyte ? = Une cellule réticulaire fabrique des fibres de réticuline ; un réticulocyte est une hématie immature.
+! Quelle cellule dérive d'un lymphocyte B ? = Le plasmocyte | Le mastocyte | Le macrophage | Le fibroblaste = Les plasmocytes sécrètent les anticorps.
+! Des granules métachromatiques près d'un vaisseau sanguin évoquent un : = Mastocyte | Fibrocyte | Adipocyte | Neutrophile = L'héparine cause la métachromasie.
+! Quelle cellule produit de la chaleur chez le nouveau-né ? = L'adipocyte brun | L'adipocyte blanc | La cellule réticulaire | L'histiocyte = Ses mitochondries produisent de la chaleur.
+! Une cellule fine à noyau sombre et peu de cytoplasme est très probablement un : = Fibrocyte | Fibroblaste actif | Macrophage | Plasmocyte = Une chromatine dense signifie une faible activité.
+! Quel est le macrophage du système nerveux central ? = La microglie | L'astrocyte | La cellule de Kupffer | L'ostéoclaste = Les astrocytes ne sont pas des phagocytes d'origine monocytaire.
+
+@ ctmatrix | Tissu conjonctif : matrice et types
+> Distinguer les trois fibres et reconnaître chaque type de tissu conjonctif.
+= Cours 4 et TP 4 : fibres et types
+# La substance fondamentale
+Eau, glycosaminoglycanes (GAG), protéoglycanes et glycoprotéines d'adhérence.
+|! Molécule | Rôle |
+| Acide hyaluronique | Gel et lubrifiant : liquide synovial, corps vitré |
+| Chondroïtine sulfate | Résiste à la compression : cartilage, os |
+| Dermatane sulfate | Peau, tendon, vaisseaux, valves cardiaques |
+| Kératane sulfate | Cornée, cartilage, os |
+| Héparine | Granules des mastocytes |
+| Héparane sulfate | Surfaces cellulaires |
+La **fibronectine** lie les cellules au collagène. La **laminine** fixe les cellules épithéliales à la lame basale. Les **intégrines** traversent la membrane et relient la matrice à l'actine. Les **métalloprotéinases** dégradent la matrice.
+# Trois fibres
+|!  | Collagène | Élastiques | Réticuline |
+| Protéine | Collagène, surtout de type I | Élastine | Collagène de type III |
+| Propriété | Résistance à la traction | S'étirent jusqu'à 150 % et reviennent | Fin réseau de soutien |
+| Coloration | Rose en HE, bleu au Masson | Orcéine | Argent ; invisibles en HE |
+| Localisation | Tendon, derme, os | Aorte, poumon, ligaments jaunes | Ganglion lymphatique, rate, moelle, foie |
++ Fibres de collagène
++ Fibres élastiques de l'aorte, orcéine
++ Fibres de réticuline, argent
+# Types de collagène
+|! Type | Localisation |
+| I | Os, tendon, peau (90 %) |
+| II | Cartilage |
+| III | Fibres de réticuline |
+| IV | Membrane basale |
+| VII | Fibrilles d'ancrage |
+* II pour le cartilage, IV pour le plancher de l'épithélium.
+# Types de tissu conjonctif
+|! Type | Caractère clé | Localisation |
+| Lâche | Cellules, fibres et substance fondamentale à parts égales | Derme papillaire, muqueuses |
+| Dense irrégulier (non orienté) | Collagène dans toutes les directions | Derme réticulaire, capsules d'organes |
+| Dense régulier (orienté) | Collagène parallèle | Tendons, ligaments, aponévroses |
+| Élastique | Surtout des fibres élastiques | Aorte, ligaments jaunes |
+| Réticulaire | Cellules et fibres réticulaires | Organes lymphoïdes, moelle |
+| Muqueux | Gelée riche en acide hyaluronique | Cordon ombilical (gelée de Wharton) |
+| Adipeux | Cellules graisseuses | Hypoderme, autour des reins |
++ Tissu conjonctif lâche
++ Tissu conjonctif dense irrégulier du derme
++ Tendon : tissu conjonctif dense régulier
++ Tissu conjonctif muqueux du cordon ombilical
+# Les enveloppes du tendon
+L'**endotendon** (endotendineum) lie les faisceaux de collagène, le **péritendon** (peritendineum) couvre les faisceaux plus gros et l'**épitendon** (epitendineum) couvre tout le tendon. Ses cellules sont les ténocytes.
+% Collagène dans les protéines du corps | 25 %
+% Part du type I dans le collagène | 90 %
+% Fibre de réticuline | 0,5–2 µm
+$ Épaisseur des fibres élastiques | le TP donne 0,1–5 mm. | l'unité est le micromètre.
+? Quel type de collagène forme le cartilage ? = Le type II.
+? Quel type de collagène forme la membrane basale ? = Le type IV.
+? Où se trouve la gelée de Wharton et de quel tissu s'agit-il ? = Dans le cordon ombilical ; tissu conjonctif muqueux.
+? Quel tissu forme les tendons ? = Le tissu conjonctif dense régulier.
+? Qu'est-ce qui relie la matrice au cytosquelette d'actine ? = Les intégrines.
+? Quelles fibres forment la charpente des ganglions lymphatiques ? = Les fibres de réticuline, faites de collagène de type III.
+! Des faisceaux de collagène parallèles avec des noyaux aplatis entre eux évoquent : = Un tendon | Le derme réticulaire | Un ganglion lymphatique | Le cordon ombilical = C'est du tissu conjonctif dense régulier.
+! Quelle fibre est invisible en HE et noire à l'argent ? = La réticuline | L'élastique | Le collagène de type I | La kératine = L'argent se fixe sur les sucres des fibres de réticuline.
+! Quel GAG trouve-t-on dans les granules des mastocytes ? = L'héparine | L'acide hyaluronique | Le kératane sulfate | Le dermatane sulfate = Elle est très sulfatée.
+! Le derme profond (réticulaire) est : = Dense irrégulier | Dense régulier | Lâche | Muqueux = Il résiste aux forces venant de toutes les directions.
+! Quelle glycoprotéine fixe l'épithélium à la lame basale ? = La laminine | L'élastine | L'agrécane | L'ostéocalcine = La fibronectine, elle, lie les cellules au collagène.
+
+@ skeleton | Cartilage et os
+> Comparer les trois cartilages et expliquer ce que fait chaque cellule osseuse.
+= Cours 5 et TP 5 : cartilage et os
+# Le cartilage en général
+Les chondrocytes logent dans des **lacunes** (chondroplastes) au sein d'une matrice ferme. Il n'y a ni vaisseaux, ni nerfs, ni lymphatiques : les nutriments arrivent par diffusion à partir du **périchondre** ou du liquide synovial. C'est pourquoi le cartilage cicatrise mal.
+- **Croissance appositionnelle** : à partir du périchondre, augmente la largeur.
+- **Croissance interstitielle** : les chondrocytes se divisent à l'intérieur et forment des groupes isogéniques.
+# Trois cartilages
+|!  | Hyalin | Élastique | Fibrocartilage |
+| Fibres | Type II | Type II et élastiques | Types I et II |
+| Périchondre | Oui, sauf articulaire | Oui | Non |
+| Aspect | Vitreux, basophile | Jaune, fibres à l'orcéine | Acidophile, cellules en rangées |
+| Localisation | Trachée, côtes, articulations, squelette fœtal | Oreille, épiglotte, trompe auditive | Disques, ménisques, symphyse pubienne |
++ Cartilage hyalin
++ Cartilage élastique
++ Fibrocartilage
+# La matrice osseuse
+- **Minérale, environ 70 %** : hydroxyapatite.
+- **Organique, environ 30 %** : appelée ostéoïde avant sa calcification ; 90 % de collagène de type I.
+- L'ostéocalcine fixe le calcium ; l'ostéonectine relie le collagène au minéral.
+# Les cellules osseuses
+|! Cellule | Origine | Fonction |
+| Ostéoprogénitrice | Mésenchyme | Se divise et devient ostéoblaste |
+| Ostéoblaste | Cellule ostéoprogénitrice | Fabrique l'ostéoïde et lance la calcification ; phosphatase alcaline |
+| Ostéocyte | Ostéoblaste emmuré | Entretient la matrice, perçoit les contraintes ; jonctions communicantes dans les canalicules |
+| Cellule bordante | Ostéoblaste | Recouvre l'os au repos |
+| Ostéoclaste | Fusion de cellules mononucléées de la lignée sanguine | Résorbe l'os dans les lacunes de Howship |
+* Les ostéoclastes ont de nombreux noyaux et une bordure en brosse plissée. Ils ne dérivent pas des ostéoblastes.
++ Une rangée d'ostéoblastes sur l'os
++ Ostéoblastes, ostéocytes et un ostéoclaste
+# Enveloppes et architecture
+Le **périoste** couvre l'extérieur et est fixé par les **fibres de Sharpey**. L'**endoste** tapisse les surfaces internes. L'os compact représente environ 80 % du squelette et l'os spongieux 20 %. Dans l'os compact, des lamelles entourent un canal de Havers pour former un **ostéon**.
++ Structure d'un os long
+# La formation de l'os
+- **Intramembraneuse** : directement à partir du mésenchyme.
+- **Endochondrale** : remplace une maquette cartilagineuse.
+Zones du cartilage de croissance : repos, prolifération, hypertrophie, calcification, ossification. L'os réticulaire (non lamellaire) se forme d'abord et est remodelé en os lamellaire.
++ Zones du cartilage de croissance
+% Calcium du corps dans l'os | 99 %
+% Part minérale de l'os | environ 70 %
+% Ostéoblastes qui deviennent ostéocytes | 10–20 %
+? Quel cartilage n'a pas de périchondre ? = Le fibrocartilage, ainsi que le cartilage hyalin articulaire.
+? Où trouve-t-on le cartilage élastique ? = Oreille externe, épiglotte, trompe auditive.
+? Qu'est-ce que l'ostéoïde ? = La matrice osseuse organique avant sa calcification.
+? D'où viennent les ostéoclastes ? = De la fusion de cellules mononucléées de la lignée sanguine.
+? Comment communiquent les ostéocytes ? = Par des jonctions communicantes entre leurs prolongements, dans les canalicules.
+? Quelles zones comporte le cartilage de croissance ? = Repos, prolifération, hypertrophie, calcification, ossification.
+! Quel cartilage forme le disque intervertébral ? = Le fibrocartilage | Le cartilage hyalin | Le cartilage élastique | Le cartilage articulaire = Il résiste à la compression et au cisaillement.
+! Quelle cellule est multinucléée et loge dans une lacune de Howship ? = L'ostéoclaste | L'ostéoblaste | L'ostéocyte | Le chondrocyte = Il résorbe l'os.
+! Pourquoi le cartilage cicatrise-t-il lentement ? = Il n'a pas de vaisseaux sanguins | Il n'a pas de cellules | Il n'a pas de collagène | Il est entièrement minéralisé = Les nutriments ne l'atteignent que par diffusion.
+! Qu'est-ce qui fixe le périoste à l'os ? = Les fibres de Sharpey | Les fibres de réticuline | Les fibres élastiques | Les canaux de Havers = Ce sont des faisceaux de collagène de type I.
+! Quelle ossification remplace une maquette cartilagineuse ? = Endochondrale | Intramembraneuse | Appositionnelle | Interstitielle = Les os longs grandissent ainsi.
+
+@ blood | Sang et moelle osseuse
+> Identifier chaque cellule sanguine sur un frottis et remonter jusqu'à la moelle.
+= Cours 6 et TP 5 : le sang
+# Plasma et cellules
+Le plasma représente environ 54 % du sang et les cellules environ 46 %. L'**albumine** maintient la pression oncotique, les globulines transportent des substances ou servent d'anticorps, et les facteurs de coagulation forment les caillots.
+# Hématies et plaquettes
+- **Hématie** (globule rouge) : disque biconcave d'environ 8 µm, sans noyau, vit 120 jours. La spectrine et l'actine maintiennent sa forme.
+- **Plaquette** : fragment de 2–3 µm d'un **mégacaryocyte**, vit environ 10 jours.
++ Hématies et une plaquette
+# Les globules blancs
+|! Cellule | Part | Noyau | Granulations | Fonction |
+| Neutrophile | 60 % | 2–5 lobes | Fines, neutres | Tue les bactéries ; forme le pus |
+| Lymphocyte | 27 % | Rond, dense | Pas de granulations spécifiques | Immunité adaptative |
+| Monocyte | 8 % | Réniforme, clair | Pas de granulations spécifiques | Devient macrophage |
+| Éosinophile | 4 % | 2 lobes | Rouge-orangé | Parasites, contrôle de l'allergie |
+| Basophile | moins de 1 % | Caché par les granulations | Bleu-violet foncé | Histamine, héparine ; allergie |
+* Moyen mnémotechnique anglais « Never Let Monkeys Eat Bananas » : neutrophile, lymphocyte, monocyte, éosinophile, basophile, du plus au moins fréquent.
+Le monocyte est le plus grand, environ 16 µm. Les lymphocytes B et T ont le même aspect sur un frottis.
++ Deux neutrophiles
++ Basophile et éosinophile comparés
+# Lire un frottis
+Le May-Grünwald Giemsa utilise l'éosine acide, qui colore l'hémoglobine en rose, et le bleu de méthylène basique, qui colore les noyaux en violet.
++ Granulocytes au May-Grünwald Giemsa
+# L'hématopoïèse
+Toutes les cellules sanguines viennent de la cellule souche hématopoïétique.
+- **Progéniteur lymphoïde commun** : lymphocytes.
+- **Progéniteur myéloïde commun** : hématies, plaquettes, granulocytes, monocytes.
+Sites au cours du temps : sac vitellin, puis foie et rate, puis moelle osseuse. Chez l'adulte : bassin, crâne, vertèbres, sternum. La moelle rouge est active. La moelle jaune est graisseuse et peut redevenir rouge après une hémorragie grave.
++ Arbre de développement des cellules sanguines
++ Sites de formation du sang au cours de la vie
+% Durée de vie de l'hématie | 120 jours
+% Durée de vie de la plaquette | environ 10 jours
+% Diamètre de l'hématie | environ 8 µm
+% Cellules sanguines produites par jour | 5 × 10¹¹
+$ CO₂ transporté par l'hémoglobine | l'appelle carboxyhémoglobine. | le CO₂ forme la carbaminohémoglobine. La carboxyhémoglobine contient du monoxyde de carbone.
+$ Durée de vie du basophile | donne 1–2 ans. | on l'estime habituellement à quelques jours.
+$ Nombre d'hématies | donne 5–10 millions par µl. | les valeurs normales de l'adulte sont d'environ 4–6 millions par µl.
+? Classez les globules blancs du plus au moins fréquent. = Neutrophile, lymphocyte, monocyte, éosinophile, basophile.
+? De quelle cellule viennent les plaquettes ? = Du mégacaryocyte.
+? Quel est le plus grand globule blanc ? = Le monocyte.
+? Que contiennent les granulations des basophiles ? = De l'histamine et de l'héparine.
+? Où commence la formation du sang chez l'embryon ? = Dans le sac vitellin.
+? Où se trouve la moelle rouge chez l'adulte ? = Bassin, crâne, vertèbres, sternum et côtes.
+! Une cellule à deux lobes et granulations rouge-orangé est un : = Éosinophile | Neutrophile | Basophile | Monocyte = Ses protéines basiques fixent l'éosine.
+! Quelle cellule forme l'essentiel du pus ? = Le neutrophile | Le lymphocyte | Le monocyte | Le basophile = Le pus est surtout fait de neutrophiles morts.
+! Un monocyte qui entre dans un tissu devient un : = Macrophage | Plasmocyte | Mastocyte | Mégacaryocyte = Il rejoint le système des phagocytes mononucléés.
+! Quelle protéine maintient la pression oncotique ? = L'albumine | Le fibrinogène | L'hémoglobine | Le complément = C'est la protéine plasmatique la plus abondante.
+! Quel progéniteur donne les lymphocytes ? = Le progéniteur lymphoïde commun | Le progéniteur myéloïde commun | Le mégacaryocyte | La cellule mésenchymateuse = La lignée myéloïde donne les autres cellules sanguines.
+
+@ muscle | Le tissu musculaire
+> Distinguer les trois muscles dans les deux plans de coupe et expliquer le sarcomère.
+= TP 6 : tissu musculaire
+# Trois types
+|!  | Squelettique | Cardiaque | Lisse |
+| Cellule | Longue, cylindrique | Ramifiée | Fusiforme |
+| Noyaux | Nombreux, en périphérie | Un, central | Un, central |
+| Striations | Oui | Oui | Non |
+| Particularité | Épaisse enveloppe conjonctive | Disques intercalaires | Couches et faisceaux |
+| Commande | Volontaire | Involontaire, rythmique | Involontaire, lente |
+| Localisation | Attaché aux os | Cœur | Tube digestif, vaisseaux, bronches, utérus |
+* En coupe transversale, regardez le noyau. En périphérie : squelettique ; central : cardiaque ou lisse.
++ Muscles squelettique, cardiaque et lisse comparés
+# Les enveloppes du muscle squelettique
+- **Épimysium** : le muscle entier.
+- **Périmysium** : chaque faisceau.
+- **Endomysium** : chaque fibre.
+Elles se prolongent dans le tendon.
+# Le sarcomère
+Il va **d'une strie Z à la suivante**, environ 2,5 µm au repos. Les filaments fins sont de l'actine, les filaments épais de la myosine.
+|! Partie | Contient |
+| Bande I, claire | Actine seulement |
+| Bande A, sombre | Toute la longueur de la myosine |
+| Zone H | Myosine seulement |
+| Ligne M | Centre de la bande A |
+# Tissu cardiaque et tissu nodal
+Des disques intercalaires (stries scalariformes) unissent les cellules. Le **tissu nodal** est un muscle cardiaque modifié : cellules claires avec des filaments peu nombreux et mal organisés, qui déclenchent et conduisent l'influx.
++ Muscle cardiaque en coupe longitudinale
+% Sarcomère au repos | environ 2,5 µm
+% Largeur de la fibre squelettique | 20–100 µm
+% Longueur de la fibre lisse | 20–500 µm
+? Où sont les noyaux dans le muscle squelettique ? = En périphérie, juste sous le sarcolemme.
+? Quelle structure est propre au muscle cardiaque ? = Le disque intercalaire.
+? Qu'est-ce qui délimite un sarcomère ? = Deux stries Z.
+? Quelle bande garde sa longueur pendant la contraction ? = La bande A.
+? Qu'est-ce qui entoure un faisceau ? = Le périmysium.
+? Quel muscle n'a pas de striations ? = Le muscle lisse.
+! Pendant la contraction, qu'est-ce qui raccourcit ? = La bande I et la zone H | La bande A | Les filaments de myosine | Les filaments d'actine = Les filaments glissent, leur propre longueur ne change pas.
+! Des cellules striées ramifiées à un noyau central sont : = Cardiaques | Squelettiques | Lisses | Nodales = Ajoutez les disques intercalaires et le diagnostic est sûr.
+! Quelle couche entoure une seule fibre musculaire ? = L'endomysium | Le périmysium | L'épimysium | L'épinèvre = C'est un fin réseau de fibres de réticuline.
+! Quelle zone ne contient que de la myosine ? = La zone H | La bande I | La strie Z | La zone de chevauchement = Elle se trouve au centre de la bande A.
+! Le muscle de la paroi utérine est : = Lisse | Squelettique | Cardiaque | Nodal = Il est involontaire et lent.
+
+@ nervous | Le tissu nerveux
+> Reconnaître les neurones, la glie et l'organisation de la moelle, du cervelet, du cortex et des nerfs.
+= TP 7 : tissu nerveux
+# Le neurone
+- **Péricaryon** : grand noyau clair, **corps de Nissl** (RE rugueux), neurofibrilles.
+- **Dendrites** : courtes et ramifiées ; reçoivent les signaux.
+- **Axone** : unique et long ; envoie les signaux.
+|! Type | Prolongements | Localisation |
+| Multipolaire | Un axone, plusieurs dendrites | La plupart des neurones |
+| Bipolaire | Un axone, une dendrite | Rétine, muqueuse olfactive, ganglions de l'oreille interne |
+| Pseudo-unipolaire | Un prolongement qui se divise | Ganglions spinaux |
+| Anaxonique | Dendrites, pas de vrai axone | Cerveau, rétine |
++ Parties d'un neurone
++ Corps de Nissl dans des motoneurones
+# Les cellules gliales
+|! Cellule | Localisation | Fonction |
+| Astrocyte | SNC | Soutien, barrière hémato-encéphalique, réparation |
+| Oligodendrocyte | SNC | Myéline de plusieurs axones |
+| Microglie | SNC | Défense immunitaire |
+| Épendymocyte | Ventricules, canal central | Fait circuler le liquide cérébrospinal |
+| Cellule de Schwann | SNP | Myéline d'un segment d'un seul axone |
+| Cellule satellite | Ganglions | Soutient les corps neuronaux |
+Les astrocytes protoplasmiques sont dans la substance grise, les astrocytes fibreux dans la substance blanche.
+* Myéline : oligodendrocytes au centre, cellules de Schwann en périphérie.
++ Astrocyte
+# Colorations
+|! Coloration | Montre |
+| HE | Le corps cellulaire seulement |
+| Argent | Les prolongements |
+| Nissl | Le RE rugueux |
+| Tétroxyde d'osmium | La myéline, en noir |
+# Moelle épinière, cervelet, cortex
+- **Moelle épinière** : substance grise au centre, en forme de H. Les cornes antérieures sont motrices, les cornes postérieures sensitives.
+- **Cortex cérébelleux** : couche moléculaire, cellules de Purkinje, couche granulaire.
+- **Cortex cérébral** : couches moléculaire, granulaire externe, pyramidale externe, granulaire interne, pyramidale interne, multiforme.
++ Moelle épinière en coupe transversale
++ Cortex cérébelleux
+# Méninges et nerfs
+Dure-mère, arachnoïde et pie-mère, de l'extérieur vers l'intérieur. Le liquide cérébrospinal se trouve dans l'**espace sous-arachnoïdien**.
+Dans un nerf, l'**épinèvre** entoure le nerf, le **périnèvre** un faisceau et l'**endonèvre** une fibre. Les **nœuds de Ranvier** sont les intervalles entre les cellules de Schwann.
++ Méninges
++ Enveloppes d'un nerf périphérique
+# Les ganglions
+|!  | Sensitif | Autonome |
+| Neurone | Pseudo-unipolaire | Multipolaire |
+| Cellules satellites | Anneau complet | Anneau incomplet |
+| Organisation | Corps cellulaires en périphérie, fibres au centre | Pas de zones distinctes |
++ Ganglions sensitif et autonome
+% Couches du cortex cérébral | 6
+% Couches du cortex cérébelleux | 3
+% Méninges | 3
+$ Nombre de cellules gliales | dit que la glie est dix fois plus nombreuse que les neurones. | les comptages récents placent le rapport dans le cerveau humain près de un pour un.
+? Que sont les corps de Nissl ? = Du RE rugueux et des ribosomes libres dans un neurone.
+? Quelle cellule fabrique la myéline dans le SNC et dans le SNP ? = L'oligodendrocyte dans le SNC, la cellule de Schwann dans le SNP.
+? Nommez les couches du cortex cérébelleux. = Moléculaire, de Purkinje, granulaire.
+? Quels neurones trouve-t-on dans les ganglions spinaux ? = Des neurones pseudo-unipolaires.
+? Quel espace contient le liquide cérébrospinal ? = L'espace sous-arachnoïdien.
+? Qu'est-ce qui entoure un faisceau nerveux ? = Le périnèvre.
+! Quelle cellule gliale participe à la barrière hémato-encéphalique ? = L'astrocyte | La microglie | La cellule de Schwann | L'épendymocyte = Ses pieds terminaux recouvrent les capillaires.
+! Où sont les grands motoneurones de la moelle ? = Dans les cornes antérieures | Dans les cornes postérieures | Dans la substance blanche | Dans le canal central = Les cornes postérieures sont sensitives.
+! Quelle coloration montre la myéline en noir ? = Le tétroxyde d'osmium | L'HE | Le Nissl | L'orcéine = Il réagit avec les lipides.
+! Les neurones bipolaires sont typiques de : = La rétine | Les ganglions spinaux | La corne antérieure | Les ganglions sympathiques = Les sens spéciaux utilisent des neurones bipolaires.
+! Un anneau complet de cellules satellites autour d'un neurone rond évoque un : = Ganglion sensitif | Ganglion autonome | Cortex cérébelleux | Nerf périphérique = Dans les ganglions autonomes, l'anneau est incomplet.
+
+@ contraction | Comment le muscle se contracte : squelettique, cardiaque, lisse
+> Expliquer la contraction étape par étape et comparer l'ultrastructure des trois muscles.
+= Cours 7 : tissu musculaire
+# Ce que fait le muscle
+Mouvement, posture, fermeture des organes creux (sphincters lisses), chaleur, battement cardiaque, expression du visage, et réserve de glycogène. Ses propriétés sont la **contractilité, l'excitabilité et l'élasticité**.
+# La fibre squelettique et son enveloppe
+Les fibres se forment par **fusion de myoblastes**, d'où leurs nombreux noyaux. Leur nombre reste ensuite constant. La membrane cellulaire est le **sarcolemme**, le cytoplasme le **sarcoplasme** ; il contient du glycogène, des lipides et de la **myoglobine** rouge, qui stocke l'oxygène.
+Le **fascia profond** sépare des groupes de muscles ; le **fascia superficiel** sépare le muscle de la peau.
++ Muscle squelettique en coupe transversale
+# Les filaments
+|! Filament | Protéines |
+| Épais | Environ 300 molécules de **myosine** |
+| Fin | **Actine**, tropomyosine, troponine |
+|! Troponine | Fonction |
+| T | Fixe la tropomyosine |
+| C | Fixe le calcium |
+| I | Inhibe le contact actine–myosine |
+# La jonction neuromusculaire
+L'axone moteur se termine sur la **plaque motrice**, une partie plissée du sarcolemme. Le transmetteur est l'**acétylcholine**.
++ Terminaisons nerveuses motrices sur des fibres squelettiques
+# Le glissement, étape par étape
+1. Le signal nerveux libère du calcium dans la fibre.
+2. Le calcium se fixe sur la troponine C ; la tropomyosine se déplace et libère les sites de l'actine.
+3. Les têtes de myosine s'attachent : **pont transversal** (cross-bridge).
+4. Les têtes pivotent : **coup de rame** (power stroke).
+5. Un nouvel **ATP** se fixe et les têtes se détachent. Le cycle se répète tant qu'il y a du calcium et de l'ATP.
+* L'ATP est nécessaire pour se détacher. Sans lui, le muscle reste bloqué : rigidité cadavérique (rigor mortis).
+# Le muscle cardiaque
+|! Cellules | Fonction |
+| Contractiles (99 %) | Pompe |
+| Automatiques (1 %) | Déclenchent et conduisent le battement |
+| Sécrétoires (oreillettes) | Libèrent le peptide natriurétique |
+|! Jonction du disque intercalaire | Relie | Fonction |
+| Fascia adherens | Actine | Transmet la force |
+| Desmosome | Filaments intermédiaires | Maintient les cellules ensemble |
+| Jonction communicante | Cytoplasmes | Transmet le signal |
+Les jonctions communicantes font du cœur un **syncytium fonctionnel**. Il n'y a pas de cellules satellites : les cellules mortes ne sont pas remplacées. L'épimysium est remplacé par l'épicarde.
++ Muscle cardiaque, en long et en travers
++ Disques intercalaires
+# Le muscle lisse
+- Cellule fusiforme, un noyau central, **ni sarcomères ni troponine**.
+- Des **corps denses** (α-actinine) remplacent les stries Z ; la desmine et la vimentine forment un réseau.
+- Les **cavéoles** laissent entrer le calcium ; le réticulum sarcoplasmique est réduit.
+- Lent, environ 10 fois plus lent que le muscle strié, et il peut encore se **diviser**.
+|!  | Unitaire (viscéral) | Multi-unitaire |
+| Jonctions communicantes | Nombreuses | Rares |
+| Fonctionne comme | Une seule nappe | Des cellules isolées |
+| Localisation | Tube digestif, voies biliaires, uretère, utérus | Iris, muscle ciliaire, muscle arrecteur du poil |
++ Muscle lisse, coupe longitudinale
+% Sous-unités de la troponine | 3 (T, C, I)
+% Myosines par filament épais | environ 300
+% Cellules cardiaques contractiles | 99 %
+% Sarcomère au repos | 2,5 µm
+$ Le calcium dans le muscle lisse | dit que le calcium active la contraction sans préciser comment. | le calcium se fixe sur la **calmoduline**, qui active la kinase des chaînes légères de la myosine.
+? Quelle troponine fixe le calcium ? = La troponine C.
+? Qu'est-ce qui permet à la tête de myosine de se détacher ? = Une nouvelle molécule d'ATP.
+? Nommez les trois jonctions du disque intercalaire. = Fascia adherens, desmosome, jonction communicante.
+? Qu'est-ce qui remplace les stries Z dans le muscle lisse ? = Les corps denses, qui contiennent de l'α-actinine.
+? Quel muscle n'a pas de cellules satellites ? = Le muscle cardiaque.
+? Où trouve-t-on le muscle lisse multi-unitaire ? = Iris, muscle ciliaire et muscle arrecteur du poil.
+? Qu'est-ce qui recouvre les sites de l'actine au repos ? = La tropomyosine.
+! Quelle jonction propage le signal électrique entre les cellules cardiaques ? = La jonction communicante | Le desmosome | La fascia adherens | La jonction serrée = Les ions la traversent directement.
+! Quelle protéine est absente du muscle lisse ? = La troponine | L'actine | La myosine | La tropomyosine = La calmoduline la remplace comme capteur du calcium.
+! Pourquoi les fibres squelettiques sont-elles multinucléées ? = Les myoblastes fusionnent | Les noyaux se divisent sans la cellule | Les cellules absorbent des fibroblastes | Les cellules satellites restent attachées = Chaque myoblaste apporte un noyau.
+! Une cicatrice remplace le muscle cardiaque après un infarctus parce que : = Le muscle cardiaque n'a pas de cellules satellites | Le cœur n'a pas de vaisseaux | Les fibroblastes sont absents | Les jonctions communicantes empêchent la réparation = Les cellules perdues ne sont pas remplacées.
+! Quel muscle peut se diviser dans l'utérus gravide ? = Le lisse | Le squelettique | Le cardiaque | Aucun = Les cellules musculaires lisses gardent cette capacité.
+! Sur quelle protéine le calcium se fixe-t-il dans le muscle squelettique ? = La troponine C | La tropomyosine | La myosine | La titine = Cela écarte la tropomyosine.
+
+@ synapse | Neurones, synapses et glie
+> Décrire les parties d'un neurone, comment les signaux franchissent une synapse, et ce que fait chaque cellule gliale.
+= Cours 8 : tissu nerveux
+# Les parties d'un neurone
+|! Partie | Contenu et rôle |
+| Corps cellulaire | Grand noyau clair, nucléole net, corps de Nissl, Golgi, nombreuses mitochondries ; ne se divise pas |
+| Dendrites | Nombreuses, courtes ; **potentiels gradués** ; les épines augmentent la surface de contact |
+| Cône d'implantation (axon hillock) | Pas de corps de Nissl |
+| Zone gâchette (trigger zone) | Additionne tous les signaux et déclenche le **potentiel d'action** |
+| Axone | Unique, jusqu'à 100 cm ; se termine par des boutons synaptiques |
+Les neurones ont besoin en permanence d'oxygène et de glucose : le cerveau consomme environ 25 % de l'oxygène chez l'adulte et 50 % chez l'enfant. Le tissu nerveux du SNC n'a pas de vaisseaux lymphatiques au sens habituel.
+|! Corps cellulaires groupés | Nom |
+| Dans le SNC | Noyau |
+| Hors du SNC | Ganglion |
+|! Axones myélinisés groupés | Nom |
+| Dans le SNC | Faisceau (tract) |
+| Dans le SNP | Nerf |
++ Corps de cellules nerveuses avec corps de Nissl
+# Le transport axonal
+|! Sens | Moteur | Cargaison |
+| Antérograde, vers la terminaison | **Kinésine** | Vésicules, protéines neuves |
+| Rétrograde, vers le corps cellulaire | **Dynéine** | Facteurs de croissance, membrane usée, certains virus et toxines |
+* La kinésine pousse vers l'extérieur, la dynéine ramène vers l'intérieur.
+# Les types de neurones
+Selon la fonction : **sensitifs** (afférents), **moteurs** (efférents), **interneurones** (entre les deux). La taille va de 7 µm (cellules granulaires du cervelet) aux grandes cellules de Betz du cortex moteur.
+# Les synapses
+|!  | Électrique | Chimique |
+| Liaison | Jonction communicante | Fente et transmetteur |
+| Vitesse | Immédiate | Court délai |
+| Sens | Dans les deux sens | Dans un seul sens |
+Selon le siège : axodendritique, axosomatique, axo-axonique. Selon l'effet : excitatrice ou inhibitrice.
+1. Le potentiel d'action arrive et le **calcium entre** dans la terminaison.
+2. Les vésicules libèrent le transmetteur.
+3. Il se fixe sur les récepteurs de la cellule suivante.
+4. Des canaux ioniques s'ouvrent.
+# La glie
+|! Cellule | Faits clés |
+| Astrocyte | La plus grande cellule gliale, **GFAP** ; pieds terminaux sur les capillaires ; équilibre le K⁺ et élimine le transmetteur ; répare |
+| Oligodendrocyte | La plus fréquente ; myéline de **plusieurs** axones du SNC |
+| Microglie | Petite, noyau sombre ; phagocytes ; présente les antigènes ; marqueur CD68 |
+| Épendymocyte | Tapisse les ventricules ; ses cils font circuler le LCS ; pas de lame basale |
+| Tanycyte | Épendymocyte particulier du troisième ventricule ; transporte des substances du LCS vers le sang |
+| Cellule de Schwann | Myéline d'**un** segment d'un axone du SNP |
+| Cellule satellite | Entoure les corps cellulaires dans les ganglions |
+La glie peut se diviser : la plupart des tumeurs cérébrales naissent donc de la glie (**gliomes**).
++ Astrocytes protoplasmiques et fibreux
++ Astrocytes marqués pour la GFAP
++ Microglie
++ Épendymocytes
+# La myéline
+Faite de membrane cellulaire enroulée : environ **80 % de lipides, 20 % de protéines**. Elle isole et accélère le signal, qui saute d'un **nœud de Ranvier** à l'autre. Les **incisures de Schmidt–Lanterman** sont des restes de cytoplasme de la cellule de Schwann dans la myéline.
+% Myéline | 80 % lipides, 20 % protéines
+% Axones les plus longs | environ 100 cm
+% Plus petits neurones | 7 µm
+$ Nombre de neurones | dit environ mille milliards. | environ 86 milliards dans le cerveau humain.
+$ Origine de la microglie | dit qu'elle vient des monocytes de la moelle osseuse. | elle vient de cellules du sac vitellin qui entrent tôt dans le cerveau de l'embryon.
+$ Cellules de Purkinje et de Betz | les range parmi les interneurones. | ce sont toutes deux des neurones de projection à axone long ; les cellules de Betz sont des motoneurones centraux.
+? Quelle protéine motrice transporte la cargaison vers la terminaison axonale ? = La kinésine.
+? Quelle protéine motrice ramène la cargaison vers le corps cellulaire ? = La dynéine.
+? Quel marqueur identifie les astrocytes ? = La GFAP.
+? Quel ion déclenche la libération du transmetteur ? = Le calcium.
+? Que sont les incisures de Schmidt–Lanterman ? = Du cytoplasme de cellule de Schwann piégé dans la myéline.
+? Comment appelle-t-on un amas de corps de neurones dans le SNC ? = Un noyau ; hors du SNC, un ganglion.
+? Où se prend la décision de décharger ? = Dans la zone gâchette, au début de l'axone.
+! Le virus de la rage va du muscle au corps cellulaire grâce à : = La dynéine | La kinésine | La myosine | Le calcium = Le transport rétrograde se dirige vers le corps cellulaire.
+! La sclérose en plaques détruit la myéline du SNC. Quelle cellule l'avait fabriquée ? = L'oligodendrocyte | La cellule de Schwann | L'astrocyte | La cellule satellite = Les cellules de Schwann travaillent dans le SNP.
+! Où les corps de Nissl sont-ils absents ? = Dans le cône d'implantation | Dans les dendrites | Dans le corps cellulaire | Autour du noyau = Cela aide à repérer le début de l'axone.
+! Quelle cellule gliale porte des cils ? = L'épendymocyte | La microglie | L'oligodendrocyte | La cellule satellite = Ils font circuler le liquide cérébrospinal.
+! Quelle synapse peut conduire dans les deux sens ? = L'électrique | La chimique | La chimique axodendritique | La chimique inhibitrice = Les jonctions communicantes sont des canaux ouverts.
+! La plupart des tumeurs cérébrales primitives naissent de la glie parce que : = La glie peut se diviser | La glie est plus grande | Les neurones n'ont pas de noyau | La glie n'a pas de membrane = Les neurones matures ne se divisent pas.
