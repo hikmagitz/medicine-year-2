@@ -9,12 +9,12 @@ service cloud.firestore {
       allow create, update: if request.auth != null && request.auth.uid == uid
         && request.resource.data.keys().hasOnly(['reset', 'read', 'best', 'cards', 'missed', 't']);
     }
-    // Asked once at registration: year of study (1 to 6) and date of birth (YYYY-MM-DD).
+    // Asked once at registration: year of study (1 to 3) and date of birth (YYYY-MM-DD).
     match /profiles/{uid} {
       allow read, delete: if request.auth != null && request.auth.uid == uid;
       allow create, update: if request.auth != null && request.auth.uid == uid
         && request.resource.data.keys().hasOnly(['year', 'birth'])
-        && request.resource.data.year is int && request.resource.data.year >= 1 && request.resource.data.year <= 6
+        && request.resource.data.year is int && request.resource.data.year >= 1 && request.resource.data.year <= 3
         && request.resource.data.birth is string && request.resource.data.birth.matches('[0-9]{4}-[0-9]{2}-[0-9]{2}');
     }
     match /{other=**} {

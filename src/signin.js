@@ -27,7 +27,7 @@ export async function startAccounts({ get, put, status, onUser }) {
         <h2>${T('Welcome to UTMS', 'Bienvenue sur UTMS')}</h2>
         <p class="note">${T('Two questions before you start.', 'Deux questions avant de commencer.')}</p>
         <label>${T('Year of study', 'Année d’études')}<select name="year" required><option value="">${T('Choose', 'Choisir')}</option>${YEARS.map(y => `<option value="${y}">${T(`Year ${y}`, `Année ${y}`)}</option>`).join('')}</select></label>
-        <label>${T('Date of birth', 'Date de naissance')}<input name="birth" type="date" required min="${day(new Date(), 80)}" max="${day(new Date(), 15)}"></label>
+        <label>${T('Date of birth', 'Date de naissance')}<input name="birth" type="date" required max="${day(new Date(), 0)}"></label>
         <p role="alert"></p>
         <button class="wide">${T('Save', 'Enregistrer')}</button></form>`
       : `<form class="own" id="email">
@@ -53,7 +53,7 @@ export async function startAccounts({ get, put, status, onUser }) {
       form.onsubmit = e => {
         e.preventDefault();
         const p = { year: Number(form.year.value), birth: form.birth.value }, bad = profileError(p);
-        if (bad) return say(bad === 'year' ? T('Choose your year of study.', 'Choisissez votre année d’études.') : T('Enter your real date of birth.', 'Entrez votre vraie date de naissance.'));
+        if (bad) return say(bad === 'year' ? T('Choose your year of study.', 'Choisissez votre année d’études.') : T('Enter your full date of birth: day, month and year.', 'Entrez votre date de naissance complète : jour, mois et année.'));
         run(async () => { await account.saveProfile(user.uid, p); dlg.close(); });
       };
     } else {
