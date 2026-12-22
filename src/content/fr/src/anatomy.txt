@@ -2318,3 +2318,534 @@ $ Péritoine du cæcum | Extrapéritonéal, avec environ 30 % intrapéritonéal 
 ! Une douleur au relâchement brusque de la main s'appelle… = Le signe de Blumberg | Le signe de Murphy | Le signe de Kehr | Le signe du psoas = Elle montre une irritation du péritoine pariétal.
 ! Le point de Lanz se trouve sur… = La ligne bispinale, à son tiers droit | La ligne spino-ombilicale, en son milieu | La ligne ombilicale | La ligne pararectale gauche = McBurney, Monro et Morris sont sur la ligne spino-ombilicale.
 
+@ ex2t24 | II.24 Le côlon ascendant
+> Sujet d'examen II.24 : Le côlon ascendant.
+= Sujets de l'examen final, liste II, sujet 24
+# Caractères
+- Environ **15 cm**, du cæcum à l'**angle colique droit (hépatique)** sous le lobe droit du foie.
+- **Secondairement rétropéritonéal** : recouvert en avant et sur les côtés, fixé par le fascia d'accolement (de Toldt).
+# Rapports
+- En arrière : iliaque, carré des lombes, rein droit (pôle inférieur), nerfs du plexus lombal.
+- En avant : anses iléales, paroi abdominale. En dehors : **gouttière paracolique droite**.
+- L'angle touche le foie, la vésicule biliaire, le rein droit et la deuxième partie du duodénum.
+# Vaisseaux
+- Artères **iléocolique** et **colique droite** (AMS) ; veines vers la VMS ; lymphe par les nœuds épicoliques, paracoliques et intermédiaires vers les nœuds mésentériques supérieurs.
+# Intérêt clinique
+- Le chirurgien le mobilise en incisant le péritoine latéral (ligne blanche de Toldt).
+# En cours : deux côlons
+|!  | Côlon de stase | Côlon d'évacuation |
+| **Parties** | Cæcum, ascendant, deux tiers droits du transverse | Tiers gauche du transverse, descendant, sigmoïde |
+| **Origine** | Intestin moyen | Intestin postérieur |
+| **Artère** | Mésentérique supérieure | Mésentérique inférieure |
+| **Parasympathique** | Nerf vague | Nerfs splanchniques pelviens, S2–S4 |
+- **Côlon de stase** : réabsorbe l'eau et c'est le lieu de la putréfaction. Les gaz se collectent alors à l'**angle colique gauche**, le point le plus haut.
+- Les **chirurgiens** le divisent autrement : le côlon droit se termine après le **tiers droit** du côlon transverse.
+? Le côlon ascendant est-il intrapéritonéal ? = Non : secondairement rétropéritonéal.
+? Quelles artères irriguent le côlon ascendant ? = Les artères iléocolique et colique droite, issues de l'AMS.
+? Que sont le côlon de stase et le côlon d'évacuation ? = Stase : du cæcum aux deux tiers droits du transverse (intestin moyen, AMS). Évacuation : de là au sigmoïde (intestin postérieur, AMI).
+! L'angle colique droit est en rapport avec… = Le lobe droit du foie et le rein droit | La rate | La queue du pancréas | Le rein gauche = L'angle gauche est en rapport avec la rate.
+! L'innervation parasympathique du côlon ascendant vient… = Du nerf vague | Des nerfs splanchniques pelviens | Du nerf pudendal | Du nerf phrénique = C'est l'intestin moyen ; S2–S4 commence au tiers gauche du transverse.
+
+@ ex2t25 | II.25 Le côlon transverse
+> Sujet d'examen II.25 : Le côlon transverse.
+= Sujets de l'examen final, liste II, sujet 25
+# Caractères
+- Environ **45–50 cm**, la partie la plus longue et la plus mobile ; pend entre les angles coliques droit et gauche ; intrapéritonéal, sur le **mésocôlon transverse**.
+- L'**angle gauche (splénique)** est plus haut et plus aigu, fixé au diaphragme par le **ligament phrénicocolique**.
+# Rapports
+- En haut : foie, vésicule biliaire, estomac (grande courbure, ligament gastrocolique), rate.
+- En bas : jéjunum et iléum. En avant : grand omentum, paroi abdominale. En arrière : duodénum, pancréas (à travers le mésocôlon).
+# Vaisseaux
+- L'artère **colique moyenne** (AMS) irrigue les deux tiers proximaux ; la **colique gauche** (AMI) le tiers distal.
+- Zone de partage à l'angle splénique (**point de Griffiths**), où l'arcade marginale peut être faible.
+- Nerfs : le vague pour les deux tiers proximaux, les splanchniques pelviens (S2–S4) pour le tiers distal : la limite intestin moyen–intestin postérieur.
+# Intérêt clinique
+- Colite ischémique à l'angle splénique ; peut descendre dans le pelvis (viscéroptose).
+# En cours : l'extérieur du côlon
+- Les **haustrations** sont limitées à l'extérieur par des sillons (incisures), qui correspondent aux **plis semi-lunaires** à l'intérieur. (Les plis circulaires appartiennent à l'intestin grêle.)
+- **Appendices omentaux (épiploïques)** : petits sacs de graisse.
+- **Trois bandelettes** : **omentale** (en avant, grand omentum), **mésocolique** (en arrière et en haut, mésocôlon transverse), **libre** (en arrière et en bas).
+? Quelle artère irrigue la plus grande partie du côlon transverse ? = L'artère colique moyenne (AMS).
+? Qu'est-ce que le point de Griffiths ? = La zone de partage à l'angle splénique entre les territoires de l'AMS et de l'AMI.
+? Citez les trois bandelettes du côlon transverse. = Omentale, mésocolique et libre.
+! Quel ligament fixe l'angle colique gauche ? = Phrénicocolique | Gastrosplénique | Hépatocolique | Splénorénal = Il soutient aussi le pôle inférieur de la rate.
+! Les plis semi-lunaires se trouvent dans… = Le côlon | Le jéjunum | Le duodénum | L'estomac = Ils correspondent aux sillons entre les haustrations.
+
+@ ex2t26 | II.26 Le mésocôlon transverse
+> Sujet d'examen II.26 : Le mésocôlon transverse.
+= Sujets de l'examen final, liste II, sujet 26
+# Caractères
+- Un repli de péritoine qui fixe le côlon transverse à la paroi abdominale postérieure.
+- **Racine** : passe en avant du rein droit, de la **deuxième partie du duodénum**, de la **tête et du corps du pancréas** et du rein gauche.
+- Son feuillet supérieur fusionne avec les feuillets postérieurs du grand omentum.
+# Contenu
+- **Artère** et veine **coliques moyennes**, nœuds lymphatiques, nerfs.
+# Rôle
+- Divise la cavité péritonéale en étages **sus-mésocolique** et **sous-mésocolique**.
+- Forme une partie du plancher de la bourse omentale.
+# Intérêt clinique
+- Le chirurgien peut entrer dans la bourse omentale par une fenêtre avasculaire à gauche de l'artère colique moyenne.
+- Une anse de gastrojéjunostomie peut y passer (transmésocolique).
+# En cours : la ligne de la racine
+- La racine croise le **rein droit**, **D2**, la **tête du pancréas**, suit le **bord antérieur de son corps** et se termine sur le **rein gauche**.
+- Chaque rein a donc une partie **sus-mésocolique** et une partie **sous-mésocolique**.
+? Quelle artère chemine dans le mésocôlon transverse ? = L'artère colique moyenne.
+? Que croise la racine du mésocôlon transverse ? = La deuxième partie du duodénum, la tête et le corps du pancréas, les reins.
+? Que croise la racine du mésocôlon transverse, de droite à gauche ? = Rein droit, D2, tête du pancréas, corps du pancréas, rein gauche.
+! Le mésocôlon transverse sépare… = Les étages sus- et sous-mésocolique | La grande et la petite cavité | Les espaces sous-mésocoliques droit et gauche | Les cavités pelvienne et abdominale = C'est la principale cloison horizontale.
+
+@ ex2t27 | II.27 Le côlon descendant
+> Sujet d'examen II.27 : Le côlon descendant.
+= Sujets de l'examen final, liste II, sujet 27
+# Caractères
+- Environ **25 cm**, de l'angle colique gauche à la fosse iliaque gauche (détroit supérieur), où il devient le sigmoïde.
+- Secondairement rétropéritonéal ; plus étroit que le côlon ascendant.
+# Rapports
+- En arrière : rein gauche (bord latéral), carré des lombes, iliaque, nerfs du plexus lombal.
+- En dehors : **gouttière paracolique gauche**. En avant : anses jéjunales.
+# Vaisseaux
+- **Artère colique gauche** (AMI) et artères sigmoïdiennes supérieures ; veine mésentérique inférieure ; lymphe vers les nœuds mésentériques inférieurs.
+# Intérêt clinique
+- Diverticulose et cancers du côlon gauche (lumière étroite : occlusion, modification du transit).
+? Quelle artère irrigue le côlon descendant ? = L'artère colique gauche (AMI).
+? Pourquoi les cancers du côlon gauche donnent-ils tôt une occlusion ? = La lumière est plus étroite et les selles sont solides.
+! Le côlon descendant est… = Secondairement rétropéritonéal | Intrapéritonéal avec un méso | Entièrement sous le péritoine | Recouvert seulement en arrière = Comme le côlon ascendant.
+
+@ ex2t28 | II.28 Le côlon sigmoïde
+> Sujet d'examen II.28 : Le côlon sigmoïde.
+= Sujets de l'examen final, liste II, sujet 28
+# Caractères
+- Anse en S, environ **40 cm** (variable), du détroit supérieur à la jonction rectosigmoïdienne à **S3**.
+- Intrapéritonéal, sur le **mésocôlon sigmoïde** : mobile.
+# Rapports
+- En bas : vessie (homme), utérus et annexes (femme). En arrière : vaisseaux iliaques externes gauches, uretère gauche, sacrum. En haut : intestin grêle.
+# Vaisseaux
+- **Artères sigmoïdiennes** (2–4, AMI) ; veines vers la veine mésentérique inférieure ; lymphe vers les nœuds mésentériques inférieurs.
+# Intérêt clinique
+- **Volvulus du sigmoïde** (anse longue à racine étroite) : « grain de café » à la radiographie.
+- Diverticulite (douleur de la fosse iliaque gauche), cancer du sigmoïde ; accessible par rectosigmoïdoscopie souple.
+# En cours : longueur et artères
+- Deux segments : **abdominal (iliaque)** et **pelvien**, jusqu'à S3.
+- **Artères sigmoïdiennes** : supérieure, moyenne et inférieure, souvent d'un tronc commun.
+- **Point critique de Sudeck** : peu de vaisseaux entre la dernière artère sigmoïdienne et l'artère rectale supérieure.
+# D'après les livres : le volvulus
+- Une anse avec un long méso et une base étroite se tord sur elle-même : le sigmoïde chez le **sujet âgé**, l'intestin moyen chez le **nouveau-né**.
+< <p class="src">Pour en savoir plus : <i>Paediatric Radiography</i>, p. 123</p>
+$ Longueur du côlon sigmoïde | Environ 15 cm (liste des sujets) | Environ 40 cm, très variable
+? Où se termine le côlon sigmoïde ? = À la jonction rectosigmoïdienne, vers S3.
+? Quelles artères irriguent le côlon sigmoïde ? = Les artères sigmoïdiennes, issues de l'AMI.
+? Quelle partie du côlon se tord le plus souvent ? = Le côlon sigmoïde.
+? Qu'est-ce que le point de Sudeck ? = La zone mal vascularisée entre la dernière artère sigmoïdienne et l'artère rectale supérieure.
+! Un long sigmoïde sur un mésocôlon étroit est exposé… = Au volvulus | À l'invagination | À la hernie hiatale | À l'achalasie = Il se tord autour de sa racine.
+
+@ ex2t29 | II.29 Le mésocôlon sigmoïde
+> Sujet d'examen II.29 : Le mésocôlon sigmoïde.
+= Sujets de l'examen final, liste II, sujet 29
+# Caractères
+- Repli de péritoine qui fixe le côlon sigmoïde à la paroi pelvienne ; **racine en V inversé**.
+- Racine : la branche latérale suit les vaisseaux iliaques externes gauches ; la branche médiale descend jusqu'à S3 ; le sommet se trouve sur l'uretère gauche, à la bifurcation de l'**artère iliaque commune gauche**.
+# Contenu
+- Vaisseaux sigmoïdiens et rectaux supérieurs, nœuds lymphatiques, nerfs.
+- Le **récessus intersigmoïdien** se trouve au sommet du V.
+# Intérêt clinique
+- L'**uretère gauche** passe directement derrière le récessus intersigmoïdien : un repère chirurgical.
+- Une racine étroite avec une longue anse prédispose au volvulus.
+? Quelle forme a la racine du mésocôlon sigmoïde ? = Un V inversé.
+? Quelle structure se trouve derrière le sommet du mésocôlon sigmoïde ? = L'uretère gauche (à la bifurcation de l'artère iliaque commune gauche).
+! Le récessus intersigmoïdien est un repère de… = L'uretère gauche | L'artère gonadique gauche | La veine mésentérique inférieure | Le rein gauche = Le chirurgien y trouve l'uretère.
+
+@ ex2t30 | II.30 Le rectum : structure
+> Sujet d'examen II.30 : Le rectum : structure.
+= Sujets de l'examen final, liste II, sujet 30
+# Forme
+- Environ **12–15 cm**, de S3 à la jonction anorectale, qui traverse le diaphragme pelvien 2–3 cm en avant de la pointe du coccyx.
+- Pas de bandelettes, d'appendices ni d'haustrations : les bandelettes s'étalent en une couche musculaire longitudinale continue.
+- Courbures : **courbure sacrale** (suit le sacrum), **angle anorectal** (80°, maintenu par la sangle du **puborectal**) ; trois courbures latérales qui forment les **plis transverses du rectum** (valvules de Houston), le moyen à droite (Kohlrausch).
+- La partie basse s'élargit en **ampoule rectale**.
+# Paroi
+- Muqueuse, sous-muqueuse, musculeuse (circulaire interne, longitudinale externe), adventice (séreuse seulement sur la partie haute).
+- Péritoine : tiers supérieur en avant et sur les côtés, tiers moyen en avant, tiers inférieur aucun.
+# Le canal anal (fin du tube digestif)
+- Environ 4 cm, avec les colonnes anales, les valvules et la **ligne pectinée** : au-dessus l'endoderme (nerfs viscéraux, drainage porte), au-dessous l'ectoderme (nerfs somatiques, sensible à la douleur).
+# En cours : rectum et canal anal
+- **Vue de profil** : **courbure sacrale** (concave en avant), puis la **courbure périnéale** où l'intestin se coude en arrière.
+- **À l'intérieur** : plis transverses (**valvules de Houston**) ; le moyen est le **pli de Kohlrausch**.
+- Le **péritoine pelvien** quitte le rectum assez haut ; au-dessous se trouve l'**espace sous-péritonéal**, et sous l'élévateur de l'anus la **fosse ischio-anale**.
+# En cours : les lignes du canal anal
+|! Niveau | Revêtement |
+| Au-dessus de la **ligne pectinée** | Muqueuse digestive ; **colonnes anales** avec **sinus** et **cryptes** entre elles |
+| De la ligne pectinée à la **ligne anocutanée (de Hilton)** | Muqueuse pavimenteuse stratifiée |
+| Sous la ligne de Hilton | Peau |
+- **Sphincter interne** : muscle lisse, involontaire. **Sphincter externe** : parties sous-cutanée, superficielle et profonde, volontaire.
+- La ligne de Hilton correspond au **sillon intersphinctérien**, que le doigt peut sentir.
+? Quelle est la longueur du rectum ? = Environ 12–15 cm, de S3 à la jonction anorectale.
+? Quel muscle maintient l'angle anorectal ? = Le puborectal.
+? Citez les trois parties du sphincter externe de l'anus. = Sous-cutanée, superficielle et profonde.
+? Qu'est-ce que la ligne de Hilton ? = La ligne anocutanée, au sillon entre les sphincters interne et externe.
+? Qu'est-ce que le pli de Kohlrausch ? = Le pli transverse moyen du rectum.
+! Quel élément existe dans le rectum ? = Les plis transverses du rectum | Les bandelettes coliques | Les haustrations | Les appendices épiploïques = Les autres disparaissent à la jonction rectosigmoïdienne.
+! Quel épithélium se trouve juste SOUS la ligne pectinée ? = Pavimenteux stratifié | Cylindrique simple | Transitionnel | Cubique simple = Au-dessus de la ligne, la muqueuse est de type digestif.
+
+@ ex2t31 | II.31 Le rectum : rapports
+> Sujet d'examen II.31 : Le rectum : rapports.
+= Sujets de l'examen final, liste II, sujet 31
+# Chez l'homme
+- En avant : (au-dessus du péritoine) **cul-de-sac rectovésical** et intestin grêle ; (au-dessous) **base de la vessie**, **vésicules séminales**, **conduits déférents**, **prostate**, séparés par le **fascia rectoprostatique (de Denonvilliers)**.
+# Chez la femme
+- En avant : **cul-de-sac recto-utérin** (Douglas) avec l'intestin, puis la **paroi vaginale postérieure** (cloison rectovaginale) et le col utérin.
+# Dans les deux sexes
+- En arrière : sacrum, coccyx, vaisseaux sacraux médians, plexus sacral, troncs sympathiques, vaisseaux rectaux supérieurs dans le mésorectum.
+- Sur les côtés : fosses pararectales, plexus pelvien, uretère (plus haut), élévateur de l'anus en bas.
+# Intérêt clinique
+- Le **toucher rectal** perçoit la prostate, les vésicules séminales, le col, le cul-de-sac de Douglas (pus) et le coccyx.
+- Exérèse totale du mésorectum dans le cancer du rectum.
+? Qu'est-ce qui sépare le rectum de la prostate ? = Le fascia rectoprostatique (de Denonvilliers).
+? Citez trois structures perçues au toucher rectal chez l'homme. = Prostate, vésicules séminales, cul-de-sac rectovésical, coccyx et sacrum.
+! Chez la femme, le bas rectum se trouve directement en arrière… = Du vagin | De la vessie | Du corps de l'utérus | Des ovaires = Séparés par la cloison rectovaginale.
+
+@ ex2t32 | II.32 Le rectum : vascularisation et drainage lymphatique
+> Sujet d'examen II.32 : Le rectum : vascularisation et drainage lymphatique.
+= Sujets de l'examen final, liste II, sujet 32
+# Artères
+- **Rectale supérieure** (terminaison de l'AMI) : principale source pour la muqueuse.
+- **Rectale moyenne** (iliaque interne) : paroi musculaire.
+- **Rectale inférieure** (pudendale interne) : canal anal et sphincters.
+- Artère sacrale médiane (petite).
+# Veines
+- **Plexus veineux rectaux** interne et externe.
+- Veine rectale supérieure vers la **veine mésentérique inférieure** (porte) ; veines rectales moyennes et inférieures vers la veine iliaque interne (cave) : une **anastomose porto-cave**.
+# Lymphe
+- Au-dessus de la ligne pectinée : vers les nœuds **mésentériques inférieurs** (par les nœuds pararectaux) et **iliaques internes**.
+- Au-dessous de la ligne pectinée : vers les nœuds **inguinaux superficiels**.
+# Intérêt clinique
+- Le cancer du rectum s'étend le long des vaisseaux rectaux supérieurs (mésorectum).
+- Un cancer anal sous la ligne pectinée fait grossir les nœuds inguinaux.
+# En cours : une, deux, deux
+- **Une rectale supérieure**, terminaison de l'AMI. **Deux rectales moyennes**, issues de l'iliaque interne. **Deux rectales inférieures**, issues de la pudendale interne.
+- Les supérieure et moyennes arrivent **au-dessus de l'élévateur de l'anus**, les inférieures **au-dessous**, par la fosse ischio-anale.
+? Quelle artère est la principale source du rectum ? = L'artère rectale supérieure (issue de l'AMI).
+? Où se draine la lymphe venant de sous la ligne pectinée ? = Vers les nœuds inguinaux superficiels.
+? Combien y a-t-il d'artères rectales ? = Cinq : une supérieure, deux moyennes, deux inférieures.
+! L'artère rectale moyenne est une branche de… = L'artère iliaque interne | L'artère mésentérique inférieure | L'artère pudendale interne | L'artère iliaque externe = La rectale inférieure vient de la pudendale interne.
+! Quelle artère rectale est impaire ? = La supérieure | La moyenne | L'inférieure | Aucune = Elle prolonge l'artère mésentérique inférieure.
+
+@ ex2t33 | II.33 Le foie : configuration externe
+> Sujet d'examen II.33 : Le foie : configuration externe.
+= Sujets de l'examen final, liste II, sujet 33
+# Généralités
+- La plus grande glande, environ **1,5 kg** ; surtout dans l'hypochondre droit et l'épigastre, protégée par les côtes.
+# Faces
+- **Face diaphragmatique** : lisse, recouverte de péritoine sauf l'**area nuda**.
+- **Face viscérale** : sillons en forme de H et **hile du foie (porta hepatis)** (veine porte, artère hépatique, conduits hépatiques, nerfs, lymphatiques).
+- Le **bord inférieur** est tranchant ; normalement non palpable sous le rebord costal droit.
+# Lobes
+- Anatomiques : lobes **droit** et **gauche** séparés par le ligament falciforme (en avant) et la fissure du ligament rond et du ligament veineux (en arrière) ; **lobe carré** (entre la vésicule biliaire et le ligament rond) et **lobe caudé** (entre la VCI et le ligament veineux).
+# Empreintes sur la face viscérale
+- Gastrique, duodénale, colique, rénale, surrénale, œsophagienne.
+? Qu'est-ce qui passe par le hile du foie ? = Veine porte, artère hépatique propre, conduits hépatiques, nerfs et lymphatiques.
+? Où se trouve le lobe caudé ? = Entre la VCI et la fissure du ligament veineux.
+! Quelle zone du foie n'a pas de péritoine ? = L'area nuda | Le lobe carré | La fosse de la vésicule biliaire | Le bord inférieur = Elle touche directement le diaphragme.
+
+@ ex2t34 | II.34 Le foie : ligaments
+> Sujet d'examen II.34 : Le foie : ligaments.
+= Sujets de l'examen final, liste II, sujet 34
+# Ligaments péritonéaux
+- **Ligament falciforme** : de la paroi antérieure au foie ; son bord libre contient le **ligament rond** (veine ombilicale oblitérée) et les veines para-ombilicales.
+- **Ligament coronaire** : feuillets supérieur et inférieur autour de l'area nuda ; leurs extrémités se rejoignent en **ligaments triangulaires droit et gauche**.
+- **Petit omentum** : ligaments **hépatogastrique** et **hépatoduodénal** ; le bord libre de l'hépatoduodénal contient la **triade portale**.
+- Ligaments hépatorénal et hépatocolique (variables).
+# Vestiges des vaisseaux fœtaux
+- **Ligament rond du foie** : veine ombilicale gauche.
+- **Ligament veineux** : conduit veineux (d'Arantius).
+# Ce qui tient vraiment le foie
+- Les **veines hépatiques et la VCI**, la pression intra-abdominale et l'area nuda attachée au diaphragme ; les ligaments ajoutent peu.
+? Qu'est-ce que le ligament rond du foie ? = La veine ombilicale gauche oblitérée.
+? Que contient le bord libre du ligament hépatoduodénal ? = La veine porte, l'artère hépatique propre et le cholédoque.
+! Le ligament veineux est le vestige… = Du conduit veineux | De l'artère ombilicale | Du conduit artériel | De la veine ombilicale gauche = Chez le fœtus, il court-circuitait le foie.
+
+@ ex2t35 | II.35 Le foie : rapports
+> Sujet d'examen II.35 : Le foie : rapports.
+= Sujets de l'examen final, liste II, sujet 35
+# Face diaphragmatique
+- Diaphragme, et à travers lui la plèvre, les poumons, le péricarde et le cœur ; le rebord costal droit ; la région xiphoïdienne.
+# Face viscérale
+- **Estomac** (lobe gauche), **duodénum** (première partie), **angle colique droit**, **rein droit** et **surrénale droite**, **vésicule biliaire**, œsophage.
+- En arrière : la **VCI** dans sa gouttière de l'area nuda.
+# Projection
+- Bord supérieur : 5ᵉ côte droite, articulation xiphosternale, 5ᵉ espace intercostal gauche.
+- Bord inférieur : le long du rebord costal droit, croisant vers la gauche au plan transpylorique.
+# Intérêt clinique
+- Ponction-biopsie hépatique dans le 8ᵉ–10ᵉ espace intercostal droit, sur la ligne axillaire moyenne, en expiration (la plèvre est sur le trajet).
+- L'hépatomégalie se palpe sous le rebord costal droit.
+? Citez quatre organes en contact avec la face viscérale du foie. = Estomac, duodénum, angle colique droit, rein et surrénale droits, vésicule biliaire.
+? Qu'est-ce qui chemine dans la gouttière de l'area nuda ? = La veine cave inférieure.
+! Où fait-on habituellement une biopsie hépatique percutanée ? = Ligne axillaire moyenne droite, 8ᵉ–10ᵉ espace intercostal | 5ᵉ espace intercostal gauche | Épigastre sous l'appendice xiphoïde | Fosse iliaque droite = En expiration, à travers le récessus costodiaphragmatique.
+
+@ ex2t36 | II.36 Le foie : vascularisation ; divisions anatomofonctionnelles, secteurs et segments
+> Sujet d'examen II.36 : Le foie : vascularisation ; divisions anatomofonctionnelles, secteurs et segments hépatiques.
+= Sujets de l'examen final, liste II, sujet 36
+# Vascularisation
+- Double : **veine porte** (environ 75–80 % du sang, riche en nutriments) et **artère hépatique propre** (20–25 %, oxygène).
+- Artère hépatique : tronc cœliaque → hépatique commune → hépatique propre → artères hépatiques droite (artère cystique) et gauche.
+- Drainage : **trois veines hépatiques** (droite, moyenne, gauche) vers la VCI, plus de petites veines du lobe caudé.
+# Division fonctionnelle
+- La **ligne de Cantlie** (de la fosse de la vésicule biliaire à la VCI) sépare les **foies fonctionnels droit et gauche**, chacun avec sa propre branche de veine porte, d'artère et de conduit biliaire. La **veine hépatique moyenne** chemine dans ce plan.
+- Les **veines hépatiques droite et gauche** séparent les secteurs.
+# Segments de Couinaud (8)
+| I | Lobe caudé (se draine directement dans la VCI) |
+| II, III | Secteur latéral gauche |
+| IV | Gauche médial (lobe carré en IVa/IVb) |
+| V, VI, VII, VIII | Foie droit (V, VIII antérieurs ; VI, VII postérieurs) |
+# Intérêt clinique
+- Chaque segment peut être réséqué seul (segmentectomie) ; la transplantation à donneur vivant utilise le foie droit ou gauche.
+# En cours : noms des segments
+|! Lobe | Segments |
+| **Indépendant** | I caudé |
+| **Gauche** | II latéral postérieur, III latéral antérieur, IV médial |
+| **Droit** | V médial antérieur, VI latéral antérieur, VII latéral postérieur, VIII médial postérieur |
+- **Trois veines hépatiques** coupent le foie de haut en bas : droite (VI–VII de V–VIII), moyenne (foie droit du foie gauche), gauche (IV de II–III).
+- Les branches de la **veine porte** le coupent transversalement, en segments postérieurs et antérieurs.
+? Quelle ligne sépare les foies fonctionnels droit et gauche ? = La ligne de Cantlie, de la fosse de la vésicule biliaire à la VCI.
+? Pourquoi le segment I est-il particulier ? = Le lobe caudé reçoit des branches des deux côtés et se draine directement dans la VCI.
+? Quelle veine sépare le foie droit du foie gauche ? = La veine hépatique moyenne.
+? Quels segments sont en dehors de la veine hépatique droite ? = VI (antérieur) et VII (postérieur).
+! Quelle part du sang du foie vient de la veine porte ? = Environ 75–80 % | Environ 25 % | Environ 50 % | La totalité = L'artère hépatique apporte le reste, riche en oxygène.
+! Quel segment est le lobe caudé ? = I | IV | V | VIII = Il est indépendant et se draine directement dans la VCI.
+
+@ ex2t37 | II.37 Veine porte hépatique : affluents, origine, rapports
+> Sujet d'examen II.37 : Veine porte hépatique : affluents, origine, rapports.
+= Sujets de l'examen final, liste II, sujet 37
+# Origine
+- Formée **derrière le col du pancréas** à L1–L2 par l'union de la **veine mésentérique supérieure** et de la **veine splénique** (la mésentérique inférieure rejoint habituellement la splénique).
+# Trajet et rapports
+- Monte derrière la première partie du duodénum, puis dans le bord libre du **ligament hépatoduodénal**, en arrière du cholédoque (à droite) et de l'artère hépatique (à gauche) ; en avant de la VCI, dont la sépare le foramen omental.
+- Au hile du foie, elle se divise en branches droite et gauche.
+# Affluents
+- Veines splénique, mésentérique supérieure, **gastriques gauche et droite**, **cystique**, **para-ombilicales**, pancréaticoduodénales.
+# Intérêt clinique
+- Hypertension portale (cirrhose, thrombose) : splénomégalie, ascite et varices aux anastomoses porto-caves.
+- Longueur environ 8 cm ; pas de valvules.
+? Quelles deux veines forment la veine porte ? = La veine mésentérique supérieure et la veine splénique.
+? Où est la veine porte dans le ligament hépatoduodénal ? = En arrière du cholédoque et de l'artère hépatique.
+! La veine porte se forme derrière… = Le col du pancréas | La tête du pancréas | La deuxième partie du duodénum | Le rein gauche = À L1–L2.
+
+@ ex2t38 | II.38 Voies biliaires intra- et extrahépatiques, vésicule biliaire
+> Sujet d'examen II.38 : Voies biliaires intra- et extrahépatiques, vésicule biliaire (avec intérêt clinique).
+= Sujets de l'examen final, liste II, sujet 38
+# Voies intrahépatiques
+- Canalicules biliaires → conduits interlobulaires → conduits segmentaires → **conduits hépatiques droit et gauche** (sortent au hile du foie).
+# Voies extrahépatiques
+- **Conduit hépatique commun** (3–4 cm) + **conduit cystique** (avec la valvule spirale de Heister) → **conduit cholédoque**, environ 7–8 cm.
+- Le cholédoque chemine dans le ligament hépatoduodénal, derrière la première partie du duodénum, à travers ou derrière la tête du pancréas, et rejoint le conduit pancréatique à l'**ampoule hépatopancréatique** (sphincter d'Oddi) sur la grande papille.
+# Vésicule biliaire
+- En forme de poire, contient **30–50 ml** ; fond, corps, col (poche de Hartmann).
+- Le fond se projette à la pointe du **9ᵉ cartilage costal droit**, là où le bord latéral du droit croise le rebord costal.
+- **Artère cystique** (hépatique droite) dans le **triangle cystohépatique (de Calot)** : conduit cystique, conduit hépatique commun, face inférieure du foie.
+# Intérêt clinique
+- Lithiase biliaire : colique hépatique projetée à l'épaule droite ; **signe de Murphy** (la douleur bloque l'inspiration quand on appuie sur le point vésiculaire).
+- Obstruction du cholédoque : ictère ; **loi de Courvoisier** (une vésicule palpable et indolore évoque un cancer, pas des calculs).
+# D'après les livres : la douleur vésiculaire
+- Segments **T7–T10** : hypochondre droit, irradiant vers la pointe de l'**omoplate droite**.
+- **Signe de Murphy** : le patient arrête d'inspirer quand vos doigts appuient sous le rebord costal droit.
+< <p class="src">Pour en savoir plus : <i>Screening Notes (Rehabilitation Specialist)</i>, p. 11, 16</p>
+? Quelles sont les limites du triangle de Calot ? = Le conduit cystique, le conduit hépatique commun et la face inférieure du foie.
+? Qu'est-ce que le signe de Murphy ? = Une pression sur le point vésiculaire arrête l'inspiration profonde à cause de la douleur.
+? Qu'est-ce que le signe de Murphy ? = L'inspiration s'arrête à cause de la douleur quand l'examinateur appuie sur la vésicule.
+! L'artère cystique naît le plus souvent de… = L'artère hépatique droite | L'artère gastroduodénale | L'artère hépatique gauche | L'artère mésentérique supérieure = Elle se trouve dans le triangle de Calot.
+
+@ ex2t39 | II.39 La tête du pancréas
+> Sujet d'examen II.39 : La tête du pancréas.
+= Sujets de l'examen final, liste II, sujet 39
+# Caractères
+- La partie la plus large, dans le cadre duodénal, à L2 ; le **processus unciné** s'accroche derrière les vaisseaux mésentériques supérieurs.
+- **Col** : en avant de la formation de la veine porte.
+# Rapports
+- En avant : côlon transverse, mésocôlon transverse, intestin grêle ; artère gastroduodénale près du col.
+- En arrière : **VCI**, terminaison de la **veine rénale gauche**, **vaisseaux rénaux droits**, **cholédoque** (dans une gouttière ou un tunnel), pilier droit.
+- Sur les côtés : le duodénum tout autour (deuxième partie en dehors, troisième partie en bas).
+# Conduits
+- Le **conduit principal (de Wirsung)** rejoint le cholédoque à la grande papille ; le **conduit accessoire (de Santorini)** s'ouvre à la petite papille.
+# Intérêt clinique
+- Le **cancer de la tête** bloque le cholédoque : ictère indolore et vésicule palpable (Courvoisier) ; opération de Whipple.
+- Pancréatite due à un calcul dans l'ampoule.
+? Qu'est-ce qui se trouve dans la gouttière derrière la tête du pancréas ? = Le cholédoque.
+? Derrière quoi s'accroche le processus unciné ? = La veine et l'artère mésentériques supérieures.
+! Un ictère indolore avec une vésicule palpable évoque… = Un cancer de la tête du pancréas | Un calcul du conduit cystique | Une hépatite A | Un ulcère gastrique = Loi de Courvoisier.
+
+@ ex2t40 | II.40 Le corps et la queue du pancréas
+> Sujet d'examen II.40 : Le corps et la queue du pancréas.
+= Sujets de l'examen final, liste II, sujet 40
+# Corps
+- Croise l'aorte et le rein gauche à L1, derrière l'estomac (lit de l'estomac) ; triangulaire en coupe.
+- En avant : bourse omentale, estomac. En arrière : aorte, **origine de l'AMS**, surrénale gauche, rein gauche, vaisseaux rénaux gauches, **veine splénique** (directement sur la face postérieure).
+- L'**artère splénique** longe son bord supérieur ; le **mésocôlon transverse** s'insère sur sa face antérieure.
+# Queue
+- Étroite, mobile, se termine au **hile de la rate** dans le **ligament splénorénal** avec les vaisseaux spléniques.
+# Intérêt clinique
+- La splénectomie peut léser la queue (fistule pancréatique).
+- Les cancers du corps et de la queue sont découverts tard (douleur dans le dos).
+- Les pseudokystes se forment dans la bourse omentale.
+# D'après les livres : la douleur pancréatique
+- Ressentie dans l'épigastre et **transfixiante vers le dos**, pire couché à plat, soulagée penché **en avant**.
+- La douleur intense du cancer peut être traitée par un **bloc du plexus cœliaque**.
+< <p class="src">Pour en savoir plus : <i>Screening Notes (Rehabilitation Specialist)</i>, p. 155 ; <i>Pain Medicine: Just the Facts</i>, p. 369</p>
+? Quel ligament contient la queue du pancréas ? = Le ligament splénorénal.
+? Quelle veine chemine sur la face postérieure du corps du pancréas ? = La veine splénique.
+? Quelle position soulage la douleur pancréatique ? = Se pencher en avant.
+! Quelle partie d'organe peut être lésée lors d'une splénectomie ? = La queue du pancréas | La tête du pancréas | L'uretère gauche | L'angle duodénojéjunal = Elle atteint le hile de la rate.
+
+@ ex2t41 | II.41 Vascularisation et drainage lymphatique du pancréas
+> Sujet d'examen II.41 : Vascularisation et drainage lymphatique du pancréas.
+= Sujets de l'examen final, liste II, sujet 41
+# Artères
+- Tête : arcades **pancréaticoduodénales supérieures** (gastroduodénale, tronc cœliaque) et **inférieures** (AMS).
+- Corps et queue : **branches pancréatiques de l'artère splénique** : pancréatique dorsale, **grande pancréatique (pancreatica magna)**, artères de la queue ; artère pancréatique transverse.
+# Veines
+- Vers la veine splénique (corps, queue) et les veines mésentérique supérieure et porte (tête).
+# Lymphe
+- Nœuds pancréaticospléniques le long de l'artère splénique, nœuds pancréaticoduodénaux, puis nœuds **cœliaques** et **mésentériques supérieurs**.
+# Intérêt clinique
+- Le cancer s'étend tôt à ces nœuds et au foie (veine porte).
+- Thrombose de la veine splénique dans la pancréatite : varices gastriques.
+# En cours : branches de l'artère splénique
+- Le long de ses sinuosités, l'artère splénique donne la **pancréatique dorsale**, la **grande pancréatique** et l'**artère de la queue**. Elles se rejoignent dans l'**artère pancréatique inférieure**.
+- La pancréatique dorsale envoie aussi une branche au **processus unciné**.
+- La tête est irriguée par les **arcades pancréaticoduodénales antérieure et postérieure**.
+? Citez deux branches pancréatiques de l'artère splénique. = Pancréatique dorsale, grande pancréatique, artères de la queue.
+? Quelles artères irriguent la tête du pancréas ? = Les artères pancréaticoduodénales supérieures et inférieures.
+? Quelles trois branches de l'artère splénique se rejoignent dans l'artère pancréatique inférieure ? = Pancréatique dorsale, grande pancréatique, artère de la queue.
+! La pancréatite peut causer une thrombose de… = La veine splénique | La veine cave inférieure | L'artère rénale gauche | La veine rectale supérieure = Elle chemine sur la face postérieure du pancréas.
+
+@ ex2t42 | II.42 La rate
+> Sujet d'examen II.42 : La rate.
+= Sujets de l'examen final, liste II, sujet 42
+# Caractères
+- Le plus grand organe lymphoïde, environ **12 × 7 × 3 cm**, 150 g (« 1, 3, 5, 7, 9, 11 » : 1 × 3 × 5 pouces, 7 onces, côtes 9–11).
+- Dans l'hypochondre gauche, son grand axe le long de la **10ᵉ côte** ; non palpable sauf si elle est augmentée de 2–3 fois.
+- Faces diaphragmatique et viscérale (empreintes gastrique, rénale, colique), bord supérieur crénelé, **hile**.
+# Ligaments
+- **Gastrosplénique** (vaisseaux gastriques courts et gastro-épiploïques gauches), **splénorénal** (vaisseaux spléniques, queue du pancréas), phrénicocolique (soutient le pôle inférieur).
+# Vaisseaux
+- **Artère splénique** (tronc cœliaque ; sinueuse le long du pancréas) avec 5–6 branches terminales : **segmentaires**, terminales.
+- **Veine splénique** vers la veine porte.
+# Intérêt clinique
+- L'organe le plus souvent lésé dans les traumatismes fermés de l'abdomen (fractures des côtes basses gauches) ; douleur projetée à l'épaule gauche (**signe de Kehr**).
+- La splénomégalie s'étend vers la fosse iliaque droite ; rates accessoires.
+- Après splénectomie : risque d'infection par les bactéries encapsulées (vacciner).
+# En cours : la rate
+- Molle, très vascularisée, violet foncé. **Intrapéritonéale** sauf au hile. Deux faces, deux pôles, **bord supérieur crénelé**.
+- **Face viscérale** : estomac en avant, rein gauche en arrière, angle colique gauche en bas, queue du pancréas au hile.
+- Le **ligament phrénicocolique** la soutient par en dessous **sans y être attaché**.
+- **Lymphe** : nœuds du hile splénique → pancréaticospléniques → cœliaques.
+# D'après les livres : la rupture de rate
+- Un coup sur les côtes basses gauches (**9–11**), un sport de contact, ou une grosse rate dans la **mononucléose infectieuse** : pas de sport de contact pendant plusieurs semaines.
+- Douleur de l'hypochondre gauche et de l'**épaule gauche** (Kehr), pouls rapide, tension artérielle basse.
+< <p class="src">Pour en savoir plus : <i>Screening Notes (Rehabilitation Specialist)</i>, p. 11 ; <i>Sports Medicine: Just the Facts</i>, p. 40</p>
+? Le long de quelle côte se trouve le grand axe de la rate ? = La 10ᵉ côte.
+? Quel ligament porte les vaisseaux spléniques ? = Le ligament splénorénal.
+? Quelles côtes recouvrent la rate ? = Les 9ᵉ, 10ᵉ et 11ᵉ côtes gauches.
+? Quel ligament soutient la rate sans y être attaché ? = Le ligament phrénicocolique.
+! La douleur de l'épaule gauche après une rupture de rate s'appelle… = Le signe de Kehr | Le signe de Murphy | Le signe de Blumberg | Le signe de Rovsing = Le sang irrite le diaphragme (nerf phrénique, C3–C5).
+! Quel organe touche la face viscérale de la rate au niveau du hile ? = La queue du pancréas | Le rein gauche | L'estomac | L'angle colique gauche = Elle arrive dans le ligament splénorénal.
+
+@ ex2t43 | II.43 Le tronc cœliaque
+> Sujet d'examen II.43 : Le tronc cœliaque.
+= Sujets de l'examen final, liste II, sujet 43
+# Le tronc cœliaque
+- Artère de l'**intestin antérieur** ; naît de la face antérieure de l'aorte à **T12**, juste sous le hiatus aortique ; 1–2 cm de long.
+- Entouré par le plexus et les nœuds cœliaques ; se trouve au-dessus du pancréas, derrière la bourse omentale.
+# Branches (le « trépied » de Haller)
+| Gastrique gauche | La plus petite ; petite courbure, branches œsophagiennes |
+| Splénique | La plus grande ; sinueuse le long du bord supérieur du pancréas ; gastriques courtes, gastro-épiploïque gauche, branches pancréatiques |
+| Hépatique commune | Se dirige à droite ; donne la gastroduodénale et l'hépatique propre (gastrique droite, cystique par l'hépatique droite) |
+# Territoire
+- De l'œsophage abdominal au milieu de la deuxième partie du duodénum, foie, vésicule biliaire, pancréas (en partie), rate.
+# Intérêt clinique
+- **Syndrome du ligament arqué médian** : compression du tronc.
+- Anastomoses avec l'AMS par les arcades pancréaticoduodénales.
+# En cours : tout l'arbre
+- **Gastrique gauche** → arcade de la petite courbure.
+- **Hépatique commune** → **hépatique propre** (gastrique droite ; hépatique droite avec l'artère cystique ; hépatique gauche) et **gastroduodénale** (gastro-omentale droite, artères pancréaticoduodénales supérieures).
+- **Splénique** → branches pancréatiques, gastro-omentale gauche, gastriques courtes, branches spléniques terminales.
+? À quel niveau naît le tronc cœliaque ? = T12.
+? Citez ses trois branches. = Les artères gastrique gauche, splénique et hépatique commune.
+? Quelles deux artères l'artère hépatique commune devient-elle ? = Les artères hépatique propre et gastroduodénale.
+! L'artère gastroduodénale vient de… = L'artère hépatique commune | L'artère splénique | L'artère gastrique gauche | L'artère mésentérique supérieure = Elle donne ensuite la gastro-épiploïque droite et les pancréaticoduodénales supérieures.
+
+@ ex2t44 | II.44 L'artère mésentérique supérieure
+> Sujet d'examen II.44 : L'artère mésentérique supérieure.
+= Sujets de l'examen final, liste II, sujet 44
+# Origine et trajet
+- Artère de l'**intestin moyen** ; naît de l'aorte à **L1**, 1 cm sous le tronc cœliaque, derrière le col du pancréas.
+- Passe en avant de la **veine rénale gauche**, du processus unciné et de la **troisième partie du duodénum**, puis dans la racine du mésentère.
+# Branches
+- **Pancréaticoduodénale inférieure**.
+- **Jéjunales et iléales** (12–18, de son bord gauche, formant des arcades).
+- De son bord droit : **colique moyenne**, **colique droite**, **iléocolique** (branches appendiculaire, cæcales, iléale et colique).
+# Territoire
+- De la grande papille duodénale à la jonction des tiers moyen et gauche du côlon transverse.
+# Intérêt clinique
+- **Ischémie mésentérique aiguë** (embolie) : douleur disproportionnée par rapport aux signes.
+- **Syndrome du casse-noisette** : veine rénale gauche comprimée entre l'AMS et l'aorte ; syndrome de l'AMS du duodénum.
+# En cours : branches de l'AMS
+- **Pancréaticoduodénale inférieure**, **colique moyenne**, **colique droite**, **iléocolique**, et les branches jéjunales et iléales avec leurs arcades de premier, deuxième et troisième ordre, se terminant par les **artères droites**.
+- **Arcade paracolique droite** : les artères colique moyenne, colique droite et colique ascendante se rejoignent le long du côlon.
+- **Aire avasculaire de Treves** : entre l'artère iléocolique et la terminaison de l'AMS.
+? À quel niveau naît l'AMS ? = L1.
+? Qu'est-ce qui passe entre l'AMS et l'aorte ? = La veine rénale gauche, le processus unciné, la troisième partie du duodénum.
+? À quoi sert l'aire avasculaire de Treves ? = C'est une fenêtre sûre dans le mésentère près de la dernière anse iléale, sans gros vaisseaux.
+! L'artère appendiculaire est une branche de… = L'artère iléocolique | L'artère colique droite | L'artère colique moyenne | L'artère colique gauche = L'iléocolique vient de l'AMS.
+
+@ ex2t45 | II.45 L'artère mésentérique inférieure
+> Sujet d'examen II.45 : L'artère mésentérique inférieure.
+= Sujets de l'examen final, liste II, sujet 45
+# Origine et trajet
+- Artère de l'**intestin postérieur** ; naît de l'aorte à **L3**, derrière la troisième partie du duodénum ; descend vers la gauche, croisant l'artère iliaque commune gauche.
+# Branches
+- **Colique gauche** : branches ascendante (vers l'angle splénique) et descendante.
+- **Artères sigmoïdiennes** (2–4).
+- **Artère rectale supérieure** : sa terminaison, dans le mésocôlon sigmoïde et le mésorectum.
+# Anastomoses
+- L'**arcade marginale (de Drummond)** le long du côlon relie l'AMS et l'AMI ; l'**arcade de Riolan**, inconstante (colique moyenne–colique gauche), est plus centrale.
+- Avec les artères rectales moyennes et inférieures (iliaque interne).
+# Territoire
+- Du tiers distal du côlon transverse à la partie haute du canal anal.
+# Intérêt clinique
+- Souvent ligaturée lors de la cure d'un anévrisme aortique : le côlon survit grâce à l'arcade marginale.
+- **Point de Sudeck** : zone faible entre la dernière artère sigmoïdienne et la rectale supérieure.
+# En cours : arcades du côlon
+- **Arcade de Riolan (Haller)** : colique moyenne (AMS) + branche ascendante de la colique gauche (AMI).
+- **Arcade paracolique gauche** : la colique gauche avec les artères sigmoïdiennes.
+- **Zone de Sudeck** : vascularisation faible entre la dernière sigmoïdienne et l'artère rectale supérieure.
+? À quel niveau naît l'AMI ? = L3.
+? Qu'est-ce que l'arcade marginale de Drummond ? = Une arcade artérielle le long du côlon reliant les branches de l'AMS et de l'AMI.
+? Quelles artères forment l'arcade de Riolan ? = La colique moyenne (AMS) et la colique gauche (AMI).
+! La branche terminale de l'AMI est… = L'artère rectale supérieure | L'artère rectale moyenne | L'artère colique gauche | L'artère sacrale médiane = Elle irrigue le haut rectum.
+
+@ ex3t01 | III.1 Le rein : configuration externe, macrostructure interne
+> Sujet d'examen III.1 : Le rein : configuration externe, macrostructure interne.
+= Sujets de l'examen final, liste III, sujet 1
+# Position et forme
+- Pair, en forme de haricot, rétropéritonéal, de **T12 à L3** ; le droit est environ 2 cm plus bas (foie).
+- Environ **10–12 × 5–6 × 3 cm**, 150 g ; les grands axes convergent vers le haut ; le hile regarde en avant et en dedans.
+- Deux pôles, faces antérieure et postérieure, bords latéral (convexe) et médial avec le **hile** à L1.
+# Enveloppes (de dedans en dehors)
+- **Capsule fibreuse** → graisse périrénale → **fascia rénal (de Gerota)** → graisse pararénale.
+# Macrostructure interne (coupe frontale)
+- **Cortex** (externe, granuleux, avec les corpuscules rénaux) et **médullaire** faite de **8–18 pyramides rénales** (striées).
+- **Colonnes rénales (de Bertin)** : cortex entre les pyramides.
+- Le sommet de chaque pyramide est une **papille** (area cribrosa) qui s'ouvre dans un **petit calice**.
+- Les **rayons médullaires** partent de la base des pyramides vers le cortex.
+- **Lobe rénal** : une pyramide avec sa coiffe de cortex (l'unité de la lobulation fœtale).
+- Le **sinus rénal** contient les calices, le pelvis, les vaisseaux, les nerfs et de la graisse.
+# En cours : l'intérieur du rein
+- **Pyramides de Malpighi** = médullaire, papille vers le sinus. **Pyramides de Ferrein** = rayons médullaires dans le cortex. **Colonnes de Bertin** = cortex entre deux pyramides.
+- **Rein → 5 segments → lobes → lobules → néphrons.** Un **lobe** est une pyramide de Malpighi avec son cortex ; il y a autant de **lobules** que de pyramides de Ferrein.
+- **Drainage** : papille → petit calice → grand calice → pelvis rénal → uretère. Selon le **pH**, les sels peuvent s'agglomérer en sable ou en calculs.
+$ Nombre de pyramides rénales | 7–18 en cours, 10–14 dans la liste des sujets | 8–18
+? Entre quelles vertèbres se trouvent les reins ? = De T12 à L3 ; le droit un peu plus bas.
+? Qu'est-ce qu'une colonne rénale ? = Du cortex qui s'étend entre deux pyramides.
+? Qu'est-ce qu'un lobe rénal ? = Une pyramide de Malpighi avec le cortex qui l'entoure.
+? Quelle est la différence entre les pyramides de Malpighi et de Ferrein ? = Malpighi : la médullaire elle-même. Ferrein : les rayons médullaires dans le cortex.
+! Le sommet d'une pyramide rénale est… = La papille rénale | La colonne rénale | Le rayon médullaire | Le hile = Elle se draine dans un petit calice.
+
