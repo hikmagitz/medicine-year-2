@@ -203,3 +203,5 @@ nav details.term>summary::before{content:"▸";display:inline-block;width:16px;c
 #signin .close{position:absolute;top:8px;right:8px;min-height:36px;padding:4px 12px;font-size:22px;line-height:1}#signin .wide{width:100%;margin:6px 0 0}
 #signin .or{display:flex;align-items:center;gap:10px;color:var(--soft);margin:14px 0}#signin .or::before,#signin .or::after{content:"";flex:1;border-top:1px solid var(--line)}
 #signin .two{display:flex;gap:8px}#signin .two button{flex:1}#signin [role=alert]{min-height:1.3em;margin:0 0 10px;color:#d9534f}#signin [role=alert]:empty{min-height:0}#signin .quiet{margin-top:10px}#signin button:disabled{opacity:.5;cursor:default}
+/* My own cards: the "4 choices" box */
+.own label.tick{display:flex;gap:10px;align-items:center;font-weight:400;cursor:pointer}.own .tick input{display:inline-block;width:22px;height:22px;margin:0;flex:none;accent-color:var(--accent)}#ask b{align-self:center}

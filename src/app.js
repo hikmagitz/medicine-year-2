@@ -64,7 +64,9 @@ import { LANG, FR, T, setLang } from './lang.js';
   const isOwn = id => id === 'own' || !!id && id.startsWith('own/');
   const ownLink = t => `#cards-${encodeURIComponent(`own/${t}`).replace(/-/g, '%2D')}`;
   const inTopic = (c, t) => c.s === t || c.s.startsWith(`${t}: `); // "Histology" also covers "Histology: Chapter 1"
-  const ownCards = id => own.get().filter(c => !id || id === 'own' || inTopic(c, id.slice(4))).map(c => ({ key: `own:${c.id}`, l: { title: esc(c.s), system: '' }, q: esc(c.q), a: esc(c.a) }));
+  const ownCards = id => own.get().filter(c => !id || id === 'own' || inTopic(c, id.slice(4))).map(c => ({ key: `own:${c.id}`, l: { title: esc(c.s), system: '' }, q: esc(c.q), a: esc(c.a), o: wrongs(c) && c.o.map(esc) }));
+  // A card with 4 choices: the answer is the right one, o holds the 3 wrong ones.
+  const wrongs = c => Array.isArray(c.o) && c.o.length === 3 && c.o.every(x => typeof x === 'string' && x.trim());
 
   // Flashcards move up a box when known; each box waits longer.
   const WAIT = [0, 1, 3, 7, 14, 30];
@@ -336,10 +338,10 @@ import { LANG, FR, T, setLang } from './lang.js';
       }
       const c = deck[0];
       main.innerHTML = `<div class="practice" data-system="${c.l.system}"><p class="note">${title} : ${T(`${done} of ${total} learned in this session`, `${done} sur ${total} apprises pendant cette séance`)}</p><div class="meter"><i style="width:${done / total * 100}%"></i></div>
-        <div class="card" aria-live="polite"><p class="q">${c.q}</p><p class="a" hidden>${c.a}</p></div>
-        <div class="row" id="ask"><button class="primary">${T('Show answer', 'Voir la réponse')}</button><span class="note">${T('or press Space', 'ou appuyez sur Espace')}</span></div>
+        <div class="card" aria-live="polite"><p class="q">${c.q}</p>${c.o ? '' : `<p class="a" hidden>${c.a}</p>`}</div>
+        ${c.o ? `<div class="opts">${(c.pick = shuffle([c.a, ...c.o])).map((t, k) => `<button><kbd>${k + 1}</kbd><span>${t}</span></button>`).join('')}</div><div class="row" id="ask" hidden></div>` : `<div class="row" id="ask"><button class="primary">${T('Show answer', 'Voir la réponse')}</button><span class="note">${T('or press Space', 'ou appuyez sur Espace')}</span></div>`}
         <div class="row" id="rate" hidden><button>${T('1. I did not know', '1. Je ne savais pas')}</button><button class="primary">${T('2. I knew it', '2. Je savais')}</button></div>
-        <p class="note">${T('Say the answer out loud before you look. From', 'Dites la réponse à voix haute avant de regarder. Tiré de')} : ${c.l.title}</p></div>`;
+        <p class="note">${c.o ? T('Choose the right answer. From', 'Choisissez la bonne réponse. Tiré de') : T('Say the answer out loud before you look. From', 'Dites la réponse à voix haute avant de regarder. Tiré de')} : ${c.l.title}</p></div>`;
       const show = () => { main.querySelector('.a').hidden = false; $('#ask').hidden = true; $('#rate').hidden = false; $('#rate .primary').focus(); };
       const rate = ok => {
         const box = ok ? Math.min((S.cards[c.key]?.box || 0) + 1, WAIT.length - 1) : 0;
@@ -347,7 +349,26 @@ import { LANG, FR, T, setLang } from './lang.js';
         deck.shift(); if (ok) done++; else deck.splice(Math.min(3, deck.length), 0, c);
         step();
       };
-      $('#ask button').onclick = show; const [no, yes] = main.querySelectorAll('#rate button'); no.onclick = () => rate(false); yes.onclick = () => rate(true);
+      const [no, yes] = main.querySelectorAll('#rate button'); no.onclick = () => rate(false); yes.onclick = () => rate(true);
+      if (c.o) { // 4 choices: picking one shows the right answer, then Next rates the card
+        const bs = [...main.querySelectorAll('.opts button')];
+        let picked = null;
+        const choose = k => {
+          if (picked !== null) return; picked = c.pick[k] === c.a;
+          bs.forEach((x, j) => { x.disabled = true; if (c.pick[j] === c.a) x.classList.add('right'); });
+          if (!picked) bs[k].classList.add('wrong');
+          $('#ask').hidden = false;
+          $('#ask').innerHTML = `<b>${picked ? T('Correct.', 'Juste.') : T('Not quite.', 'Pas tout à fait.')}</b><button class="primary">${T('Next', 'Suivante')}</button>`;
+          const next = $('#ask button'); next.onclick = () => rate(picked); next.focus();
+        };
+        bs.forEach((b, k) => b.onclick = () => choose(k));
+        keys = e => {
+          if (e.target.matches('input, textarea, select')) return;
+          if (picked === null && /^[1-4]$/.test(e.key)) choose(+e.key - 1);
+        };
+        return;
+      }
+      $('#ask button').onclick = show;
       keys = e => {
         if (e.target.matches('input, textarea, select')) return;
         const open = !$('#rate').hidden;
@@ -373,7 +394,7 @@ import { LANG, FR, T, setLang } from './lang.js';
     }
     return { good, bad };
   }
-  let topic = '', filter = '';
+  let topic = '', filter = '', mcOn = false;
   function ownPage(say = '', undo) {
     const all = own.get(), topics = [...new Set(all.map(c => c.s))].sort((a, b) => a.localeCompare(b)), n = due('own').length;
     if (!topics.includes(filter)) filter = '';
@@ -383,22 +404,31 @@ import { LANG, FR, T, setLang } from './lang.js';
       <p id="say" role="status">${say}</p>${undo ? `<button id="undo">${T('Undo', 'Annuler')}</button>` : ''}
       <section class="panel"><h2>${T('Add cards', 'Ajouter des cartes')}</h2>
         <label>${T('Subject or topic', 'Matière ou sujet')}<input id="topic" list="topics" maxlength="60" autocomplete="off" value="${esc(topic)}"></label><datalist id="topics">${topics.map(t => `<option value="${esc(t)}">`).join('')}</datalist>
-        <form id="one"><label>Question<textarea id="q" rows="2"></textarea></label><label>${T('Answer', 'Réponse')}<textarea id="a" rows="3"></textarea></label><button class="primary">${T('Add card', 'Ajouter la carte')}</button></form>
+        <form id="one"><label>Question<textarea id="q" rows="2"></textarea></label>
+          <label class="tick"><input type="checkbox" id="mc"> ${T('4 choices (one right answer, three wrong ones)', '4 choix (une bonne réponse, trois fausses)')}</label>
+          <label><span id="alabel">${T('Answer', 'Réponse')}</span><textarea id="a" rows="3"></textarea></label>
+          <div id="wrongs" hidden>${[1, 2, 3].map(k => `<label>${T(`Wrong answer ${k}`, `Fausse réponse ${k}`)}<input class="w" maxlength="300" autocomplete="off"></label>`).join('')}</div>
+          <button class="primary">${T('Add card', 'Ajouter la carte')}</button></form>
         <details id="paste"><summary>${T('Paste many cards at once', 'Coller plusieurs cartes d’un coup')}</summary>
           <p>${T('Put one card on each line: the question, then <b>::</b>, then the answer. You can also copy a two-column table from Word or Excel.', 'Mettez une carte par ligne : la question, puis <b>::</b>, puis la réponse. Vous pouvez aussi copier un tableau à deux colonnes depuis Word ou Excel.')}</p>
           <label>${T('Cards', 'Cartes')}<textarea id="bulk" rows="8" placeholder="${T('Normal resting heart rate :: 60 to 100 per minute', 'Fréquence cardiaque normale au repos :: 60 à 100 par minute')}"></textarea></label><p class="note" id="preview" role="status"></p><button class="primary" id="addbulk" disabled>${T('Add cards', 'Ajouter les cartes')}</button></details></section>
       ${all.length ? `<section><h2>${T('Your cards', 'Vos cartes')}</h2>${topics.length > 1 ? `<label class="pick">${T('Show', 'Afficher')}<select id="filter"><option value="">${T('All topics', 'Tous les sujets')} (${all.length})</option>${topics.map(t => `<option value="${esc(t)}" ${t === filter ? 'selected' : ''}>${esc(t)} (${all.filter(c => c.s === t).length})</option>`).join('')}</select></label>` : ''}
         ${filter ? `<p><a href="${ownLink(filter)}">${T(`Review only ${esc(filter)} (${due(`own/${filter}`).length} due)`, `Réviser seulement ${esc(filter)} (${due(`own/${filter}`).length} à revoir)`)}</a></p>` : ''}
-        <ul class="mine">${shown.map(c => `<li data-id="${esc(c.id)}"><div><b>${esc(c.q)}</b><p>${esc(c.a)}</p><span class="note">${esc(c.s)}</span></div><div class="row"><button data-edit>${T('Edit', 'Modifier')}</button><button data-del>${T('Delete', 'Supprimer')}</button></div></li>`).join('')}</ul></section>` : `<p class="note">${T('You have no cards yet.', 'Vous n’avez encore aucune carte.')}</p>`}
+        <ul class="mine">${shown.map(c => `<li data-id="${esc(c.id)}"><div><b>${esc(c.q)}</b><p>${wrongs(c) ? `✓ ${esc(c.a)}</p><p class="note">✗ ${c.o.map(esc).join(' · ')}` : esc(c.a)}</p><span class="note">${esc(c.s)}</span></div><div class="row"><button data-edit>${T('Edit', 'Modifier')}</button><button data-del>${T('Delete', 'Supprimer')}</button></div></li>`).join('')}</ul></section>` : `<p class="note">${T('You have no cards yet.', 'Vous n’avez encore aucune carte.')}</p>`}
       <section class="panel"><h2>${T('Backup and other devices', 'Sauvegarde et autres appareils')}</h2><p>${T('Your cards are saved only in this browser. They are not published on the website, and clearing your browser data deletes them. Save a backup file, then open it on your phone or another computer.', 'Vos cartes sont enregistrées uniquement dans ce navigateur. Elles ne sont pas publiées sur le site, et effacer les données du navigateur les supprime. Enregistrez un fichier de sauvegarde, puis ouvrez-le sur votre téléphone ou un autre ordinateur.')}</p>
         <div class="row"><button id="export" ${own.get().length ? '' : 'disabled'}>${T('Save backup file', 'Enregistrer une sauvegarde')}</button><label class="btn">${T('Open backup file', 'Ouvrir une sauvegarde')}<input id="import" type="file" accept=".json,application/json"></label></div></section></div>`;
     const commit = (v, text, back) => { const ok = own.put(v); ownPage(ok ? text : T('This browser could not save the change. Its storage may be full or blocked.', 'Ce navigateur n’a pas pu enregistrer la modification. Son stockage est peut-être plein ou bloqué.'), ok && back); nav('own'); return ok; };
     const named = () => topic.trim() || T('My cards', 'Mes cartes');
     $('#topic').oninput = e => { topic = e.target.value; };
+    const mcSet = on => { $('#wrongs').hidden = !on; $('#alabel').textContent = on ? T('Right answer', 'Bonne réponse') : T('Answer', 'Réponse'); };
+    $('#mc').checked = mcOn; mcSet(mcOn);
+    $('#mc').onchange = e => { mcOn = e.target.checked; mcSet(mcOn); };
     $('#one').onsubmit = e => {
-      e.preventDefault(); const q = $('#q').value.trim(), a = $('#a').value.trim();
+      e.preventDefault(); const q = $('#q').value.trim(), a = $('#a').value.trim(), ws = [...main.querySelectorAll('#wrongs .w')], o = ws.map(x => x.value.trim());
       if (!q || !a) { $('#say').textContent = T('Write both a question and an answer.', 'Écrivez une question et une réponse.'); (q ? $('#a') : $('#q')).focus(); return; }
-      if (commit([...own.get(), { id: newId(), s: named(), q, a }], T(`Card added to ${esc(named())}.`, `Carte ajoutée à ${esc(named())}.`))) $('#q').focus(); else { $('#q').value = q; $('#a').value = a; }
+      if (mcOn && o.some(x => !x)) { $('#say').textContent = T('Write the three wrong answers.', 'Écrivez les trois fausses réponses.'); ws[o.findIndex(x => !x)].focus(); return; }
+      if (mcOn && new Set([a, ...o].map(x => x.toLowerCase())).size < 4) { $('#say').textContent = T('The four choices must all be different.', 'Les quatre choix doivent être tous différents.'); return; }
+      if (commit([...own.get(), { id: newId(), s: named(), q, a, ...(mcOn ? { o } : {}) }], T(`Card added to ${esc(named())}.`, `Carte ajoutée à ${esc(named())}.`))) $('#q').focus(); else { $('#q').value = q; $('#a').value = a; o.forEach((x, k) => { main.querySelectorAll('#wrongs .w')[k].value = x; }); }
     };
     $('#bulk').oninput = () => {
       const { good, bad } = readLines($('#bulk').value);
@@ -417,12 +447,13 @@ import { LANG, FR, T, setLang } from './lang.js';
       li.querySelector('[data-del]').onclick = () => { const v = own.get(), i = v.findIndex(c => c.id === id); if (i < 0) return ownPage(); const [c] = v.splice(i, 1); if (commit(v, T('Card deleted.', 'Carte supprimée.'), { i, c })) $('#undo').focus(); };
       li.querySelector('[data-edit]').onclick = () => {
         const c = own.get().find(c => c.id === id); if (!c) return ownPage();
-        li.innerHTML = `<form><label>${T('Topic', 'Sujet')}<input maxlength="60" value="${esc(c.s)}"></label><label>Question<textarea rows="2">${esc(c.q)}</textarea></label><label>${T('Answer', 'Réponse')}<textarea rows="3">${esc(c.a)}</textarea></label><div class="row"><button class="primary">${T('Save', 'Enregistrer')}</button><button type="button">${T('Cancel', 'Annuler')}</button></div></form>`;
-        const [q, a] = li.querySelectorAll('textarea'), s = li.querySelector('input'); q.focus();
+        li.innerHTML = `<form><label>${T('Topic', 'Sujet')}<input maxlength="60" value="${esc(c.s)}"></label><label>Question<textarea rows="2">${esc(c.q)}</textarea></label><label>${wrongs(c) ? T('Right answer', 'Bonne réponse') : T('Answer', 'Réponse')}<textarea rows="3">${esc(c.a)}</textarea></label>${wrongs(c) ? c.o.map((x, k) => `<label>${T(`Wrong answer ${k + 1}`, `Fausse réponse ${k + 1}`)}<input class="w" maxlength="300" value="${esc(x)}"></label>`).join('') : ''}<div class="row"><button class="primary">${T('Save', 'Enregistrer')}</button><button type="button">${T('Cancel', 'Annuler')}</button></div></form>`;
+        const [q, a] = li.querySelectorAll('textarea'), s = li.querySelector('input'), ws = [...li.querySelectorAll('.w')]; q.focus();
         li.querySelector('[type=button]').onclick = () => ownPage();
         li.querySelector('form').onsubmit = e => {
           e.preventDefault(); if (!q.value.trim() || !a.value.trim()) return (q.value.trim() ? a : q).focus();
-          commit(own.get().map(x => x.id === id ? { ...x, s: s.value.trim() || T('My cards', 'Mes cartes'), q: q.value.trim(), a: a.value.trim() } : x), T('Card saved.', 'Carte enregistrée.'));
+          const o = ws.map(w => w.value.trim()); if (o.some(x => !x)) return ws[o.findIndex(x => !x)].focus();
+          commit(own.get().map(x => x.id === id ? { ...x, s: s.value.trim() || T('My cards', 'Mes cartes'), q: q.value.trim(), a: a.value.trim(), ...(ws.length ? { o } : {}) } : x), T('Card saved.', 'Carte enregistrée.'));
         };
       };
     });
@@ -434,7 +465,7 @@ import { LANG, FR, T, setLang } from './lang.js';
       try {
         const d = JSON.parse(await e.target.files[0].text()), text = v => typeof v === 'string' && v.trim();
         if (d.type !== 'medicine-y2-cards' || !Array.isArray(d.cards)) throw 0;
-        const v = own.get(), have = new Set(v.map(c => c.id)), add = d.cards.filter(c => c && text(c.id) && text(c.q) && text(c.a) && !have.has(c.id) && have.add(c.id)).map(c => ({ id: c.id, s: text(c.s) || T('My cards', 'Mes cartes'), q: c.q, a: c.a }));
+        const v = own.get(), have = new Set(v.map(c => c.id)), add = d.cards.filter(c => c && text(c.id) && text(c.q) && text(c.a) && !have.has(c.id) && have.add(c.id)).map(c => ({ id: c.id, s: text(c.s) || T('My cards', 'Mes cartes'), q: c.q, a: c.a, ...(wrongs(c) ? { o: c.o } : {}) }));
         commit([...v, ...add], add.length ? T(`${many(add.length)} added from the backup.`, `${many(add.length)} ajoutée${add.length > 1 ? 's' : ''} depuis la sauvegarde.`) : T('Every card in this backup is already here.', 'Toutes les cartes de cette sauvegarde sont déjà là.'));
       } catch { $('#say').textContent = T('This is not a backup file from this page.', 'Ce n’est pas un fichier de sauvegarde de cette page.'); scrollTo(0, 0); }
     };
