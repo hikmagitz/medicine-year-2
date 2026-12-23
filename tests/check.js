@@ -53,6 +53,10 @@ if (profileError) {
 }
 const page = fs.readFileSync(at('index.html'), 'utf8');
 ok(page.includes('id="account"') && page.includes('id="signin"'), 'index.html: sign-in button or dialog missing');
+// Cards that existed on 2026-12-23 do not count in the "due" badge until studied (src/content/cards-before.js).
+const { CARDS_BEFORE } = await import('../src/content/cards-before.js').catch(() => ({}));
+ok(CARDS_BEFORE && Object.keys(CARDS_BEFORE).length > 600, 'src/content/cards-before.js missing');
+for (const [id, n] of Object.entries(CARDS_BEFORE || {})) { const l = LESSONS.find(x => x.id === id); ok(l && n <= l.cards.length, `cards-before: ${id} has fewer cards than recorded (cards must only be added at the end)`); }
 const count = k => LESSONS.reduce((n, l) => n + l[k].length, 0);
 console.log(`${LESSONS.length} lessons, ${count('cards')} cards, ${count('quiz')} questions, ${count('checks')} checks, ${Object.keys(FIGS).length} pictures, ${bad} failures`);
 process.exitCode = bad ? 1 : 0;

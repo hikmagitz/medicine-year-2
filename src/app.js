@@ -2,6 +2,7 @@ import { DRAWINGS, FIGS, LESSONS, SUBJECTS, WIDGETS } from './content/index.js';
 import { NOTES } from './notes.js';
 import { SYNC } from './sync.js';
 import { startAccounts } from './signin.js';
+import { CARDS_BEFORE } from './content/cards-before.js';
 import { LANG, FR, T, setLang } from './lang.js';
 
 (async () => {
@@ -70,6 +71,9 @@ import { LANG, FR, T, setLang } from './lang.js';
   const within = id => L.filter(l => !id || l.id === id || l.subject === id || SUB[l.subject].term === id);
   const allCards = id => isOwn(id) ? ownCards(id) : [...within(id).flatMap(l => l.cards.map((c, i) => ({ key: `${l.id}:${i}`, l, q: c[0], a: c[1] }))), ...(!id || id === 'y2s1' ? ownCards() : [])];
   const due = id => allCards(id).filter(c => !S.cards[c.key] || S.cards[c.key].due <= Date.now());
+  // The badge: cards due again after studying, plus cards never studied that are newer than 2026-12-23 (or the reader's own).
+  const isNew = c => c.key.startsWith('own:') || +c.key.split(':').pop() >= (CARDS_BEFORE[c.l.id] || 0);
+  const badge = () => allCards().filter(c => S.cards[c.key] ? S.cards[c.key].due <= Date.now() : isNew(c)).length;
   const allQ = id => within(id).flatMap(l => l.quiz.map((q, i) => ({ key: `${l.id}:${i}`, l, ...q })));
   const mastered = l => !!S.read[l.id] && (S.best[l.id] || 0) >= 80;
   const state = l => mastered(l) ? 'done' : S.read[l.id] || l.id in S.best ? 'part' : 'new';
@@ -120,7 +124,7 @@ import { LANG, FR, T, setLang } from './lang.js';
   function nav(cur) {
     here = cur;
     const a = (h, t) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}</a>`;
-    const top = (h, t, n) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}${n ? ` <b class="count">${n}</b>` : ''}</a>`, n = due().length;
+    const top = (h, t, n) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}${n ? ` <b class="count">${n}</b>` : ''}</a>`, n = badge();
     $('#nav').innerHTML = top('', T('Home', 'Accueil')) + Object.entries(TERMS).map(([k, name]) => `<details class="term" ${k === term ? 'open' : ''}><summary>${name}</summary>${ORDER[k].map(n => `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, T(`${SUB[n].name} overview`, `${SUB[n].name} : vue d’ensemble`))}${notesOf(n).map(x => a(`notes-${x.id}`, esc(x.name))).join('')}${Object.entries(SUB[n].groups).map(([s, t]) => { const ls = of(n).filter(l => l.system === s), links = ls.map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join(''); return ls.length > 12 ? `<div data-system="${s}"><details class="sub" ${ls.some(l => cur === `lesson-${l.id}`) ? 'open' : ''}><summary>${t} (${ls.length})</summary>${links}</details></div>` : `<div data-system="${s}"><h2>${t}</h2>${links}</div>`; }).join('')}</details>`).join('')}</details>`).join('') + `<div class="tools">` +
       top('cards', T('Flashcards', 'Cartes mémoire'), n) + top('words', T('Key words', 'Mots clés')) + top('own', T('My own cards', 'Mes propres cartes')) + top('notes', T('My notes', 'Mes notes')) + notes.filter(x => !SUB[x.subject]).map(x => a(`notes-${x.id}`, esc(x.name))).join('') + top('quiz', T('Mixed quiz', 'Quiz mélangé')) + top('atlas', T('Pictures', 'Images')) + top('checks', T('Ask your lecturer', 'À demander au professeur')) + '</div>';
     document.querySelectorAll('#tabs a').forEach(x => x.toggleAttribute('aria-current', x.hash === (cur === '' ? '#home' : `#${cur}`)));
