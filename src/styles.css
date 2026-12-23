@@ -196,6 +196,9 @@ nav details.term>summary::before{content:"▸";display:inline-block;width:16px;c
 .own.reader{display:block;max-width:1100px}.own.reader .row{align-items:flex-end;flex-wrap:wrap;margin:12px 0}.own.reader label{margin:0}#nfile{display:block;margin-top:8px;max-width:100%}.reader .pick{flex:1 1 280px;max-width:560px;min-width:0}.reader .pick select{width:100%}.reader .npage{flex:0 0 130px}.reader #nframe{height:82vh;min-height:480px;margin-top:14px}.reader iframe{width:100%;height:100%;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
 /* Sign-in box (src/signin.js) */
 #account{max-width:11em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.top .icon svg{display:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#account.in svg{color:var(--accent)}
+@media(max-width:860px){.top .icon{display:grid;place-items:center;width:44px;padding:0;flex:none}.top .icon[hidden]{display:none}.top .icon svg{display:block}.top .icon .lbl{display:none}#lang{flex:none;width:44px;padding:0}.search{flex:1 1 auto}}
+@media(max-width:400px){.top{gap:6px;padding:8px}.top .icon,#lang{width:40px}.logo{height:34px}.search input{padding:0 10px}}
 #signin{position:fixed;width:min(400px,94vw);padding:22px 22px 14px}#signin form{display:block;max-width:none}#signin h2{margin:0 0 4px;padding-right:30px}
 #signin .close{position:absolute;top:8px;right:8px;min-height:36px;padding:4px 12px;font-size:22px;line-height:1}#signin .wide{width:100%;margin:6px 0 0}
 #signin .or{display:flex;align-items:center;gap:10px;color:var(--soft);margin:14px 0}#signin .or::before,#signin .or::after{content:"";flex:1;border-top:1px solid var(--line)}

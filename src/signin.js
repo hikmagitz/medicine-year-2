@@ -76,8 +76,10 @@ export async function startAccounts({ get, put, status, onUser }) {
 
   account.onUser(async u => {
     user = u;
-    btn.textContent = u ? u.name : T('Sign in', 'Se connecter');
+    btn.querySelector('.lbl').textContent = u ? u.name : T('Sign in', 'Se connecter');
+    btn.setAttribute('aria-label', u ? `${u.name} (${u.email})` : T('Sign in', 'Se connecter'));
     btn.title = u ? u.email : '';
+    btn.classList.toggle('in', !!u);
     onUser(u);
     if (!u) return;
     let p;
