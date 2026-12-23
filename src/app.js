@@ -71,9 +71,9 @@ import { LANG, FR, T, setLang } from './lang.js';
   const within = id => L.filter(l => !id || l.id === id || l.subject === id || SUB[l.subject].term === id);
   const allCards = id => isOwn(id) ? ownCards(id) : [...within(id).flatMap(l => l.cards.map((c, i) => ({ key: `${l.id}:${i}`, l, q: c[0], a: c[1] }))), ...(!id || id === 'y2s1' ? ownCards() : [])];
   const due = id => allCards(id).filter(c => !S.cards[c.key] || S.cards[c.key].due <= Date.now());
-  // The badge: cards due again after studying, plus cards never studied that are newer than 2026-12-23 (or the reader's own).
-  const isNew = c => c.key.startsWith('own:') || +c.key.split(':').pop() >= (CARDS_BEFORE[c.l.id] || 0);
-  const badge = () => allCards().filter(c => S.cards[c.key] ? S.cards[c.key].due <= Date.now() : isNew(c)).length;
+  // New cards: added to the site after 2026-12-23 (always at the end of a lesson) and not studied yet.
+  const fresh = c => !S.cards[c.key] && !c.key.startsWith('own:') && +c.key.split(':').pop() >= (CARDS_BEFORE[c.l.id] || 0);
+  const only = (list, kind) => kind ? list.filter(c => fresh(c) === (kind === 'new')) : list;
   const allQ = id => within(id).flatMap(l => l.quiz.map((q, i) => ({ key: `${l.id}:${i}`, l, ...q })));
   const mastered = l => !!S.read[l.id] && (S.best[l.id] || 0) >= 80;
   const state = l => mastered(l) ? 'done' : S.read[l.id] || l.id in S.best ? 'part' : 'new';
@@ -124,12 +124,11 @@ import { LANG, FR, T, setLang } from './lang.js';
   function nav(cur) {
     here = cur;
     const a = (h, t) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}</a>`;
-    const top = (h, t, n) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}${n ? ` <b class="count">${n}</b>` : ''}</a>`, n = badge();
+    const top = (h, t, n) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}${n ? ` <b class="count">${n}</b>` : ''}</a>`;
     $('#nav').innerHTML = top('', T('Home', 'Accueil')) + Object.entries(TERMS).map(([k, name]) => `<details class="term" ${k === term ? 'open' : ''}><summary>${name}</summary>${ORDER[k].map(n => `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, T(`${SUB[n].name} overview`, `${SUB[n].name} : vue d’ensemble`))}${notesOf(n).map(x => a(`notes-${x.id}`, esc(x.name))).join('')}${Object.entries(SUB[n].groups).map(([s, t]) => { const ls = of(n).filter(l => l.system === s), links = ls.map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join(''); return ls.length > 12 ? `<div data-system="${s}"><details class="sub" ${ls.some(l => cur === `lesson-${l.id}`) ? 'open' : ''}><summary>${t} (${ls.length})</summary>${links}</details></div>` : `<div data-system="${s}"><h2>${t}</h2>${links}</div>`; }).join('')}</details>`).join('')}</details>`).join('') + `<div class="tools">` +
-      top('cards', T('Flashcards', 'Cartes mémoire'), n) + top('words', T('Key words', 'Mots clés')) + top('own', T('My own cards', 'Mes propres cartes')) + top('notes', T('My notes', 'Mes notes')) + notes.filter(x => !SUB[x.subject]).map(x => a(`notes-${x.id}`, esc(x.name))).join('') + top('quiz', T('Mixed quiz', 'Quiz mélangé')) + top('atlas', T('Pictures', 'Images')) + top('checks', T('Ask your lecturer', 'À demander au professeur')) + '</div>';
+      top('cards', T('Flashcards', 'Cartes mémoire')) + top('words', T('Key words', 'Mots clés')) + top('own', T('My own cards', 'Mes propres cartes')) + top('notes', T('My notes', 'Mes notes')) + notes.filter(x => !SUB[x.subject]).map(x => a(`notes-${x.id}`, esc(x.name))).join('') + top('quiz', T('Mixed quiz', 'Quiz mélangé')) + top('atlas', T('Pictures', 'Images')) + top('checks', T('Ask your lecturer', 'À demander au professeur')) + '</div>';
     document.querySelectorAll('#tabs a').forEach(x => x.toggleAttribute('aria-current', x.hash === (cur === '' ? '#home' : `#${cur}`)));
     const on = $('#nav').querySelector('[aria-current]'); if (on) $('#nav').scrollTop += on.getBoundingClientRect().top - $('#nav').getBoundingClientRect().top - innerHeight / 3;
-    $('#tabs .count').textContent = n > 99 ? '99+' : n || '';
   }
   const closeMenu = () => { $('#nav').classList.remove('open'); $('#menu').setAttribute('aria-expanded', 'false'); };
   $('#menu').onclick = $('#tabs button').onclick = () => { const open = $('#nav').classList.toggle('open'); $('#menu').setAttribute('aria-expanded', open); if (open) scrollTo(0, 0); };
@@ -305,17 +304,35 @@ import { LANG, FR, T, setLang } from './lang.js';
   }
 
   /* ---------- Flashcards ---------- */
-  function cards(id, all) {
-    const l = id && byId(id); let deck = shuffle(all ? allCards(id) : due(id)).slice(0, all || l ? undefined : 20), done = 0;
+  // The Flashcards page: choose a course, then new cards or the others.
+  let cardsFor = ''; try { cardsFor = localStorage.getItem(KEY + '-cardsfor') || ''; } catch { }
+  function cardsHome() {
+    nav('cards');
+    if (cardsFor && !SUB[cardsFor] && cardsFor !== 'own') cardsFor = '';
+    const id = cardsFor || undefined, fresh_ = only(allCards(id), 'new').length, old = only(due(id), 'old').length, all = allCards(id).length;
+    const opt = (v, t) => `<option value="${v}" ${v === cardsFor ? 'selected' : ''}>${t}</option>`;
+    main.innerHTML = `<div class="own"><h1>${T('Flashcards', 'Cartes mémoire')}</h1>
+      <label>${T('Course', 'Cours')}<select id="cfor">${opt('', T('All courses', 'Tous les cours'))}${Object.entries(TERMS).map(([k, name]) => `<optgroup label="${name}">${ORDER[k].filter(s => !SUB[s].notes).map(s => opt(s, SUB[s].name)).join('')}</optgroup>`).join('')}${opt('own', T('My own cards', 'Mes propres cartes'))}</select></label>
+      ${cardsFor === 'own' ? '' : `<section class="group"><h2>${T('New cards', 'Nouvelles cartes')}</h2><p class="note">${T('Added to the site since 23 December 2026 and not studied yet.', 'Ajoutées au site depuis le 23 décembre 2026 et pas encore étudiées.')}</p>
+        ${fresh_ ? `<button class="primary" data-go="new">${T(`Study ${fresh_} new cards`, `Étudier ${fresh_} nouvelles cartes`)}</button>` : `<p>${T('No new cards for now.', 'Pas de nouvelles cartes pour le moment.')}</p>`}</section>`}
+      <section class="group"><h2>${cardsFor === 'own' ? T('My own cards', 'Mes propres cartes') : T('Other cards', 'Autres cartes')}</h2><p class="note">${T(`${old} due now: cards to see again and cards you have not studied yet. About 20 per session.`, `${old} à revoir maintenant : cartes à revoir et cartes pas encore étudiées. Environ 20 par séance.`)}</p>
+        <div class="row">${old ? `<button class="primary" data-go="old">${T('Review', 'Réviser')}</button>` : ''}${all ? `<button data-go="all">${T(`Review all ${all} cards`, `Réviser les ${all} cartes`)}</button>` : ''}</div></section></div>`;
+    $('#cfor').onchange = e => { cardsFor = e.target.value; try { localStorage.setItem(KEY + '-cardsfor', cardsFor); } catch { } cardsHome(); };
+    main.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { const k = b.dataset.go; cards(id, k === 'all', k === 'all' ? '' : k, true); });
+  }
+  // from: started from the Flashcards page, which the end screen goes back to.
+  function cards(id, all, kind = '', from = false) {
+    const l = id && byId(id); let deck = shuffle(only(all ? allCards(id) : due(id), kind)).slice(0, all || l ? undefined : 20), done = 0;
     const total = deck.length, title = l ? l.title : SUB[id] ? T(`${SUB[id].full} flashcards`, `Cartes : ${SUB[id].full}`) : TERMS[id] ? T(`Flashcards: ${TERMS[id]}`, `Cartes : ${TERMS[id]}`) : isOwn(id) ? esc(id.slice(4)) || T('My own cards', 'Mes propres cartes') : T('Today\'s flashcards', 'Cartes du jour');
     const step = () => {
       nav(id ? null : 'cards');
       if (!deck.length) {
         keys = null;
-        const left = due(id).length;
+        const left = only(due(id), kind).length;
         main.innerHTML = `<div class="practice"><h1>${total ? T('Session finished', 'Séance terminée') : T('Nothing due', 'Rien à revoir')}</h1><p class="lead">${total ? T(`You reviewed ${total} cards. `, `Vous avez révisé ${total} cartes. `) : ''}${left ? T(`${left} more are due.`, `${left} autres sont à revoir.`) : T('The next cards will appear when they are due.', 'Les prochaines cartes apparaîtront quand elles seront à revoir.')}</p>
-          <div class="row">${left ? `<button class="primary" id="more">${T('Keep going', 'Continuer')}</button>` : ''}<button id="all">${T('Review all cards anyway', 'Réviser toutes les cartes quand même')}</button><a class="btn" href="#${isOwn(id) ? 'own' : 'home'}">${isOwn(id) ? T('My own cards', 'Mes propres cartes') : T('Overview', 'Accueil')}</a></div></div>`;
-        if ($('#more')) $('#more').onclick = () => cards(id); $('#all').onclick = () => cards(id, true); return;
+          <div class="row">${left ? `<button class="primary" id="more">${T('Keep going', 'Continuer')}</button>` : ''}<button id="all">${T('Review all cards anyway', 'Réviser toutes les cartes quand même')}</button><a class="btn" href="#${from ? 'cards' : isOwn(id) ? 'own' : 'home'}">${from ? T('Flashcards', 'Cartes mémoire') : isOwn(id) ? T('My own cards', 'Mes propres cartes') : T('Overview', 'Accueil')}</a></div></div>`;
+        if (from) main.querySelector('a.btn').onclick = e => { e.preventDefault(); cardsHome(); };
+        if ($('#more')) $('#more').onclick = () => cards(id, false, kind, from); $('#all').onclick = () => cards(id, true, kind, from); return;
       }
       const c = deck[0];
       main.innerHTML = `<div class="practice" data-system="${c.l.system}"><p class="note">${title} : ${T(`${done} of ${total} learned in this session`, `${done} sur ${total} apprises pendant cette séance`)}</p><div class="meter"><i style="width:${done / total * 100}%"></i></div>
@@ -593,9 +610,11 @@ import { LANG, FR, T, setLang } from './lang.js';
     setTerm(termOf(subject || (TERMS[id] ? id : '')));
     nav(p === 'notes' && id ? `notes-${id}` : p === 'lesson' ? `lesson-${id}` : p === 'atlas' || p === 'words' ? p : id ? null : p || ''); scrollTo(0, 0);
     document.title = `${p === 'words' ? T('Key words', 'Mots clés') : p === 'sheet' ? `${T('Revision sheet', 'Fiche de révision')} : ${SUB[id] ? SUB[id].full : ''}` : p === 'atlas' ? T('Pictures', 'Images') : p === 'own' || isOwn(id) ? T('My own cards', 'Mes propres cartes') : p === 'notes' ? T('My notes', 'Mes notes') : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].full : TERMS[id] ? TERMS[id] : T('Medicine: years 1 and 2', 'Médecine : années 1 et 2')}`;
-    if (SUB[id]?.notes) subjectPage(id); else if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id] || TERMS[id]) && id); else if (p === 'cards') cards((l || SUB[id] || TERMS[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own') ownPage(); else if (p === 'notes') id ? noteReader(id) : notesPage(); else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
+    if (SUB[id]?.notes) subjectPage(id); else if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id] || TERMS[id]) && id); else if (p === 'cards' && !id) cardsHome(); else if (p === 'cards') cards((l || SUB[id] || TERMS[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own') ownPage(); else if (p === 'notes') id ? noteReader(id) : notesPage(); else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
   }
   addEventListener('hashchange', () => { $('#search').value = ''; route(); });
+  // A session started from the Flashcards page keeps #cards: the Cards links then go back to that page.
+  document.addEventListener('click', e => { if (location.hash === '#cards' && e.target.closest('a[href="#cards"]')) { e.preventDefault(); closeMenu(); cardsHome(); } });
   $('.skip').onclick = e => { e.preventDefault(); main.focus(); };
   route();
   loadNotes().then(() => { if (!notes.length) return; if (/^#notes/.test(location.hash) || SUB[here]?.notes || here === '' && !$('#search').value) route(); else nav(here); });
