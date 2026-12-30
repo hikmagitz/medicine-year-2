@@ -1,0 +1,188 @@
+// Year 2, semester 1: Bacteriology. Quick review: short notes taken from the lessons of files 1 to 3, for the last read before the exam.
+
+@ bacrevgen | bacrev | Quick review: general bacteriology and immunity
+> Go over the essentials of lectures 1 to 6 in a few minutes: structure, growth, genetics, sterilization, antibiotics, toxins and immunity.
+= Summary of the general bacteriology lessons (lectures 1 to 6)
+# People and dates
+- **Pasteur**: germ theory, end of spontaneous generation, vaccinology. **Koch**: linked specific bacteria to specific diseases.
+- **Babeș**: founder of Romanian microbiology; antibiosis **1884**, treatise with Cornil **1885**, serovaccination **1895**. **Cantacuzino**: Serum and Vaccines Institute, Bucharest.
+- **Woese 1990**: three domains. **Prusiner 1982**: prions. **PCR 1983**.
+# Structure
+|! | Gram-positive | Gram-negative |
+| Peptidoglycan | Thick | Thin |
+| Outer membrane | No | Yes |
+| Typical molecule | **Teichoic acids** | **LPS** (endotoxin; toxic part = **lipid A**) |
+| Gram stain | Purple | Pink-red |
+- Nucleoid: one circular chromosome, no membrane, no histones. Ribosomes **70S**.
+- Spores: **Bacillus** (aerobic) and **Clostridium** (anaerobic). No wall: **Mycoplasma**, L-forms.
+- Flagella: **monotrichous** one, **amphitrichous** one at each pole, **lophotrichous** a tuft, **peritrichous** all over.
+- Obligate intracellular: **Rickettsia, Coxiella, Chlamydia**. Spirochetes: **Treponema, Borrelia, Leptospira**.
+# Growth and genetics
+- Growth curve: **lag → exponential → stationary → death**. Doubling time usually 20–60 minutes. Pathogens are **mesophiles** (37 °C).
+- **Fermentation**: the final electron acceptor is organic, less ATP. **Respiration**: oxygen or another external acceptor.
+- **Transformation** = free DNA. **Transduction** = bacteriophage. **Conjugation** = cell contact through a pilus (F⁺ to F⁻).
+- **Missense**: one amino acid changed. **Nonsense**: stop codon. **Frameshift**: insertion or deletion not divisible by 3.
+# Sterilization
+- **Disinfection** may leave spores; **sterilization** kills them. **Cleaning** always comes first.
+|! Instrument | Touches | Needs |
+| **Critical** | Sterile tissue, vessels | Sterilization |
+| **Semi-critical** | Mucosa, broken skin | High-level disinfection |
+| **Noncritical** | Intact skin | Low-level disinfection |
+- Autoclave **121 or 134 °C**; dry heat **160–180 °C**; **ethylene oxide** for heat-sensitive devices, then aeration.
+- **Biological indicators** (spores) are the reference check; chemical indicators do not prove sterility.
+# Antibiotics: target by target
+|! Target | Drugs |
+| **Wall** | β-lactams (PBPs), vancomycin (precursors) |
+| **Membrane** | Polymyxins such as colistin (Gram-negative), daptomycin (Gram-positive) |
+| **30S** | Aminoglycosides, tetracyclines |
+| **50S** | Macrolides, chloramphenicol, linezolid |
+| **DNA / RNA** | Quinolones (gyrase, topoisomerase IV) / rifampicin (RNA polymerase) |
+| **Folate** | Sulfonamides, trimethoprim |
+| **Mycolic acid** | Isoniazid |
+# Flora and toxins
+- Colon: the most bacteria (10¹⁰–10¹¹ CFU/g), mainly **strict anaerobes**. Vagina: **lactobacilli** keep the pH acidic, thanks to oestrogen.
+|! | Exotoxin | Endotoxin |
+| Nature | **Protein** | **LPS or LOS** |
+| Made by | Gram-positive and Gram-negative | Gram-negative only |
+| Effect | Specific | Fever, inflammation, shock |
+- **A–B toxin**: B binds, A is the active enzyme. **Superantigens** (S. aureus, S. pyogenes): massive T-cell activation, toxic shock.
+# Immunity
+- Phagocytosis: **chemotaxis → opsonisation (IgG, C3b) → engulfment → phagolysosome → killing**.
+- Complement: **classical** = antibody, **lectin** = microbial sugars, **alternative** = microbial surface. **C3b** opsonises, **C3a and C5a** inflame, **C5b–C9** lyses.
+- **CD4⁺ ↔ MHC II** (helper). **CD8⁺ ↔ MHC I** (cytotoxic).
+- **IgM** first, **IgG** crosses the placenta, **IgA** mucosa, **IgE** allergy and helminths, **IgD** on naive B cells.
+- Antigens: **O** = LPS, **H** = flagella, **K** = capsule.
+- **Precipitation** = soluble antigen. **Agglutination** = particles. Complement fixation: **no haemolysis = positive**.
+? Quick review: which antibiotics act on the 30S and which on the 50S subunit? = 30S: aminoglycosides and tetracyclines. 50S: macrolides, chloramphenicol and linezolid.
+? Quick review: give two differences between exotoxins and endotoxins. = Exotoxins are proteins with a specific effect; endotoxin is LPS or LOS of Gram-negative bacteria and causes fever, inflammation and shock.
+? Quick review: what do C3b, C5a and C5b–C9 do? = C3b opsonises, C5a attracts cells and inflames, C5b–C9 lyses the microbe.
+! Which pair is correct? = Transduction and bacteriophage | Transformation and pilus | Conjugation and free DNA | Transposition and ribosome = Transformation takes up free DNA; conjugation needs cell contact through a pilus.
+! Which pair of T cell and MHC molecule is correct? = CD8⁺ and MHC I | CD8⁺ and MHC II | CD4⁺ and MHC I | CD4⁺ and native antigen = CD4⁺ helper cells see peptide on MHC II.
+! An instrument that touches mucous membranes needs at least: = High-level disinfection | Low-level disinfection | Cleaning only | Rinsing with sterile water = Semi-critical in the Spaulding classification.
+! Which drug and target are correctly matched? = Rifampicin and RNA polymerase | Vancomycin and DNA gyrase | Gentamicin and the 50S subunit | Colistin and folate synthesis = Vancomycin acts on the wall, gentamicin on 30S, colistin on the membrane.
+
+@ bacrevpath | bacrev | Quick review: the pathogens
+> Recall each pathogen by its two or three key traits, its diseases and the point that gives it away in an exam question.
+= Summary of the pathogenic bacteria lessons (lecture 7, Enterobacteriaceae, Neisseria) and the practicals
+# Gram-positive cocci
+|! Bacterium | Recognise it by | Diseases |
+| **S. aureus** | Clusters, catalase +, **coagulase +**, protein A | Abscess, impetigo, scalded skin, food poisoning, toxic shock, endocarditis, osteomyelitis |
+| **S. epidermidis** | Coagulase −, **biofilm** | Catheters, prostheses, implants |
+| **S. saprophyticus** | Coagulase − | **Cystitis** in young women |
+| **S. lugdunensis** | Coagulase − but aggressive | Endocarditis |
+| **S. pyogenes** (A) | Chains, β, **bacitracin-susceptible**, M protein | Pharyngitis, scarlet fever, erysipelas, necrotising fasciitis |
+| **S. agalactiae** (B) | β, **CAMP +** | **Neonatal** sepsis, pneumonia, meningitis |
+| **S. pneumoniae** | **Lancet-shaped** pairs, α, optochin-susceptible, **capsule** | Pneumonia, otitis, sinusitis, meningitis |
+| **Viridans group** | α, optochin-resistant | Endocarditis, caries (mutans), abscesses (anginosus) |
+| **Enterococcus** | Gut; resistant to **cephalosporins** | Urinary and abdominal infection, endocarditis; **VRE** |
+- **MRSA**: altered **PBP2a** (mec gene), screened with **cefoxitin**. MSSA: oxacillin or cefazolin.
+- **S. gallolyticus** in the blood: examine the **colon**.
+# E. coli pathotypes
+|! Type | Key word | Disease |
+| **ETEC** | Toxins: heat-labile ↑ cAMP, heat-stable ↑ cGMP | **Travellers'** diarrhoea |
+| **EPEC** | **Intimin**, microvilli lost | Watery diarrhoea in **infants** |
+| **EAEC** | **Stacked bricks** | Persistent diarrhoea |
+| **STEC / EHEC** | **Shiga toxin**, O157:H7 | Bloody diarrhoea, **HUS** |
+| **EIEC** | Invades, like Shigella | Inflammatory diarrhoea, fever |
+| **DAEC** | Diffuse adherence | Watery diarrhoea in children |
+- **K1** strains: neonatal meningitis. Uropathogenic strains: urinary infection.
+# Other enteric bacteria
+|! Bacterium | Remember |
+| **Salmonella Typhi, Paratyphi** | Human reservoir, enteric fever, **blood culture** (not Widal) |
+| **Salmonella Enteritidis, Typhimurium** | Animals and food, self-limiting diarrhoea |
+| **Shigella** | **Non-motile**, very low dose, dysentery with **tenesmus** |
+| **Yersinia** | **Pork**, mimics **appendicitis**, CIN agar |
+| **Klebsiella** | Mucoid capsule, non-motile; pneumonia, liver abscess |
+| **Enterobacter, C. freundii** | Inducible **AmpC**: resistance appears during treatment |
+| **Citrobacter koseri** | Neonatal meningitis, **brain abscess** |
+| **Serratia** | Red pigment **prodigiosin** |
+| **Proteus** | **Swarming**, urease, **struvite stones** |
+| **Providencia** | Long-term urinary catheters |
+| **Aeromonas** | **Oxidase +**, fresh-water wounds; not an Enterobacterales |
+- **ESBL**: destroys extended-spectrum cephalosporins. **Carbapenemases**: KPC, NDM, VIM, IMP, OXA-48-like.
+# Neisseria
+|! | N. gonorrhoeae | N. meningitidis |
+| Sugars | **G**lucose | **M**altose and glucose |
+| Capsule and vaccine | No vaccine | Polysaccharide **capsule**, vaccine |
+| Spread | Sexual, at birth | Respiratory secretions, crowding |
+| Disease | Urethritis, cervicitis, PID, **ophthalmia neonatorum** | **Meningitis**, sepsis, **purpura fulminans** |
+- Both: Gram-negative coffee-bean diplococci, **oxidase +**, pili, LOS, **IgA protease**. **Late complement deficiency** raises the risk of disseminated disease.
+- Meningococcal serogroups **A, B, C, Y, W135** cause about 90% of disease. Contacts: **rifampicin**.
+- Memory aid: **g**onococcus ferments **g**lucose only; **m**eningococcus also **m**altose.
+# Gram-positive rods
+|! Bacterium | Remember |
+| **C. diphtheriae** | Club shapes, "Chinese letters"; Tinsdale: brown-black halo; **Elek test** proves the toxin |
+| **B. anthracis / B. cereus** | Anthrax / food poisoning |
+| **C. perfringens** | Large rectangular rods, **gas gangrene**, double haemolysis, **Nagler** |
+| **C. tetani** | **Drumstick** (terminal spore), spasms and trismus; **clinical** diagnosis |
+| **C. botulinum** | **Descending flaccid** paralysis |
+| **C. difficile** | Unformed stool only: GDH and toxins A/B |
+# Other Gram-negative rods
+|! Bacterium | Remember |
+| **Haemophilus** | Needs **X and V** factors, **satellite** growth around S. aureus; type b: meningitis, epiglottitis |
+| **Pseudomonas aeruginosa** | **Pyocyanin** (blue-green), fruity smell, oxidase +, strict aerobe; burns, ventilators, cystic fibrosis |
+| **Vibrio cholerae** | Comma, **rice-water** stools, **yellow on TCBS**, O1 and O139 |
+| **Campylobacter jejuni** | **Gull wings**, 42–43 °C, hippurate + |
+| **Helicobacter pylori** | **Urease**: rapid test and breath test; serology stays positive after cure |
+? Quick review: which Gram-positive cocci are identified by coagulase, bacitracin, CAMP and optochin? = Coagulase: S. aureus. Bacitracin: S. pyogenes. CAMP: S. agalactiae. Optochin: S. pneumoniae.
+? Quick review: how do ETEC, EHEC and EIEC cause diarrhoea? = ETEC by enterotoxins without invasion, EHEC by Shiga toxin, EIEC by invading colonic cells.
+? Quick review: compare the paralysis of tetanus and botulism. = Tetanus: rigidity and spasms with trismus. Botulism: descending flaccid paralysis.
+? Quick review: which bacteria are the classic causes of neonatal meningitis in this course? = S. agalactiae, E. coli K1 and Citrobacter koseri.
+! Which bacterium makes stones in the urinary tract through its urease? = Proteus | Shigella | E. coli | Enterococcus = Alkaline urine lets struvite form.
+! A child has bloody diarrhoea, then kidney failure with haemolysis. The likely cause is: = STEC / EHEC | ETEC | EPEC | Vibrio cholerae = Shiga toxin causes haemolytic uraemic syndrome.
+! Which bacterium is matched with the right clue? = Campylobacter and gull wings | Vibrio and drumsticks | C. tetani and stacked bricks | Haemophilus and swarming = Drumstick: C. tetani; stacked bricks: EAEC; swarming: Proteus.
+! A coagulase-negative staphylococcus on a prosthesis is most often: = S. epidermidis | S. aureus | S. saprophyticus | S. pyogenes = It forms biofilm on devices.
+
+@ bacrevlab | bacrev | Quick review: the laboratory
+> Recall the stains, media, tests and numbers of the practicals, and the order in which to use the tests.
+= Summary of the practical sessions
+# Specimens
+- Two identifiers, label in front of the patient, laboratory **within 2 hours**. Delayed urine or stool: **2–8 °C**. **Blood culture bottles: room temperature**. **CSF: at once**.
+- Blood cultures: **before antibiotics**, at least **two sets**. Urine: midstream. Abscess: **aspirated pus**, not a swab. Stool: **Cary-Blair**.
+# Stains
+|! Stain | Order | Result |
+| **Gram** | Crystal violet → iodine → alcohol → safranin | + purple, − pink-red |
+| **Ziehl–Neelsen** | Carbol fuchsin and heat → acid-alcohol → methylene blue | Acid-fast red (Mycobacterium, Nocardia), others blue |
+| **Spores** (Schaeffer–Fulton) | Malachite green and heat → water → safranin | Spores green, cells pink-red |
+| **Capsule** (Congo red) | Air-dry, **no heat** → acid-alcohol → acid fuchsin | Clear halo |
+# Media
+|! Medium | For | Look for |
+| **Blood agar** | Streptococci, staphylococci | α green, β clear, γ none |
+| **Chocolate agar** | Neisseria, Haemophilus | Growth in CO₂ |
+| **Thayer–Martin** | N. gonorrhoeae | Vancomycin, colistin, trimethoprim, nystatin |
+| **MacConkey** | Gram-negative rods | Lactose + = pink |
+| **XLD, SS** | Salmonella, Shigella | H₂S = black centres |
+| **EMB** | E. coli | Metallic green sheen |
+| **CIN** | Yersinia | Bull's-eye |
+| **TCBS** | Vibrio cholerae | Yellow |
+| **Tellurite, Tinsdale** | C. diphtheriae | Black colonies, brown-black halo |
+| **Mueller–Hinton** | Susceptibility testing | Zones of inhibition |
+# Gram-positive cocci, step by step
+1. **Catalase** +: staphylococci. Then **coagulase** +: S. aureus; −: coagulase-negative staphylococci.
+2. **Catalase** −: streptococci and enterococci. Then read the **haemolysis**.
+3. **β**: bacitracin-susceptible = S. pyogenes; CAMP + = S. agalactiae.
+4. **α**: optochin zone **≥ 14 mm** = S. pneumoniae; resistant = viridans group.
+- Slide coagulase = bound (**clumping factor**). Tube coagulase = free.
+# Gram-negative rods, step by step
+1. **Oxidase** +: Pseudomonas, Vibrio, Aeromonas. **Oxidase** −: Enterobacterales.
+2. **Lactose** + (pink on MacConkey): E. coli, Klebsiella, Enterobacter. Late: Citrobacter.
+3. **Lactose** −: use urease, H₂S and motility.
+|! Lactose-negative | Urease | H₂S | Motility | LDC |
+| **Proteus** | **+** | + | + (swarms) | |
+| **Salmonella** | − | **+** | + | + |
+| **Shigella** | − | **−** | **−** | − |
+# TSI, IMViC and other reactions
+- **TSI**: **K/A** = glucose only; **A/A** = lactose and/or sucrose too; **K/K** = nothing fermented; black = H₂S; cracks = gas.
+- **IMViC**: E. coli **+ + − −**; Enterobacter **− − + +**.
+- Positive colours: urease pink, indole red ring, citrate blue, LDC purple.
+# Susceptibility testing
+- Kirby–Bauer: Mueller–Hinton, **0.5 McFarland**, result S, I or R. **E-test**: MIC where the ellipse meets the strip.
+- **MIC**: lowest concentration with no visible growth. **MBC**: lowest that kills **99.9%**.
+- **MBC ≤ 4 × MIC** = bactericidal; **> 4 ×** = bacteriostatic.
+? Quick review: which stains need heat, and which one must avoid it? = Ziehl–Neelsen and the spore stain need heat; the capsule stain must not be heat-fixed.
+? Quick review: how do you separate Proteus, Salmonella and Shigella on simple tests? = All are lactose-negative. Proteus: urease +. Salmonella: urease −, H₂S +, motile. Shigella: urease −, H₂S −, non-motile.
+? Quick review: which medium goes with Vibrio, Yersinia, N. gonorrhoeae and C. diphtheriae? = TCBS, CIN, Thayer–Martin, and tellurite or Tinsdale.
+! A Gram-negative rod is oxidase-positive. Which genus is excluded? = Klebsiella | Pseudomonas | Vibrio | Aeromonas = Enterobacterales are oxidase-negative.
+! First test for Gram-positive cocci seen under the microscope: = Catalase | Optochin | CAMP | Bacitracin = It separates staphylococci from streptococci and enterococci.
+! MIC 2 mg/L and MBC 4 mg/L: the antibiotic is: = Bactericidal | Bacteriostatic | Resistant | Ineffective = The MBC is only 2 times the MIC, so at most 4 times.
+! Which colour change means a positive citrate test? = Green to blue | Purple to yellow | Yellow to pink | Blue to red = Bromothymol blue turns blue in alkaline medium.

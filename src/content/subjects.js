@@ -24,7 +24,8 @@ export default {
   "groups": {
    "bacgen": "General bacteriology and immunity",
    "bacpath": "Pathogenic bacteria",
-   "baclab": "Laboratory practicals"
+   "baclab": "Laboratory practicals",
+   "bacrev": "Quick review"
   },
   "source": "From",
   "said": "The lecture",

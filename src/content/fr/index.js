@@ -18,7 +18,7 @@ export const SUBJECTS_FR = {
   microbio: { name: 'Microbiologie médicale', about: 'Vos propres notes de cours. Ajoutez votre PDF ci-dessous et lisez-le ici, à côté de vos leçons.' },
   bacteriology: { name: 'Bactériologie', source: 'Tiré de', said: 'Le cours',
     about: 'Cours 1 à 7, Enterobacteriaceae et Neisseria, et les travaux pratiques : structure, croissance, génétique, stérilisation, antibiotiques, flore, immunité, les principaux pathogènes et leur identification au laboratoire.',
-    groups: { bacgen: 'Bactériologie générale et immunité', bacpath: 'Bactéries pathogènes', baclab: 'Travaux pratiques de laboratoire' } },
+    groups: { bacgen: 'Bactériologie générale et immunité', bacpath: 'Bactéries pathogènes', baclab: 'Travaux pratiques de laboratoire', bacrev: 'Révision rapide' } },
   histology: { name: 'Histologie', source: 'Tiré de', said: 'La diapositive', about: 'D’après les cours 1 à 8 et les travaux pratiques 1 à 7. Le numéro de la diapositive figure sous chaque image.',
     groups: { basics: 'Cellule et méthodes', epi: 'Épithéliums', ct: 'Tissu conjonctif, cartilage, os, sang', special: 'Muscle et nerf' } },
   anatomy: { name: 'Anatomie', source: 'Couvre', said: 'Notes de cours',

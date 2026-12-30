@@ -1385,3 +1385,190 @@ $ Staphylocoques sur gélose MacConkey | petites colonies roses par fermentation
 ! Quel agent du milieu de Thayer–Martin inhibe les champignons ? = La nystatine | La colistine | La vancomycine | Le triméthoprime = La nystatine est un antifongique.
 ! Les Neisseria sont : = Aérobies strictes | Anaérobies strictes | Microaérophiles | Anaérobies aérotolérantes = Elles poussent mieux avec du CO₂ ajouté.
 ! Un diplocoque Gram négatif qui fermente le glucose et le maltose est : = N. meningitidis | N. gonorrhoeae | Moraxella | Acinetobacter = Le gonocoque ne fermente que le glucose.
+
+@ bacrevgen | Révision rapide : bactériologie générale et immunité
+> Revoir en quelques minutes l'essentiel des cours 1 à 6 : structure, croissance, génétique, stérilisation, antibiotiques, toxines et immunité.
+= Résumé des leçons de bactériologie générale (cours 1 à 6)
+# Noms et dates
+- **Pasteur** : théorie des germes, fin de la génération spontanée, vaccinologie. **Koch** : a relié des bactéries précises à des maladies précises.
+- **Babeș** : fondateur de la microbiologie roumaine ; antibiose **1884**, traité avec Cornil **1885**, sérovaccination **1895**. **Cantacuzino** : Institut des sérums et vaccins, Bucarest.
+- **Woese 1990** : trois domaines. **Prusiner 1982** : prions. **PCR 1983**.
+# Structure
+|! | Gram positif | Gram négatif |
+| Peptidoglycane | Épais | Mince |
+| Membrane externe | Non | Oui |
+| Molécule typique | **Acides teichoïques** | **LPS** (endotoxine ; partie toxique = **lipide A**) |
+| Coloration de Gram | Violet | Rose-rouge |
+- Nucléoïde : un chromosome circulaire, sans membrane, sans histones. Ribosomes **70S**.
+- Spores : **Bacillus** (aérobie) et **Clostridium** (anaérobie). Sans paroi : **Mycoplasma**, formes L.
+- Flagelles : **monotriche** un seul, **amphitriche** un à chaque pôle, **lophotriche** une touffe, **péritriche** sur toute la surface.
+- Intracellulaires obligatoires : **Rickettsia, Coxiella, Chlamydia**. Spirochètes : **Treponema, Borrelia, Leptospira**.
+# Croissance et génétique
+- Courbe de croissance : **latence → exponentielle → stationnaire → déclin**. Temps de doublement habituel 20–60 minutes. Les pathogènes sont **mésophiles** (37 °C).
+- **Fermentation** : l'accepteur final d'électrons est organique, moins d'ATP. **Respiration** : oxygène ou autre accepteur externe.
+- **Transformation** = ADN libre. **Transduction** = bactériophage. **Conjugaison** = contact entre cellules par un pilus (F⁺ vers F⁻).
+- **Faux-sens** : un acide aminé changé. **Non-sens** : codon stop. **Décalage du cadre de lecture** : insertion ou délétion non divisible par 3.
+# Stérilisation
+- La **désinfection** peut laisser des spores ; la **stérilisation** les tue. Le **nettoyage** passe toujours en premier.
+|! Instrument | Touche | Exige |
+| **Critique** | Tissu stérile, vaisseaux | Stérilisation |
+| **Semi-critique** | Muqueuse, peau lésée | Désinfection de haut niveau |
+| **Non critique** | Peau intacte | Désinfection de bas niveau |
+- Autoclave **121 ou 134 °C** ; chaleur sèche **160–180 °C** ; **oxyde d'éthylène** pour les dispositifs sensibles à la chaleur, puis aération.
+- Les **indicateurs biologiques** (spores) sont le contrôle de référence ; les indicateurs chimiques ne prouvent pas la stérilité.
+# Antibiotiques : cible par cible
+|! Cible | Médicaments |
+| **Paroi** | β-lactamines (PLP), vancomycine (précurseurs) |
+| **Membrane** | Polymyxines comme la colistine (Gram négatif), daptomycine (Gram positif) |
+| **30S** | Aminosides, tétracyclines |
+| **50S** | Macrolides, chloramphénicol, linézolide |
+| **ADN / ARN** | Quinolones (gyrase, topoisomérase IV) / rifampicine (ARN polymérase) |
+| **Folates** | Sulfamides, triméthoprime |
+| **Acide mycolique** | Isoniazide |
+# Flore et toxines
+- Côlon : le plus de bactéries (10¹⁰–10¹¹ UFC/g), surtout des **anaérobies stricts**. Vagin : les **lactobacilles** gardent un pH acide, grâce aux œstrogènes.
+|! | Exotoxine | Endotoxine |
+| Nature | **Protéine** | **LPS ou LOS** |
+| Produite par | Gram positif et Gram négatif | Gram négatif seulement |
+| Effet | Spécifique | Fièvre, inflammation, choc |
+- **Toxine A–B** : B se fixe, A est l'enzyme active. **Superantigènes** (S. aureus, S. pyogenes) : activation massive des lymphocytes T, choc toxique.
+# Immunité
+- Phagocytose : **chimiotactisme → opsonisation (IgG, C3b) → englobement → phagolysosome → destruction**.
+- Complément : voie **classique** = anticorps, **des lectines** = sucres microbiens, **alterne** = surface microbienne. **C3b** opsonise, **C3a et C5a** enflamment, **C5b–C9** lyse.
+- **CD4⁺ ↔ CMH II** (auxiliaire). **CD8⁺ ↔ CMH I** (cytotoxique).
+- **IgM** en premier, **IgG** traverse le placenta, **IgA** muqueuses, **IgE** allergie et helminthes, **IgD** sur les lymphocytes B naïfs.
+- Antigènes : **O** = LPS, **H** = flagelles, **K** = capsule.
+- **Précipitation** = antigène soluble. **Agglutination** = particules. Fixation du complément : **pas d'hémolyse = positif**.
+? Révision rapide : quels antibiotiques agissent sur la sous-unité 30S, et lesquels sur la 50S ? = 30S : aminosides et tétracyclines. 50S : macrolides, chloramphénicol et linézolide.
+? Révision rapide : donnez deux différences entre exotoxines et endotoxines. = Les exotoxines sont des protéines à effet spécifique ; l'endotoxine est le LPS ou le LOS des Gram négatif et cause fièvre, inflammation et choc.
+? Révision rapide : que font C3b, C5a et C5b–C9 ? = C3b opsonise, C5a attire les cellules et enflamme, C5b–C9 lyse le microbe.
+! Quelle association est correcte ? = Transduction et bactériophage | Transformation et pilus | Conjugaison et ADN libre | Transposition et ribosome = La transformation capte de l'ADN libre ; la conjugaison exige un contact entre cellules par un pilus.
+! Quelle association entre lymphocyte T et CMH est correcte ? = CD8⁺ et CMH I | CD8⁺ et CMH II | CD4⁺ et CMH I | CD4⁺ et antigène natif = Les CD4⁺ auxiliaires voient le peptide sur le CMH II.
+! Un instrument qui touche les muqueuses exige au moins : = Une désinfection de haut niveau | Une désinfection de bas niveau | Un nettoyage seul | Un rinçage à l'eau stérile = Semi-critique dans la classification de Spaulding.
+! Quel médicament est associé à la bonne cible ? = Rifampicine et ARN polymérase | Vancomycine et ADN gyrase | Gentamicine et sous-unité 50S | Colistine et synthèse des folates = La vancomycine agit sur la paroi, la gentamicine sur la 30S, la colistine sur la membrane.
+
+@ bacrevpath | Révision rapide : les bactéries pathogènes
+> Retrouver chaque bactérie par ses deux ou trois caractères clés, ses maladies et l'indice qui la trahit dans une question d'examen.
+= Résumé des leçons sur les bactéries pathogènes (cours 7, Enterobacteriaceae, Neisseria) et des travaux pratiques
+# Coques Gram positif
+|! Bactérie | La reconnaître à | Maladies |
+| **S. aureus** | Amas, catalase +, **coagulase +**, protéine A | Abcès, impétigo, épidermolyse staphylococcique, intoxication alimentaire, choc toxique, endocardite, ostéomyélite |
+| **S. epidermidis** | Coagulase −, **biofilm** | Cathéters, prothèses, implants |
+| **S. saprophyticus** | Coagulase − | **Cystite** de la jeune femme |
+| **S. lugdunensis** | Coagulase − mais agressif | Endocardite |
+| **S. pyogenes** (A) | Chaînettes, β, **sensible à la bacitracine**, protéine M | Pharyngite, scarlatine, érysipèle, fasciite nécrosante |
+| **S. agalactiae** (B) | β, **CAMP +** | Sepsis, pneumonie, méningite du **nouveau-né** |
+| **S. pneumoniae** | Paires **lancéolées**, α, sensible à l'optochine, **capsule** | Pneumonie, otite, sinusite, méningite |
+| **Groupe viridans** | α, résistant à l'optochine | Endocardite, caries (mutans), abcès (anginosus) |
+| **Enterococcus** | Intestin ; résistant aux **céphalosporines** | Infection urinaire et abdominale, endocardite ; **ERV** (VRE) |
+- **SARM** (MRSA) : **PLP2a** modifiée (gène mec), dépistée avec la **céfoxitine**. SASM : oxacilline ou céfazoline.
+- **S. gallolyticus** dans le sang : explorer le **côlon**.
+# Pathovars d'E. coli
+|! Type | Mot clé | Maladie |
+| **ETEC** | Toxines : thermolabile ↑ AMPc, thermostable ↑ GMPc | Diarrhée du **voyageur** |
+| **EPEC** | **Intimine**, microvillosités perdues | Diarrhée aqueuse du **nourrisson** |
+| **EAEC** | **Briques empilées** | Diarrhée persistante |
+| **STEC / EHEC** | **Toxine de Shiga**, O157:H7 | Diarrhée sanglante, **SHU** |
+| **EIEC** | Envahit, comme Shigella | Diarrhée inflammatoire, fièvre |
+| **DAEC** | Adhésion diffuse | Diarrhée aqueuse de l'enfant |
+- Souches **K1** : méningite néonatale. Souches uropathogènes : infection urinaire.
+# Autres bactéries entériques
+|! Bactérie | À retenir |
+| **Salmonella Typhi, Paratyphi** | Réservoir humain, fièvre entérique, **hémoculture** (pas le Widal) |
+| **Salmonella Enteritidis, Typhimurium** | Animaux et aliments, diarrhée spontanément résolutive |
+| **Shigella** | **Immobile**, dose très faible, dysenterie avec **ténesme** |
+| **Yersinia** | **Porc**, imite l'**appendicite**, gélose CIN |
+| **Klebsiella** | Capsule muqueuse, immobile ; pneumonie, abcès du foie |
+| **Enterobacter, C. freundii** | **AmpC** inductible : la résistance apparaît pendant le traitement |
+| **Citrobacter koseri** | Méningite néonatale, **abcès cérébral** |
+| **Serratia** | Pigment rouge, la **prodigiosine** |
+| **Proteus** | **Envahissement**, uréase, **calculs de struvite** |
+| **Providencia** | Sondes urinaires de longue durée |
+| **Aeromonas** | **Oxydase +**, plaies en eau douce ; n'est pas une Enterobacterales |
+- **BLSE** (ESBL) : détruit les céphalosporines à spectre étendu. **Carbapénémases** : KPC, NDM, VIM, IMP, OXA-48-like.
+# Neisseria
+|! | N. gonorrhoeae | N. meningitidis |
+| Sucres | **G**lucose | **M**altose et glucose |
+| Capsule et vaccin | Pas de vaccin | **Capsule** polysaccharidique, vaccin |
+| Transmission | Sexuelle, à la naissance | Sécrétions respiratoires, lieux très fréquentés |
+| Maladie | Urétrite, cervicite, MIP, **ophtalmie néonatale** | **Méningite**, sepsis, **purpura fulminans** |
+- Les deux : diplocoques Gram négatif en grain de café, **oxydase +**, pili, LOS, **IgA protéase**. Un **déficit en complément terminal** augmente le risque de maladie disséminée.
+- Les sérogroupes **A, B, C, Y, W135** du méningocoque causent environ 90 % des cas. Contacts : **rifampicine**.
+- Moyen mnémotechnique : le **g**onocoque ne fermente que le **g**lucose ; le **m**éningocoque aussi le **m**altose.
+# Bacilles Gram positif
+|! Bactérie | À retenir |
+| **C. diphtheriae** | Formes en massue, « lettres chinoises » ; Tinsdale : halo brun-noir ; le **test d'Elek** prouve la toxine |
+| **B. anthracis / B. cereus** | Charbon / intoxication alimentaire |
+| **C. perfringens** | Grands bacilles rectangulaires, **gangrène gazeuse**, double hémolyse, **Nagler** |
+| **C. tetani** | **Baguette de tambour** (spore terminale), spasmes et trismus ; diagnostic **clinique** |
+| **C. botulinum** | Paralysie **flasque descendante** |
+| **C. difficile** | Selles non moulées seulement : GDH et toxines A/B |
+# Autres bacilles Gram négatif
+|! Bactérie | À retenir |
+| **Haemophilus** | Exige les facteurs **X et V**, croissance **satellite** autour de S. aureus ; type b : méningite, épiglottite |
+| **Pseudomonas aeruginosa** | **Pyocyanine** (bleu-vert), odeur fruitée, oxydase +, aérobie strict ; brûlures, ventilateurs, mucoviscidose |
+| **Vibrio cholerae** | Virgule, selles **eau de riz**, **jaune sur TCBS**, O1 et O139 |
+| **Campylobacter jejuni** | **Ailes de mouette**, 42–43 °C, hippurate + |
+| **Helicobacter pylori** | **Uréase** : test rapide et test respiratoire ; la sérologie reste positive après guérison |
+? Révision rapide : quelles coques Gram positif identifie-t-on par la coagulase, la bacitracine, le CAMP et l'optochine ? = Coagulase : S. aureus. Bacitracine : S. pyogenes. CAMP : S. agalactiae. Optochine : S. pneumoniae.
+? Révision rapide : comment ETEC, EHEC et EIEC causent-ils la diarrhée ? = ETEC par des entérotoxines sans invasion, EHEC par la toxine de Shiga, EIEC en envahissant les cellules du côlon.
+? Révision rapide : comparez la paralysie du tétanos et celle du botulisme. = Tétanos : rigidité et spasmes avec trismus. Botulisme : paralysie flasque descendante.
+? Révision rapide : quelles bactéries sont les causes classiques de méningite néonatale dans ce cours ? = S. agalactiae, E. coli K1 et Citrobacter koseri.
+! Quelle bactérie forme des calculs urinaires grâce à son uréase ? = Proteus | Shigella | E. coli | Enterococcus = L'urine alcaline laisse se former la struvite.
+! Un enfant a une diarrhée sanglante, puis une insuffisance rénale avec hémolyse. La cause probable est : = STEC / EHEC | ETEC | EPEC | Vibrio cholerae = La toxine de Shiga cause le syndrome hémolytique et urémique.
+! Quelle bactérie est associée au bon indice ? = Campylobacter et ailes de mouette | Vibrio et baguettes de tambour | C. tetani et briques empilées | Haemophilus et envahissement = Baguette de tambour : C. tetani ; briques empilées : EAEC ; envahissement : Proteus.
+! Un staphylocoque à coagulase négative sur une prothèse est le plus souvent : = S. epidermidis | S. aureus | S. saprophyticus | S. pyogenes = Il forme un biofilm sur les dispositifs.
+
+@ bacrevlab | Révision rapide : le laboratoire
+> Retrouver les colorations, les milieux, les tests et les chiffres des travaux pratiques, et l'ordre dans lequel utiliser les tests.
+= Résumé des travaux pratiques
+# Prélèvements
+- Deux identifiants, étiqueter devant le patient, au laboratoire en **moins de 2 heures**. Urine ou selles en attente : **2–8 °C**. **Flacons d'hémoculture : température ambiante**. **LCS : tout de suite**.
+- Hémocultures : **avant les antibiotiques**, au moins **deux paires**. Urine : milieu de jet. Abcès : **pus aspiré**, pas un écouvillon. Selles : **Cary-Blair**.
+# Colorations
+|! Coloration | Ordre | Résultat |
+| **Gram** | Violet de gentiane → lugol → alcool → safranine | + violet, − rose-rouge |
+| **Ziehl–Neelsen** | Fuchsine phéniquée et chaleur → acide-alcool → bleu de méthylène | Acido-alcoolo-résistants rouges (Mycobacterium, Nocardia), les autres bleus |
+| **Spores** (Schaeffer–Fulton) | Vert de malachite et chaleur → eau → safranine | Spores vertes, cellules rose-rouge |
+| **Capsule** (rouge Congo) | Sécher à l'air, **sans chaleur** → acide-alcool → fuchsine acide | Halo clair |
+# Milieux
+|! Milieu | Pour | Chercher |
+| **Gélose au sang** | Streptocoques, staphylocoques | α verte, β claire, γ aucune |
+| **Gélose chocolat** | Neisseria, Haemophilus | Croissance sous CO₂ |
+| **Thayer–Martin** | N. gonorrhoeae | Vancomycine, colistine, triméthoprime, nystatine |
+| **MacConkey** | Bacilles Gram négatif | Lactose + = rose |
+| **XLD, SS** | Salmonella, Shigella | H₂S = centres noirs |
+| **EMB** | E. coli | Reflet vert métallique |
+| **CIN** | Yersinia | Œil de bœuf |
+| **TCBS** | Vibrio cholerae | Jaune |
+| **Tellurite, Tinsdale** | C. diphtheriae | Colonies noires, halo brun-noir |
+| **Mueller–Hinton** | Antibiogramme | Zones d'inhibition |
+# Coques Gram positif, étape par étape
+1. **Catalase** + : staphylocoques. Puis **coagulase** + : S. aureus ; − : staphylocoques à coagulase négative.
+2. **Catalase** − : streptocoques et entérocoques. Lire alors l'**hémolyse**.
+3. **β** : sensible à la bacitracine = S. pyogenes ; CAMP + = S. agalactiae.
+4. **α** : zone d'optochine **≥ 14 mm** = S. pneumoniae ; résistant = groupe viridans.
+- Coagulase sur lame = liée (**clumping factor**). Coagulase en tube = libre.
+# Bacilles Gram négatif, étape par étape
+1. **Oxydase** + : Pseudomonas, Vibrio, Aeromonas. **Oxydase** − : Enterobacterales.
+2. **Lactose** + (rose sur MacConkey) : E. coli, Klebsiella, Enterobacter. Tardif : Citrobacter.
+3. **Lactose** − : utiliser l'uréase, l'H₂S et la mobilité.
+|! Lactose négatif | Uréase | H₂S | Mobilité | LDC |
+| **Proteus** | **+** | + | + (envahit) | |
+| **Salmonella** | − | **+** | + | + |
+| **Shigella** | − | **−** | **−** | − |
+# TSI, IMViC et autres réactions
+- **TSI** : **K/A** = glucose seulement ; **A/A** = aussi lactose et/ou saccharose ; **K/K** = rien de fermenté ; noir = H₂S ; fissures = gaz.
+- **IMViC** : E. coli **+ + − −** ; Enterobacter **− − + +**.
+- Couleurs positives : uréase rose, indole anneau rouge, citrate bleu, LDC violet.
+# Antibiogramme
+- Kirby–Bauer : Mueller–Hinton, **0,5 McFarland**, résultat S, I ou R. **E-test** : CMI là où l'ellipse rencontre la bandelette.
+- **CMI** (MIC) : plus faible concentration sans croissance visible. **CMB** (MBC) : la plus faible qui tue **99,9 %**.
+- **CMB ≤ 4 × CMI** = bactéricide ; **> 4 ×** = bactériostatique.
+? Révision rapide : quelles colorations exigent la chaleur, et laquelle doit l'éviter ? = Le Ziehl–Neelsen et la coloration des spores exigent la chaleur ; la coloration de la capsule ne doit pas être fixée à la chaleur.
+? Révision rapide : comment séparer Proteus, Salmonella et Shigella par des tests simples ? = Tous sont lactose négatif. Proteus : uréase +. Salmonella : uréase −, H₂S +, mobile. Shigella : uréase −, H₂S −, immobile.
+? Révision rapide : quel milieu pour Vibrio, Yersinia, N. gonorrhoeae et C. diphtheriae ? = TCBS, CIN, Thayer–Martin, et tellurite ou Tinsdale.
+! Un bacille Gram négatif est oxydase positif. Quel genre est exclu ? = Klebsiella | Pseudomonas | Vibrio | Aeromonas = Les Enterobacterales sont oxydase négatives.
+! Premier test devant des coques Gram positif vues au microscope : = Catalase | Optochine | CAMP | Bacitracine = Elle sépare les staphylocoques des streptocoques et des entérocoques.
+! CMI 2 mg/L et CMB 4 mg/L : l'antibiotique est : = Bactéricide | Bactériostatique | Résistant | Inefficace = La CMB vaut seulement 2 fois la CMI, donc au plus 4 fois.
+! Quel changement de couleur signifie un citrate positif ? = Du vert au bleu | Du violet au jaune | Du jaune au rose | Du bleu au rouge = Le bleu de bromothymol devient bleu en milieu alcalin.
