@@ -12,7 +12,7 @@
   color-scheme:light;
 }
 [data-theme=dark]{
-  --bg:#0d1117; --panel:#161b22; --raise:#212830; --ink:#f0f6fc; --soft:#9da7b3; --line:#30363d; --grid:#1c2128; --accent:#3ecf8e; --on:#04130c; --tint:#12291f; --shadow:none; --display:var(--head);
+  --bg:#16181b; --panel:#1f2125; --raise:#2c3035; --ink:#e7e9ea; --soft:#adb5bd; --line:#3a3f45; --grid:#282b30; --accent:#35b5bc; --on:#041416; --tint:#1a3437; --shadow:none; --display:var(--head);
   --heart:#d98c93; --lungs:#8cbad9; --circulation:#d9a98c; --rest:#938cd9; --senses:#8cd9c2; --basics:#a68cd9; --epi:#d98ca9; --ct:#8cc4d9; --special:#d9a98c; --walls:#d9bf8c; --upper:#d9958c; --lower:#d98cbd; --urinary:#8cc8d9; --genital:#8c91d9; --embryo:#8cd9a2; --ex1:#8cd5d9; --ex2:#d9ac8c; --ex3:#b98cd9; --bsbase:#c38cd9; --bsbrain:#d98caa; --bssocial:#d99d8c; --research:#8cb5d9; --life:#d9b48c; --rights:#8cd9c4; --charter:#a7d98c; --models:#8cd9d9; --phcsys:#8cb8d9; --phccom:#d9bd8c; --phcmethods:#978cd9;  --ok:#85d3a5; --okbg:#1b3327; --bad:#ff9d92; --badbg:#3e2425; --warnbg:#33291a; --warnink:#eed7a3; --b1mol:#8c8fd9; --b1prot:#d9958c; --b1enz:#d9b18c; --b1vit:#d9cc8c; --b1na:#8cb3d9; --cbcell:#a4d98c; --cbmem:#8cd998; --cblab:#8cd9cf; --gnmendel:#8cb3d9; --gnchrom:#c08cd9; --gnmol:#d98cb1; --stbase:#d9958c; --p1blood:#8cd998; --p1resp:#8cd9cf; --p1heart:#8c8fd9; --b2horm:#c08cd9; --b2met:#d98cb1; --b2carb:#a4d98c; --b2lip:#8cd998; --b2prot:#8cd9cf; --bpmech:#d9b18c; --bpmol:#d9cc8c; --bpelec:#8cb3d9; --bpsense:#c08cd9; --faall:#8cd9cf; --mcall:#d98cb1; --hmall:#d9cc8c; --ya1:#8c8fd9; --ya2:#d9958c; --ya3:#d9b18c; --yb1:#8c8fd9; --yb2:#d9958c; --yb3:#d9b18c; --bacgen:#8cd998; --bacpath:#8cd9d0; --baclab:#8c8fd9; --bacrev:#d9958c; --virgen:#c08cd9; --virdis:#d98cb1; --myc:#a5d98c; --virrev:#8cd998;
   --dr:#5d3138; --drs:#ee9a98; --db:#2b4562; --dbs:#93bff0; --dy:#54471f; --dys:#dcc074; --dg:#2b4d38; --dgs:#92cda3; --dv:#43385f; --dvs:#bfabea; --dsk:#4a3d3a; --dss:#cfa892;
   color-scheme:dark;
@@ -206,7 +206,7 @@ nav details.term>summary::before{content:"▸";display:inline-block;width:16px;c
 .own label.tick{display:flex;gap:10px;align-items:center;font-weight:400;cursor:pointer}.own .tick input{display:inline-block;width:22px;height:22px;margin:0;flex:none;accent-color:var(--accent)}#ask b{align-self:center}
 /* Types of content (src/kinds.js). --k is the colour of the type, --kt its light background. */
 [data-kind=lesson]{--k:#5a2ea6}[data-kind=lab]{--k:#0b6b70}[data-kind=drawn]{--k:#a2420f}[data-kind=review]{--k:#7a5a00}[data-kind=cards]{--k:#1c5bb0}[data-kind=quiz]{--k:#b01f50}[data-kind=pictures]{--k:#2f6b2a}[data-kind=words]{--k:#4a5568}[data-kind=own]{--k:#8a2f7a}[data-kind=notes]{--k:#6b4a2b}[data-kind=checks]{--k:#4a5568}
-[data-theme=dark] [data-kind=lesson]{--k:#b692f6}[data-theme=dark] [data-kind=lab]{--k:#39c5cf}[data-theme=dark] [data-kind=drawn]{--k:#ffa657}[data-theme=dark] [data-kind=review]{--k:#f2cc60}[data-theme=dark] [data-kind=cards]{--k:#58a6ff}[data-theme=dark] [data-kind=quiz]{--k:#ff7b9c}[data-theme=dark] [data-kind=pictures]{--k:#56d364}[data-theme=dark] [data-kind=words]{--k:#a9b8cc}[data-theme=dark] [data-kind=own]{--k:#f2a0dc}[data-theme=dark] [data-kind=notes]{--k:#e3b07c}[data-theme=dark] [data-kind=checks]{--k:#a9b8cc}
+[data-theme=dark] [data-kind=lesson]{--k:#b692f6}[data-theme=dark] [data-kind=lab]{--k:#7fe3b8}[data-theme=dark] [data-kind=drawn]{--k:#ffa657}[data-theme=dark] [data-kind=review]{--k:#ffb300}[data-theme=dark] [data-kind=cards]{--k:#58a6ff}[data-theme=dark] [data-kind=quiz]{--k:#ff7b9c}[data-theme=dark] [data-kind=pictures]{--k:#56d364}[data-theme=dark] [data-kind=words]{--k:#a9b8cc}[data-theme=dark] [data-kind=own]{--k:#f2a0dc}[data-theme=dark] [data-kind=notes]{--k:#dbccb3}[data-theme=dark] [data-kind=checks]{--k:#a9b8cc}
 [data-kind]{--kt:color-mix(in srgb,var(--k) 11%,var(--panel))}
 .ico{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .badge{display:inline-flex;align-items:center;gap:6px;padding:2px 9px 2px 7px;margin-right:8px;border-radius:6px;background:var(--kt);color:var(--k);font:600 14px/1.5 var(--body);vertical-align:middle}.badge .ico{width:16px;height:16px}
@@ -247,16 +247,16 @@ h1,h2,.practice .card .q{font-family:var(--display);letter-spacing:-.01em}h1{fon
 .types .ico,.typed .ico{border-radius:13px}.subject,.tiles li,.types a,.tile{transition:transform .15s,border-color .15s}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.subject:hover,.tiles li:hover,.types a:hover,.tile:hover{transform:translateY(-2px)}}
 [data-theme=light] [data-kind=review]{--k:#8a5200;--kt:#fdf3dc}
-/* Dark mode: GitHub's near-black surfaces and thin borders, Supabase's emerald for actions, W3Schools' solid colour blocks for the types */
+/* Dark mode: quran.com's charcoal, teal, amber and sand, with GitHub's thin borders and W3Schools' solid colour blocks for the types */
 [data-theme=dark] h1{font-weight:700;letter-spacing:-.02em}
-[data-theme=dark] main .prose a:not(.btn),[data-theme=dark] main .note a,[data-theme=dark] .hits a{color:#58a6ff}
+[data-theme=dark] main .prose a:not(.btn),[data-theme=dark] main .note a,[data-theme=dark] .hits a{color:#4cc6cd}
 [data-theme=dark] :is(.btn,main button,.top button,.search input,.find,.wf input,.kindtabs a,.pick.terms button){border-radius:8px}[data-theme=dark] .pick.terms{border-radius:10px}
 [data-theme=dark] :is(.subject,.tiles li,.types a,.continue,.tile,.topicgroup,.pager a,.draw,.widget,.own .panel){border-radius:10px}
 [data-theme=dark] .subject .links a,[data-theme=dark] .badge{border-radius:6px}
-[data-theme=dark] .primary{font-weight:600}[data-theme=dark] .top{background:#010409}
+[data-theme=dark] .primary{font-weight:600}[data-theme=dark] .top{background:var(--panel)}
 [data-theme=dark] [data-kind]{--kt:color-mix(in srgb,var(--k) 15%,var(--panel))}
-[data-theme=dark] .continue{--k:var(--accent);background:linear-gradient(100deg,#12382a,var(--panel) 75%)}
+[data-theme=dark] .continue{--k:var(--accent);background:linear-gradient(100deg,#16464a,var(--panel) 75%)}
 [data-theme=dark] :is(.typed .ico,.tiles .badge){background:var(--k);color:var(--bg)}[data-theme=dark] .kindtabs [aria-current]{color:var(--bg)}
-[data-theme=dark] .types a{background:var(--k);border-color:var(--k);color:var(--bg)}[data-theme=dark] .types a span{color:var(--bg)}[data-theme=dark] .types .ico{background:rgba(1,4,9,.85);color:var(--k)}
+[data-theme=dark] .types a{background:var(--k);border-color:var(--k);color:var(--bg)}[data-theme=dark] .types a span{color:var(--bg)}[data-theme=dark] .types .ico{background:rgba(22,24,27,.9);color:var(--k)}
 [data-theme=dark] .tiles [data-kind]{border-top:3px solid var(--k)}
 @media print{.subject,.tiles li,.topicgroup{box-shadow:none}[data-theme=dark] body{background:#fff}}
