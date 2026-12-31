@@ -4,7 +4,7 @@ import { SYNC } from './sync.js';
 import { startAccounts } from './signin.js';
 import { CARDS_BEFORE } from './content/cards-before.js';
 import { LANG, FR, T, setLang } from './lang.js';
-import { KINDS, LESSON_KINDS } from './kinds.js';
+import { KINDS, LESSON_KINDS, block } from './kinds.js';
 
 (async () => {
   for (const l of LESSONS) l.hideGoal = /^Exam topic/.test(l.goal); // exam topic pages have no lead sentence
@@ -186,8 +186,8 @@ import { KINDS, LESSON_KINDS } from './kinds.js';
     const tileOf = (l, i) => `<li data-kind="${kind}"><a href="#lesson-${l.id}">${thumb(l)}${badge(kind, kind === 'lesson' || kind === 'lab' ? `${KINDS[kind].one} ${i + 1}` : '')}<b>${l.title}</b><span>${l.goal}</span></a><p>${chip(l)}</p></li>`;
     const sheetTile = `<li data-kind="review"><a href="#sheet-${s}">${badge('review', T('Revision sheet', 'Fiche de révision'))}<b>${T('Everything on one page', 'Tout sur une page')}</b><span>${T('The key points, numbers and questions of every lesson, ready to print.', 'Les points clés, les chiffres et les questions de toutes les leçons, à imprimer si besoin.')}</span></a></li>`;
     const groups = Object.keys(SUB[s].groups).filter(g => ls.some(l => l.system === g));
-    main.innerHTML = `${typedTitle(kind)}<p class="lead">${KINDS[kind].about}</p>` +
-      (first ? `<p class="note prose">${SUB[s].about}</p>${bar(s)}<p class="note">${T(`${count(s)} lessons mastered (marked as read, with at least 80% on the quiz).`, `${count(s)} leçons maîtrisées (marquées comme lues, avec au moins 80 % au quiz).`)}${n ? ` <a href="#cards-${s}">${T(`${n} flashcards to review`, `${n} cartes à réviser`)}</a>` : ''}</p>` : '') +
+    main.innerHTML = `<header class="intro">${typedTitle(kind)}<p class="lead">${KINDS[kind].about}</p>` +
+      (first ? `<p class="note prose">${SUB[s].about}</p>${bar(s)}<p class="note">${T(`${count(s)} lessons mastered (marked as read, with at least 80% on the quiz).`, `${count(s)} leçons maîtrisées (marquées comme lues, avec au moins 80 % au quiz).`)}${n ? ` <a href="#cards-${s}">${T(`${n} flashcards to review`, `${n} cartes à réviser`)}</a>` : ''}</p>` : '') + '</header>' +
       (ls.some(l => l.topic) ? `<label><span class="sr">${T('Find a topic', 'Trouver un sujet')}</span><input class="find" type="search" placeholder="${T('Find a topic, e.g. femoral', 'Trouver un sujet, ex. fémoral')}" autocomplete="off"></label>` : '') +
       groups.map(g => { const own = ls.filter(l => l.system === g), t = groupName(s, g); return own[0].topic ? `<details class="topicgroup" data-system="${g}" ${g === open ? 'open' : ''}><summary><h2>${t}</h2><span class="note">${T(`${own.filter(mastered).length} of ${own.length} mastered`, `${own.filter(mastered).length} sur ${own.length} maîtrisées`)}</span></summary><ol class="topics">${own.map(l => `<li><a href="#lesson-${l.id}"><i class="dot ${state(l)}"></i>${l.title}</a></li>`).join('')}</ol></details>` : `<section class="group">${groups.length > 1 ? `<h2>${t}</h2>` : ''}<ul class="tiles">${own.map(l => tileOf(l, ls.indexOf(l))).join('')}${kind === 'review' ? sheetTile : ''}</ul></section>`; }).join('');
     const find = main.querySelector('.find'), lists = [...main.querySelectorAll('.topicgroup')];
@@ -258,15 +258,18 @@ import { KINDS, LESSON_KINDS } from './kinds.js';
   $('#zoom').addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d && !$('#zoom img').hidden && shots.length > 1) showShot(shot + d); });
 
   const checkBox = l => ([w, s, r]) => `<div class="check"><b>${w}</b><p>${SUB[l.subject].said} : ${s}</p><p>${T('Textbooks', 'Manuels')} : ${r}</p></div>`;
+  // Tables, key points and formulas in the text get their own box.
+  const boxed = html => html.replace(/<table>[\s\S]*?<\/table>/g, m => block('table', `<div class="tw">${m}</div>`))
+    .replace(/<(p|div) class="(key|formula)">([\s\S]*?)<\/\1>/g, (m, tag, c, x) => block(c, `<div class="${c}">${x}</div>`));
   function lesson(l, at) {
     last.set(l.id);
     const ls = of(l.subject), k = ls.indexOf(l), prev = ls[k - 1], next = ls[k + 1], heads = [...l.sections.map((s, i) => [`s${i}`, s.h]), ...(l.numbers.length ? [['num', l.numHead || T('Numbers to know', 'Chiffres à retenir')]] : []), ...(l.checks.length ? [['ask', T('Ask your lecturer', 'À demander au professeur')]] : [])];
-    main.innerHTML = `<div class="reader"><article class="lesson"><p class="crumb">${badge(kindOf(l))}${groupName(l.subject, l.system) === KINDS[kindOf(l)].name ? '' : groupName(l.subject, l.system)}</p><h1>${l.title}</h1>${l.hideGoal ? '' : `<p class="lead">${l.goal}</p>`}
+    main.innerHTML = `<div class="reader"><article class="lesson"><header class="intro"><p class="crumb">${badge(kindOf(l))}${groupName(l.subject, l.system) === KINDS[kindOf(l)].name ? '' : groupName(l.subject, l.system)}</p><h1>${l.title}</h1>${l.hideGoal ? '' : `<p class="lead">${l.goal}</p>`}
       <div class="row"><a class="btn typedbtn" data-kind="quiz" href="#quiz-${l.id}">${KINDS.quiz.icon}${T('Take the quiz', 'Faire le quiz')}</a><a class="btn typedbtn" data-kind="cards" href="#cards-${l.id}">${KINDS.cards.icon}${T('Flashcards', 'Cartes mémoire')}</a></div>
-      ${l.topic ? '' : `<p class="note">${SUB[l.subject].source} : ${esc(l.deck)}</p>`}
-      ${l.sections.map((s, i) => `<section id="s${i}"><h2>${s.h}</h2><div class="prose">${s.html.replace(/<table>/g, '<div class="tw"><table>').replace(/<\/table>/g, '</table></div>')}</div> ${(s.draw || []).map(drawing).join('')}${s.widget ? `<div class="widget" data-widget="${s.widget}"></div>` : ''}${s.figs ? `<div class="figs">${s.figs.map(figure).join('')}</div>` : ''}</section>`).join('')}
-      ${l.rel && byId(l.rel) ? `<p class="related">${T('Labelled drawings and more detail', 'Dessins légendés et plus de détails')} : <a href="#lesson-${l.rel}">${byId(l.rel).title}</a></p>` : ''}${l.numbers.length ? `<section id="num"><h2>${l.numHead || T('Numbers to know', 'Chiffres à retenir')}</h2><dl class="numbers">${l.numbers.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></section>` : ''}
-      ${l.checks.length ? `<section class="prose" id="ask"><h2>${T('Ask your lecturer', 'À demander au professeur')}</h2><p>${T('These points differ from standard textbooks. Find out which version the exam expects.', 'Ces points diffèrent des manuels de référence. Demandez quelle version l’examen attend.')}</p>${l.checks.map(checkBox(l)).join('')}</section>` : ''}
+      ${l.topic ? '' : `<p class="note">${SUB[l.subject].source} : ${esc(l.deck)}</p>`}</header>
+      ${l.sections.map((s, i) => `<section id="s${i}"><h2>${s.h}</h2><div class="prose">${boxed(s.html)}</div>${block('drawing', (s.draw || []).map(drawing).join(''))}${block('tool', s.widget ? `<div class="widget" data-widget="${s.widget}"></div>` : '')}${block('slides', s.figs ? `<div class="figs">${s.figs.map(figure).join('')}</div>` : '')}</section>`).join('')}
+      ${l.rel && byId(l.rel) ? `<p class="related">${T('Labelled drawings and more detail', 'Dessins légendés et plus de détails')} : <a href="#lesson-${l.rel}">${byId(l.rel).title}</a></p>` : ''}${l.numbers.length ? `<section id="num"><h2>${l.numHead || T('Numbers to know', 'Chiffres à retenir')}</h2>${block('numbers', `<dl class="numbers">${l.numbers.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`)}</section>` : ''}
+      ${l.checks.length ? `<section class="prose" id="ask"><h2>${T('Ask your lecturer', 'À demander au professeur')}</h2><p>${T('These points differ from standard textbooks. Find out which version the exam expects.', 'Ces points diffèrent des manuels de référence. Demandez quelle version l’examen attend.')}</p>${block('ask', l.checks.map(checkBox(l)).join(''))}</section>` : ''}
       <div class="row" style="margin-top:40px"><button id="read"></button><a class="btn typedbtn" data-kind="quiz" href="#quiz-${l.id}">${KINDS.quiz.icon}${T('Take the quiz', 'Faire le quiz')}</a></div>
       <div class="pager">${prev ? `<a data-system="${prev.system}" href="#lesson-${prev.id}"><span>${T('Previous', 'Précédente')}</span>${prev.title}</a>` : '<i></i>'}${next ? `<a class="nx" data-system="${next.system}" href="#lesson-${next.id}"><span>${T('Next', 'Suivante')}</span>${next.title}</a>` : ''}</div></article>
       <aside class="toc" aria-label="${T('In this lesson', 'Dans cette leçon')}"><h2>${T('In this lesson', 'Dans cette leçon')}</h2>${heads.map(([id, h]) => `<a href="#lesson-${l.id}-${id}" data-to="${id}">${h}</a>`).join('')}</aside></div>`;

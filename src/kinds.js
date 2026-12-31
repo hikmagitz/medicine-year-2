@@ -17,3 +17,16 @@ export const KINDS = {
   checks: { name: T('Ask your lecturer', 'À demander au professeur'), one: T('To ask', 'À demander'), icon: svg('<path d="M4 4h16v12h-9l-5 4v-4H4z"/>') },
 };
 export const LESSON_KINDS = ['lesson', 'lab', 'drawn', 'review'];
+
+// The parts inside a lesson. Each one is shown in its own box, with a label and a colour.
+export const BLOCKS = {
+  key: { name: T('Key point', 'Point clé'), icon: svg('<path d="M12 3l2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8z"/>') },
+  formula: { name: T('Formula', 'Formule'), icon: svg('<path d="M18 5H7l6 7-6 7h11"/>') },
+  table: { name: T('Table', 'Tableau'), icon: svg('<path d="M3 5h18v14H3zM3 10h18M9 10v9"/>') },
+  tool: { name: T('Try it yourself', 'À vous d’essayer'), icon: svg('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>') },
+  drawing: { name: T('Labelled drawing', 'Dessin légendé'), icon: KINDS.drawn.icon },
+  slides: { name: T('Pictures from the course', 'Images du cours'), icon: KINDS.pictures.icon },
+  numbers: { name: T('Numbers', 'Chiffres'), icon: svg('<path d="M9 4L7 20M17 4l-2 16M4 9h16M4 15h16"/>') },
+  ask: { name: T('To check with your lecturer', 'À vérifier avec le professeur'), icon: KINDS.checks.icon },
+};
+export const block = (b, html) => html ? `<div class="block" data-block="${b}"><p class="blockname">${BLOCKS[b].icon}${BLOCKS[b].name}</p>${html}</div>` : '';
