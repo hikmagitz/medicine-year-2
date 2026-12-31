@@ -2,7 +2,7 @@
 
 One study site for the first and second years of medicine, sorted by year and semester (Year 2 · Semester 1, Year 1 · Semester 2, Year 1 · Semester 1).
 
-Year 2 · Semester 1 covers anatomy, bacteriology, behavioural science, deontology, health promotion, histology, primary health care, physiology and sleep physiology: lessons, interactive tools, quizzes, spaced flashcards, a key-word glossary and printable revision sheets.
+Year 2 · Semester 1 covers anatomy, bacteriology, behavioural science, deontology, health promotion, histology, primary health care, physiology, sleep physiology, and virology and mycology: lessons, interactive tools, quizzes, spaced flashcards, a key-word glossary and printable revision sheets.
 
 Year 1 covers biochemistry, cell and molecular biology, genetics and medical statistics (semester 1), and physiology, biochemistry, biophysics, first aid, medical communication and history of medicine (semester 2).
 
@@ -25,6 +25,7 @@ Built with [Vite](https://vite.dev). Needs Node.js 20.19+ or 22.12+.
 - Year 1 lessons are written in `src/content/year1/src/*.txt` (one block per lesson starting with `@ id | group | Title`; the line format is described in `tools/mini.py`). Run `python src/content/year1/build.py` to rebuild `src/content/year1/*.js`.
 - Year 1 anatomy has one page for each final exam topic: 180 in semester 1 (`src/content/year1/anatomy/a1.txt`–`a3.txt`) and 159 in semester 2 (`b1.txt`–`b3.txt`); official titles are in `src/content/year1/anatomy/titles.json`. Run `python src/content/year1/anatomy/build.py` to rebuild `src/content/year1/anat1.js` and `src/content/year1/anat2.js`.
 - Bacteriology lessons are written in `src/content/bacteriology/src/*.txt` (same line format as year 1). Run `python src/content/bacteriology/build.py` to rebuild `src/content/bacteriology/content.js`.
+- Virology and mycology lessons work the same way: `src/content/virology/src/*.txt`, then `python src/content/virology/build.py`. There, `+ picture | caption` shows a slide picture; its name is a key of `src/content/virology/figures.js`.
 - French: the words of the site are written as `T('English', 'Français')` (`src/lang.js`). French lessons are written in `src/content/fr/src/<subject>.txt` (one block per lesson starting with `@ id | Titre`, where id is the English lesson id; same line format as year 1). Run `python src/content/fr/build.py` to rebuild `src/content/fr/*.js`. A French lesson must keep the same number and order of sections, cards, questions, numbers, checks and picture captions as the English one (`npm test` checks this); a lesson without a French version is shown in English. Labels inside the drawings stay in English.
 - After adding lesson groups to `src/content/subjects.js`, run `python tools/colors.py` to add their colours to `src/styles.css`.
 - `src/styles.css` has one accent colour for the whole site (`--accent`); lesson groups only have a small marker colour (`--tone`).

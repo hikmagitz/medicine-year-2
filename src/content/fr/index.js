@@ -9,8 +9,9 @@ import histology from './histology.js';
 import phc from './phc.js';
 import physiology from './physiology.js';
 import sleepcourse from './sleepcourse.js';
+import virology from './virology.js';
 
-export const LESSONS_FR = { ...anatomy, ...bacteriology, ...behaviour, ...deontology, ...health, ...histology, ...phc, ...physiology, ...sleepcourse };
+export const LESSONS_FR = { ...anatomy, ...bacteriology, ...behaviour, ...deontology, ...health, ...histology, ...phc, ...physiology, ...sleepcourse, ...virology };
 
 export const SUBJECTS_FR = {
   physiology: { name: 'Physiologie', source: 'Tiré de la présentation', said: 'La diapositive', about: 'Cœur, circulation et poumons. Le numéro de la diapositive figure sous chaque image.',
@@ -19,6 +20,9 @@ export const SUBJECTS_FR = {
   bacteriology: { name: 'Bactériologie', source: 'Tiré de', said: 'Le cours',
     about: 'Cours 1 à 7, Enterobacteriaceae et Neisseria, et les travaux pratiques : structure, croissance, génétique, stérilisation, antibiotiques, flore, immunité, les principaux pathogènes et leur identification au laboratoire.',
     groups: { bacgen: 'Bactériologie générale et immunité', bacpath: 'Bactéries pathogènes', baclab: 'Travaux pratiques de laboratoire', bacrev: 'Révision rapide' } },
+  virology: { name: 'Virologie et mycologie', source: 'Tiré de', said: 'Le cours',
+    about: 'Les deux cours de virologie, les hépatites virales, le VIH et le HPV, et les levures et moisissures d’importance médicale. Le numéro de la diapositive figure sous chaque image.',
+    groups: { virgen: 'Virologie générale', virdis: 'Maladies virales', myc: 'Mycologie médicale : levures et moisissures', virrev: 'Révision rapide' } },
   histology: { name: 'Histologie', source: 'Tiré de', said: 'La diapositive', about: 'D’après les cours 1 à 8 et les travaux pratiques 1 à 7. Le numéro de la diapositive figure sous chaque image.',
     groups: { basics: 'Cellule et méthodes', epi: 'Épithéliums', ct: 'Tissu conjonctif, cartilage, os, sang', special: 'Muscle et nerf' } },
   anatomy: { name: 'Anatomie', source: 'Couvre', said: 'Notes de cours',

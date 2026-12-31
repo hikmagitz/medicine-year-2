@@ -21,6 +21,8 @@ import deontology from './deontology/content.js';
 import health from './health/content.js';
 import phc from './phc/content.js';
 import bacteriology from './bacteriology/content.js';
+import virology from './virology/content.js';
+import virologyFigures from './virology/figures.js';
 import physio1 from './year1/physio1.js';
 import biochem2 from './year1/biochem2.js';
 import biophys from './year1/biophys.js';
@@ -53,6 +55,7 @@ const LESSONS = [
   ...health,
   ...phc,
   ...bacteriology,
+  ...virology,
   ...physio1,
   ...biochem2,
   ...biophys,
@@ -66,7 +69,7 @@ const LESSONS = [
   ...genetics,
   ...stats,
 ];
-const FIGS = { ...physiologyFigures, ...physiologyFigures2, ...histologyFigures, ...histologyFigures2 };
+const FIGS = { ...physiologyFigures, ...physiologyFigures2, ...histologyFigures, ...histologyFigures2, ...virologyFigures };
 const WIDGETS = { ...physiologyWidgets, ...histologyWidgets, ...anatomyWidgets, ...healthWidgets, ...sharedWidgets };
 
 export { DRAWINGS, FIGS, LESSONS, SUBJECTS, WIDGETS };

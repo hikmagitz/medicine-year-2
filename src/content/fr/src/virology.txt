@@ -1,0 +1,1292 @@
+@ virbasics | Les virus : structure et forme
+> Définir un virus, le comparer à une bactérie, nommer les parties d'un virion et reconnaître les trois types de forme virale.
+= Cours de virologie 1, diapositives 1 à 14
+# Ce qu'est un virus
+- Un **agent infectieux** avec un génome d'**ADN ou d'ARN** dans une enveloppe de protéines.
+- Un **parasite intracellulaire obligatoire** : il ne fabrique de nouvelles particules que dans une cellule hôte vivante.
+- Ni ribosomes, ni mitochondries, **aucun métabolisme énergétique** propre.
+- La plupart des virus sont trop petits pour le microscope optique : il faut un **microscope électronique**.
+# Bactéries et virus
+|! | Bactéries | Virus |
+| Nature | Vivantes, unicellulaires | **Acellulaires** |
+| Taille | Micromètres (µm) | **Nanomètres** (nm) |
+| Multiplication | Fission binaire | Assemblage de nouvelles particules dans une cellule hôte |
+| Antibiotiques | Actifs sur les bactéries sensibles | **Sans effet** |
+# Les mots à connaître
+- **Virion** : particule virale complète.
+- **Capside** : coque de protéines qui protège le génome. **Capsomères** : ses unités de structure dans de nombreuses capsides icosaédriques.
+- **Nucléocapside** : génome plus sa coque de protéines.
+- **Enveloppe** (facultative) : membrane lipidique portant des protéines virales.
+# Enveloppé ou nu
+- **Non enveloppé (nu)** : génome et capside seulement. Exemple : **adénovirus**.
+- **Enveloppé** : nucléocapside plus enveloppe lipidique ; des **spicules** de surface aident à l'attachement. Exemple : **virus de la grippe**.
++ Un virus nu et un virus enveloppé
+# Virus à ADN et virus à ARN
+|! | Virus à ADN | Virus à ARN |
+| Brin habituel | Double (ADNdb) | Simple (ARNsb) |
+| Bases | A, C, G, **T** | A, C, G, **U** |
+| Sucre | Désoxyribose | Ribose |
+| Lieu habituel de réplication | **Noyau** | **Cytoplasme** |
+| Exception | **Poxvirus** : cytoplasme | **Virus de la grippe** : noyau |
+# Forme : symétrie de la capside
+- **Icosaédrique** : 20 faces triangulaires. Adénovirus et poliovirus (nus), virus herpès simplex (enveloppé).
+- **Hélicoïdale** : les protéines forment une spirale autour du génome. Virus de la rage et de la grippe.
+- **Complexe** : poxvirus et de nombreux bactériophages.
+* L'enveloppe est une couche en plus : les virus icosaédriques comme les hélicoïdaux peuvent en avoir une.
++ Capsides icosaédrique et hélicoïdale
+# Les bactériophages
+- Les **bactériophages** (phages) infectent les bactéries, en général des espèces ou souches précises.
+- **Tête** : contient le génome. **Queue** : fait passer le matériel génétique dans la bactérie. **Plaque basale et fibres** : reconnaissent la cellule et s'y fixent.
+- **T4** est l'exemple classique, avec une **gaine de queue contractile**.
++ Un bactériophage à queue (T4)
+? Pourquoi dit-on qu'un virus est un parasite intracellulaire obligatoire ? = Il n'a ni ribosomes ni métabolisme énergétique : il ne peut fabriquer de nouvelles particules que dans une cellule hôte vivante.
+? Qu'est-ce qu'un virion ? = Une particule virale complète.
+? Quelle est la différence entre capside et nucléocapside ? = La capside est la coque de protéines seule ; la nucléocapside est le génome avec sa coque.
+? De quoi est faite l'enveloppe virale ? = D'une membrane lipidique qui porte des protéines virales (spicules).
+? Donnez un virus nu et un virus enveloppé. = Nu : adénovirus. Enveloppé : virus de la grippe.
+? Où se répliquent la plupart des virus à ADN, et quelle est l'exception ? = Dans le noyau ; les poxvirus se répliquent dans le cytoplasme.
+? Où se répliquent la plupart des virus à ARN, et quelle est l'exception ? = Dans le cytoplasme ; le virus de la grippe se réplique dans le noyau.
+? Nommez les trois types de forme virale. = Icosaédrique, hélicoïdale et complexe.
+? À quoi servent la plaque basale et les fibres d'un phage ? = Elles reconnaissent la bactérie et y fixent le phage.
+! Que manque-t-il aux virus ? = Des ribosomes | Un génome | Des protéines | La capacité de muter = Les virus utilisent les ribosomes de la cellule hôte.
+! Combien de faces triangulaires a une capside icosaédrique ? = 20 | 12 | 8 | 30 = Un icosaèdre a 20 faces triangulaires.
+! Quel virus a une nucléocapside hélicoïdale ? = Virus de la rage | Adénovirus | Poliovirus | Virus herpès simplex = Adénovirus, poliovirus et virus herpès simplex sont icosaédriques.
+! Quels virus à ADN se répliquent dans le cytoplasme ? = Les poxvirus | Les herpèsvirus | Les adénovirus | Les papillomavirus = Les poxvirus sont l'exception parmi les virus à ADN.
+! Un patient atteint d'une infection virale demande des antibiotiques. Qu'est-ce qui est vrai ? = Ils n'agissent pas sur les virus | Ils raccourcissent l'infection virale | Ils détruisent l'enveloppe | Ils bloquent la capside = Les antibiotiques ne traitent qu'une éventuelle surinfection bactérienne.
+
+@ vircycle | Le cycle de réplication virale
+> Énumérer les étapes de l'attachement à la libération, et expliquer comment l'entrée et la sortie diffèrent entre virus enveloppés et virus nus.
+= Cours de virologie 1, diapositives 15 à 22
+# Les huit étapes
+1. **Attachement**
+2. **Pénétration**
+3. **Décapsidation**
+4. **Transcription**
+5. **Réplication du génome**
+6. **Traduction**
+7. **Assemblage**
+8. **Libération**
+* Étapes 1–3 : l'entrée ; étapes 4–6 : la biosynthèse. L'ordre des étapes 4–6 varie selon le type de génome.
++ Le cycle de réplication virale
+# L'attachement : la clé et la serrure
+Les protéines de surface du virus se lient à des **récepteurs** de la cellule hôte. C'est ce qui décide quelles cellules un virus peut infecter.
+|! Virus | Récepteur |
+| **VIH** (HIV) | **CD4**, plus le corécepteur **CCR5** ou **CXCR4** |
+| **Rhinovirus** (de nombreux types) | **ICAM-1** |
+| **Virus d'Epstein–Barr** | **CD21** des lymphocytes B |
+# La pénétration
+- **Fusion** : l'enveloppe virale fusionne avec une membrane de la cellule. Exemple : le **VIH**.
+- **Endocytose** : la cellule prend le virus dans une vésicule. Virus enveloppés et virus nus peuvent l'utiliser.
++ Fusion (VIH, en haut) et endocytose (en bas)
+# De la décapsidation aux protéines
+- **Décapsidation** (uncoating) : le génome devient accessible dans la cellule.
+- **Transcription** : l'ARNm viral est fabriqué, si nécessaire. L'**ARN de polarité positive** sert directement d'ARNm.
+- **Réplication du génome** : nouvelles copies de l'ADN ou de l'ARN viral.
+- **Traduction** : les **ribosomes de l'hôte** lisent l'ARNm viral. Les **protéines structurales** font partie des virions ; les **protéines non structurales** aident à la réplication.
+# Assemblage et libération
+- **Assemblage** : génomes et protéines structurales forment de nouveaux virions.
+- **Bourgeonnement** : beaucoup de virus **enveloppés** prennent leur enveloppe lipidique en sortant.
+- **Lyse** : beaucoup de virus **nus** sortent quand la cellule éclate.
++ Bourgeonnement d'un virus enveloppé
+? Énumérez les huit étapes du cycle viral. = Attachement, pénétration, décapsidation, transcription, réplication du génome, traduction, assemblage, libération.
+? Quel récepteur et quels corécepteurs le VIH utilise-t-il ? = CD4, avec CCR5 ou CXCR4.
+? Quel récepteur utilisent de nombreux rhinovirus ? = ICAM-1.
+? Quel récepteur permet au virus d'Epstein–Barr d'entrer dans les lymphocytes B ? = CD21.
+? Quelles sont les deux grandes voies d'entrée dans la cellule ? = La fusion membranaire et l'endocytose.
+? Qu'est-ce que la décapsidation ? = Le génome viral devient accessible dans la cellule hôte.
+? Quel génome viral peut servir directement d'ARNm ? = L'ARN simple brin de polarité positive.
+? Quelle est la différence entre protéines structurales et non structurales ? = Les structurales font partie du virion ; les non structurales aident à la réplication et à d'autres fonctions.
+? Comment un virus enveloppé obtient-il son enveloppe ? = Par bourgeonnement : il prend un morceau de membrane de l'hôte en sortant.
+! Quel virus entre par fusion de son enveloppe avec la membrane cellulaire ? = VIH | Adénovirus | Poliovirus | Rhinovirus = Les trois autres n'ont pas d'enveloppe.
+! Qui fabrique les protéines virales ? = Les ribosomes de l'hôte | Les ribosomes du virus | La capside | L'enveloppe virale = Les virus n'ont pas de ribosomes.
+! Les virus nus sont souvent libérés par : = Lyse de la cellule | Bourgeonnement | Fission binaire | Sporulation = Beaucoup de virus enveloppés sortent, eux, par bourgeonnement.
+! CCR5 et CXCR4 sont des corécepteurs du : = VIH | Rhinovirus | Virus d'Epstein–Barr | Virus de la grippe = Ils agissent avec CD4.
+! Qu'est-ce qui décide surtout à quelles cellules un virus peut se fixer ? = Les récepteurs de la cellule | La taille de la cellule | Le pH du sang | Les antibiotiques pris = Sans le bon récepteur, pas d'attachement.
+
+@ virclass | Classification, survie et transmission des virus
+> Utiliser les sept groupes de Baltimore, dire ce qui inactive les virus, et associer les principaux virus humains à leur génome, leur voie et leur maladie.
+= Cours de virologie 1, diapositives 23 à 34
+# Survie hors de la cellule
+- **Chaleur** : beaucoup de virus perdent leur pouvoir infectieux. **Froid** : il le conserve souvent.
+- **pH** : variable ; les **entérovirus** résistent à l'acide et survivent donc dans l'estomac.
+- Les **UV et les rayonnements ionisants** abîment le génome.
+- Les **solvants des lipides** détruisent l'enveloppe : les **virus enveloppés sont en général plus fragiles**.
+* Aucune température, durée ou pH unique n'inactive tous les virus : utiliser une désinfection validée pour le virus visé.
+# Classification de Baltimore
+|! Groupe | Génome | Exemple |
+| **I** | ADNdb | Virus herpès simplex |
+| **II** | ADNsb | Parvovirus B19 |
+| **III** | ARNdb | Rotavirus |
+| **IV** | ARNsb (+) | Poliovirus |
+| **V** | ARNsb (−) | Virus de la grippe |
+| **VI** | ARNsb-RT | VIH |
+| **VII** | ADNdb-RT | Virus de l'hépatite B |
+RT signifie transcription inverse (reverse transcription) ; db double brin, sb simple brin.
+# Comment chaque groupe fabrique son ARNm
+- **I** : herpèsvirus, adénovirus, poxvirus, papillomavirus, polyomavirus.
+- **II** : l'ADN doit d'abord devenir **double brin**.
+- **III** : des enzymes virales fabriquent l'ARNm.
+- **IV** : le génome **est** l'ARNm. Poliovirus, virus de la rubéole, coronavirus.
+- **V** : le génome ne peut pas être lu directement. Le virion **apporte sa propre ARN polymérase**. Grippe, oreillons, rage, Ebola.
+- **VI** : l'ARN est copié en ADN, qui **s'intègre** dans l'ADN de l'hôte.
+- **VII** : ADN partiellement double brin ; le nouvel ADN est fait à partir d'un **intermédiaire ARN**.
+# Principaux virus humains
+|! Virus | Maladie | Génome |
+| **Adénovirus** | Infection respiratoire, conjonctivite | ADNdb |
+| **Virus d'Epstein–Barr** | Mononucléose, certains cancers | ADNdb |
+| **HSV-1** / **HSV-2** | Bouton de fièvre, gingivostomatite / herpès génital | ADNdb |
+| **Virus varicelle-zona** | Varicelle et zona | ADNdb |
+| **Papillomavirus humain** | Verrues, certains cancers | ADNdb |
+| **Virus de la variole** | Variole (éradiquée) | ADNdb |
+| **Poliovirus** | Poliomyélite | ARNsb (+) |
+| **Virus de la rubéole** | Rubéole | ARNsb (+) |
+| **Virus de la grippe** | Grippe | ARNsb (−) |
+| **Virus des oreillons** | Parotidite | ARNsb (−) |
+| **Virus de la rage** | Rage | ARNsb (−) |
+| **Virus Ebola** | Maladie à virus Ebola | ARNsb (−) |
+| **VIH** | Infection à VIH, SIDA | ARNsb-RT |
+# Voies de transmission
+- **Respiratoire** : virus de la grippe.
+- **Féco-orale** : entérovirus (mains, aliments, eau).
+- **Sang** : virus de l'hépatite B.
+- **Sexuelle** : VIH, HPV, HSV.
+- **Animal ou vecteur** : rage (morsures), **dengue** (moustiques).
+# Par organe
+- **Rhume** : rhinovirus. **Pneumonie** : grippe, VRS (RSV). **Gingivostomatite** : HSV-1. **Parotidite** : oreillons.
+- **Gastro-entérite** : norovirus, rotavirus. **Hépatite** : HAV, HBV, HCV, HDV, HEV.
+- **Encéphalite** : HSV, rage. **Lésions cutanées** : VZV, HPV.
+? Quels virus sont plus sensibles aux solvants des lipides, et pourquoi ? = Les virus enveloppés, car le solvant détruit leur enveloppe lipidique.
+? Pourquoi les entérovirus peuvent-ils traverser l'estomac ? = Ils résistent à l'acidité.
+? Donnez le génome des groupes de Baltimore I, II et III avec un exemple. = I : ADNdb, virus herpès simplex. II : ADNsb, parvovirus B19. III : ARNdb, rotavirus.
+? Donnez le génome des groupes de Baltimore IV et V avec un exemple. = IV : ARNsb (+), poliovirus. V : ARNsb (−), virus de la grippe.
+? Quels sont les deux groupes de Baltimore qui utilisent la transcription inverse ? = Le groupe VI (VIH) et le groupe VII (virus de l'hépatite B).
+? Pourquoi un virus à ARN négatif doit-il apporter sa polymérase ? = Son ARN ne peut pas être lu par les ribosomes ; la polymérase virale fabrique d'abord un ARNm positif.
+? Que devient la copie d'ADN d'un rétrovirus ? = Elle s'intègre dans l'ADN de l'hôte.
+? Quel virus a un génome d'ADN partiellement double brin ? = Le virus de l'hépatite B.
+? Quelle maladie virale humaine a été éradiquée ? = La variole.
+? Nommez deux virus responsables de gastro-entérite. = Norovirus et rotavirus.
+! Quel virus appartient au groupe III de Baltimore ? = Rotavirus | Poliovirus | Virus de la rage | Parvovirus B19 = Le rotavirus a un ARN double brin.
+! Le génome de quel virus sert directement d'ARNm ? = Virus de la rubéole | Virus des oreillons | Virus de la grippe | Virus Ebola = Le virus de la rubéole est de polarité positive ; les autres sont négatifs.
+! Le virus de l'hépatite B appartient au groupe : = VII | I | VI | IV = C'est un virus à ADN qui se réplique par un intermédiaire ARN.
+! Quel virus est transmis par les moustiques ? = Virus de la dengue | Virus de la rage | Virus de l'hépatite B | Norovirus = La rage vient de morsures d'animaux.
+! Quel virus a un génome d'ADN simple brin ? = Parvovirus B19 | Adénovirus | Papillomavirus | Virus de la variole = Les trois autres ont un ADN double brin.
+
+@ virhost | Virus et hôte : infection, immunité et vaccins
+> Décrire les types d'infection virale, les défenses de l'hôte de l'interféron à la mémoire, et les types de vaccins.
+= Cours de virologie 2, diapositives 2 à 8
+# Pathogénicité et virulence
+- **Pathogénicité** : capacité de provoquer une maladie. **Virulence** : son degré ; elle dépend de la souche, de la dose et de la voie.
+- Facteurs de l'hôte : âge, état immunitaire, grossesse, autres maladies, nutrition.
+- Portes d'entrée : voies respiratoire, digestive et génitale, peau lésée, voie parentérale.
+# Types d'infection
+- **Localisée** à la porte d'entrée, ou **généralisée** après dissémination.
+- **Aiguë** : réplication, puis élimination (grippe).
+- **Persistante** : **chronique** (HBV, HCV) ou **latente** avec réactivation possible (HSV).
+- Phases : **incubation → début → maladie → convalescence** ou persistance.
+# Les lignes de défense
+|! Ligne | Exemples |
+| **Barrières anatomiques** | Peau, muqueuses, clairance mucociliaire |
+| **Chimique** | Mucus, acide gastrique, sécrétions, enzymes |
+| **Immunité innée** | Interférons, cellules NK, phagocytes, inflammation |
+| **Immunité adaptative** | Anticorps, lymphocytes T, mémoire |
+# Interférons et cellules NK
+- Les **interférons de type I** (**IFN-α** et **IFN-β**) apparaissent tôt. Ils font produire aux **cellules voisines** des protéines qui inhibent la réplication virale.
+- Les **cellules NK** reconnaissent les cellules infectées, surtout quand le **CMH I (MHC I) est diminué**, et les tuent par la **perforine** et les **granzymes** (apoptose).
++ Comment les interférons protègent les cellules voisines
+# Les anticorps
+- Fabriqués par les **plasmocytes**. L'**IgM** vient souvent en premier ; l'**IgG** dure plus longtemps ; l'**IgA sécrétoire** protège les muqueuses.
+- **Neutralisation** : les anticorps bloquent l'attachement du virus.
++ Structure d'une immunoglobuline
+# Les lymphocytes T
+- **CMH I → CD8⁺** : les T cytotoxiques détruisent les cellules infectées.
+- **CMH II → CD4⁺** : les T auxiliaires libèrent des cytokines et stimulent les lymphocytes B.
+- Les lymphocytes B et T **mémoire** répondent plus vite au contact suivant.
+# Les vaccins
+|! Type | Exemple | À retenir |
+| **Vivant atténué** | **ROR** (MMR) | Réponse forte ; pas pendant la grossesse ni dans certains déficits immunitaires |
+| **Inactivé** | **IPV** | Ne se réplique pas ; des rappels peuvent être nécessaires |
+| **Autres** | Sous-unités, vecteur viral, ARNm | |
+- **Immunisation passive** : des anticorps tout faits donnent une protection **rapide mais temporaire**.
+? Quelle est la différence entre pathogénicité et virulence ? = La pathogénicité est la capacité de provoquer une maladie ; la virulence en est le degré.
+? Quelles sont les deux formes d'infection persistante ? = Chronique (HBV, HCV) et latente avec réactivation possible (HSV).
+? Que font les interférons de type I ? = Ils font produire aux cellules voisines des protéines qui inhibent la réplication virale.
+? Quelles cellules infectées les cellules NK reconnaissent-elles le mieux ? = Celles dont l'expression du CMH I est diminuée.
+? Comment les cellules NK tuent-elles ? = Elles libèrent perforine et granzymes, qui provoquent l'apoptose.
+? Qu'est-ce que la neutralisation ? = Les anticorps bloquent l'attachement du virus à la cellule.
+? Quel anticorps protège les muqueuses ? = L'IgA sécrétoire.
+? Quels lymphocytes T voient l'antigène sur le CMH I, et lesquels sur le CMH II ? = CMH I : CD8⁺ cytotoxiques. CMH II : CD4⁺ auxiliaires.
+? Quand le vaccin ROR est-il contre-indiqué ? = Pendant la grossesse et dans certains déficits immunitaires, car c'est un vaccin vivant.
+? Qu'apporte l'immunisation passive ? = Une protection rapide mais temporaire par des anticorps tout faits.
+! Quelle infection est latente ? = Herpès simplex | Grippe | Hépatite C chronique | Hépatite A aiguë = Le HSV persiste en silence dans les ganglions et peut se réactiver.
+! Quel type de vaccin est l'IPV ? = Inactivé | Vivant atténué | ARNm | Vecteur viral = IPV signifie vaccin poliomyélitique inactivé.
+! Quelle molécule présente les peptides viraux aux lymphocytes T CD8⁺ ? = CMH I | CMH II | IgG | Interféron = CD8⁺ va avec le CMH I.
+! Quelle défense appartient à l'immunité adaptative ? = Les anticorps | Les cellules NK | Les interférons | L'acide gastrique = Les autres agissent sans reconnaissance spécifique préalable.
+! Donner des anticorps spécifiques après une exposition est : = Une immunisation passive | Une immunisation active | Une vaccination vivante | Une immunité innée = La protection est immédiate mais ne dure pas.
+
+@ virflu | La grippe
+> Décrire le virus de la grippe, expliquer dérive et cassure antigéniques, et donner la clinique, le diagnostic et la prévention.
+= Cours de virologie 2, diapositives 9 à 13
+# Le virus
+- Famille des **Orthomyxoviridae** : **enveloppé**, ARN simple brin **segmenté** de **polarité négative**.
+- **Hémagglutinine (HA)** : se fixe aux récepteurs d'**acide sialique** et aide à la fusion.
+- **Neuraminidase (NA)** : aide les nouveaux virions à **quitter** la cellule.
+- Les types **A et B** causent les épidémies saisonnières.
++ Structure du virus de la grippe A
+# Dérive et cassure
+|! | Dérive (drift) | Cassure (shift) |
+| Mécanisme | Accumulation lente de **mutations** dans HA et NA | Changement majeur, par exemple **réassortiment** de segments du génome |
+| Virus | **A et B** | **A** seulement |
+| Résultat | **Épidémies** saisonnières | **Pandémies** possibles |
+- C'est pourquoi le vaccin saisonnier est adapté régulièrement.
++ Dérive et cassure antigéniques
+# La maladie
+- Le virus se multiplie dans l'**épithélium respiratoire** et abîme les **cellules ciliées**.
+- **Début brutal** : fièvre, myalgies, céphalées, fatigue, toux.
+- Complications : pneumonie virale, **surinfection bactérienne**, aggravation de maladies chroniques.
+- À risque : personnes âgées, jeunes enfants, femmes enceintes, personnes malades ou immunodéprimées.
+# Diagnostic, traitement, prévention
+- **Écouvillon nasopharyngé**, puis **RT-PCR (NAAT)**. La sensibilité des tests antigéniques rapides est variable.
+- Antiviraux si indiqués : **inhibiteurs de la neuraminidase**.
+- **Vaccination saisonnière**, hygiène des mains, aération.
+? À quelle famille appartient le virus de la grippe ? = Orthomyxoviridae.
+? Décrivez le génome du virus de la grippe. = ARN simple brin segmenté, de polarité négative.
+? Que fait l'hémagglutinine ? = Elle fixe le virus aux récepteurs d'acide sialique et aide à la fusion.
+? Que fait la neuraminidase ? = Elle aide les nouveaux virions à quitter la cellule.
+? Qu'est-ce que la dérive antigénique (drift) ? = Une accumulation progressive de mutations, surtout dans les gènes HA et NA, chez les virus A et B.
+? Qu'est-ce que la cassure antigénique (shift) ? = Un changement antigénique majeur du virus A, par exemple par réassortiment de segments ; il peut mener à une pandémie.
+? Comment commence typiquement la grippe ? = Brutalement, avec fièvre, myalgies, céphalées, fatigue et toux.
+? Quel est le meilleur test direct de la grippe ? = La RT-PCR (NAAT) sur un prélèvement respiratoire, par exemple un écouvillon nasopharyngé.
+! Le réassortiment est possible parce que le génome de la grippe est : = Segmenté | Circulaire | Double brin | Fait d'ADN = Deux souches dans une même cellule peuvent échanger des segments entiers.
+! Quel type de virus de la grippe subit la cassure (shift) ? = A | B | A et B | Aucun = La dérive touche A et B ; la cassure, A seulement.
+! Quel groupe de médicaments traite la grippe ? = Inhibiteurs de la neuraminidase | Inhibiteurs de protéase | Azolés | Inhibiteurs d'intégrase = Ils bloquent la libération des nouveaux virions.
+! Le récepteur de l'hémagglutinine est : = L'acide sialique | CD4 | ACE2 | ICAM-1 = ACE2 sert au SARS-CoV-2 et ICAM-1 à de nombreux rhinovirus.
+! Une complication fréquente de la grippe est : = La pneumonie bactérienne secondaire | L'orchite | Le signe de Koplik | L'hydrophobie = L'atteinte des cellules ciliées ouvre la voie aux bactéries.
+
+@ virresp | Autres virus respiratoires et COVID-19
+> Associer virus parainfluenza, VRS, rhinovirus, adénovirus et coronavirus à leur famille, leur génome et leur maladie.
+= Cours de virologie 2, diapositives 9 et 14 à 17
+# Vue d'ensemble
+|! Virus | Famille | Enveloppe et génome | Maladie typique |
+| **Parainfluenza** | Paramyxoviridae | Enveloppé, ARNsb (−) | **Laryngotrachéite (croup)**, bronchite, pneumonie |
+| **VRS** (RSV) | Pneumoviridae | Enveloppé, ARNsb (−) | **Bronchiolite**, pneumonie |
+| **Rhinovirus** | Picornaviridae | Nu, ARNsb (+) | **Rhume** |
+| **Adénovirus** | Adenoviridae | Nu, ADNdb | Pharyngite, **fièvre pharyngo-conjonctivale**, kératoconjonctivite, gastro-entérite |
+| **Coronavirus** | Coronaviridae | Enveloppé, ARNsb (+) | Du rhume à la pneumonie grave |
+- Transmission par les particules respiratoires, aérosols compris, et par contact.
++ Rhinovirus (à gauche) et adénovirus (à droite)
+# VRS et parainfluenza
+- Le **VRS** peut former des **syncytiums** (cellules fusionnées) en culture. Le plus grave chez le **nourrisson**, le jeune enfant et la personne âgée.
+- Vaccins et **anticorps monoclonaux** préventifs pour certains groupes.
+- Diagnostic : NAAT ou RT-PCR sur prélèvement respiratoire.
++ Virus parainfluenza, microscopie électronique
+# Les coronavirus
+- **229E, NL63, OC43, HKU1** : rhumes.
+- **SARS-CoV, MERS-CoV, SARS-CoV-2** : peuvent causer une maladie grave.
+- La **protéine spike (S)** du SARS-CoV-2 se lie au récepteur **ACE2**.
++ Structure du SARS-CoV-2
+# COVID-19
+- De l'absence de symptômes à la fièvre, la toux, la dyspnée et la pneumonie.
+- Formes graves : inflammation systémique, lésions pulmonaires, **thromboses**. Le risque augmente avec l'**âge** et les autres maladies.
+- **RT-PCR (NAAT)** ou tests antigéniques sur prélèvement respiratoire.
+- Prévention : vaccination, aération, moins d'exposition.
+? Quel virus est une cause classique de croup ? = Le virus parainfluenza.
+? Quel virus est la cause typique de bronchiolite du nourrisson ? = Le virus respiratoire syncytial (VRS, RSV).
+? Que sont les syncytiums ? = De grandes cellules formées par la fusion de cellules infectées, par exemple avec le VRS.
+? Famille et génome des rhinovirus ? = Picornaviridae ; nus, ARN simple brin de polarité positive.
+? Quel virus respiratoire de ce cours a un génome d'ADN ? = L'adénovirus (ADNdb, nu).
+? Quelles infections de l'œil l'adénovirus peut-il causer ? = Fièvre pharyngo-conjonctivale et kératoconjonctivite.
+? Quels sont les trois coronavirus qui peuvent causer une maladie grave ? = SARS-CoV, MERS-CoV et SARS-CoV-2.
+? Quel récepteur utilise la protéine spike du SARS-CoV-2 ? = ACE2.
+? Qu'est-ce qui marque la COVID-19 grave ? = Inflammation systémique, lésions pulmonaires et manifestations thrombotiques.
+! Quel virus est nu ? = Adénovirus | VRS | Virus parainfluenza | SARS-CoV-2 = Les trois autres sont enveloppés.
+! Le VRS appartient à la famille des : = Pneumoviridae | Orthomyxoviridae | Picornaviridae | Coronaviridae = Il était autrefois classé parmi les Paramyxoviridae.
+! Quel coronavirus ne donne en général qu'un rhume ? = OC43 | MERS-CoV | SARS-CoV | SARS-CoV-2 = 229E, NL63, OC43 et HKU1 sont les coronavirus du rhume.
+! La cause la plus fréquente du rhume est : = Le rhinovirus | Le virus de la grippe | L'adénovirus | Le virus de la rougeole = Les rhinovirus sont des picornavirus.
+! Le génome des coronavirus est : = ARNsb (+) | ARNsb (−) | ARNdb | ADNdb = Il peut servir directement d'ARNm.
+
+@ virrash | Rougeole, oreillons et rubéole
+> Reconnaître les trois maladies prévenues par le vaccin ROR, leurs complications et le danger de la rubéole pendant la grossesse.
+= Cours de virologie 2, diapositives 18 à 20
+# Côte à côte
+|! | Rougeole | Oreillons | Rubéole |
+| Famille | Paramyxoviridae (**Morbillivirus**) | **Paramyxoviridae** | **Matonaviridae** |
+| Génome | ARNsb (−), enveloppé | ARNsb (−), enveloppé | **ARNsb (+)**, enveloppé |
+| Signe à connaître | **Signe de Koplik** | **Parotide** gonflée | **Ganglions rétro-auriculaires et occipitaux** |
+| Principal danger | Pneumonie, encéphalite, **PESS (SSPE)** | **Orchite**, méningite | **Rubéole congénitale** |
+- Les trois entrent par la **voie respiratoire**, puis diffusent. Les trois sont prévenues par le vaccin vivant **ROR** (MMR).
+# Rougeole
+- **Transmission aérienne**. Fièvre, toux, coryza, conjonctivite.
+- **Taches de Koplik** sur la muqueuse buccale, puis **éruption maculopapuleuse descendante**.
+- Complications : otite, pneumonie, encéphalite, **panencéphalite sclérosante subaiguë (PESS)**.
+- Diagnostic : RT-PCR sur prélèvement respiratoire, **IgM** spécifiques.
++ Taches de Koplik
+# Oreillons
+- Multiplication à la porte d'entrée, puis atteinte des glandes salivaires et d'autres organes.
+- Fièvre et **gonflement douloureux d'une ou des deux parotides**.
+- Complications : **orchite**, méningite aseptique, **pancréatite**.
+- Diagnostic : RT-PCR sur un **écouvillon buccal**.
++ Gonflement parotidien des oreillons
+# Rubéole
+- Éruption légère, ganglions rétro-auriculaires et occipitaux, parfois douleurs articulaires.
+- **Infection congénitale** : passe le placenta, surtout grave au **premier trimestre**. **Surdité, cataracte, malformations cardiaques**.
+- Diagnostic : RT-PCR et sérologie interprétées selon le contexte. Vacciner **avant** la grossesse.
++ Éruption de la rubéole
+? Que sont les taches de Koplik ? = Des taches de la muqueuse buccale, typiques de la rougeole.
+? Comment s'étend l'éruption de la rougeole ? = Elle est maculopapuleuse et descend à partir de la tête.
+? Qu'est-ce que la PESS (SSPE) ? = La panencéphalite sclérosante subaiguë, complication tardive de la rougeole.
+? Donnez trois complications des oreillons. = Orchite, méningite aseptique et pancréatite.
+? Quel prélèvement sert à la RT-PCR des oreillons ? = Un écouvillon buccal.
+? Quelle triade la rubéole congénitale peut-elle causer ? = Surdité, cataracte et malformations cardiaques.
+? Quand la rubéole est-elle la plus dangereuse pour le fœtus ? = Au premier trimestre.
+? À quelle famille appartient le virus de la rubéole ? = Matonaviridae.
+? Pourquoi vacciner contre la rubéole avant la grossesse ? = Le ROR est un vaccin vivant atténué, contre-indiqué pendant la grossesse.
+! Les taches de Koplik sont typiques de : = La rougeole | Les oreillons | La rubéole | La varicelle = Elles apparaissent sur la muqueuse buccale.
+! Lequel des trois virus a un ARN de polarité positive ? = Virus de la rubéole | Virus de la rougeole | Virus des oreillons | Aucun = Rougeole et oreillons sont de polarité négative.
+! L'orchite est une complication de : = Oreillons | Rougeole | Rubéole | Grippe = Méningite aseptique et pancréatite sont aussi possibles.
+! Des ganglions derrière les oreilles avec une éruption légère évoquent : = La rubéole | Les oreillons | La rougeole | Le zona = Les ganglions rétro-auriculaires et occipitaux sont typiques.
+! La rougeole se transmet surtout par : = Voie aérienne | Les aliments | Les moustiques | Le sang = Le virus diffuse ensuite dans l'organisme.
+
+@ virherpes | Herpèsvirus I : HSV et virus varicelle-zona
+> Classer les herpèsvirus humains, expliquer latence et réactivation, et décrire les infections à HSV-1, HSV-2 et VZV.
+= Cours de virologie 2, diapositives 21 à 26
+# La famille
+- **ADNdb linéaire**, capside **icosaédrique**, **tégument**, **enveloppe**.
+|! Sous-famille | Virus | À retenir |
+| **Alpha** | HSV-1, HSV-2, VZV | Latents dans les **ganglions sensitifs** |
+| **Bêta** | CMV, HHV-6, HHV-7 | Tropisme cellulaire varié |
+| **Gamma** | EBV, HHV-8 | Lymphoprolifération, certains **cancers** |
++ Structure d'un herpèsvirus
+# Primo-infection, latence, réactivation
+- **Primo-infection** : réplication à la porte d'entrée, avec ou sans symptômes.
+- **Latence** : le génome reste dans certaines cellules, **sans production continue de virions**.
+- **Réactivation** : la réplication reprend, parfois après un stress, une fièvre ou une immunodépression.
+- **Récurrence** : réactivation avec symptômes ; le patient peut transmettre le virus.
++ HSV : infection, latence et réactivation
+# HSV-1
+- Contact avec la salive ou les lésions, par une muqueuse ou une peau lésée.
+- Primo-infection : **gingivostomatite** avec vésicules et ulcères douloureux, parfois kératoconjonctivite.
+- Latent dans le **ganglion trigéminal** ; revient sous forme d'**herpès labial**.
+- Complications : **kératite** herpétique, **panaris herpétique** (whitlow, doigt), **encéphalite**, infection disséminée.
++ Herpès labial récurrent
+# HSV-2 et herpès néonatal
+- Transmission surtout **sexuelle** : vésicules et ulcères génitaux, ou aucun symptôme.
+- Latent dans les **ganglions sacrés**.
+- **Herpès néonatal** : contracté surtout **à la naissance** ; atteinte cutanéo-muqueuse, du SNC ou disséminée.
+# Virus varicelle-zona
+- **Varicelle** : primo-infection, par l'air ou par contact. Éruption généralisée avec des **lésions d'âges différents**.
+- Latent dans les ganglions sensitifs.
+- **Zona** (herpes zoster) : réactivation. Vésicules groupées et douloureuses, en général **unilatérales**, le long d'un **dermatome**.
+- Complication : **névralgie post-zostérienne**, atteinte oculaire et nerveuse. Il existe des vaccins contre les deux maladies.
++ Varicelle (à gauche) et zona (à droite)
+# Diagnostic au laboratoire
+- Liquide de vésicule ou écouvillon de la **base de la lésion** ; LCR si l'on suspecte une atteinte du SNC.
+- La **PCR** est la méthode de choix. La culture montre un **effet cytopathique**, moins souvent quand les lésions guérissent.
+- Les **IgG** montrent seulement un contact ancien ; elles n'expliquent pas une lésion active.
++ Effet cytopathique du HSV en culture cellulaire
+? Nommez les alphaherpèsvirus. = HSV-1, HSV-2 et VZV.
+? Nommez les bêtaherpèsvirus. = CMV, HHV-6 et HHV-7.
+? Nommez les gammaherpèsvirus. = EBV et HHV-8.
+? Qu'est-ce que la latence ? = Le génome viral persiste dans certaines cellules sans production continue de virions.
+? Où le HSV-1 est-il latent, et où le HSV-2 ? = HSV-1 : ganglion trigéminal. HSV-2 : ganglions sacrés.
+? Quelle est la primo-infection typique à HSV-1 ? = Une gingivostomatite avec vésicules et ulcères douloureux.
+? Qu'est-ce qu'un panaris herpétique ? = Une infection d'un doigt par le HSV.
+? Comment l'herpès néonatal est-il en général acquis ? = Pendant la naissance (transmission périnatale).
+? Qu'est-ce que le zona ? = La réactivation du VZV : vésicules groupées et douloureuses, en général d'un seul côté, le long d'un dermatome.
+? Quelle douleur peut persister après un zona ? = La névralgie post-zostérienne.
+? Quel est le test de choix pour une lésion active à HSV ou VZV ? = La PCR sur le liquide de vésicule ou un écouvillon de la base de la lésion.
+! La varicelle se distingue des éruptions de type variole car les lésions sont : = D'âges différents | Toutes au même stade | Seulement sur les paumes | Toujours des ulcères indolores = On voit ensemble papules, vésicules et croûtes.
+! La couche entre capside et enveloppe des herpèsvirus est : = Le tégument | La matrice | Le capsomère | Le spicule = C'est un trait de la famille.
+! Des vésicules le long d'un dermatome évoquent : = Le zona | La varicelle | La rougeole | Une primo-infection à HSV-2 = Le VZV se réactive à partir d'un ganglion sensitif.
+! Quel virus est un gammaherpèsvirus ? = EBV | CMV | VZV | HSV-1 = EBV et HHV-8 sont associés à certains cancers.
+! Des IgG anti-HSV positives chez un patient avec un ulcère montrent : = Seulement un contact ancien | Que le HSV a causé l'ulcère | Une primo-infection | Une immunité contre les récurrences = La lésion active demande une PCR.
+
+@ vircmv | Herpèsvirus II : CMV, EBV, HHV-6, 7 et 8
+> Décrire les maladies dues au CMV, à l'EBV et aux HHV-6 à 8, et leur diagnostic.
+= Cours de virologie 2, diapositives 27 à 29
+# Cytomégalovirus (CMV)
+- Transmission : salive, urine, rapports sexuels, sang, **transplantation**, mère à enfant.
+- Souvent silencieux. Un syndrome mononucléosique est possible ; **rétinite** et atteinte d'organes chez l'**immunodéprimé**.
+- **CMV congénital** : **perte auditive** et lésions neurologiques.
+- Diagnostic : PCR. IgG, IgM et **avidité des IgG** aident à dater une primo-infection.
+- Nouveau-né : PCR sur la salive, confirmée sur l'**urine**, dans les **21 premiers jours** de vie.
+- Tissu : inclusions intranucléaires en **œil de hibou** (owl's eye).
++ Inclusions du CMV en œil de hibou
+# Virus d'Epstein–Barr (EBV)
+- Transmis par la **salive** ; infecte les **lymphocytes B** et les cellules épithéliales.
+- **Mononucléose infectieuse** : fièvre, pharyngite, ganglions, parfois grosse **rate**, lymphocytes réactionnels (**cellules de Downey**).
+- Lié au **lymphome de Burkitt**, au **carcinome nasopharyngé** et au syndrome lymphoprolifératif post-transplantation.
+|! Anticorps | Sens habituel |
+| **IgM anti-VCA** | Infection récente |
+| **IgG anti-VCA** | Apparaissent tôt et restent à vie |
+| **IgG anti-EBNA** | Apparaissent tard : infection ancienne |
++ Mononucléose infectieuse : signes cliniques et frottis sanguin
+# HHV-6, HHV-7 et HHV-8
+- **HHV-6** : **roséole infantile** (exanthème subit). Fièvre d'abord, puis éruption.
+- **HHV-7** : maladies semblables ; peut se réactiver.
+- **HHV-8** : **sarcome de Kaposi** et certains syndromes lymphoprolifératifs.
+* C'est chez l'immunodéprimé que la réactivation de ces virus compte le plus.
++ Sarcome de Kaposi
+% Délai pour prouver un CMV congénital | 21 jours après la naissance
+? Quelles inclusions sont typiques du CMV ? = Les inclusions intranucléaires en œil de hibou.
+? Que peut causer le CMV congénital ? = Une perte auditive et une atteinte neurologique.
+? Comment confirme-t-on un CMV congénital ? = PCR sur la salive confirmée par PCR sur l'urine, dans les 21 premiers jours de vie.
+? Que permet de décider l'avidité des IgG ? = Si une infection à CMV est récente (primaire) ou ancienne.
+? Quelles cellules l'EBV infecte-t-il ? = Les lymphocytes B et les cellules épithéliales.
+? Que sont les cellules de Downey ? = Des lymphocytes réactionnels vus dans la mononucléose infectieuse.
+? Quels cancers sont liés à l'EBV ? = Lymphome de Burkitt et carcinome nasopharyngé (aussi le syndrome lymphoprolifératif post-transplantation).
+? Quel anticorps montre une infection récente à EBV, et lequel une infection ancienne ? = IgM anti-VCA : récente. IgG anti-EBNA : ancienne.
+? Quel virus cause la roséole infantile ? = HHV-6.
+? Quel herpèsvirus est lié au sarcome de Kaposi ? = HHV-8.
+! Un patient transplanté développe une rétinite. Quel herpèsvirus est le plus probable ? = CMV | HHV-6 | EBV | HHV-7 = La rétinite à CMV est typique de l'immunodépression.
+! Quelques jours de fièvre, puis une éruption quand elle tombe, chez un nourrisson évoquent : = HHV-6 | HHV-8 | CMV | HSV-2 = C'est la roséole infantile.
+! Le carcinome nasopharyngé est associé à : = EBV | CMV | HSV-1 | VZV = L'EBV infecte aussi les cellules épithéliales.
+! La mononucléose infectieuse se transmet surtout par : = La salive | Les moustiques | L'eau | La climatisation = On l'appelle parfois la maladie du baiser.
+! IgG anti-EBNA positives et IgM anti-VCA négatives évoquent : = Une infection ancienne | Une infection récente | Aucun contact avec l'EBV | Une infection congénitale = Les anti-EBNA apparaissent tard et restent.
+
+@ vircns | Infections virales du système nerveux
+> Expliquer comment les virus atteignent le SNC, distinguer méningite et encéphalite, et décrire entérovirus, polio, virus du Nil occidental et rage.
+= Cours de virologie 2, diapositives 30 à 35
+# Atteindre le cerveau
+- **Neurotropisme** : capacité d'infecter les cellules nerveuses. **Neuro-invasivité** : capacité d'entrer dans le SNC. **Neurovirulence** : capacité d'y causer des lésions.
+- **Voie sanguine** : le virus franchit la barrière hémato-encéphalique. **Voie nerveuse** : transport le long des axones (**rage**).
++ Comment les virus franchissent la barrière hémato-encéphalique
+# Méningite ou encéphalite
+|! | Méningite | Encéphalite |
+| Siège | Méninges | Tissu cérébral |
+| Signes | Fièvre, céphalées, photophobie, **raideur de la nuque** (signe de Kernig) | **Troubles de la conscience**, **convulsions**, signes focaux |
+- LCR de la méningite virale : **lymphocytes**, **glucose normal**, protéines modérément élevées.
+- Cause : **PCR ou RT-PCR sur le LCR** (HSV, entérovirus) ; sérologie pour certains agents.
+# Entérovirus
+- **Picornaviridae** : nus, icosaédriques, ARNsb (+). Transmission souvent **féco-orale**.
+- Coxsackievirus et échovirus : **méningite aseptique**, **herpangine**, **syndrome pieds-mains-bouche**, **myocardite**, parfois encéphalite.
++ Entérovirus, microscopie électronique
+# Poliomyélite
+- Le poliovirus se multiplie dans l'oropharynx et l'intestin ; **rarement** il atteint les **motoneurones**.
+- La plupart des infections sont **asymptomatiques**. Forme paralytique : **paralysie flasque aiguë**.
+- Virus recherché dans les **selles**. Vaccins : **IPV** (inactivé) et **OPV** (oral, vivant).
++ Diffusion du poliovirus vers le SNC
+# Virus du Nil occidental
+- Un **arbovirus** (transmis par des arthropodes). Cycle : **oiseaux et moustiques**.
+- Souvent silencieux ; fièvre, céphalées, parfois méningite, encéphalite ou paralysie flasque.
+- Diagnostic : **IgM** dans le sérum ou le LCR. Prévention : lutte contre les vecteurs, répulsifs, vêtements.
+# Rage
+- **Lyssavirus**, famille des **Rhabdoviridae** : enveloppé, **en forme de balle**, ARNsb (−).
+- La **salive** infectée entre par une plaie ou une muqueuse ; le virus **remonte le long des nerfs** jusqu'au SNC.
+- Encéphalite, **hydrophobie**, aérophobie, ou forme paralytique. **Presque toujours mortelle** une fois les symptômes apparus.
+- Après exposition : **laver tout de suite la plaie**, avis médical urgent, **vaccin**, et **immunoglobulines** si indiquées.
++ Le virus de la rage, en forme de balle
+? Quelle est la différence entre neurotropisme et neurovirulence ? = Le neurotropisme est la capacité d'infecter les cellules nerveuses ; la neurovirulence, celle d'y causer lésions et maladie.
+? Que montre le LCR dans la méningite virale ? = En général des lymphocytes, un glucose normal et des protéines modérément élevées.
+? Quels signes orientent vers une encéphalite plutôt qu'une méningite ? = Troubles de la conscience, convulsions et signes neurologiques focaux.
+? Quelles maladies causent les coxsackievirus et échovirus ? = Méningite aseptique, herpangine, syndrome pieds-mains-bouche, myocardite, parfois encéphalite.
+? Quel type de paralysie cause le poliovirus ? = Une paralysie flasque aiguë, par atteinte des motoneurones.
+? Dans quel prélèvement recherche-t-on le poliovirus ? = Les selles.
+? Qu'est-ce qu'un arbovirus ? = Un virus transmis par des arthropodes comme les moustiques et les tiques.
+? Quel est le cycle naturel du virus du Nil occidental ? = Entre oiseaux et moustiques.
+? Comment le virus de la rage atteint-il le cerveau ? = Par transport rétrograde le long des nerfs périphériques.
+? Que faire après une exposition possible à la rage ? = Lavage immédiat de la plaie, avis médical urgent, vaccination, et immunoglobulines antirabiques si indiquées.
+! Un glucose normal avec des lymphocytes dans le LCR évoque : = Une méningite virale | Une méningite bactérienne | Un LCR normal | Une hémorragie cérébrale = La méningite bactérienne abaisse en général le glucose et amène des neutrophiles.
+! L'hydrophobie est typique de : = La rage | La poliomyélite | La fièvre du Nil occidental | L'herpangine = Elle vient de l'encéphalite, avec des spasmes à la déglutition.
+! Quel virus a une forme de balle ? = Virus de la rage | Poliovirus | Virus du Nil occidental | Échovirus = Il appartient aux Rhabdoviridae.
+! Le syndrome pieds-mains-bouche est dû à : = Des entérovirus | Des herpèsvirus | Des arbovirus | Des rhabdovirus = Les coxsackievirus sont les agents habituels.
+! La plupart des infections à poliovirus sont : = Asymptomatiques | Paralytiques | Mortelles | Chroniques = La paralysie est rare.
+
+@ virhepae | Hépatites virales : vue d'ensemble, hépatites A et E
+> Comparer les cinq virus des hépatites, puis décrire l'hépatite A et l'hépatite E.
+= Cours sur les hépatites virales, diapositives 1 à 12 et 45 à 48
+# Signes et vocabulaire
+- **Ictère** (jaunisse), **urines foncées**, grande fatigue, nausées, vomissements, douleur de l'**hypocondre droit**, ecchymoses.
+- Hépatite **aiguë** : symptômes de **moins de 6 mois**. **Chronique** : inflammation d'**au moins 6 mois**.
+- **Cirrhose** : tissu hépatique remplacé par de la **fibrose**, avec perte de fonction.
+- **Insuffisance hépatique aiguë** : perte de **80–90 %** de la fonction des cellules du foie, avec troubles de la conscience dans les **8 semaines** suivant le début.
+- Hépatite **fulminante** : nécrose sévère **sans maladie du foie antérieure**.
+- HSV, CMV, EBV et virus de la fièvre jaune peuvent aussi enflammer le foie.
+# Les cinq virus
+|! | A | B | C | D | E |
+| Génome | ARNsb (+) | **ADN** | ARNsb (+) | ARNsb (−), circulaire | ARNsb (+) |
+| Enveloppe | Non | Oui | Oui | Oui (HBsAg) | Non |
+| Source | Selles | Sang, liquides corporels | Sang, liquides corporels | Sang, liquides corporels | Selles |
+| Voie | **Féco-orale** | À travers la peau ou les muqueuses | À travers la peau ou les muqueuses | À travers la peau ou les muqueuses | **Féco-orale** |
+| Chronique | **Non** | Oui | **Oui, souvent** | Oui | En général non |
+| Prévention | Vaccin, immunoglobulines | Vaccin, HBIG, dépistage des donneurs | Dépistage des donneurs | Prévenir le HBV | Eau potable sûre |
+* A et E : par la bouche, presque toujours aiguës. B, C et D : par le sang, peuvent devenir chroniques.
+# Hépatite A : le virus
+- Picornavirus d'environ **27 nm** : **nu**, icosaédrique, ARNsb, **un seul sérotype** ; se réplique dans le **cytoplasme**.
+- Hôtes naturels : l'homme et le chimpanzé.
+- Voies : **féco-orale** (eau, aliments, lait) ; rarement le sang ; rapports sexuels, surtout entre hommes.
++ Virus de l'hépatite A, microscopie électronique
+# Hépatite A : la maladie
+- **Ingestion → oropharynx et intestin → foie → bile → selles**, avec une brève virémie. La **réponse immunitaire cellulaire** provoque la maladie clinique et contrôle le virus.
+- Incubation **15–50 jours** (en général 25–30).
+- Fièvre, frissons, céphalées, fatigue, puis perte d'appétit, nausées, urines foncées et ictère.
+- Guérison en plusieurs semaines. **Jamais chronique**.
+# Hépatite A : diagnostic et prévention
+- **IgM anti-HAV** = infection aiguë. **IgG anti-HAV** = infection passée ou vaccination, immunité.
+- Hygiène et assainissement ; **vaccin** (inactivé ou vivant atténué) ; **immunoglobulines** avant l'exposition ou tôt dans l'incubation.
+- Pas de traitement spécifique : repos et régime.
++ Hépatite A : anticorps et ALAT au cours du temps
+# Hépatite E
+- **Nu**, **29–32 nm**, ARNsb, avec spicules et dépressions ; très fragile.
+- **Féco-orale**, surtout par l'**eau contaminée** ; la transmission entre personnes est rare. Incubation **2–9 semaines**.
+- En général aiguë et spontanément résolutive ; mortelle dans environ **2 %** des cas.
+- **Femmes enceintes** : plus souvent grave, avec **insuffisance hépatique fulminante**.
+- **Immunodéprimés** : peut devenir **chronique**.
+- Diagnostic : ELISA pour les **IgM et IgG**. Prévention : eau sûre, pas de coquillages crus, pas de fruits ou légumes crus non pelés en voyage.
+% Incubation, hépatite A | 15–50 jours (en général 25–30)
+% Incubation, hépatite E | 2–9 semaines
+% Limite entre hépatite aiguë et chronique | 6 mois
+$ Famille du virus de l'hépatite E | une diapositive le place dans la famille des Caliciviridae | Il en a été retiré depuis longtemps : il a maintenant sa propre famille, les Hepeviridae. Vérifiez la réponse attendue à l'examen.
+$ Virus de l'hépatite A comme entérovirus | un entérovirus typique (entérovirus 72) | C'est l'ancien nom. C'est toujours un picornavirus, mais dans son propre genre, Hepatovirus.
+$ Hépatite E chronique | le tableau de synthèse dit non, une diapositive suivante dit que l'immunodéprimé peut la développer | Les deux s'enseignent : l'hépatite E est normalement aiguë, et l'infection chronique (surtout génotype 3) se voit chez l'immunodéprimé.
+? Quels virus des hépatites se transmettent par voie féco-orale ? = A et E.
+? Quel virus d'hépatite a un génome d'ADN ? = Le virus de l'hépatite B.
+? À partir de combien de mois parle-t-on d'hépatite chronique ? = 6 mois.
+? Qu'est-ce qu'une hépatite fulminante ? = Une perte sévère de la fonction du foie avec nécrose des cellules, sans maladie du foie antérieure.
+? Décrivez le virus de l'hépatite A. = Un picornavirus nu, icosaédrique, d'environ 27 nm, à ARNsb, avec un seul sérotype.
+? Quelle est l'incubation de l'hépatite A ? = 15 à 50 jours, en général 25 à 30.
+? Quel marqueur prouve une hépatite A aiguë ? = Les IgM anti-HAV.
+? Que signifient des IgG anti-HAV sans IgM ? = Une infection passée ou une vaccination, avec immunité.
+? Quels patients risquent le plus avec l'hépatite E ? = Les femmes enceintes (insuffisance hépatique fulminante) et les immunodéprimés (infection chronique).
+? Comment prévenir l'hépatite E en voyage ? = Eau potable sûre, pas de coquillages crus, pas de fruits ni de légumes crus que l'on n'a pas pelés soi-même.
+! Quelle hépatite ne devient jamais chronique ? = Hépatite A | Hépatite B | Hépatite C | Hépatite D = C'est une maladie spontanément résolutive.
+! Une voyageuse enceinte fait une hépatite fulminante après avoir bu une eau douteuse. Quel virus ? = HEV | HCV | HDV | HBV = L'hépatite E se transmet par l'eau et est grave pendant la grossesse.
+! Des IgM anti-HAV positives signifient : = Une hépatite A aiguë | Une vaccination ancienne | Une hépatite A chronique | Une immunité de l'enfance = Les IgM marquent l'infection aiguë.
+! Quels sont les deux virus d'hépatite nus ? = A et E | B et C | B et D | C et D = Les virus nus résistent mieux dans le tube digestif.
+! Le virus de l'hépatite A est surtout éliminé dans : = Les selles | L'urine | La sueur | Le lait maternel = Il rejoint l'intestin par la bile.
+
+@ virhepbd | Hépatites B et D
+> Décrire le HBV et ses antigènes, lire une sérologie de l'hépatite B, et expliquer pourquoi l'hépatite D a besoin de l'hépatite B.
+= Cours sur les hépatites virales, diapositives 13 à 35
+# Le virus
+- Famille des **Hepadnaviridae** : **enveloppé**, 42 nm, nucléocapside icosaédrique, **ADN circulaire partiellement double brin**, polymérase à activité **transcriptase inverse**.
+- **Particule de Dane** (42 nm) = le virus complet et infectieux. Les **sphères** (22 nm) et **tubes** (22 × 100 nm) d'HBsAg **ne sont pas infectieux**.
++ Particule de Dane (a) et particules d'HBsAg non infectieuses (b)
+# Les antigènes
+- **HBsAg** (Ag HBs) : protéine de surface. **HBcAg** : protéine du core, **jamais libre dans le sérum**. **HBeAg** : protéine sécrétée, signe de **réplication active**.
+# Transmission et évolution
+- **Sang** (usage de drogues injectables, soignants), voie **sexuelle**, **mère à enfant** (surtout si la mère est **HBeAg positive**).
+- Les lésions du foie viennent des **lymphocytes T cytotoxiques** qui attaquent les hépatocytes infectés.
+- Infection chronique : HBsAg ou ADN du HBV pendant **plus de 6 mois**. Risque de **cirrhose** et de **carcinome hépatocellulaire**.
+- Plus le patient est **jeune**, plus le risque d'infection chronique est **élevé**.
++ Évolution de l'hépatite B aiguë
+# Les marqueurs
+|! Marqueur | Sens |
+| **ADN du HBV**, **HBsAg** | Infection |
+| **HBeAg** | Réplication active, **très contagieux** |
+| **Anti-HBe** | Faible contagiosité |
+| **Anti-HBc** | Contact avec le **virus** (jamais dû au vaccin) |
+| **IgM anti-HBc** | Infection **récente** |
+| **Anti-HBs** | **Immunité** |
+- L'**HBsAg** est le premier marqueur. Les **IgM anti-HBc** suivent de près. L'HBsAg disparaît et les **anti-HBs** apparaissent : guérison.
+- Un HBeAg encore présent après **3 mois** rend l'infection chronique plus probable.
++ Hépatite B aiguë avec guérison
++ Passage à l'hépatite B chronique
+# Lire les résultats
+|! HBsAg | Anti-HBc totaux | IgM anti-HBc | Anti-HBs | Interprétation |
+| − | − | | − | **Non protégé** : proposer le vaccin |
+| − | − | | + | Immunisé par **vaccination** |
+| − | + | | + | Immunisé après **infection** |
+| + | + | + | − | Infection **aiguë** |
+| + | + | − | − | Infection **chronique** |
+| − | + | | − | Incertain : le plus souvent infection guérie |
+# Diagnostic, traitement, prévention
+- Sérologie, bilan hépatique (**ALAT, ASAT**, PAL, bilirubine), **ADN du HBV par PCR**, biopsie pour le grade (inflammation) et le stade (fibrose).
+- Médicaments du cours : **interféron** (réponse 30–40 %), **lamivudine** (résistance rapide), **adéfovir** (moins de résistance, plus toxique), **entécavir** (puissant).
+- **Vaccin recombinant à HBsAg**, 3 doses. **HBIG** (immunoglobulines) après exposition et chez le **nouveau-né de mère infectée**. Dépistage des donneurs.
+# Hépatite D (delta)
+- Virus **défectif** (satellite) : petit **ARN circulaire**, 35–40 nm. Il emprunte l'enveloppe d'**HBsAg** : il n'existe donc **qu'avec le HBV**.
+- Incubation 2–12 semaines. Mêmes voies que le HBV.
+|! | Co-infection | Surinfection |
+| Quand | HBV et HDV **ensemble** | HDV chez une personne **déjà porteuse du HBV** |
+| Évolution | Hépatite aiguë sévère | Souvent **chronique**, maladie du foie grave |
+| Risque de chronicité | **Faible** | **Élevé** |
+- Diagnostic : anticorps anti-delta par ELISA (IgM d'abord, puis IgG). Prévention : prévenir l'hépatite B.
++ Virus de l'hépatite D
++ Co-infection HBV–HDV
++ Surinfection par le HDV
+% Particule de Dane | 42 nm
+% Infection chronique après HBV à la naissance | 90 %
+% Infection chronique après HBV dans l'enfance | 20 %
+% Infection chronique après HBV chez l'adulte | Moins de 5 %
+$ Traitement de première intention de l'hépatite B chronique | interféron, lamivudine, adéfovir, entécavir | Aujourd'hui on préfère l'entécavir et le ténofovir, car la résistance est rare ; lamivudine et adéfovir ne sont plus des premiers choix.
+$ Ce que fait un traitement réussi | HBsAg et ADN du HBV disparaissent, avec « séroconversion vers HBeAg » | La séroconversion va de l'HBeAg vers les anti-HBe. La perte de l'HBsAg est le résultat idéal, mais elle est rare.
+$ Nombre de personnes avec une hépatite B chronique | plus de 350 millions | Le rapport 2026 de l'OMS donne environ 240 millions pour 2024.
+$ Transmission sexuelle de l'hépatite D | elle ne semble pas se transmettre sexuellement | Les manuels l'admettent, mais moins efficace que pour le HBV.
+$ Schéma du vaccin de l'hépatite B et HBIG | doses à 0, 2 et 6 mois ; HBIG surtout efficaces dans les 48 heures | Un schéma courant est 0, 1 et 6 mois. Les HBIG se donnent dès que possible, de préférence dans les 24 heures.
+? Qu'est-ce que la particule de Dane ? = Le virus de l'hépatite B complet et infectieux, 42 nm.
+? Quel marqueur de l'hépatite B apparaît en premier dans le sang ? = L'HBsAg.
+? Que montre l'HBeAg ? = Une réplication active et une forte contagiosité.
+? Quel marqueur montre l'immunité contre l'hépatite B ? = Les anti-HBs.
+? Comment distinguer l'immunité par vaccin de l'immunité par infection ? = Après vaccination, seuls les anti-HBs sont positifs ; après infection, les anti-HBc le sont aussi.
+? Comment distinguer hépatite B aiguë et chronique par la sérologie ? = Les deux ont HBsAg et anti-HBc ; les IgM anti-HBc sont positives dans la forme aiguë.
+? Pourquoi ne cherche-t-on pas l'HBcAg dans le sérum ? = Il n'y circule pas à l'état libre ; on mesure les anticorps dirigés contre lui.
+? Qu'est-ce qui cause les lésions du foie dans l'hépatite B ? = La réponse des lymphocytes T cytotoxiques contre les hépatocytes infectés.
+? À quel âge l'infection à HBV risque-t-elle le plus de devenir chronique ? = À la naissance : environ 90 %, contre moins de 5 % chez l'adulte.
+? Pourquoi l'hépatite D n'existe-t-elle qu'avec l'hépatite B ? = C'est un virus défectif qui a besoin de l'HBsAg pour son enveloppe.
+? Quelle est la différence entre co-infection et surinfection par le HDV ? = Co-infection : HBV et HDV en même temps, en général non chronique. Surinfection : HDV chez un porteur du HBV, en général chronique et grave.
+? Que donne-t-on au nouveau-né d'une mère atteinte d'hépatite B ? = Des immunoglobulines anti-hépatite B (HBIG) avec le vaccin.
+! HBsAg −, anti-HBc −, anti-HBs +. Cette personne est : = Vaccinée | Guérie après infection | Porteuse chronique | Non protégée = Les anti-HBc seraient positifs après une infection.
+! HBsAg +, IgM anti-HBc +, anti-HBs −. C'est : = Une hépatite B aiguë | Une hépatite B chronique | Une immunité par vaccin | Une infection passée = Les IgM anti-HBc marquent une infection récente.
+! HBsAg +, anti-HBc totaux +, IgM anti-HBc −. C'est : = Une hépatite B chronique | Une hépatite B aiguë | Une immunité par infection | Une personne non protégée = L'absence d'IgM écarte une infection récente.
+! Quel patient est le plus contagieux ? = HBeAg positif | Anti-HBe positif | Anti-HBs positif | Anti-HBc isolé positif = L'HBeAg reflète une réplication active.
+! Un porteur stable du HBV fait soudain une hépatite sévère. Pensez à : = Une surinfection par le HDV | Une co-infection par le HAV seulement | Une réaction au vaccin | Une réactivation du HEV = Elle mène souvent à une infection chronique par le HDV.
+! Quelle particule du HBV est infectieuse ? = La particule de Dane | La sphère de 22 nm | La forme tubulaire | L'HBeAg libre = Sphères et tubes ne contiennent que de l'HBsAg.
+
+@ virhepc | Hépatite C
+> Décrire le HCV, sa transmission et son histoire naturelle, et expliquer à quoi sert chaque test et chaque traitement.
+= Cours sur les hépatites virales, diapositives 36 à 44
+# Le virus
+- Famille des **Flaviviridae**, genre **Hepacivirus** : **enveloppé**, **ARNsb (+)**, environ 60 nm. Découvert en **1989**.
+- Très variable : **6 génotypes majeurs**, plus de 90 sous-types, et des **quasi-espèces** chez un même patient.
+- Le **génotype 1** (1a, 1b) domine en Europe, aux États-Unis et au Japon ; le **génotype 4** en Égypte et en Afrique du Nord ; les génotypes **1a et 3** chez les usagers de drogues injectables.
++ Structure du virus de l'hépatite C
+# Transmission
+- **Sang** : **usage de drogues injectables**, transfusion ou greffe pendant la fenêtre sérologique, hémodialyse, blessures accidentelles.
+- **Mère à enfant** : seulement si la mère est **positive pour l'ARN du HCV**, environ **6 %**, plus avec le VIH (**17 %**). Sans lien avec le mode d'accouchement ni l'allaitement.
+- **Sexuelle** : peu efficace ; plus fréquente chez les hommes ayant des rapports avec des hommes, surtout avec le VIH.
+# Histoire naturelle
+- Incubation 6–7 semaines. La phase aiguë est **silencieuse dans environ 90 %** des cas ; l'ictère n'est pas fréquent.
+- Environ **80 %** n'éliminent pas le virus : infection **chronique** quand la réplication dure **plus de 6 mois**.
+- Environ **20 %** des patients chroniques développent une **cirrhose**, puis parfois **carcinome hépatocellulaire**, greffe ou décès.
+- Aggravent : alcool, drogues, **co-infection HBV ou VIH**, syndrome métabolique, stéatose.
+# Hors du foie
+- La plus fréquente est la **cryoglobulinémie mixte**. Aussi lymphome, troubles thyroïdiens, diabète.
+# Diagnostic
+|! Test | Usage |
+| **ELISA (anti-HCV)** | Dépistage, très sensible. **Ne distingue pas** infection aiguë, chronique ou guérie |
+| **RT-PCR qualitative** | **Réplication active** ; diagnostic précoce pendant la fenêtre sérologique |
+| **RT-PCR quantitative** | Charge virale : suit le **traitement** |
+- **RVS** (SVR, réponse virologique soutenue) = succès. **RVR** et **EVR** = réponses rapide et précoce, qui la prédisent.
+# Traitement
+- **Interféron + ribavirine**, 6–12 mois : RVS dans environ **50 %** des cas, avec beaucoup d'effets indésirables (dépression, fatigue, anémie, neutropénie, thyroïdite).
+- **Antiviraux à action directe (AAD, DAA)** : comprimés dirigés contre des protéines virales.
+- La RVS diminue le risque d'insuffisance hépatique, de carcinome et de décès.
+* Il n'existe pas de vaccin contre l'hépatite C.
+% Infections à HCV qui deviennent chroniques | Environ 80 % (50–80 % sur une autre diapositive)
+% Infections chroniques qui vont jusqu'à la cirrhose | Environ 20 %
+% Transmission de la mère à l'enfant | Environ 6 % (17 % avec le VIH)
+$ Traitement de l'hépatite C | interféron et ribavirine d'abord, puis antiviraux à action directe | Les antiviraux à action directe ont remplacé l'interféron : 8 à 12 semaines de comprimés guérissent plus de 95 % des patients (OMS).
+$ Nombre de personnes avec une hépatite C chronique | 150 à 200 millions | Les chiffres 2026 de l'OMS sont bien plus bas : 287 millions de personnes avec une hépatite B ou C en 2024, dont 240 millions pour l'hépatite B.
+? Famille et génome du virus de l'hépatite C ? = Flaviviridae (Hepacivirus) ; enveloppé, ARNsb (+).
+? Pourquoi le HCV est-il si variable ? = Il a 6 génotypes majeurs, de nombreux sous-types, et des quasi-espèces chez un même patient.
+? Quelle est la principale voie de transmission du HCV ? = Le sang, surtout l'usage de drogues injectables.
+? Quelle part des hépatites C aiguës est silencieuse ? = Environ 90 %.
+? Quelle part des infections à HCV devient chronique ? = Environ 80 %.
+? Quelle est la manifestation la plus fréquente du HCV hors du foie ? = La cryoglobulinémie mixte.
+? Que ne dit pas un test anti-HCV positif ? = Si l'infection est aiguë, chronique ou guérie ; il faut l'ARN du HCV.
+? Quel test montre une réplication active du HCV ? = La RT-PCR de l'ARN du HCV.
+? Qu'est-ce que la RVS (SVR) ? = La réponse virologique soutenue : le virus reste indétectable après le traitement, ce qui signifie le succès.
+? Existe-t-il un vaccin contre l'hépatite C ? = Non. La prévention repose sur le sang dépisté et le matériel propre.
+! Anti-HCV positif, ARN du HCV négatif. L'explication la plus probable est : = Une infection passée et éliminée | Une infection chronique active | Une vaccination | La période d'incubation = Les anticorps restent après la disparition du virus.
+! Quel virus d'hépatite devient le plus souvent chronique chez l'adulte ? = HCV | HBV | HAV | HEV = Environ 80 %, contre moins de 5 % pour le HBV chez l'adulte.
+! Quel génotype du HCV domine en Égypte ? = 4 | 1 | 3 | 6 = Le génotype 1 domine en Europe, aux États-Unis et au Japon.
+! Quel test suit l'effet du traitement du HCV ? = RT-PCR quantitative | ELISA anti-HCV | Échographie du foie | HBeAg = Elle mesure la charge virale.
+! Dépression et thyroïdite sont des effets indésirables de : = L'interféron | Les antiviraux à action directe | Le vaccin du HBV | Les HBIG = Une des raisons de l'abandon de l'interféron.
+
+@ virhiv | VIH : le virus et l'infection
+> Décrire le VIH et son cycle, ses voies de transmission, et les quatre stades de la primo-infection au SIDA.
+= Cours LP7 sur le VIH, diapositives 1 à 13
+# Origine et types
+- Le VIH (HIV) vient du **SIV**, le virus d'immunodéficience des singes, probablement par contact avec du sang infecté pendant la chasse.
+- **VIH-1** : du **chimpanzé** (SIVcpz). Très répandu, réplication rapide, sous-types A à J.
+- **VIH-2** : du **mangabey enfumé**, Afrique de l'Ouest. Moins fréquent ; environ 40 % d'homologie nucléotidique avec le VIH-1.
+- Le SIDA (AIDS) a été décrit pour la première fois aux États-Unis en **1981**.
+# Structure
+- **Retroviridae**, genre **Lentivirus**. Enveloppé, 120 nm, **deux copies d'ARN** et **transcriptase inverse**.
+|! Protéine | Rôle |
+| **gp120** | Se lie à CD4 et au corécepteur |
+| **gp41** | Fusion |
+| **p17** | Matrice |
+| **p24** | Capside ; mesurée dans le sang pour le diagnostic précoce |
+| **p7** | Nucléocapside |
+- gp120 et gp41 viennent du précurseur **gp160**.
++ Structure du VIH
+# Transmission
+- **Sexuelle**, **sanguine** (seringues partagées, accidents du travail, transfusion) et **mère à enfant** (accouchement, allaitement, grossesse).
+- Liquides : **sang, sperme, sécrétions vaginales, lait maternel**.
+- Depuis **1985**, le dépistage et le chauffage des produits ont rendu rares les cas par transfusion.
+- Mère à enfant sans traitement : **15–30 %**, surtout **pendant l'accouchement** ; le risque augmente avec la **charge virale** de la mère.
++ La transmission mère-enfant augmente avec la charge virale à l'accouchement
+# Cellules et cycle
+- Cibles : cellules portant **CD4** : **lymphocytes T auxiliaires**, **monocytes et macrophages**, cellules dendritiques.
+1. gp120 se lie à **CD4**, puis à **CCR5 ou CXCR4**.
+2. **Fusion** et entrée.
+3. **Transcription inverse** : ARN → ADN.
+4. **Intégration** dans l'ADN de la cellule (intégrase).
+5. Transcription et traduction.
+6. Assemblage et **bourgeonnement**.
+7. **Maturation** : la **protéase** coupe les protéines ; le virus devient infectieux.
++ Le cycle du VIH
+# Les quatre stades
+|! Stade | Ce qui se passe |
+| **1. Primo-infection** | Charge virale très élevée, **les CD4 baissent pour un temps**. Aucun symptôme ou tableau **mononucléosique** |
+| **2. Infection asymptomatique** | Les T CD8⁺ contiennent le virus ; il persiste dans **ganglions, SNC, tractus génital** |
+| **3. AIDS-related complex (ARC)** | Les CD4 s'épuisent, activation immunitaire, premières infections |
+| **4. SIDA** | **CD4 sous 200/mm³**, **infections opportunistes** graves ; décès en environ 2 ans sans traitement |
+* Le virus peut être transmis à tous les stades.
+- **Réservoir** : des **CD4 mémoire** à longue vie avec l'ADN proviral intégré. C'est pourquoi on ne guérit pas l'infection.
++ Taux de CD4 (bleu) et charge virale (rouge) au cours du temps
+% Seuil du SIDA | CD4 sous 200/mm³
+% Transmission mère-enfant sans traitement | 15–30 %
+% Apparition des anticorps | 4–6 semaines après l'infection
+$ D'où vient le VIH-1 | des chimpanzés d'Afrique de l'Ouest dans le texte, d'Afrique centrale dans la figure | Le VIH-1 vient de chimpanzés du centre-ouest de l'Afrique (Pan troglodytes troglodytes) ; le VIH-2, d'Afrique de l'Ouest.
+$ Les larmes comme liquide de transmission | les larmes sont citées après les autres liquides | Larmes, salive et sueur ne sont pas considérées comme transmettant le VIH.
+$ Forme et classification du VIH | sous-famille Lentivirus, symétrie icosaédrique | Lentivirus est un genre, et la capside mature du VIH est en général décrite comme conique.
+? À quelle famille et à quel genre appartient le VIH ? = Retroviridae, Lentivirus.
+? Que font gp120 et gp41 ? = gp120 se lie à CD4 et au corécepteur ; gp41 réalise la fusion.
+? Qu'est-ce que p24 ? = La protéine majeure de la capside du VIH, marqueur précoce dans le sang.
+? Quelles cellules le VIH infecte-t-il ? = Les cellules portant CD4 : lymphocytes T auxiliaires, monocytes et macrophages, cellules dendritiques.
+? Que fait la transcriptase inverse ? = Elle copie l'ARN viral en ADN.
+? Que fait l'intégrase ? = Elle insère l'ADN viral dans l'ADN de la cellule.
+? Que fait la protéase virale ? = Elle coupe les protéines virales pour que les nouveaux virions mûrissent et deviennent infectieux.
+? Quand a lieu l'essentiel de la transmission mère-enfant ? = Pendant l'accouchement ; le risque augmente avec la charge virale de la mère.
+? Nommez les quatre stades de l'infection à VIH. = Primo-infection, infection asymptomatique, AIDS-related complex, SIDA.
+? Sous quel taux de CD4 parle-t-on de SIDA ? = 200 cellules par mm³.
+? Pourquoi le VIH persiste-t-il malgré la réponse immunitaire ? = Des CD4 mémoire à longue vie portent le provirus intégré, et le virus change sans cesse.
+! Quelle protéine se lie à CD4 ? = gp120 | gp41 | p24 | p17 = gp41 assure ensuite la fusion.
+! Le VIH-2 vient : = Du mangabey enfumé | Du chimpanzé | Du gorille | Du macaque = Le VIH-1 vient du chimpanzé.
+! Pendant la primo-infection à VIH : = La charge virale est très élevée | La charge virale est nulle | Les CD4 sont toujours sous 200 | Le patient ne peut pas transmettre le virus = Les anticorps peuvent encore manquer.
+! Quel liquide peut transmettre le VIH ? = Le lait maternel | La sueur | Les larmes | L'urine = Les autres de la liste ne sont pas des voies reconnues.
+! Quelle étape rend l'infection définitive dans la cellule ? = L'intégration | L'attachement | Le bourgeonnement | La maturation = Le provirus reste dans l'ADN de la cellule.
+
+@ virhivtx | VIH : diagnostic, traitement et prévention
+> Choisir le bon test du VIH selon le moment, associer chaque classe de médicaments à son étape du cycle, et expliquer PrEP et PEP.
+= Cours LP7 sur le VIH, diapositives 11 et 14 à 17
+# Diagnostic
+|! Type | Tests |
+| **Indirect : dépistage** (haute **sensibilité**) | **ELISA**, tests rapides |
+| **Indirect : confirmation** (haute **spécificité**) | **Western blot**, RIPA, immunofluorescence |
+| **Direct** | **Antigène p24**, **ARN du VIH ou ADN proviral**, isolement du virus |
+- **Fenêtre sérologique** : les anticorps apparaissent **4–6 semaines** après l'infection, alors que la charge virale est déjà élevée. Pendant cette fenêtre, utiliser les tests **directs**.
+# Buts du traitement
+- Une vie plus longue et meilleure ; charge virale **sous le seuil de détection** aussi longtemps que possible ; fonction immunitaire préservée ou restaurée.
+# Six classes de médicaments
+|! Classe | Bloque | Exemple |
+| **Antagonistes de CCR5** | L'entrée (corécepteur) | **Maraviroc** |
+| **Inhibiteurs de fusion** | La fusion | **Enfuvirtide** (Fuzeon) |
+| **INTI** (NRTI) | La transcriptase inverse | **Ténofovir**, emtricitabine |
+| **INNTI** (NNRTI) | La transcriptase inverse | **Inactifs sur le VIH-2** |
+| **INSTI** | L'intégration | **Raltégravir** |
+| **Inhibiteurs de protéase** | La maturation | Noms en **-navir** : indinavir, nelfinavir |
++ Où agissent les classes de médicaments
+# Avant l'exposition : PrEP
+- Des personnes **sans VIH** à haut risque prennent un médicament pour éviter l'infection.
+- **Ténofovir + emtricitabine**, un comprimé par jour : risque diminué de **44 %** chez les hommes ayant des rapports avec des hommes, de **73 %** chez ceux qui le prenaient bien. Approuvé aux États-Unis en juillet **2012**.
+- **CAPRISA 004** : gel vaginal au ténofovir 1 % : risque diminué de **39 %**, **54 %** avec une bonne observance.
+# Après l'exposition : PEP
+- Dès que possible, **dans les 72 heures**.
+- **2–3 médicaments** chaque jour pendant **1 mois**.
+% Commencer la PEP dans les | 72 heures
+% Durée de la PEP | Environ 1 mois (28 jours)
+% Fenêtre des anticorps | 4–6 semaines
+$ Confirmer un dépistage positif du VIH | Western blot | L'algorithme du CDC ne contient plus le Western blot : d'abord un test antigène/anticorps, puis un test qui distingue les anticorps anti-VIH-1 et anti-VIH-2, puis l'ARN du VIH en cas de désaccord. Vérifiez la réponse attendue à l'examen.
+? Quels tests du VIH servent au dépistage, et quelle qualité compte le plus ? = ELISA et tests rapides ; une haute sensibilité.
+? Quel test le cours utilise-t-il pour la confirmation ? = Le Western blot (haute spécificité).
+? Qu'est-ce que la fenêtre sérologique du VIH ? = Le temps, environ 4 à 6 semaines, où le virus est présent mais les anticorps pas encore détectables.
+? Quels tests détectent le VIH pendant la fenêtre sérologique ? = Les tests directs : antigène p24 et ARN du VIH.
+? Nommez les six classes de médicaments du VIH. = INTI, INNTI, inhibiteurs de protéase, inhibiteurs de fusion, antagonistes de CCR5 et inhibiteurs d'intégrase.
+? Quelle classe de médicaments n'agit pas sur le VIH-2 ? = Les INNTI (NNRTI).
+? Comment reconnaît-on un inhibiteur de protéase à son nom ? = Il finit en -navir.
+? Que bloque le maraviroc ? = Le corécepteur CCR5, donc l'entrée du virus.
+? Qu'est-ce que la PrEP ? = Un médicament pris par des personnes sans VIH, à haut risque, pour éviter l'infection (ténofovir + emtricitabine).
+? Quelles sont les règles de la PEP ? = Commencer dès que possible, dans les 72 heures ; 2 à 3 médicaments par jour pendant un mois.
+! Une personne a pris un risque il y a 10 jours. Quel test est le plus utile ? = ARN du VIH | Western blot | ELISA d'anticorps seuls | Taux de CD4 = Les anticorps ne sont pas encore détectables.
+! Le raltégravir bloque : = L'intégrase | La protéase | La transcriptase inverse | CCR5 = Il appartient à la classe des INSTI.
+! Une infirmière se pique avec une aiguille utilisée chez un patient VIH. La PEP doit commencer dans les : = 72 heures | 7 jours | 2 semaines | 1 mois = Le plus tôt est le mieux.
+! L'enfuvirtide est : = Un inhibiteur de fusion | Un inhibiteur de protéase | Un INTI | Un inhibiteur d'intégrase = Il agit sur l'étape assurée par gp41.
+! Un test de dépistage doit avant tout être : = Sensible | Spécifique | Peu coûteux à répéter | Quantitatif = Il ne doit pas manquer de personnes infectées ; la spécificité compte pour la confirmation.
+
+@ virhpv | HPV : le virus et ses cancers
+> Décrire le HPV et ses gènes, distinguer types à bas et à haut risque, et expliquer comment E6 et E7 mènent au cancer du col.
+= Cours LP7 sur le HPV, diapositives 18 à 28
+# Le virus
+- Petit (**52–55 nm**), **nu**, **icosaédrique**, **ADNdb circulaire** d'environ 8 000 paires de bases.
+- Infecte la **peau et les muqueuses**. Plus de 100 types ; 30–40 se transmettent sexuellement.
+- Très fréquent : **risque sur la vie supérieur à 80 %**, souvent peu après le début de l'activité sexuelle.
+# Les gènes
+- **Précoces** (early) : E1, E2, E4, E5, **E6, E7**. **Tardifs** (late) : **L1, L2** (capside). **LCR** : longue région de contrôle.
+|! Oncoprotéine | Cible | Résultat |
+| **E6** | **p53** (dégradée) | Plus de frein après une lésion de l'ADN |
+| **E7** | **pRb** (inactivée) | E2F est libéré, la cellule entre en phase S |
+* E6 – p53, E7 – Rb : ensemble, elles suppriment le contrôle du cycle cellulaire.
++ Le génome du HPV 16
+# Bas risque et haut risque
+|! | Bas risque | Haut risque |
+| Types | **6, 11** | **16, 18**, 31, 33, 45, 52, 58 |
+| Maladies | **Verrues génitales** (condylome acuminé), **papillomes laryngés**, lésions de bas grade | Cancer du **col**, cancers anogénitaux et de l'**oropharynx**, précancers |
+- Environ 80 types infectent la peau et causent les verrues communes des mains et des pieds.
+# De l'infection au cancer
+- **Infection transitoire** : aucun symptôme. **Plus de 90 %** s'éliminent, la plupart en **1 à 2 ans**.
+- **Infection persistante** : l'ADN du HPV reste détectable. Favorisée par **l'âge, les types à haut risque, l'immunodéficience**.
+- **Infection → LSIL → HSIL → cancer invasif**. Le LSIL régresse souvent.
++ De l'infection à HPV au cancer du col, avec régression possible à chaque étape
+# Nécessaire mais pas suffisant
+- L'infection persistante par un type à haut risque est **nécessaire** au cancer du col, mais **la plupart des femmes infectées n'ont jamais de cancer**.
+- Cofacteurs établis : usage prolongé de **contraceptifs hormonaux**, **nombreux accouchements**, **tabac**, **VIH**.
+- Cofacteurs probables : Chlamydia trachomatis, HSV-2, immunodépression, certaines carences alimentaires.
+% Risque d'infection à HPV au cours de la vie | Plus de 80 %
+% Infections qui s'éliminent | Plus de 90 %
+% Taille du génome | Environ 8 000 paires de bases
+$ Famille du HPV | Papovaviridae | Cette famille a été divisée : le HPV est maintenant dans les Papillomaviridae. Le cours 1 traite aussi papillomavirus et polyomavirus comme deux familles séparées.
+? Décrivez la structure du HPV. = Petit virus nu, icosaédrique, à ADN double brin circulaire.
+? Que codent L1 et L2 ? = Les protéines de la capside.
+? Que font E6 et E7 ? = E6 dégrade p53 ; E7 inactive pRb. Le cycle cellulaire n'est plus contrôlé.
+? Quels types de HPV causent les verrues génitales ? = Surtout 6 et 11 (bas risque).
+? Quels sont les deux types de HPV à haut risque les plus connus ? = 16 et 18.
+? Que deviennent la plupart des infections à HPV ? = Elles s'éliminent sans traitement, en général en 1 à 2 ans.
+? Qu'est-ce qui favorise une infection persistante à HPV ? = L'âge, les types à haut risque et l'immunodéficience.
+? Pourquoi dit-on que le HPV est une cause nécessaire mais pas suffisante du cancer du col ? = Le cancer ne se développe pas sans infection persistante, mais la plupart des femmes infectées n'en ont jamais : il faut des cofacteurs.
+? Nommez les quatre cofacteurs établis du cancer du col. = Usage prolongé de contraceptifs hormonaux, nombreux accouchements, tabac et co-infection par le VIH.
+! E7 inactive : = pRb | p53 | p24 | E2F = E6 vise p53.
+! Les papillomes laryngés sont liés à : = HPV 6 et 11 | HPV 16 et 18 | HPV 31 et 33 | HPV 45 et 52 = Ce sont des types à bas risque.
+! Quel cancer, en plus du cancer du col, est lié au HPV à haut risque ? = Cancer de l'oropharynx | Carcinome hépatocellulaire | Carcinome nasopharyngé | Sarcome de Kaposi = Les trois autres sont liés aux HBV et HCV, à l'EBV et au HHV-8.
+! Le génome du HPV est : = ADNdb circulaire | ADNdb linéaire | ARNsb (+) | ARNsb circulaire = Il appartient au groupe I de Baltimore.
+! Quelle lésion précède juste le cancer invasif du col ? = HSIL | LSIL | ASC-US | Condylome = HSIL est le précancer de haut grade.
+
+@ virhpvdx | HPV : frottis, tests HPV et vaccins
+> Expliquer comment on prélève et lit un frottis du col, ce qui suit chaque résultat, et comment agissent les vaccins HPV.
+= Cours LP7 sur le HPV, diapositives 29 à 35
+# Faire le frottis
+1. Prélever des cellules de la **zone de transformation** du col : **spatule** en bois, **brosse** endocervicale ou **balai** cervical.
+2. Les étaler sur une lame de verre.
+3. **Fixer tout de suite**, avec des gouttes ou un spray.
+- Coloration : **Papanicolaou**.
+# Ce que montrent les cellules
+- **LSIL** : **halos périnucléaires** (koïlocytes), grands noyaux foncés au contour irrégulier.
+- **HSIL** : cellules anormales isolées, **rapport noyau/cytoplasme élevé**, chromatine et enveloppe nucléaire irrégulières.
++ Coloration de Papanicolaou : LSIL (A) et HSIL (B)
+# Que faire ensuite
+|! Frottis | Étape suivante |
+| **Normal** | Poursuivre le dépistage régulier |
+| **ASC-US** (cellules atypiques, sens incertain) | Refaire le frottis ou **chercher l'ADN du HPV** |
+| **LSIL** | **Colposcopie avec biopsie** |
+| **HSIL** | **Colposcopie avec biopsie, et traiter** |
+|! Biopsie | Sens | Conduite |
+| **CIN I** | Dysplasie légère | Régresse en général seule |
+| **CIN II** | Dysplasie modérée | Traiter |
+| **CIN III**, carcinome in situ | Dysplasie sévère | Traiter |
+| **Cancer invasif** | | Traiter |
+# Tests HPV
+- **Test ADN** : trouve les HPV à haut risque dans les cellules du col. **Génotypage** : dit **quel type** c'est.
+# Vaccins
+- Faits de la protéine **L1**, sans ADN viral : ils ne peuvent pas causer d'infection. Sûrs et très immunogènes.
+|! Vaccin | Types |
+| **Cervarix** | 16, 18 |
+| **Gardasil** | 6, 11, 16, 18 |
+| **Gardasil 9** | Neuf types ; pourrait prévenir environ **90 %** des cancers du col, de la vulve, du vagin et de l'anus |
+- À donner de préférence **avant le premier rapport sexuel**.
+* La vaccination ne remplace ni le dépistage ni la protection contre les autres infections sexuellement transmissibles.
+$ Nombre de doses du vaccin HPV | 3 doses en 6 mois, à 12–18 ans, protection d'environ 7 ans et demi | L'OMS accepte maintenant 1 ou 2 doses de 9 à 20 ans et 2 doses à partir de 21 ans ; au moins 2 et si possible 3 pour les immunodéprimés. Les calendriers nationaux diffèrent.
+? Où prélève-t-on les cellules du col pour un frottis ? = Dans la zone de transformation.
+? Que faut-il faire juste après l'étalement ? = Fixer tout de suite.
+? Quel changement cellulaire est typique du LSIL ? = Des halos périnucléaires (koïlocytes) avec de grands noyaux foncés et irréguliers.
+? Quel changement cellulaire est typique du HSIL ? = Des cellules isolées au rapport noyau/cytoplasme élevé, à chromatine et enveloppe nucléaire irrégulières.
+? Que fait-on après un résultat ASC-US ? = Refaire le frottis ou chercher l'ADN du HPV.
+? Que fait-on après un résultat LSIL ou HSIL ? = Une colposcopie avec biopsie ; le HSIL est aussi traité.
+? Quel grade de CIN régresse en général seul ? = CIN I.
+? Quelle protéine virale utilise-t-on dans les vaccins HPV ? = L1, la protéine majeure de la capside.
+? Quels types de HPV couvre le vaccin quadrivalent ? = 6, 11, 16 et 18.
+? Pourquoi dépister encore les femmes vaccinées ? = Le vaccin ne couvre pas tous les types à haut risque et ne guérit pas une infection déjà présente.
+! La biopsie montre un CIN III. Que faire ? = Traiter | Refaire un frottis dans 3 ans | Seulement vacciner | Rien = CIN II, CIN III et carcinome in situ se traitent.
+! Les vaccins HPV ne peuvent pas causer d'infection car ils contiennent : = Seulement la protéine L1 | Un virus affaibli | Un virus tué avec son ADN | Des anticorps = Il n'y a pas de génome viral.
+! Les koïlocytes sont typiques de : = LSIL | HSIL | Un frottis normal | Un cancer invasif = Le halo est l'effet cytopathique du virus.
+! Quel vaccin protège aussi des verrues génitales ? = Gardasil | Cervarix | Le vaccin de l'hépatite B | Aucun = Il contient les types 6 et 11.
+! Quel test nomme le type exact de HPV ? = Le génotypage | Le frottis | La colposcopie | La biopsie = Le test ADN seul peut dire seulement qu'un type à haut risque est présent.
+
+@ mycgen | Champignons : levures, moisissures et champignons dimorphiques
+> Distinguer levures, moisissures et champignons dimorphiques, nommer les spores, et expliquer comment on cultive et identifie les champignons.
+= Levures et moisissures d'importance médicale, diapositives 1 à 7 et 18 à 23
+# Trois groupes
+- **Levures** (yeasts) : unicellulaires, se multiplient en général par **bourgeonnement** (certaines par fission). Certaines forment aussi des pseudohyphes ou de vraies hyphes.
+- **Moisissures** (molds) : **hyphes** ramifiées qui poussent par leur extrémité. L'ensemble des hyphes est le **mycélium**.
+- **Champignons dimorphiques** : changent de forme selon les conditions, surtout la **température**.
+- Les hyphes sont **septées** ou **pauciseptées** (cénocytiques, peu ou pas de cloisons).
++ Hyphes septées et pauciseptées
+# Cellule et nutrition
+- **Hétérotrophes** : des enzymes digèrent la nourriture hors de la cellule, qui l'absorbe ensuite.
+- Paroi de **chitine et glucanes**, membrane à **ergostérol**, ribosomes **80S**.
+- **Carbone** : sucres, alcools et autres composés organiques. **Azote** : ammonium, nitrate, nitrite ou composés organiques ; les champignons ne fixent en général pas l'azote de l'air.
+- L'assimilation et la fermentation des sucres servaient à identifier les levures ; **MALDI-TOF MS** et les méthodes moléculaires sont maintenant plus rapides et plus fiables.
+# Maladies
+- Mycoses **superficielles et cutanées** : peau, cheveux, ongles.
+- **Sous-cutanées** : après inoculation dans le tissu.
+- **Systémiques et opportunistes** : poumons, sang, autres organes.
+- Aussi **allergie** et **mycotoxicose**.
+# Spores asexuées
+|! Spore | Comment elle se forme |
+| **Sporangiospores** | **Dans** un sporange |
+| **Conidies** | **À l'extérieur**, sur un conidiophore |
+| **Arthroconidies** | Une hyphe se fragmente |
+| **Blastoconidies** | Bourgeonnement |
+| **Chlamydoconidies** | Cellules à paroi épaisse, p. ex. Candida albicans |
++ Cycle de croissance d'une moisissure
++ Spores asexuées
+# Dimorphisme thermique
+Moisissure à environ **25 °C** dans l'environnement, levure à environ **37 °C** dans le tissu.
+|! Champignon | Dans le tissu |
+| **Blastomyces dermatitidis** | Levure |
+| **Histoplasma capsulatum** | Levure |
+| **Paracoccidioides brasiliensis** | Levure à **bourgeons multiples** |
+| **Talaromyces marneffei** | Cellules de type levure se divisant par **fission** |
+| **Coccidioides immitis, C. posadasii** | **Sphérules à endospores** (l'exception) |
+# Culture
+- **Gélose Sabouraud dextrose (SDA)** : peptone et glucose, pH acide d'environ **5,6**.
+- Moisissures : **25–30 °C**, certaines demandent des **semaines**. Levures : **30–37 °C**, souvent quelques **jours**.
+- Le **cycloheximide** dans le milieu peut empêcher certains champignons importants de pousser.
+- Colonies : poudreuses, veloutées, granuleuses, laineuses ou cotonneuses. Noter la couleur de la surface **et du revers**.
+* L'aspect d'une colonie ne prouve jamais l'espèce. Manipuler les moisissures sporulées sous confinement.
++ Différentes colonies de moisissures
+% pH de la gélose Sabouraud | Environ 5,6
+? Quelle est la différence entre une levure et une moisissure ? = Une levure est une cellule unique qui bourgeonne en général ; une moisissure est faite d'hyphes ramifiées.
+? Qu'est-ce qu'un champignon dimorphique ? = Un champignon qui change de forme selon les conditions, en général moisissure à 25 °C et levure à 37 °C.
+? Que signifient septée et pauciseptée ? = Des hyphes à cloisons régulières, et des hyphes avec peu ou pas de cloisons (cénocytiques).
+? En quoi les sporangiospores diffèrent-elles des conidies ? = Les sporangiospores se forment dans un sporange ; les conidies se forment à l'extérieur.
+? Comment se forment les arthroconidies ? = Par fragmentation d'une hyphe.
+? Quelle forme prend Coccidioides dans le tissu ? = Des sphérules contenant des endospores.
+? Quel champignon dimorphique montre des bourgeons multiples ? = Paracoccidioides brasiliensis.
+? Quel champignon dimorphique se divise par fission dans le tissu ? = Talaromyces marneffei.
+? Que contient la gélose Sabouraud ? = Peptone et glucose, à un pH acide proche de 5,6.
+? Comment se nourrissent les champignons ? = Ils sont hétérotrophes : ils digèrent la nourriture hors de la cellule avec des enzymes, puis l'absorbent.
+! Quel champignon n'est pas une levure dans le tissu de l'hôte ? = Coccidioides immitis | Histoplasma capsulatum | Blastomyces dermatitidis | Paracoccidioides brasiliensis = Il forme des sphérules à endospores.
+! Les ribosomes des champignons sont : = 80S | 70S | 50S | 30S = Les champignons sont des eucaryotes.
+! Les spores à paroi épaisse de Candida albicans sont : = Des chlamydoconidies | Des sporangiospores | Des arthroconidies | Des endospores = Elles se forment dans des conditions de culture particulières.
+! Une culture de moisissure ne montre rien après 4 jours. Que faire ? = Poursuivre l'incubation | Rendre un résultat négatif | La mettre à 45 °C | Faire seulement un Gram = Certaines moisissures demandent des semaines.
+! L'ensemble des hyphes s'appelle : = Mycélium | Sporange | Capsule | Sphérule = Les hyphes poussent par leur extrémité.
+
+@ mycwall | Paroi, membrane et cibles des antifongiques
+> Décrire les couches de la cellule fongique et relier chacune à un médicament ou à un test.
+= Levures et moisissures d'importance médicale, diapositives 8 à 14
+# La paroi
+|! Composant | Ce que c'est | Pourquoi c'est important |
+| **Chitine** | Polymère de **N-acétylglucosamine**, β-(1→4) | Solidité ; importante aux septums et aux bourgeons |
+| **β-(1→3)-glucane** | Soutien | Cible des **échinocandines** ; marqueur sanguin |
+| **β-(1→6)-glucane** | Soutien | |
+| **Mannanes, mannoprotéines** | Couche externe, surtout chez **Candida** | Adhésion, antigènes, tests |
+| **Mélanine** (certains champignons) | Pigment | Protège du stress et des défenses de l'hôte |
+- La paroi garde la forme et résiste à la pression osmotique. Les **chitine synthases** travaillent à la membrane plasmique avec l'UDP-N-acétylglucosamine.
+- Candida : armature interne de **chitine et glucane**, **mannoprotéines** à l'extérieur. Les proportions varient ; aucun pourcentage n'est fixe.
+- Certains champignons dimorphiques changent leur paroi, y compris les **α-glucanes**, en passant de moisissure à levure.
+# La capsule de Cryptococcus
+- Surtout du **glucuronoxylomannane (GXM)**, aussi GXMGal et mannoprotéines.
+- Réduit la **phagocytose**. Le test **CrAg** la détecte dans le sérum, le plasma ou le LCR. Anciens sérotypes : A, B, C, D.
+# La membrane
+- Bicouche de phospholipides avec de l'**ergostérol** ; les cellules humaines ont du **cholestérol**. Cette différence permet des médicaments sélectifs.
+# Cibles des antifongiques
+|! Classe | Cible |
+| **Azolés** | **Lanostérol 14α-déméthylase** : synthèse de l'ergostérol |
+| **Polyènes** (amphotéricine B) | Se lient à l'**ergostérol** et abîment la membrane |
+| **Échinocandines** | **β-(1→3)-glucane synthase** : la paroi |
+# Marqueurs pour le diagnostic
+- **Mannane et anti-mannane** : candidose invasive. **Galactomannane** : aspergillose invasive. Toujours les lire avec le tableau clinique.
+# Lysine : une voie des champignons
+- La plupart des vrais champignons fabriquent la lysine par la voie de l'**α-aminoadipate (AAA)** ; beaucoup de bactéries et de plantes par la voie du **diaminopimélate (DAP)**.
+- L'homme ne peut pas fabriquer de lysine : cette voie est une cible possible de médicaments.
+? De quoi est faite la chitine ? = De N-acétyl-D-glucosamine liée par des liaisons β-(1→4).
+? Quel polymère de la paroi les échinocandines visent-elles ? = Le β-(1→3)-glucane, en bloquant sa synthase.
+? Comment agissent les azolés ? = Ils bloquent la lanostérol 14α-déméthylase : l'ergostérol n'est plus fabriqué.
+? Comment agit l'amphotéricine B ? = Elle se lie à l'ergostérol et désorganise la membrane.
+? Quel est le principal stérol des champignons, et celui des cellules humaines ? = Champignons : ergostérol. Homme : cholestérol.
+? Quel est le principal composant de la capsule de Cryptococcus ? = Le glucuronoxylomannane (GXM).
+? En quoi la couche externe de la paroi de Candida est-elle riche ? = En mannoprotéines.
+? Quel marqueur évoque une aspergillose invasive ? = Le galactomannane.
+? Par quelle voie la plupart des vrais champignons fabriquent-ils la lysine ? = La voie de l'α-aminoadipate (AAA).
+! Quel médicament agit sur la paroi ? = Une échinocandine | L'amphotéricine B | Un azolé | Un polyène = Les autres agissent sur l'ergostérol de la membrane.
+! Les azolés bloquent la synthèse de : = L'ergostérol | La chitine | Le β-glucane | Le mannane = Leur cible est la lanostérol 14α-déméthylase.
+! Le test CrAg détecte : = Le polysaccharide de la capsule | La chitine | L'ergostérol | La mélanine = C'est l'antigène de Cryptococcus.
+! Pourquoi les polyènes nuisent-ils plus aux champignons qu'aux cellules humaines ? = Ils se lient à l'ergostérol, et peu au cholestérol | Ils ne peuvent pas entrer dans les cellules humaines | Les cellules humaines ont une paroi | Ils ont besoin de chitine = La sélectivité vient du stérol.
+! La chitine est surtout importante : = Aux septums et aux sites de bourgeonnement | Dans le noyau | Dans la capsule | Dans les ribosomes = Elle est fabriquée à la membrane plasmique.
+
+@ mycasp | Aspergillus et aspergilloses
+> Décrire Aspergillus, distinguer maladie allergique, chronique et invasive, et choisir les tests pour chacune.
+= Levures et moisissures d'importance médicale, diapositives 24 à 30
+# Le champignon
+- Moisissure présente partout : sol, air, matière organique. Hyphes ramifiées **septées**, **conidies** dans l'air.
+- **Tête conidienne** : conidiophore → **vésicule** → **phialides** → chaînes de conidies. **Unisériée** : phialides directement sur la vésicule. **Bisériée** : sur des **métules**.
+- Principales espèces : **A. fumigatus**, A. flavus, A. terreus, complexe A. niger.
++ Têtes conidiennes : unisériée (a) et bisériée (b)
++ Aspergillus : colonies et têtes conidiennes
+# Aflatoxines
+- Produites par certaines souches d'**A. flavus** et d'**A. parasiticus** dans des aliments contaminés.
+- Une longue exposition augmente le risque de **carcinome hépatocellulaire**, surtout avec une **hépatite B** chronique.
+- **Mycotoxicose** = effet d'une toxine. **Aspergillose** = maladie due au champignon.
+# Formes de la maladie
+|! Forme | Qui | Quoi |
+| **Colonisation** | Tout le monde | Champignon dans les voies aériennes, **sans maladie** |
+| **Allergique** (ABPA, rhinosinusite) | **Asthme, mucoviscidose** | Réaction allergique |
+| **Pulmonaire chronique** (aspergillome, cavitaire, fibrosante) | **Poumons abîmés** | Maladie lente |
+| **Invasive** | **Neutropénie prolongée**, cancers du sang, greffe, corticoïdes, pneumonie virale grave, réanimation | Envahit le tissu, peut diffuser par le sang |
+- Tout le monde inhale des conidies ; une immunité innée saine les élimine.
+# Diagnostic
+|! Test | En faveur de |
+| **Galactomannane** (sérum ou LBA) | Aspergillose **invasive** |
+| **β-D-glucane** (sérum) | Infection fongique invasive, **non spécifique** |
+| **PCR Aspergillus** | Complète culture et antigène |
+| **IgG spécifiques** | Aspergillose pulmonaire **chronique** |
+| **IgE spécifiques** | **ABPA** |
+- Prélèvements : **lavage bronchoalvéolaire (LBA, BAL)**, crachat, aspiration trachéale, biopsie.
+- Examen direct : **KOH** ou colorant fluorescent. Tissu : **PAS ou GMS**, avec **hyphes septées ramifiées à angle aigu** (non spécifique de l'espèce).
+- Culture : identification et sensibilité. Le **LPCB** (bleu de lactophénol) sert aux moisissures cultivées.
++ A. fumigatus, A. lentulus, A. fischeri et A. felis (à gauche) ; A. niger (à droite)
+? De quoi est faite la tête conidienne d'Aspergillus ? = Conidiophore, vésicule, phialides et chaînes de conidies.
+? Quelle est la différence entre têtes unisériées et bisériées ? = Unisériée : les phialides sont directement sur la vésicule. Bisériée : elles sont sur des métules.
+? Quelle espèce est une cause majeure d'aspergillose invasive ? = A. fumigatus.
+? Quelles espèces produisent des aflatoxines ? = Certaines souches d'A. flavus et d'A. parasiticus.
+? Quel cancer est lié aux aflatoxines ? = Le carcinome hépatocellulaire, surtout avec une hépatite B chronique.
+? Qui risque une aspergillose invasive ? = Les patients avec neutropénie prolongée, cancer du sang, greffe, corticoïdes ou autre immunodépression.
+? Qui risque une ABPA ? = Les patients asthmatiques ou atteints de mucoviscidose.
+? Que soutiennent les IgG et les IgE spécifiques ? = IgG : aspergillose pulmonaire chronique. IgE : ABPA.
+? À quoi ressemblent les hyphes d'Aspergillus dans le tissu ? = Septées, ramifiées à angle aigu.
+? Pourquoi le β-D-glucane ne suffit-il pas au diagnostic d'aspergillose ? = Il augmente dans plusieurs infections fongiques invasives.
+! Un aspergillome pousse en général dans : = Une cavité pulmonaire déjà présente | Un poumon sain | Le sang | La peau = Les formes chroniques demandent des poumons abîmés.
+! Un patient neutropénique a des nodules pulmonaires. Quel marqueur dans le LBA aide ? = Galactomannane | Mannane | CrAg | IgE spécifiques = Il est en faveur d'une aspergillose invasive.
+! Aspergillus dans le crachat d'un patient bien portant à la radio normale signifie : = Colonisation | Maladie invasive | ABPA | Aspergillome = Il n'y a aucun signe clinique ou radiologique de maladie.
+! Quelles cellules comptent le plus contre l'aspergillose invasive ? = Les neutrophiles | Les globules rouges | Les plaquettes | Les mastocytes = La neutropénie prolongée est un facteur de risque majeur.
+! Le LPCB sert à examiner : = Des moisissures cultivées | Des frottis sanguins | Le LCR | Des ongles frais = Le KOH sert à l'examen direct.
+
+@ myccand | Candida : la levure et ses maladies
+> Décrire les formes et la virulence de Candida, ses facteurs de risque, et les formes cliniques de la bouche, des ongles et du sang.
+= Levures et moisissures d'importance médicale, diapositives 16, 17, 31 et 33 à 39
+# Espèces
+- **C. albicans**, C. tropicalis, complexe C. parapsilosis.
+- **Nakaseomyces glabratus** (anciennement Candida glabrata).
+- **Pichia kudriavzevii** (anciennement Candida krusei) : **résistance naturelle au fluconazole**.
+- L'espèce compte car la sensibilité diffère.
+# Les formes de C. albicans
+- **Blastoconidies** : levures bourgeonnantes.
+- **Pseudohyphes** : longs bourgeons **avec constrictions** aux jonctions.
+- **Vraies hyphes** : bords parallèles, **sans constriction**.
+- **Tube germinatif** : première pousse d'une hyphe, **sans constriction** à sa base.
+- **Chlamydoconidies** : paroi épaisse.
+# Virulence
+- **Adhésines** (épithélium, dispositifs), **passage levure–hyphe** (invasion), **biofilm** (persistance, médicaments moins efficaces), enzymes hydrolytiques, **candidalysine** (lésion des tissus).
+# D'où elle vient
+- Le plus souvent de la **propre flore** du patient (peau, muqueuses). Nouveau-né : pendant ou après la naissance.
+- Transmission à l'hôpital : surtout **C. auris** et **C. parapsilosis**.
+|! Maladie cutanéo-muqueuse | Maladie invasive |
+| Antibiotiques à large spectre, diabète, grossesse, immunodépression, humidité | **Cathéter veineux central**, chirurgie abdominale, long séjour en réanimation, neutropénie, nutrition parentérale |
+# Dans la bouche
+|! Forme | Aspect | Liée à |
+| **Pseudomembraneuse (muguet, thrush)** | **Plaques blanches qui s'enlèvent**, muqueuse rouge dessous | Antibiotiques, corticoïdes, diabète, bouche sèche, immunodépression |
+| **Érythémateuse** | Langue ou palais **rouges** et lisses, brûlure | Antibiotiques, corticoïdes inhalés |
+| **Stomatite prothétique** | Palais rouge **sous la prothèse** | Biofilm, mauvaise hygiène, port la nuit |
+| **Chéilite angulaire** (perlèche) | Fissures aux **coins de la bouche** | Salive, prothèse mal adaptée, carences ; Candida et/ou **S. aureus** |
+* Muguet inexpliqué ou récidivant : chercher une cause sous-jacente.
++ Muguet buccal
++ Stomatite prothétique
++ Chéilite angulaire
+# Autour de l'ongle
+- **Paronychie chronique** (périonyxis) : repli de l'ongle gonflé et douloureux, **perte de la cuticule**, puis dystrophie de l'ongle.
+- Contact répété avec **eau, irritants ou détergents**. Souvent surtout inflammatoire ; Candida peut être secondaire.
++ Paronychie
+? Quelle levure proche de Candida est naturellement résistante au fluconazole ? = Pichia kudriavzevii (anciennement Candida krusei).
+? Quel est le nouveau nom de Candida glabrata ? = Nakaseomyces glabratus.
+? En quoi les pseudohyphes diffèrent-elles des vraies hyphes ? = Les pseudohyphes ont des constrictions aux jonctions ; les vraies hyphes ont des bords parallèles sans constriction.
+? Qu'est-ce qu'un tube germinatif ? = La première pousse d'une hyphe à partir d'une levure, sans constriction à sa base.
+? D'où vient la plupart des candidoses ? = De la flore de colonisation du patient lui-même.
+? Nommez trois facteurs de virulence de C. albicans. = Adhésines, passage levure–hyphe et biofilm (aussi enzymes et candidalysine).
+? Quels sont les principaux facteurs de risque de candidose invasive ? = Cathéter veineux central, chirurgie abdominale, long séjour en réanimation, neutropénie et nutrition parentérale.
+? Comment reconnaît-on un muguet ? = Des plaques blanches qui s'enlèvent en général, laissant une muqueuse rouge.
+? Qu'est-ce que la stomatite prothétique ? = Une rougeur chronique de la muqueuse sous une prothèse dentaire, en général le palais, liée au biofilm de Candida.
+? Quelle bactérie peut accompagner Candida dans la chéilite angulaire ? = Staphylococcus aureus.
+? Qu'est-ce qui favorise la paronychie chronique ? = Le contact répété avec l'eau, les irritants ou les détergents.
+! Des plaques blanches de la langue qui s'enlèvent évoquent : = Une candidose pseudomembraneuse | Une candidose érythémateuse | Des taches de Koplik | Une chéilite angulaire = La muqueuse est rouge dessous.
+! Quel trait marque un tube germinatif ? = Pas de constriction à la base | Une constriction à la base | Une paroi épaisse | Une capsule = Cela le distingue d'une pseudohyphe.
+! Un patient de réanimation avec un cathéter central reste fébrile malgré les antibiotiques. Quelle infection à levure envisager ? = Une candidémie | Une méningite à cryptocoque | Un aspergillome | Un simple muguet = Le cathéter est un facteur de risque majeur.
+! La candidalysine cause surtout : = Une lésion des tissus | La formation d'une capsule | La production de mélanine | Une résistance aux antibiotiques = C'est une toxine des hyphes de C. albicans.
+! Un palais rouge exactement sous une prothèse évoque : = Une stomatite prothétique | Un herpès labial | Un muguet | Une rougeole = Nettoyer la prothèse et l'enlever la nuit.
+
+@ myccanddx | Candida : diagnostic au laboratoire et Candida auris
+> Choisir prélèvements et tests de la candidose, distinguer colonisation et infection, et expliquer le danger de C. auris.
+= Levures et moisissures d'importance médicale, diapositives 15, 32 et 40 à 42
+# La voir
+- Le **KOH** éclaircit la kératine des prélèvements de peau et d'ongle.
+- **Gram** : cellules ovales bourgeonnantes **Gram positif** et pseudohyphes.
+- **PAS ou GMS** sur le tissu montre l'invasion.
++ CHROMagar Candida et coloration de Gram
+# La cultiver et la nommer
+- **SDA** et **milieux chromogènes** : la couleur de la colonie n'est que présomptive.
+- **Test du tube germinatif** positif : **C. albicans / C. dubliniensis** présomptif.
+- Espèce : **MALDI-TOF MS** avec une base de données à jour, tests biochimiques ou séquençage.
+- **Test de sensibilité** (EUCAST ou CLSI) pour les souches invasives et les infections qui résistent au traitement. Lire la CMI avec le seuil propre à l'espèce et au médicament ; sans seuil, ne pas rendre S, I ou R.
+# Candidose invasive
+- Les **hémocultures** sont centrales, avant les antifongiques si possible. **Des hémocultures négatives n'écartent pas** une infection profonde.
+- Aussi tissu ou liquides stériles, histologie, **β-D-glucane**, tests moléculaires validés.
+# Colonisation ou infection ?
+|! Candida trouvé dans | Sens habituel |
+| **Le sang** | Toujours **significatif** |
+| **Un tissu, un liquide stérile** | Infection |
+| **Un prélèvement respiratoire** | En général **colonisation** |
+| **L'urine** | Dépend du contexte clinique |
+# Candida auris (Candidozyma auris)
+- Levure **hospitalière** émergente, souvent résistante à **plusieurs classes d'antifongiques**.
+- Vit sur la peau, le matériel et les surfaces : **épidémies**.
+- Confirmer par MALDI-TOF avec une **base à jour** ou par tests moléculaires, tester la sensibilité, **prévenir tout de suite l'équipe d'hygiène**.
+- **Ne pas traiter la colonisation**, mais garder les précautions.
+? Pourquoi ajoute-t-on du KOH à un prélèvement d'ongle ? = Il éclaircit la kératine et les débris pour rendre le champignon visible.
+? À quoi ressemble Candida au Gram ? = Des cellules ovales bourgeonnantes Gram positif, avec des pseudohyphes.
+? Que suggère un test du tube germinatif positif ? = C. albicans ou C. dubliniensis (présomptif).
+? Quel prélèvement est central si l'on suspecte une candidose invasive ? = Les hémocultures, prises avant les antifongiques si possible.
+? Des hémocultures négatives excluent-elles une candidose invasive ? = Non, une candidose profonde reste possible.
+? Que signifie en général Candida dans un prélèvement respiratoire ? = Une colonisation.
+? Que signifie Candida dans le sang ? = C'est toujours cliniquement significatif.
+? Pourquoi craint-on C. auris ? = Elle résiste souvent à plusieurs classes d'antifongiques, survit sur la peau et les surfaces, et cause des épidémies hospitalières.
+? Faut-il traiter une colonisation par C. auris ? = Non, mais il faut garder les précautions d'hygiène.
+! Un seul flacon d'hémoculture pousse à Candida. Il faut : = Le considérer comme significatif | Parler de contaminant | Attendre un second flacon | L'ignorer sans fièvre = Candida dans le sang ne se néglige jamais.
+! La couleur d'une colonie sur milieu chromogène donne : = Une identification présomptive | Une identification définitive | La CMI | La preuve de l'infection = Confirmer par MALDI-TOF ou séquençage.
+! C. auris est identifiée de façon fiable par : = MALDI-TOF avec une base à jour | Coloration de Gram | KOH | Odeur de la colonie = Les anciennes bases peuvent se tromper.
+! Il n'y a pas de seuil pour une espèce et un médicament. Le laboratoire doit : = Ne pas rendre S, I ou R | Rendre S | Rendre R | Utiliser le seuil d'une bactérie = Les catégories exigent un seuil propre à l'espèce et au médicament.
+! On trouve C. auris sur la peau d'un patient bien portant. Que faire ? = Des précautions, pas d'antifongique | Fluconazole 14 jours | Rien du tout | Amphotéricine B = Une colonisation peut tout de même la transmettre.
+
+@ myccrypto | Cryptococcus et cryptococcose
+> Décrire Cryptococcus, ses facteurs de virulence, le trajet du poumon au cerveau, et le moyen le plus rapide de le diagnostiquer.
+= Levures et moisissures d'importance médicale, diapositives 12 et 43 à 49
+# La levure
+- Complexes d'espèces **C. neoformans** et **C. gattii**. Ronde à ovale, **capsulée**, **bourgeon à base étroite**.
+- **Uréase positive**.
+- Sur SDA : colonies lisses, blanches à crème, **muqueuses** (capsule).
+- Sur gélose aux **graines de niger (bird seed)** ou à l'acide caféique : colonies **brunes à noires**, car la **laccase** fabrique de la **mélanine**.
++ Cryptococcus neoformans sur gélose aux graines de niger
+# Facteurs de virulence
+|! Facteur | Effet |
+| **Capsule** | Moins de phagocytose, réponse immunitaire affaiblie |
+| **Laccase / mélanine** | Protège du stress oxydatif |
+| **Phospholipase** | Invasion des tissus |
+| **Uréase** | Survie et dissémination |
+# Du poumon au cerveau
+1. **Inhalation** de levures ou de spores de l'environnement.
+2. Infection du **poumon**, souvent silencieuse.
+3. Diffusion par le **sang** quand l'immunité cellulaire est faible.
+4. **SNC** : à travers la barrière hémato-encéphalique, par les cellules, entre elles, ou dans les phagocytes (**« cheval de Troie »**).
+- **C. gattii** peut aussi toucher des personnes apparemment immunocompétentes.
+# Tableau clinique
+- **Poumon** : nodules silencieux, pneumonie, toux, fièvre, douleur thoracique.
+- **SNC** : **méningite ou méningo-encéphalite** : céphalées, fièvre, troubles mentaux, signes visuels ; **pression intracrânienne élevée** ; cryptococcomes.
+- **Disséminée** : peau, os, autres organes.
+- Penser à : **VIH avancé**, greffe, corticoïdes.
+# Diagnostic
+|! Test | À retenir |
+| **CrAg sur bandelette** (sérum, LCR) | **Rapide et très sensible** |
+| **Encre de Chine** | Halo clair de la capsule ; **moins sensible** |
+| **Culture** | Champignon vivant et espèce |
+- Mesurer la **pression d'ouverture** quand la ponction lombaire est sans danger.
+# Champignons de priorité critique (OMS)
+**C. albicans, C. auris, A. fumigatus, C. neoformans**.
+? À quoi ressemblent les cellules de Cryptococcus ? = Des levures capsulées rondes à ovales, à bourgeon à base étroite.
+? Quel test enzymatique est positif chez Cryptococcus ? = L'uréase.
+? Pourquoi les colonies sont-elles brunes sur gélose aux graines de niger ? = La laccase produit de la mélanine.
+? Que fait la capsule ? = Elle réduit la phagocytose et affaiblit la réponse immunitaire.
+? Comment attrape-t-on une cryptococcose ? = En inhalant des levures ou des spores de l'environnement.
+? Qu'est-ce que le mécanisme du cheval de Troie ? = La levure franchit la barrière hémato-encéphalique à l'intérieur des phagocytes.
+? Quelle espèce peut toucher des personnes apparemment immunocompétentes ? = C. gattii.
+? Quel test est rapide et très sensible pour la cryptococcose ? = Le test CrAg sur bandelette, sur sérum ou LCR.
+? Que montre l'encre de Chine ? = Un halo clair autour de la levure : sa capsule. Elle est moins sensible que le CrAg.
+? Quels sont les quatre champignons de priorité critique pour l'OMS ? = Candida albicans, Candida auris, Aspergillus fumigatus et Cryptococcus neoformans.
+! Un patient avec un VIH avancé a céphalées et fièvre depuis deux semaines. Quel test sur le LCR donne la réponse fiable la plus rapide ? = CrAg | Galactomannane | Test du tube germinatif | IgE spécifiques = Il est plus sensible que l'encre de Chine.
+! Des colonies brunes sur gélose aux graines de niger évoquent : = Cryptococcus | Candida albicans | Aspergillus | Histoplasma = La mélanine est fabriquée par la laccase.
+! Cryptococcus entre dans le corps surtout par : = Les poumons | L'intestin | La peau | Le sang d'un donneur = Il est inhalé.
+! Les colonies muqueuses de Cryptococcus sont dues à : = La capsule | La mélanine | Les hyphes | L'uréase = La capsule est faite de polysaccharide.
+! Que faut-il mesurer pendant la ponction lombaire d'une méningite à cryptocoque ? = La pression d'ouverture | Seulement la glycémie | L'uréase | Le galactomannane = La pression intracrânienne est souvent élevée.
+
+@ virrevgen | Révision rapide : virologie générale
+> Revoir l'essentiel de la virologie générale en quelques minutes : structure, cycle, groupes de Baltimore, immunité et vaccins.
+= Résumé des leçons de virologie générale
+# Structure
+- Génome (**ADN ou ARN**) + **capside** = **nucléocapside** ; certains ont une **enveloppe**. Ni ribosomes, ni métabolisme énergétique.
+- **Icosaédrique** : adénovirus, poliovirus, HSV. **Hélicoïdale** : rage, grippe. **Complexe** : poxvirus, phages.
+- Virus à ADN : noyau, **sauf les poxvirus**. Virus à ARN : cytoplasme, **sauf la grippe**.
+# Cycle
+**Attachement → pénétration → décapsidation → transcription, réplication, traduction → assemblage → libération**.
+- Enveloppé : **fusion** ou endocytose, sort par **bourgeonnement**. Nu : endocytose, sort par **lyse**.
+|! Virus | Récepteur |
+| **VIH** | CD4 + CCR5 ou CXCR4 |
+| **SARS-CoV-2** | ACE2 |
+| **Grippe** | Acide sialique |
+| **EBV** | CD21 |
+| **Rhinovirus** | ICAM-1 |
+# Baltimore
+|! Groupe | Génome | Exemple |
+| **I** | ADNdb | Herpèsvirus, adénovirus, HPV |
+| **II** | ADNsb | Parvovirus B19 |
+| **III** | ARNdb | Rotavirus |
+| **IV** | ARNsb (+) | Polio, rubéole, HCV, coronavirus |
+| **V** | ARNsb (−) | Grippe, rougeole, oreillons, VRS, rage, Ebola |
+| **VI** | ARNsb-RT | VIH |
+| **VII** | ADNdb-RT | HBV |
+# Immunité et vaccins
+- **IFN-α et β** protègent les cellules voisines. Les cellules **NK** tuent les cellules pauvres en CMH I.
+- **CMH I – CD8⁺** (tue). **CMH II – CD4⁺** (aide). **IgM** d'abord, **IgG** durables, **IgA** des muqueuses.
+- **Vivants** : ROR, OPV ; pas pendant la grossesse ni dans certains déficits immunitaires. **Inactivé** : IPV. **Passive** : anticorps, rapide mais temporaire.
+? Révision rapide : quels virus à ADN se répliquent dans le cytoplasme et quel virus à ARN dans le noyau ? = Les poxvirus dans le cytoplasme ; le virus de la grippe dans le noyau.
+? Révision rapide : quels groupes de virus utilisent la transcription inverse ? = Le groupe VI (VIH) et le groupe VII (HBV).
+? Révision rapide : associez les récepteurs ACE2, CD21, ICAM-1 et acide sialique. = SARS-CoV-2, EBV, rhinovirus et virus de la grippe.
+! Quelle liste ne contient que des virus à ARN négatif ? = Grippe, rougeole, rage | Polio, rubéole, HCV | VIH, grippe, polio | Rotavirus, oreillons, HCV = Polio, rubéole et HCV sont positifs ; le rotavirus est à ARNdb.
+! Quel virus un solvant des lipides inactive-t-il le plus facilement ? = Virus de la grippe | Poliovirus | Adénovirus | Virus de l'hépatite A = C'est le seul enveloppé de la liste.
+
+@ virrevdis | Révision rapide : maladies virales
+> Associer chaque virus à son signe clé, son test et sa prévention avant l'examen.
+= Résumé des leçons sur les maladies virales
+# Un virus, un indice
+|! Indice | Virus |
+| **Taches de Koplik** | Rougeole |
+| **Parotide gonflée, orchite** | Oreillons |
+| **Surdité, cataracte, malformations cardiaques** du nouveau-né | Rubéole |
+| **Croup** | Parainfluenza |
+| **Bronchiolite** du nourrisson | VRS |
+| **Hydrophobie** | Rage |
+| **Paralysie flasque aiguë** | Poliovirus |
+| **Inclusions en œil de hibou** | CMV |
+| **Cellules de Downey** | EBV |
+| **Vésicules sur un dermatome** | VZV |
+| **Sarcome de Kaposi** | HHV-8 |
+# Grippe et herpèsvirus
+- **Dérive (drift)** = mutations, A et B, épidémies. **Cassure (shift)** = réassortiment, A seulement, pandémies. **HA** fait entrer, **NA** fait sortir.
+- Latence : **HSV-1** trigéminal, **HSV-2** sacré, **VZV** ganglions sensitifs, **EBV** lymphocytes B.
+# Hépatites
+- **A, E** : féco-orales, nus, aiguës. E : danger pendant la **grossesse**. **B, C, D** : sang, peuvent être chroniques. **D a besoin de B**.
+|! Hépatite B | HBsAg | Anti-HBc | IgM anti-HBc | Anti-HBs |
+| **Aiguë** | + | + | **+** | − |
+| **Chronique** | + | + | − | − |
+| **Guérie** | − | + | − | + |
+| **Vacciné** | − | **−** | − | + |
+- **HBeAg** = très contagieux. HBV chronique : **90 %** à la naissance, **< 5 %** chez l'adulte. HCV chronique : environ **80 %**.
+- Anti-HCV positif : demander l'**ARN du HCV**.
+# VIH
+- **gp120** se lie à CD4, **gp41** fusionne, **p24** capside. SIDA : **CD4 < 200/mm³**.
+- Fenêtre **4–6 semaines** : utiliser p24 ou ARN. L'**ELISA** dépiste, le **Western blot** confirme (cours).
+- **PEP** dans les **72 heures**, environ 1 mois. **PrEP** : ténofovir + emtricitabine. **-navir** = inhibiteur de protéase.
+# HPV
+- **E6 – p53**, **E7 – pRb**. Bas risque **6, 11** (verrues) ; haut risque **16, 18** (cancer). Vaccin = **L1**.
+- **ASC-US** : refaire ou ADN du HPV. **LSIL** : colposcopie et biopsie. **HSIL** : colposcopie, biopsie et traitement.
+? Révision rapide : en quoi dérive et cassure diffèrent-elles ? = Dérive : mutations progressives, grippe A et B, épidémies. Cassure : changement majeur comme le réassortiment, grippe A seulement, pandémies possibles.
+? Révision rapide : donnez la sérologie d'une personne vaccinée contre l'hépatite B. = Anti-HBs positifs seuls ; HBsAg et anti-HBc négatifs.
+? Révision rapide : quelles protéines de la cellule E6 et E7 du HPV attaquent-elles ? = E6 : p53. E7 : pRb.
+? Révision rapide : quels tests du VIH marchent pendant la fenêtre sérologique ? = L'antigène p24 et l'ARN du VIH.
+! Quelle paire cancer–virus est fausse ? = Sarcome de Kaposi – CMV | Lymphome de Burkitt – EBV | Cancer du col – HPV 16 | Carcinome hépatocellulaire – HBV = Le sarcome de Kaposi est lié au HHV-8.
+! HBsAg −, anti-HBc +, anti-HBs +. Cette personne : = A guéri d'une hépatite B | A seulement été vaccinée | A une hépatite B aiguë | Est porteuse chronique = Les anti-HBc montrent le contact avec le virus, les anti-HBs l'immunité.
+! Quel virus d'hépatite a un génome d'ADN ? = HBV | HAV | HCV | HDV = Les autres ont de l'ARN.
+
+@ mycrev | Révision rapide : levures et moisissures
+> Comparer Candida, Cryptococcus et Aspergillus, les cibles des antifongiques et les tests clés.
+= Résumé des leçons de mycologie
+# Les trois champignons
+|! | Candida | Cryptococcus | Aspergillus |
+| Type | Levure, avec (pseudo)hyphes | Levure **capsulée** | **Moisissure**, hyphes septées |
+| Source | **Propre flore** | **Inhalé**, environnement | Conidies **inhalées** |
+| Risque principal | Cathéter, antibiotiques, neutropénie | **VIH avancé** | **Neutropénie** |
+| Maladie | Muguet, candidémie | **Méningite** | Allergie, aspergillome, maladie invasive |
+| Test clé | Hémoculture, **tube germinatif** | **CrAg**, encre de Chine, graines de niger | **Galactomannane**, culture |
+# Cibles des antifongiques
+- **Azolés** : synthèse de l'ergostérol. **Polyènes** : se lient à l'ergostérol. **Échinocandines** : β-(1→3)-glucane.
+# Champignons dimorphiques
+- Moisissure à **25 °C**, levure à **37 °C** : Histoplasma, Blastomyces, Paracoccidioides, Talaromyces. **Coccidioides** : **sphérules**.
+# Pièges
+- Les **pseudohyphes** ont des constrictions ; les vraies hyphes et les tubes germinatifs, non.
+- **P. kudriavzevii (C. krusei)** : résistante au **fluconazole**. **C. auris** : plusieurs classes, épidémies.
+- Candida dans le **sang** : toujours significatif. Dans le **crachat** : en général colonisation.
+- Le **β-D-glucane** n'est pas spécifique. **IgG** : aspergillose chronique. **IgE** : ABPA.
+- **Aflatoxine** (A. flavus) : carcinome hépatocellulaire.
+? Révision rapide : quelle levure a une capsule, et quel test la détecte ? = Cryptococcus ; le test CrAg (ou l'encre de Chine, moins sensible).
+? Révision rapide : nommez les cibles des azolés, polyènes et échinocandines. = Azolés : synthèse de l'ergostérol. Polyènes : l'ergostérol lui-même. Échinocandines : synthèse du β-(1→3)-glucane.
+? Révision rapide : quel champignon dimorphique ne devient pas une levure dans le tissu ? = Coccidioides, qui forme des sphérules.
+! Quelle paire est correcte ? = Galactomannane – Aspergillus | CrAg – Candida | Tube germinatif – Cryptococcus | Encre de Chine – Aspergillus = CrAg et encre de Chine sont pour Cryptococcus, le tube germinatif pour Candida.
+! Des hyphes septées ramifiées à angle aigu dans un tissu pulmonaire évoquent : = Aspergillus | Candida | Cryptococcus | Histoplasma = L'image est typique mais ne prouve pas l'espèce.

@@ -17,7 +17,7 @@ import { LANG, FR, T, setLang } from './lang.js';
   // Years and semesters, newest first; each lists its subjects in menu and home page order.
   const TERMS = { y2s1: T('Year 2 · Semester 1', 'Année 2 · Semestre 1'), y1s2: T('Year 1 · Semester 2', 'Année 1 · Semestre 2'), y1s1: T('Year 1 · Semester 1', 'Année 1 · Semestre 1') };
   const ORDER = {
-    y2s1: ['anatomy', 'bacteriology', 'behaviour', 'deontology', 'health', 'histology', 'microbio', 'phc', 'physiology', 'sleepcourse'],
+    y2s1: ['anatomy', 'bacteriology', 'behaviour', 'deontology', 'health', 'histology', 'microbio', 'phc', 'physiology', 'sleepcourse', 'virology'],
     y1s2: ['anat2', 'biochem2', 'biophys', 'firstaid', 'history', 'medcomm', 'physio1'],
     y1s1: ['anat1', 'biochem1', 'cellbio', 'genetics', 'stats']
   };

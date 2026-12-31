@@ -1,0 +1,295 @@
+// Year 2, semester 1: Mycology. Lecture "Medically important yeasts and molds".
+
+@ mycgen | myc | Fungi: yeasts, molds and dimorphic fungi
+> Tell yeasts from molds and dimorphic fungi, name the spores, and explain how fungi are grown and identified.
+= Medically important yeasts and molds, slides 1 to 7 and 18 to 23
+# Three groups
+- **Yeasts**: unicellular, usually multiply by **budding** (some by fission). Some also form pseudohyphae or true hyphae.
+- **Molds**: branching **hyphae** that grow at the tip. The mass of hyphae is the **mycelium**.
+- **Dimorphic fungi**: change form with the conditions, above all the **temperature**.
+- Hyphae are **septate** or **pauciseptate** (coenocytic, few or no septa).
++ myc-3 | Septate and pauciseptate hyphae
+# Cell and nutrition
+- **Heterotrophs**: enzymes digest food outside the cell, which then absorbs it.
+- Wall of **chitin and glucans**, membrane with **ergosterol**, **80S** ribosomes.
+- **Carbon**: sugars, alcohols and other organic compounds. **Nitrogen**: ammonium, nitrate, nitrite or organic compounds; fungi generally do not fix nitrogen from the air.
+- Sugar assimilation and fermentation used to identify yeasts; **MALDI-TOF MS** and molecular methods are now faster and more reliable.
+# Diseases
+- **Superficial and cutaneous** mycoses: skin, hair, nails.
+- **Subcutaneous**: after inoculation into the tissue.
+- **Systemic and opportunistic**: lungs, blood, other organs.
+- Also **allergy** and **mycotoxicosis**.
+# Asexual spores
+|! Spore | How it forms |
+| **Sporangiospores** | **Inside** a sporangium |
+| **Conidia** | **Outside**, on a conidiophore |
+| **Arthroconidia** | A hypha breaks up |
+| **Blastoconidia** | Budding |
+| **Chlamydoconidia** | Thick-walled cells, e.g. Candida albicans |
++ myc-4 | Growth cycle of a mold
++ myc-20 | Asexual spores
+# Thermal dimorphism
+Mold at about **25 °C** in the environment, yeast at about **37 °C** in the tissue.
+|! Fungus | In the tissue |
+| **Blastomyces dermatitidis** | Yeast |
+| **Histoplasma capsulatum** | Yeast |
+| **Paracoccidioides brasiliensis** | Yeast with **multiple buds** |
+| **Talaromyces marneffei** | Yeast-like cells dividing by **fission** |
+| **Coccidioides immitis, C. posadasii** | **Spherules with endospores** (the exception) |
+# Culture
+- **Sabouraud dextrose agar (SDA)**: peptone and glucose, acid pH about **5.6**.
+- Molds: **25–30 °C**, some need **weeks**. Yeasts: **30–37 °C**, often a few **days**.
+- **Cycloheximide** in the medium can stop some important fungi from growing.
+- Colonies: powdery, velvety, granular, woolly or cottony. Note the colour of the surface **and the reverse**.
+* The look of a colony never proves the species. Handle sporulating molds under containment.
++ myc-23 | Different mold colonies
+% pH of Sabouraud agar | About 5.6
+? What is the difference between a yeast and a mold? = A yeast is a single cell that usually buds; a mold is made of branching hyphae.
+? What is a dimorphic fungus? = A fungus that changes form with the conditions, usually mold at 25 °C and yeast at 37 °C.
+? What do septate and pauciseptate mean? = Hyphae with regular septa, and hyphae with few or no septa (coenocytic).
+? How do sporangiospores differ from conidia? = Sporangiospores form inside a sporangium; conidia form externally.
+? How do arthroconidia form? = By fragmentation of a hypha.
+? What form does Coccidioides take in tissue? = Spherules containing endospores.
+? Which dimorphic fungus shows multiple budding? = Paracoccidioides brasiliensis.
+? Which dimorphic fungus divides by fission in tissue? = Talaromyces marneffei.
+? What does Sabouraud agar contain? = Peptone and glucose, at an acid pH near 5.6.
+? How do fungi feed? = They are heterotrophs: they digest food outside the cell with enzymes, then absorb it.
+! Which fungus is not a yeast in host tissue? = Coccidioides immitis | Histoplasma capsulatum | Blastomyces dermatitidis | Paracoccidioides brasiliensis = It forms spherules with endospores.
+! Fungal ribosomes are: = 80S | 70S | 50S | 30S = Fungi are eukaryotes.
+! Thick-walled spores of Candida albicans are: = Chlamydoconidia | Sporangiospores | Arthroconidia | Endospores = They form under particular culture conditions.
+! A mold culture shows nothing after 4 days. What should you do? = Keep incubating | Report it as negative | Move it to 45 °C | Do a Gram stain only = Some molds need weeks.
+! The mass of hyphae is called: = Mycelium | Sporangium | Capsule | Spherule = Hyphae grow by their tips.
+
+@ mycwall | myc | Fungal wall, membrane and antifungal targets
+> Describe the layers of the fungal cell and link each one with a drug or a diagnostic test.
+= Medically important yeasts and molds, slides 8 to 14
+# The wall
+|! Component | What it is | Why it matters |
+| **Chitin** | Polymer of **N-acetylglucosamine**, β-(1→4) | Strength; important at septa and buds |
+| **β-(1→3)-glucan** | Structural support | Target of **echinocandins**; blood marker |
+| **β-(1→6)-glucan** | Structural support | |
+| **Mannans, mannoproteins** | Outer layer, above all in **Candida** | Adhesion, antigens, tests |
+| **Melanin** (some fungi) | Pigment | Protects against stress and host defences |
+- The wall keeps the shape and resists osmotic pressure. **Chitin synthases** work at the plasma membrane with UDP-N-acetylglucosamine.
+- Candida: inner **chitin–glucan** scaffold, outer **mannoproteins**. The proportions vary; no percentage is fixed.
+- Some dimorphic fungi change their wall, including **α-glucans**, when they turn from mold to yeast.
+# The capsule of Cryptococcus
+- Mainly **glucuronoxylomannan (GXM)**, also GXMGal and mannoproteins.
+- Reduces **phagocytosis**. The **CrAg** test detects it in serum, plasma or CSF. Old serotypes: A, B, C, D.
+# The membrane
+- Phospholipid bilayer with **ergosterol**; human cells have **cholesterol**. This difference lets drugs be selective.
+# Antifungal targets
+|! Class | Target |
+| **Azoles** | **Lanosterol 14α-demethylase**: ergosterol synthesis |
+| **Polyenes** (amphotericin B) | Bind **ergosterol** and damage the membrane |
+| **Echinocandins** | **β-(1→3)-glucan synthase**: the wall |
+# Markers for diagnosis
+- **Mannan and anti-mannan**: invasive candidiasis. **Galactomannan**: invasive aspergillosis. Always read them with the clinical picture.
+# Lysine: a fungal pathway
+- Most true fungi make lysine by the **α-aminoadipate (AAA)** pathway; many bacteria and plants by the **diaminopimelate (DAP)** pathway.
+- Humans cannot make lysine, so the pathway is a possible drug target.
+? What is chitin made of? = N-acetyl-D-glucosamine linked by β-(1→4) bonds.
+? Which wall polymer do echinocandins attack? = β-(1→3)-glucan, by blocking its synthase.
+? How do azoles act? = They block lanosterol 14α-demethylase, so ergosterol is not made.
+? How does amphotericin B act? = It binds ergosterol and disrupts the membrane.
+? What is the main sterol of fungi, and of human cells? = Fungi: ergosterol. Humans: cholesterol.
+? What is the main component of the cryptococcal capsule? = Glucuronoxylomannan (GXM).
+? What is the outer layer of the Candida wall rich in? = Mannoproteins.
+? Which marker suggests invasive aspergillosis? = Galactomannan.
+? By which pathway do most true fungi make lysine? = The α-aminoadipate (AAA) pathway.
+! Which drug acts on the cell wall? = An echinocandin | Amphotericin B | An azole | A polyene = The others act on ergosterol in the membrane.
+! Azoles block the synthesis of: = Ergosterol | Chitin | β-glucan | Mannan = Their target is lanosterol 14α-demethylase.
+! The CrAg test detects: = Capsular polysaccharide | Chitin | Ergosterol | Melanin = It is the antigen of Cryptococcus.
+! Why can polyenes harm fungi more than human cells? = They bind ergosterol, not mainly cholesterol | They cannot enter human cells | Human cells have a wall | They need chitin = Selectivity comes from the sterol.
+! Chitin is especially important at: = Septa and budding sites | The nucleus | The capsule | The ribosomes = It is made at the plasma membrane.
+
+@ mycasp | myc | Aspergillus and aspergillosis
+> Describe Aspergillus, separate allergic, chronic and invasive disease, and choose the tests for each.
+= Medically important yeasts and molds, slides 24 to 30
+# The fungus
+- Mold found everywhere: soil, air, organic matter. **Septate** branching hyphae, airborne **conidia**.
+- **Conidial head**: conidiophore → **vesicle** → **phialides** → chains of conidia. **Uniseriate**: phialides directly on the vesicle. **Biseriate**: on **metulae**.
+- Main species: **A. fumigatus**, A. flavus, A. terreus, A. niger complex.
++ myc-24 | Conidial heads: uniseriate (a) and biseriate (b)
++ myc-25 | Aspergillus: colonies and conidial heads
+# Aflatoxins
+- Made by some strains of **A. flavus** and **A. parasiticus** in contaminated food.
+- Long exposure increases the risk of **hepatocellular carcinoma**, especially with chronic **hepatitis B**.
+- **Mycotoxicosis** = effect of a toxin. **Aspergillosis** = disease caused by the fungus.
+# Forms of disease
+|! Form | Who | What |
+| **Colonization** | Anyone | Fungus in the airways, **no disease** |
+| **Allergic** (ABPA, rhinosinusitis) | **Asthma, cystic fibrosis** | Allergic reaction |
+| **Chronic pulmonary** (aspergilloma, cavitary, fibrosing) | **Damaged lungs** | Slow disease |
+| **Invasive** | **Prolonged neutropenia**, blood cancers, transplant, corticosteroids, severe viral pneumonia, intensive care | Invades tissue, may spread by the blood |
+- Everyone inhales conidia; healthy innate immunity clears them.
+# Diagnosis
+|! Test | Supports |
+| **Galactomannan** (serum or BAL) | **Invasive** aspergillosis |
+| **β-D-glucan** (serum) | Invasive fungal infection, **not specific** |
+| **Aspergillus PCR** | Complements culture and antigen |
+| **Specific IgG** | **Chronic** pulmonary aspergillosis |
+| **Specific IgE** | **ABPA** |
+- Specimens: **bronchoalveolar lavage (BAL)**, sputum, tracheal aspirate, biopsy.
+- Direct microscopy: **KOH** or a fluorescent stain. Tissue: **PAS or GMS**, showing **septate hyphae branching at acute angles** (not specific to the species).
+- Culture: identification and susceptibility. **LPCB** (lactophenol cotton blue) is for cultured molds.
++ myc-30 | A. fumigatus, A. lentulus, A. fischeri and A. felis (left); A. niger (right)
+? What makes up the conidial head of Aspergillus? = Conidiophore, vesicle, phialides and chains of conidia.
+? What is the difference between uniseriate and biseriate heads? = Uniseriate: phialides sit directly on the vesicle. Biseriate: they sit on metulae.
+? Which species is a leading cause of invasive aspergillosis? = A. fumigatus.
+? Which species make aflatoxins? = Some strains of A. flavus and A. parasiticus.
+? What cancer is linked to aflatoxins? = Hepatocellular carcinoma, especially with chronic hepatitis B.
+? Who is at risk of invasive aspergillosis? = Patients with prolonged neutropenia, blood cancers, transplants, corticosteroids or other immunosuppression.
+? Who is at risk of ABPA? = Patients with asthma or cystic fibrosis.
+? What do specific IgG and IgE support? = IgG: chronic pulmonary aspergillosis. IgE: ABPA.
+? What do Aspergillus hyphae look like in tissue? = Septate, branching at acute angles.
+? Why is β-D-glucan not enough to diagnose aspergillosis? = It is raised in several invasive fungal infections.
+! An aspergilloma usually grows in: = A lung cavity already present | A healthy lung | The blood | The skin = Chronic forms need damaged lungs.
+! A neutropenic patient has lung nodules. Which marker in BAL helps? = Galactomannan | Mannan | CrAg | Specific IgE = It supports invasive aspergillosis.
+! Aspergillus in the sputum of a well patient with a normal X-ray means: = Colonization | Invasive disease | ABPA | Aspergilloma = There is no clinical or radiological sign of disease.
+! Which cells matter most against invasive aspergillosis? = Neutrophils | Red cells | Platelets | Mast cells = Prolonged neutropenia is a major risk factor.
+! LPCB is used to look at: = Cultured molds | Blood smears | CSF | Fresh nail samples = KOH is used for direct examination.
+
+@ myccand | myc | Candida: the yeast and its diseases
+> Describe the forms and virulence of Candida, its risk factors, and the clinical forms in the mouth, nails and blood.
+= Medically important yeasts and molds, slides 16, 17, 31 and 33 to 39
+# Species
+- **C. albicans**, C. tropicalis, C. parapsilosis complex.
+- **Nakaseomyces glabratus** (formerly Candida glabrata).
+- **Pichia kudriavzevii** (formerly Candida krusei): **intrinsically resistant to fluconazole**.
+- The species matters because susceptibility differs.
+# The forms of C. albicans
+- **Blastoconidia**: budding yeast cells.
+- **Pseudohyphae**: long buds **with constrictions** at the junctions.
+- **True hyphae**: parallel sides, **no constriction**.
+- **Germ tube**: the first outgrowth of a hypha, **no constriction** at its base.
+- **Chlamydoconidia**: thick-walled.
+# Virulence
+- **Adhesins** (epithelium, devices), **yeast-to-hypha change** (invasion), **biofilm** (persistence, less effect of drugs), hydrolytic enzymes, **candidalysin** (tissue damage).
+# Where it comes from
+- Most often the patient's **own flora** (skin, mucosa). Newborns: during or after birth.
+- Spread in hospital: above all **C. auris** and **C. parapsilosis**.
+|! Mucocutaneous disease | Invasive disease |
+| Broad-spectrum antibiotics, diabetes, pregnancy, immunosuppression, moisture | **Central venous catheter**, abdominal surgery, long intensive care stay, neutropenia, parenteral nutrition |
+# In the mouth
+|! Form | Look | Linked to |
+| **Pseudomembranous (thrush)** | **White plaques that wipe off**, red mucosa below | Antibiotics, corticosteroids, diabetes, dry mouth, immunosuppression |
+| **Erythematous** | **Red**, smooth tongue or palate, burning | Antibiotics, inhaled corticosteroids |
+| **Denture stomatitis** | Red palate **under the denture** | Biofilm, poor hygiene, wearing it at night |
+| **Angular cheilitis** | Cracks at the **corners of the mouth** | Saliva, badly fitting dentures, deficiencies; Candida and/or **S. aureus** |
+* Unexplained or recurrent thrush: look for an underlying cause.
++ myc-35 | Oral thrush
++ myc-37 | Denture stomatitis
++ myc-38 | Angular cheilitis
+# Around the nail
+- **Chronic paronychia**: swollen, painful nail fold, **loss of the cuticle**, later nail dystrophy.
+- Repeated contact with **water, irritants or detergents**. Often mainly inflammatory; Candida may be secondary.
++ myc-39 | Paronychia
+? Which Candida-related yeast is naturally resistant to fluconazole? = Pichia kudriavzevii (formerly Candida krusei).
+? What is the new name of Candida glabrata? = Nakaseomyces glabratus.
+? How do pseudohyphae differ from true hyphae? = Pseudohyphae have constrictions at the junctions; true hyphae have parallel sides without constrictions.
+? What is a germ tube? = The first outgrowth of a hypha from a yeast cell, without a constriction at its base.
+? Where does most candidiasis come from? = The patient's own colonizing flora.
+? Name three virulence factors of C. albicans. = Adhesins, yeast-to-hypha change and biofilm (also enzymes and candidalysin).
+? What are the main risk factors for invasive candidiasis? = Central venous catheter, abdominal surgery, long intensive care stay, neutropenia and parenteral nutrition.
+? How do you recognise oral thrush? = White plaques that can usually be wiped off, leaving red mucosa.
+? What is denture stomatitis? = Chronic redness of the mucosa under a denture, usually the palate, linked to Candida biofilm.
+? Which bacterium may join Candida in angular cheilitis? = Staphylococcus aureus.
+? What favours chronic paronychia? = Repeated exposure to water, irritants or detergents.
+! White plaques that wipe off the tongue suggest: = Pseudomembranous candidiasis | Erythematous candidiasis | Koplik spots | Angular cheilitis = The mucosa below is red.
+! Which feature marks a germ tube? = No constriction at the base | A constriction at the base | A thick wall | A capsule = This separates it from a pseudohypha.
+! An ICU patient with a central line has fever despite antibiotics. Which yeast infection must be considered? = Candidemia | Cryptococcal meningitis | Aspergilloma | Thrush only = The catheter is a major risk factor.
+! Candidalysin mainly causes: = Tissue damage | Capsule formation | Melanin production | Antibiotic resistance = It is a toxin of C. albicans hyphae.
+! Red palate exactly under a denture suggests: = Denture stomatitis | Herpes labialis | Thrush | Measles = Clean the denture and take it out at night.
+
+@ myccanddx | myc | Candida: laboratory diagnosis and Candida auris
+> Choose the specimens and tests for candidiasis, tell colonization from infection, and explain the danger of C. auris.
+= Medically important yeasts and molds, slides 15, 32 and 40 to 42
+# Seeing it
+- **KOH** clears keratin in skin and nail samples.
+- **Gram**: **Gram-positive** oval budding cells and pseudohyphae.
+- **PAS or GMS** on tissue shows invasion.
++ myc-40 | CHROMagar Candida and Gram stain
+# Growing and naming it
+- **SDA** and **chromogenic media**: the colour of the colony is only presumptive.
+- **Germ tube test** positive: presumptive **C. albicans / C. dubliniensis**.
+- Species: **MALDI-TOF MS** with an up-to-date database, biochemical tests or sequencing.
+- **Susceptibility testing** (EUCAST or CLSI) for invasive isolates and infections that resist treatment. Read the MIC with the breakpoint for that species and drug; without a breakpoint, do not give S, I or R.
+# Invasive candidiasis
+- **Blood cultures** are central, before antifungals when possible. **Negative blood cultures do not rule out** deep infection.
+- Also tissue or sterile fluids, histology, **β-D-glucan**, validated molecular tests.
+# Colonization or infection?
+|! Candida found in | Usual meaning |
+| **Blood** | Always **significant** |
+| **Tissue, sterile fluid** | Infection |
+| **Respiratory sample** | Usually **colonization** |
+| **Urine** | Depends on the clinical context |
+# Candida auris (Candidozyma auris)
+- Emerging **hospital** yeast, often resistant to **several antifungal classes**.
+- Lives on skin, equipment and surfaces: **outbreaks**.
+- Confirm by MALDI-TOF with an **updated library** or molecular tests, test susceptibility, **tell the infection control team at once**.
+- **Do not treat colonization**, but keep the precautions.
+? Why is KOH added to a nail sample? = It clears keratin and debris so that the fungus can be seen.
+? How does Candida look on a Gram stain? = Gram-positive oval budding cells, with pseudohyphae.
+? What does a positive germ tube test suggest? = C. albicans or C. dubliniensis (presumptive).
+? Which specimen is central in suspected invasive candidiasis? = Blood cultures, taken before antifungals when possible.
+? Do negative blood cultures exclude invasive candidiasis? = No, deep-seated candidiasis is still possible.
+? What does Candida in a respiratory sample usually mean? = Colonization.
+? What does Candida in the blood mean? = It is always clinically significant.
+? Why is C. auris feared? = It is often resistant to several antifungal classes, survives on skin and surfaces, and causes hospital outbreaks.
+? Should C. auris colonization be treated? = No, but infection control precautions must be kept.
+! One blood culture bottle grows Candida. You should: = Treat it as significant | Call it a contaminant | Wait for a second one | Ignore it if there is no fever = Candida in the blood is never dismissed.
+! The colour of a colony on chromogenic agar gives: = A presumptive identification | A final identification | The MIC | Proof of infection = Confirm with MALDI-TOF or sequencing.
+! C. auris is identified reliably by: = MALDI-TOF with an updated library | Gram stain | KOH | Colony smell = Older databases can misidentify it.
+! There is no breakpoint for a species and a drug. The laboratory should: = Not report S, I or R | Report S | Report R | Use the breakpoint of a bacterium = Categories need a species- and drug-specific breakpoint.
+! C. auris is found on the skin of a well patient. What next? = Precautions, no antifungal | Fluconazole for 14 days | Nothing at all | Amphotericin B = Colonization can still spread it.
+
+@ myccrypto | myc | Cryptococcus and cryptococcosis
+> Describe Cryptococcus, its virulence factors, the path from lung to brain, and the quickest way to diagnose it.
+= Medically important yeasts and molds, slides 12 and 43 to 49
+# The yeast
+- **C. neoformans** and **C. gattii** species complexes. Round to oval, **encapsulated**, **narrow-based budding**.
+- **Urease positive**.
+- On SDA: smooth, white to cream, **mucoid** colonies (capsule).
+- On **bird seed (niger seed)** or caffeic acid agar: **brown to black** colonies, because **laccase** makes **melanin**.
++ myc-43 | Cryptococcus neoformans on bird seed agar
+# Virulence factors
+|! Factor | Effect |
+| **Capsule** | Less phagocytosis, weaker immune response |
+| **Laccase / melanin** | Protects against oxidative stress |
+| **Phospholipase** | Tissue invasion |
+| **Urease** | Survival and dissemination |
+# From lung to brain
+1. **Inhalation** of yeast cells or spores from the environment.
+2. **Lung** infection, often silent.
+3. **Blood** spread when cellular immunity is weak.
+4. **CNS**: across the blood–brain barrier through the cells, between them, or inside phagocytes (**“Trojan horse”**).
+- **C. gattii** can also affect people who seem immunocompetent.
+# Clinical picture
+- **Lung**: silent nodules, pneumonia, cough, fever, chest pain.
+- **CNS**: **meningitis or meningoencephalitis**: headache, fever, altered mental state, visual symptoms; **raised intracranial pressure**; cryptococcomas.
+- **Disseminated**: skin, bone, other organs.
+- Think of **advanced HIV**, transplantation, corticosteroids.
+# Diagnosis
+|! Test | Remember |
+| **CrAg lateral flow** (serum, CSF) | **Fast and very sensitive** |
+| **India ink** | Clear halo of the capsule; **less sensitive** |
+| **Culture** | Living fungus and species |
+- Measure the **opening pressure** when lumbar puncture is safe.
+# WHO critical-priority fungi
+**C. albicans, C. auris, A. fumigatus, C. neoformans**.
+? What do Cryptococcus cells look like? = Round to oval encapsulated yeasts with narrow-based budding.
+? Which enzyme test is positive in Cryptococcus? = Urease.
+? Why are the colonies brown on bird seed agar? = Laccase produces melanin.
+? What does the capsule do? = It reduces phagocytosis and weakens the immune response.
+? How does a patient catch cryptococcosis? = By inhaling yeast cells or spores from the environment.
+? What is the Trojan horse mechanism? = The yeast crosses the blood–brain barrier inside phagocytes.
+? Which species can affect apparently immunocompetent people? = C. gattii.
+? Which test is rapid and very sensitive for cryptococcosis? = The CrAg lateral flow assay, on serum or CSF.
+? What does India ink show? = A clear halo around the yeast: its capsule. It is less sensitive than CrAg.
+? Which four fungi are of critical priority for WHO? = Candida albicans, Candida auris, Aspergillus fumigatus and Cryptococcus neoformans.
+! A patient with advanced HIV has headache and fever for two weeks. Which test on CSF gives the fastest reliable answer? = CrAg | Galactomannan | Germ tube test | Specific IgE = It is more sensitive than India ink.
+! Brown colonies on bird seed agar suggest: = Cryptococcus | Candida albicans | Aspergillus | Histoplasma = Melanin is made by laccase.
+! Cryptococcus reaches the body mainly through: = The lungs | The gut | The skin | The blood of a donor = It is inhaled.
+! Mucoid colonies of Cryptococcus are due to: = The capsule | Melanin | Hyphae | Urease = The capsule is made of polysaccharide.
+! What must be measured during lumbar puncture in cryptococcal meningitis? = The opening pressure | The blood sugar only | The urease | The galactomannan = Intracranial pressure is often raised.

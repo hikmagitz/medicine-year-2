@@ -1,0 +1,226 @@
+// Year 2, semester 1: Virology. General virology: "Virology Lecture 1" and slides 2 to 8 of "Virology: viral infection and major viral diseases".
+
+@ virbasics | virgen | Viruses: structure and shape
+> Define a virus, compare it with a bacterium, name the parts of a virion and recognise the three types of viral shape.
+= Virology lecture 1, slides 1 to 14
+# What a virus is
+- An **infectious agent** with a **DNA or RNA** genome inside a protein coat.
+- An **obligate intracellular parasite**: it makes new particles only inside a living host cell.
+- No ribosomes, no mitochondria, **no energy metabolism** of its own.
+- Most viruses are too small for the light microscope: an **electron microscope** is needed.
+# Bacteria and viruses
+|! | Bacteria | Viruses |
+| Nature | Living, unicellular | **Acellular** |
+| Size | Micrometres (µm) | **Nanometres** (nm) |
+| Multiplication | Binary fission | Assembly of new particles in a host cell |
+| Antibiotics | Work on susceptible bacteria | **Do not work** |
+# The words to know
+- **Virion**: a complete virus particle.
+- **Capsid**: the protein shell that protects the genome. **Capsomeres**: its structural units in many icosahedral capsids.
+- **Nucleocapsid**: genome plus its protein coat.
+- **Envelope** (optional): a lipid membrane carrying viral proteins.
+# Enveloped or naked
+- **Non-enveloped (naked)**: genome and capsid only. Example: **adenovirus**.
+- **Enveloped**: nucleocapsid plus lipid envelope; surface **spikes** help attachment. Example: **influenza virus**.
++ v1-7 | A naked virus and an enveloped virus
+# DNA viruses and RNA viruses
+|! | DNA viruses | RNA viruses |
+| Usual strand | Double (dsDNA) | Single (ssRNA) |
+| Bases | A, C, G, **T** | A, C, G, **U** |
+| Sugar | Deoxyribose | Ribose |
+| Usual place of replication | **Nucleus** | **Cytoplasm** |
+| Exception | **Poxviruses**: cytoplasm | **Influenza virus**: nucleus |
+# Shape: capsid symmetry
+- **Icosahedral**: 20 triangular faces. Adenovirus and poliovirus (naked), herpes simplex virus (enveloped).
+- **Helical**: proteins form a spiral around the genome. Rabies and influenza viruses.
+- **Complex**: poxviruses and many bacteriophages.
+* The envelope is an extra layer: both icosahedral and helical viruses can have one.
++ v1-11 | Icosahedral and helical capsids
+# Bacteriophages
+- **Bacteriophages** (phages) infect bacteria, usually particular species or strains.
+- **Head**: holds the genome. **Tail**: lets the genetic material pass into the bacterium. **Base plate and fibres**: recognise and attach to the cell.
+- **T4** is the classic example, with a **contractile tail sheath**.
++ v1-14 | A tailed bacteriophage (T4)
+? Why is a virus called an obligate intracellular parasite? = It has no ribosomes and no energy metabolism, so it can only make new particles inside a living host cell.
+? What is a virion? = A complete virus particle.
+? What is the difference between a capsid and a nucleocapsid? = The capsid is the protein shell alone; the nucleocapsid is the genome together with its protein coat.
+? What is the viral envelope made of? = A lipid membrane that carries viral proteins (spikes).
+? Give one naked and one enveloped virus. = Naked: adenovirus. Enveloped: influenza virus.
+? Where do most DNA viruses replicate, and what is the exception? = In the nucleus; poxviruses replicate in the cytoplasm.
+? Where do most RNA viruses replicate, and what is the exception? = In the cytoplasm; influenza virus replicates in the nucleus.
+? Name the three types of viral shape. = Icosahedral, helical and complex.
+? What do the base plate and fibres of a phage do? = They recognise the bacterial cell and attach the phage to it.
+! Which feature do viruses lack? = Ribosomes | A genome | Proteins | The ability to mutate = Viruses use the ribosomes of the host cell.
+! How many triangular faces does an icosahedral capsid have? = 20 | 12 | 8 | 30 = An icosahedron has 20 triangular faces.
+! Which virus has a helical nucleocapsid? = Rabies virus | Adenovirus | Poliovirus | Herpes simplex virus = Adenovirus, poliovirus and herpes simplex virus are icosahedral.
+! Which DNA viruses replicate in the cytoplasm? = Poxviruses | Herpesviruses | Adenoviruses | Papillomaviruses = Poxviruses are the exception among DNA viruses.
+! A patient with a viral infection asks for antibiotics. What is true? = They do not act on viruses | They shorten viral infections | They destroy the envelope | They block the capsid = Antibiotics may only treat a bacterial infection added to it.
+
+@ vircycle | virgen | The viral replication cycle
+> List the steps from attachment to release, and explain how entry and release differ between enveloped and naked viruses.
+= Virology lecture 1, slides 15 to 22
+# The eight steps
+1. **Attachment**
+2. **Penetration**
+3. **Uncoating**
+4. **Transcription**
+5. **Genome replication**
+6. **Translation**
+7. **Assembly**
+8. **Release**
+* Steps 1–3 are entry, steps 4–6 are biosynthesis. The order of steps 4–6 varies with the type of genome.
++ v1-15 | The viral replication cycle
+# Attachment: a key and its lock
+Viral surface proteins bind **receptors** on the host cell. This decides which cells a virus can infect.
+|! Virus | Receptor |
+| **HIV** | **CD4**, plus the co-receptor **CCR5** or **CXCR4** |
+| **Rhinoviruses** (many types) | **ICAM-1** |
+| **Epstein–Barr virus** | **CD21** on B cells |
+# Penetration
+- **Fusion**: the viral envelope merges with a cell membrane. Example: **HIV**.
+- **Endocytosis**: the cell takes the virus into a vesicle. Enveloped and naked viruses can both use it.
++ v1-18 | Fusion (HIV, top) and endocytosis (bottom)
+# From uncoating to proteins
+- **Uncoating**: the genome becomes accessible inside the cell.
+- **Transcription**: viral mRNA is made, when needed. **Positive-sense RNA** acts directly as mRNA.
+- **Genome replication**: new copies of the viral DNA or RNA.
+- **Translation**: **host ribosomes** read the viral mRNA. **Structural proteins** become part of the virions; **non-structural proteins** support replication.
+# Assembly and release
+- **Assembly**: genomes and structural proteins form new virions.
+- **Budding**: many **enveloped** viruses take their lipid envelope as they leave.
+- **Lysis**: many **naked** viruses leave when the cell breaks apart.
++ v1-22 | Budding of an enveloped virus
+? List the eight steps of the viral cycle. = Attachment, penetration, uncoating, transcription, genome replication, translation, assembly, release.
+? Which receptor and co-receptors does HIV use? = CD4, with CCR5 or CXCR4.
+? Which receptor do many rhinoviruses use? = ICAM-1.
+? Which receptor lets Epstein–Barr virus enter B cells? = CD21.
+? What are the two main ways into the cell? = Membrane fusion and endocytosis.
+? What is uncoating? = The viral genome becomes accessible inside the host cell.
+? Which viral genome can act directly as mRNA? = Positive-sense single-stranded RNA.
+? What is the difference between structural and non-structural proteins? = Structural proteins become part of the virion; non-structural proteins support replication and other functions.
+? How does an enveloped virus get its envelope? = By budding: it takes a piece of host membrane as it leaves the cell.
+! Which virus enters by fusion of its envelope with the cell membrane? = HIV | Adenovirus | Poliovirus | Rhinovirus = The other three have no envelope to fuse.
+! Who makes the viral proteins? = The host ribosomes | The viral ribosomes | The capsid | The viral envelope = Viruses have no ribosomes.
+! Naked viruses are often released by: = Lysis of the cell | Budding | Binary fission | Sporulation = Many enveloped viruses leave by budding instead.
+! CCR5 and CXCR4 are co-receptors for: = HIV | Rhinovirus | Epstein–Barr virus | Influenza virus = They work together with CD4.
+! What mainly decides which cells a virus can attach to? = The receptors on the cell | The size of the cell | The pH of the blood | The antibiotics taken = Without the matching receptor there is no attachment.
+
+@ virclass | virgen | Classification, survival and transmission of viruses
+> Use the seven Baltimore groups, say what inactivates viruses, and match the main human viruses with their genome, route and disease.
+= Virology lecture 1, slides 23 to 34
+# Survival outside the cell
+- **Heat**: many viruses lose infectivity. **Cold**: often preserves it.
+- **pH**: varies; **enteroviruses** resist acid, so they survive the stomach.
+- **UV and ionizing radiation** damage the genome.
+- **Lipid solvents** destroy the envelope, so **enveloped viruses are usually more fragile**.
+* No single temperature, time or pH inactivates every virus: use a disinfection method validated for the target virus.
+# Baltimore classification
+|! Group | Genome | Example |
+| **I** | dsDNA | Herpes simplex virus |
+| **II** | ssDNA | Parvovirus B19 |
+| **III** | dsRNA | Rotavirus |
+| **IV** | +ssRNA | Poliovirus |
+| **V** | −ssRNA | Influenza virus |
+| **VI** | ssRNA-RT | HIV |
+| **VII** | dsDNA-RT | Hepatitis B virus |
+RT means reverse transcription.
+# How each group makes its mRNA
+- **I**: herpesviruses, adenoviruses, poxviruses, papillomaviruses, polyomaviruses.
+- **II**: the DNA must first become **double-stranded**.
+- **III**: viral enzymes make the mRNA.
+- **IV**: the genome **is** mRNA. Poliovirus, rubella virus, coronaviruses.
+- **V**: the genome cannot be read directly. The virion **carries its own RNA polymerase**. Influenza, mumps, rabies, Ebola.
+- **VI**: RNA is copied into DNA, which **integrates** into the host DNA.
+- **VII**: partially double-stranded DNA; new DNA is made from an **RNA intermediate**.
+# Important human viruses
+|! Virus | Disease | Genome |
+| **Adenovirus** | Respiratory infection, conjunctivitis | dsDNA |
+| **Epstein–Barr virus** | Mononucleosis, some cancers | dsDNA |
+| **HSV-1** / **HSV-2** | Cold sores, gingivostomatitis / genital herpes | dsDNA |
+| **Varicella-zoster virus** | Chickenpox and shingles | dsDNA |
+| **Human papillomavirus** | Warts, some cancers | dsDNA |
+| **Variola virus** | Smallpox (eradicated) | dsDNA |
+| **Poliovirus** | Poliomyelitis | +ssRNA |
+| **Rubella virus** | Rubella | +ssRNA |
+| **Influenza virus** | Influenza | −ssRNA |
+| **Mumps virus** | Parotitis | −ssRNA |
+| **Rabies virus** | Rabies | −ssRNA |
+| **Ebola virus** | Ebola virus disease | −ssRNA |
+| **HIV** | HIV infection, AIDS | ssRNA-RT |
+# Routes of transmission
+- **Respiratory**: influenza virus.
+- **Fecal–oral**: enteroviruses (hands, food, water).
+- **Blood**: hepatitis B virus.
+- **Sexual**: HIV, HPV, HSV.
+- **Animal or vector**: rabies (bites), **dengue** (mosquitoes).
+# By organ
+- **Common cold**: rhinoviruses. **Pneumonia**: influenza, RSV. **Gingivostomatitis**: HSV-1. **Parotitis**: mumps.
+- **Gastroenteritis**: norovirus, rotavirus. **Hepatitis**: HAV, HBV, HCV, HDV, HEV.
+- **Encephalitis**: HSV, rabies. **Skin lesions**: VZV, HPV.
+? Which viruses are more sensitive to lipid solvents, and why? = Enveloped viruses, because the solvent destroys their lipid envelope.
+? Why can enteroviruses cross the stomach? = They resist acidic conditions.
+? Give the genome of Baltimore groups I, II and III with an example. = I: dsDNA, herpes simplex virus. II: ssDNA, parvovirus B19. III: dsRNA, rotavirus.
+? Give the genome of Baltimore groups IV and V with an example. = IV: +ssRNA, poliovirus. V: −ssRNA, influenza virus.
+? Which two Baltimore groups use reverse transcription? = Group VI (HIV) and group VII (hepatitis B virus).
+? Why must a negative-sense RNA virus carry its own polymerase? = Its RNA cannot be read by ribosomes; the viral polymerase first makes positive-sense mRNA.
+? What happens to the DNA copy of a retrovirus? = It integrates into the host DNA.
+? Which virus has a partially double-stranded DNA genome? = Hepatitis B virus.
+? Which human viral disease has been eradicated? = Smallpox (variola virus).
+? Name two viruses that cause gastroenteritis. = Norovirus and rotavirus.
+! Which virus belongs to Baltimore group III? = Rotavirus | Poliovirus | Rabies virus | Parvovirus B19 = Rotavirus has double-stranded RNA.
+! The genome of which virus acts directly as mRNA? = Rubella virus | Mumps virus | Influenza virus | Ebola virus = Rubella virus is positive-sense; the others are negative-sense.
+! Hepatitis B virus belongs to group: = VII | I | VI | IV = It is a DNA virus that replicates through an RNA intermediate.
+! Which virus is transmitted by mosquitoes? = Dengue virus | Rabies virus | Hepatitis B virus | Norovirus = Rabies comes from animal bites.
+! Which virus has a single-stranded DNA genome? = Parvovirus B19 | Adenovirus | Papillomavirus | Variola virus = The other three have dsDNA.
+
+@ virhost | virgen | Virus and host: infection, immunity and vaccines
+> Describe the types of viral infection, the defences of the host from interferon to memory, and the kinds of vaccine.
+= Virology lecture 2, slides 2 to 8
+# Pathogenicity and virulence
+- **Pathogenicity**: the ability to cause disease. **Virulence**: its degree; it depends on the strain, the dose and the route.
+- Host factors: age, immune status, pregnancy, other diseases, nutrition.
+- Ways in: respiratory, gastrointestinal and genital tracts, damaged skin, parenteral route.
+# Types of infection
+- **Localized** at the entry site, or **generalized** after dissemination.
+- **Acute**: replication, then clearance (influenza).
+- **Persistent**: **chronic** (HBV, HCV) or **latent** with possible reactivation (HSV).
+- Stages: **incubation → onset → illness → convalescence** or persistence.
+# The lines of defence
+|! Line | Examples |
+| **Anatomical barriers** | Skin, mucosae, mucociliary clearance |
+| **Chemical** | Mucus, gastric acid, secretions, enzymes |
+| **Innate immunity** | Interferons, NK cells, phagocytes, inflammation |
+| **Adaptive immunity** | Antibodies, T cells, memory |
+# Interferons and NK cells
+- **Type I interferons** (**IFN-α** and **IFN-β**) appear early. They make **neighbouring cells** produce proteins that inhibit viral replication.
+- **NK cells** recognise infected cells, especially when **MHC I is reduced**, and kill them with **perforin** and **granzymes** (apoptosis).
++ v2-5 | How interferons protect the neighbouring cells
+# Antibodies
+- Made by **plasma cells**. **IgM** often comes first; **IgG** lasts longer; **secretory IgA** protects the mucosae.
+- **Neutralization**: antibodies block the attachment of the virus.
++ v2-6 | Structure of an immunoglobulin
+# T cells
+- **MHC I → CD8⁺**: cytotoxic T cells destroy infected cells.
+- **MHC II → CD4⁺**: helper T cells release cytokines and stimulate B cells.
+- **Memory** B and T cells answer faster at the next contact.
+# Vaccines
+|! Type | Example | Remember |
+| **Live attenuated** | **MMR** | Strong response; not in pregnancy or certain immunodeficiencies |
+| **Inactivated** | **IPV** | Cannot replicate; may need boosters |
+| **Other** | Subunit, viral vector, mRNA | |
+- **Passive immunization**: ready-made antibodies give **rapid but temporary** protection.
+? What is the difference between pathogenicity and virulence? = Pathogenicity is the ability to cause disease; virulence is the degree of that ability.
+? What are the two forms of persistent infection? = Chronic (HBV, HCV) and latent with possible reactivation (HSV).
+? What do type I interferons do? = They make neighbouring cells produce proteins that inhibit viral replication.
+? Which infected cells do NK cells recognise best? = Cells with reduced MHC I expression.
+? How do NK cells kill? = They release perforin and granzymes, which cause apoptosis.
+? What is neutralization? = Antibodies block the attachment of the virus to the cell.
+? Which antibody protects the mucosae? = Secretory IgA.
+? Which T cells see antigen on MHC I, and which on MHC II? = MHC I: CD8⁺ cytotoxic cells. MHC II: CD4⁺ helper cells.
+? When is the MMR vaccine contraindicated? = In pregnancy and in certain immunodeficiencies, because it is a live vaccine.
+? What does passive immunization give? = Rapid but temporary protection by ready-made antibodies.
+! Which infection is latent? = Herpes simplex | Influenza | Chronic hepatitis C | Acute hepatitis A = HSV persists silently in ganglia and can reactivate.
+! IPV is which kind of vaccine? = Inactivated | Live attenuated | mRNA | Viral vector = IPV means inactivated poliovirus vaccine.
+! Which molecule presents viral peptides to CD8⁺ T cells? = MHC I | MHC II | IgG | Interferon = CD8⁺ goes with MHC I.
+! Which defence belongs to adaptive immunity? = Antibodies | NK cells | Interferons | Gastric acid = The others act without previous specific recognition.
+! Giving specific antibodies after an exposure is: = Passive immunization | Active immunization | Live vaccination | Innate immunity = The protection is immediate but does not last.

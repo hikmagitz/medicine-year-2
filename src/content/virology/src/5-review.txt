@@ -1,0 +1,105 @@
+// Year 2, semester 1: Virology and mycology. Quick review: short notes taken from the lessons of files 1 to 4, for the last read before the exam.
+
+@ virrevgen | virrev | Quick review: general virology
+> Go over the essentials of general virology in a few minutes: structure, cycle, Baltimore groups, immunity and vaccines.
+= Summary of the general virology lessons
+# Structure
+- Genome (**DNA or RNA**) + **capsid** = **nucleocapsid**; some have an **envelope**. No ribosomes, no energy metabolism.
+- **Icosahedral**: adenovirus, poliovirus, HSV. **Helical**: rabies, influenza. **Complex**: poxviruses, phages.
+- DNA viruses: nucleus, **except poxviruses**. RNA viruses: cytoplasm, **except influenza**.
+# Cycle
+**Attachment → penetration → uncoating → transcription, replication, translation → assembly → release**.
+- Enveloped: **fusion** or endocytosis, leaves by **budding**. Naked: endocytosis, leaves by **lysis**.
+|! Virus | Receptor |
+| **HIV** | CD4 + CCR5 or CXCR4 |
+| **SARS-CoV-2** | ACE2 |
+| **Influenza** | Sialic acid |
+| **EBV** | CD21 |
+| **Rhinovirus** | ICAM-1 |
+# Baltimore
+|! Group | Genome | Example |
+| **I** | dsDNA | Herpesviruses, adenovirus, HPV |
+| **II** | ssDNA | Parvovirus B19 |
+| **III** | dsRNA | Rotavirus |
+| **IV** | +ssRNA | Polio, rubella, HCV, coronaviruses |
+| **V** | −ssRNA | Influenza, measles, mumps, RSV, rabies, Ebola |
+| **VI** | ssRNA-RT | HIV |
+| **VII** | dsDNA-RT | HBV |
+# Immunity and vaccines
+- **IFN-α and β** protect the neighbouring cells. **NK** cells kill cells with little MHC I.
+- **MHC I – CD8⁺** (kills). **MHC II – CD4⁺** (helps). **IgM** first, **IgG** lasts, **IgA** mucosae.
+- **Live**: MMR, OPV; not in pregnancy or certain immunodeficiencies. **Inactivated**: IPV. **Passive**: antibodies, rapid but temporary.
+? Quick review: which DNA viruses replicate in the cytoplasm and which RNA virus in the nucleus? = Poxviruses in the cytoplasm; influenza virus in the nucleus.
+? Quick review: which groups of viruses use reverse transcription? = Group VI (HIV) and group VII (HBV).
+? Quick review: match the receptors ACE2, CD21, ICAM-1 and sialic acid. = SARS-CoV-2, EBV, rhinovirus and influenza virus.
+! Which list contains only negative-sense RNA viruses? = Influenza, measles, rabies | Polio, rubella, HCV | HIV, influenza, polio | Rotavirus, mumps, HCV = Polio, rubella and HCV are positive-sense; rotavirus is dsRNA.
+! Which virus can be inactivated most easily by a lipid solvent? = Influenza virus | Poliovirus | Adenovirus | Hepatitis A virus = It is the only enveloped one in the list.
+
+@ virrevdis | virrev | Quick review: viral diseases
+> Match each virus with its key sign, test and prevention before the exam.
+= Summary of the viral disease lessons
+# One virus, one clue
+|! Clue | Virus |
+| **Koplik spots** | Measles |
+| **Parotid swelling, orchitis** | Mumps |
+| **Deafness, cataracts, heart defects** in a newborn | Rubella |
+| **Croup** | Parainfluenza |
+| **Bronchiolitis** in an infant | RSV |
+| **Hydrophobia** | Rabies |
+| **Acute flaccid paralysis** | Poliovirus |
+| **Owl's eye inclusions** | CMV |
+| **Downey cells** | EBV |
+| **Vesicles on one dermatome** | VZV |
+| **Kaposi sarcoma** | HHV-8 |
+# Influenza and herpesviruses
+- **Drift** = mutations, A and B, epidemics. **Shift** = reassortment, A only, pandemics. **HA** enters, **NA** leaves.
+- Latency: **HSV-1** trigeminal, **HSV-2** sacral, **VZV** sensory ganglia, **EBV** B cells.
+# Hepatitis
+- **A, E**: fecal–oral, naked, acute. E: danger in **pregnancy**. **B, C, D**: blood, can be chronic. **D needs B**.
+|! Hepatitis B | HBsAg | Anti-HBc | IgM anti-HBc | Anti-HBs |
+| **Acute** | + | + | **+** | − |
+| **Chronic** | + | + | − | − |
+| **Cured** | − | + | − | + |
+| **Vaccinated** | − | **−** | − | + |
+- **HBeAg** = very infectious. HBV chronic: **90 %** at birth, **< 5 %** in adults. HCV chronic: about **80 %**.
+- Anti-HCV positive: ask for **HCV RNA**.
+# HIV
+- **gp120** binds CD4, **gp41** fuses, **p24** capsid. AIDS: **CD4 < 200/mm³**.
+- Window **4–6 weeks**: use p24 or RNA. **ELISA** screens, **Western blot** confirms (lecture).
+- **PEP** within **72 hours**, for about 1 month. **PrEP**: tenofovir + emtricitabine. **-navir** = protease inhibitor.
+# HPV
+- **E6 – p53**, **E7 – pRb**. Low risk **6, 11** (warts); high risk **16, 18** (cancer). Vaccine = **L1**.
+- **ASC-US**: repeat or HPV DNA. **LSIL**: colposcopy and biopsy. **HSIL**: colposcopy, biopsy and treat.
+? Quick review: how do drift and shift differ? = Drift: gradual mutations, influenza A and B, epidemics. Shift: major change such as reassortment, influenza A only, possible pandemics.
+? Quick review: give the serology of a person vaccinated against hepatitis B. = Anti-HBs positive alone; HBsAg and anti-HBc negative.
+? Quick review: which cell proteins do E6 and E7 of HPV attack? = E6: p53. E7: pRb.
+? Quick review: which HIV tests work in the window period? = p24 antigen and HIV RNA.
+! Which cancer and virus pair is wrong? = Kaposi sarcoma – CMV | Burkitt lymphoma – EBV | Cervical cancer – HPV 16 | Hepatocellular carcinoma – HBV = Kaposi sarcoma is linked to HHV-8.
+! HBsAg −, anti-HBc +, anti-HBs +. This person: = Has recovered from hepatitis B | Was only vaccinated | Has acute hepatitis B | Is a chronic carrier = Anti-HBc shows contact with the virus, anti-HBs shows immunity.
+! Which hepatitis virus has a DNA genome? = HBV | HAV | HCV | HDV = The others have RNA.
+
+@ mycrev | virrev | Quick review: yeasts and molds
+> Compare Candida, Cryptococcus and Aspergillus, the antifungal targets and the key tests.
+= Summary of the mycology lessons
+# The three fungi
+|! | Candida | Cryptococcus | Aspergillus |
+| Type | Yeast, with (pseudo)hyphae | **Encapsulated** yeast | **Mold**, septate hyphae |
+| Source | **Own flora** | **Inhaled**, environment | **Inhaled** conidia |
+| Main risk | Catheter, antibiotics, neutropenia | **Advanced HIV** | **Neutropenia** |
+| Disease | Thrush, candidemia | **Meningitis** | Allergy, aspergilloma, invasive disease |
+| Key test | Blood culture, **germ tube** | **CrAg**, India ink, bird seed agar | **Galactomannan**, culture |
+# Antifungal targets
+- **Azoles**: ergosterol synthesis. **Polyenes**: bind ergosterol. **Echinocandins**: β-(1→3)-glucan.
+# Dimorphic fungi
+- Mold at **25 °C**, yeast at **37 °C**: Histoplasma, Blastomyces, Paracoccidioides, Talaromyces. **Coccidioides**: **spherules**.
+# Traps
+- **Pseudohyphae** have constrictions; true hyphae and germ tubes do not.
+- **P. kudriavzevii (C. krusei)**: resistant to **fluconazole**. **C. auris**: several classes, outbreaks.
+- Candida in **blood**: always significant. In **sputum**: usually colonization.
+- **β-D-glucan** is not specific. **IgG**: chronic aspergillosis. **IgE**: ABPA.
+- **Aflatoxin** (A. flavus): hepatocellular carcinoma.
+? Quick review: which yeast has a capsule, and which test detects it? = Cryptococcus; the CrAg test (or India ink, less sensitive).
+? Quick review: name the targets of azoles, polyenes and echinocandins. = Azoles: ergosterol synthesis. Polyenes: ergosterol itself. Echinocandins: β-(1→3)-glucan synthesis.
+? Quick review: which dimorphic fungus does not become a yeast in tissue? = Coccidioides, which forms spherules.
+! Which pair is correct? = Galactomannan – Aspergillus | CrAg – Candida | Germ tube – Cryptococcus | India ink – Aspergillus = CrAg and India ink are for Cryptococcus, the germ tube test for Candida.
+! Septate hyphae branching at acute angles in lung tissue suggest: = Aspergillus | Candida | Cryptococcus | Histoplasma = The picture is typical but does not prove the species.

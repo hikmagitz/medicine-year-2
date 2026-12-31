@@ -1,0 +1,403 @@
+// Year 2, semester 1: Virology. Lectures "Viral hepatitis" and "LP7: HIV, HPV".
+
+@ virhepae | virdis | Viral hepatitis: overview, hepatitis A and E
+> Compare the five hepatitis viruses, then describe hepatitis A and hepatitis E.
+= Viral hepatitis lecture, slides 1 to 12 and 45 to 48
+# Signs and words
+- **Jaundice**, **dark urine**, extreme fatigue, nausea, vomiting, pain in the **right upper abdomen**, bruising.
+- **Acute** hepatitis: symptoms for **less than 6 months**. **Chronic**: inflammation for **at least 6 months**.
+- **Cirrhosis**: liver tissue replaced by **fibrosis**, with loss of function.
+- **Acute liver failure**: loss of **80–90 %** of liver cell function, with impaired consciousness within **8 weeks** of the start of the illness.
+- **Fulminant** hepatitis: severe necrosis **without earlier liver disease**.
+- HSV, CMV, EBV and yellow fever virus can also inflame the liver.
+# The five viruses
+|! | A | B | C | D | E |
+| Genome | +ssRNA | **DNA** | +ssRNA | −ssRNA, circular | +ssRNA |
+| Envelope | No | Yes | Yes | Yes (HBsAg) | No |
+| Source | Feces | Blood, body fluids | Blood, body fluids | Blood, body fluids | Feces |
+| Route | **Fecal–oral** | Through skin or mucosa | Through skin or mucosa | Through skin or mucosa | **Fecal–oral** |
+| Chronic | **No** | Yes | **Yes, often** | Yes | Not usually |
+| Prevention | Vaccine, immunoglobulin | Vaccine, HBIG, donor screening | Donor screening | Prevent HBV | Safe water |
+* A and E: by the mouth, almost always acute. B, C and D: by the blood, can become chronic.
+# Hepatitis A: the virus
+- Picornavirus of about **27 nm**: **naked**, icosahedral, ssRNA, **one serotype**; replicates in the **cytoplasm**.
+- Natural hosts: humans and chimpanzees.
+- Routes: **fecal–oral** (water, food, milk); rarely blood; sexual contact, mainly between men.
++ hep-5 | Hepatitis A virus, electron microscopy
+# Hepatitis A: the disease
+- **Ingestion → oropharynx and gut → liver → bile → feces**, with a brief viremia. The **cellular immune response** causes the clinical disease and controls the virus.
+- Incubation **15–50 days** (usually 25–30).
+- Fever, chills, headache, fatigue, then loss of appetite, nausea, dark urine and jaundice.
+- Recovery in several weeks. **Never chronic**.
+# Hepatitis A: diagnosis and prevention
+- **IgM anti-HAV** = acute infection. **IgG anti-HAV** = past infection or vaccination, immunity.
+- Hygiene and sanitation; **vaccine** (inactivated or live attenuated); **immunoglobulin** before exposure or early in the incubation.
+- No specific treatment: rest and diet.
++ hep-10 | Hepatitis A: antibodies and ALT over time
+# Hepatitis E
+- **Naked**, **29–32 nm**, ssRNA, with spikes and indentations; very labile.
+- **Fecal–oral**, mostly **contaminated water**; person-to-person spread is uncommon. Incubation **2–9 weeks**.
+- Usually acute and self-limiting; fatal in about **2 %**.
+- **Pregnant women**: more often severe, with **fulminant liver failure**.
+- **Immunocompromised patients**: can become **chronic**.
+- Diagnosis: ELISA for **IgM and IgG**. Prevention: safe water, no raw shellfish, no unpeeled raw fruit or vegetables when travelling.
+% Incubation, hepatitis A | 15–50 days (usually 25–30)
+% Incubation, hepatitis E | 2–9 weeks
+% Limit between acute and chronic hepatitis | 6 months
+$ Family of hepatitis E virus | one slide places it in the family Caliciviridae | It was moved out long ago: it now has its own family, Hepeviridae. Check which answer the exam expects.
+$ Hepatitis A virus as an enterovirus | a typical enterovirus (enterovirus 72) | This is the old name. It is still a picornavirus, but in its own genus, Hepatovirus.
+$ Chronic hepatitis E | the summary table says no, a later slide says immunocompromised patients can develop it | Both are taught: hepatitis E is normally acute, and chronic infection (mainly genotype 3) is seen in immunocompromised patients.
+? Which hepatitis viruses spread by the fecal–oral route? = A and E.
+? Which hepatitis virus has a DNA genome? = Hepatitis B virus.
+? From how many months is hepatitis called chronic? = 6 months.
+? What is fulminant hepatitis? = Severe loss of liver function with necrosis of the liver cells, without earlier liver disease.
+? Describe hepatitis A virus. = A naked, icosahedral picornavirus of about 27 nm, with ssRNA and a single serotype.
+? What is the incubation of hepatitis A? = 15 to 50 days, usually 25 to 30.
+? Which marker proves acute hepatitis A? = IgM anti-HAV.
+? What does IgG anti-HAV without IgM mean? = Past infection or vaccination, with immunity.
+? Which patients are most at risk from hepatitis E? = Pregnant women (fulminant liver failure) and immunocompromised patients (chronic infection).
+? How is hepatitis E prevented when travelling? = Safe drinking water, no raw shellfish and no raw fruit or vegetables that you have not peeled yourself.
+! Which hepatitis never becomes chronic? = Hepatitis A | Hepatitis B | Hepatitis C | Hepatitis D = It is a self-limited disease.
+! A pregnant traveller develops fulminant hepatitis after drinking unsafe water. Which virus? = HEV | HCV | HDV | HBV = Hepatitis E is water-borne and severe in pregnancy.
+! IgM anti-HAV positive means: = Acute hepatitis A | Vaccination years ago | Chronic hepatitis A | Immunity from childhood = IgM marks the acute infection.
+! Which two hepatitis viruses are naked? = A and E | B and C | B and D | C and D = Naked viruses stand up to the gut better.
+! Hepatitis A virus is shed mainly in: = Feces | Urine | Sweat | Breast milk = It reaches the gut through the bile.
+
+@ virhepbd | virdis | Hepatitis B and D
+> Describe HBV and its antigens, read a hepatitis B serology, and explain why hepatitis D needs hepatitis B.
+= Viral hepatitis lecture, slides 13 to 35
+# The virus
+- Family **Hepadnaviridae**: **enveloped**, 42 nm, icosahedral nucleocapsid, **partially double-stranded circular DNA**, polymerase with **reverse transcriptase** activity.
+- **Dane particle** (42 nm) = the complete, infectious virus. **Spheres** (22 nm) and **tubes** (22 × 100 nm) of HBsAg are **not infectious**.
++ hep-15 | Dane particle (a) and non-infectious HBsAg particles (b)
+# The antigens
+- **HBsAg**: surface protein. **HBcAg**: core protein, **not found free in the serum**. **HBeAg**: secreted protein, a sign of **active replication**.
+# Transmission and outcome
+- **Blood** (injecting drug use, health workers), **sexual**, **mother to child** (above all if the mother is **HBeAg positive**).
+- The liver damage comes from **cytotoxic T cells** attacking infected hepatocytes.
+- Chronic infection: HBsAg or HBV DNA for **more than 6 months**. Risk of **cirrhosis** and **hepatocellular carcinoma**.
+- The **younger** the patient, the **higher** the risk of chronic infection.
++ hep-23 | Outcomes of acute hepatitis B
+# The markers
+|! Marker | Meaning |
+| **HBV DNA**, **HBsAg** | Infection |
+| **HBeAg** | Active replication, **highly infectious** |
+| **Anti-HBe** | Low infectivity |
+| **Anti-HBc** | Contact with the **virus** (never from the vaccine) |
+| **IgM anti-HBc** | **Recent** infection |
+| **Anti-HBs** | **Immunity** |
+- **HBsAg** is the first marker. **IgM anti-HBc** follows shortly. HBsAg disappears and **anti-HBs** appears: recovery.
+- HBeAg still present after **3 months** makes chronic infection more likely.
++ hep-20 | Acute hepatitis B with recovery
++ hep-22 | Progression to chronic hepatitis B
+# Reading the results
+|! HBsAg | Total anti-HBc | IgM anti-HBc | Anti-HBs | Interpretation |
+| − | − | | − | **Susceptible**: offer the vaccine |
+| − | − | | + | Immune by **vaccination** |
+| − | + | | + | Immune after **infection** |
+| + | + | + | − | **Acute** infection |
+| + | + | − | − | **Chronic** infection |
+| − | + | | − | Unclear: most often resolved infection |
+# Diagnosis, treatment, prevention
+- Serology, liver tests (**ALT, AST**, ALP, bilirubin), **HBV DNA by PCR**, biopsy for the grade (inflammation) and stage (fibrosis).
+- Drugs in the lecture: **interferon** (response 30–40 %), **lamivudine** (resistance appears quickly), **adefovir** (less resistance, more toxic), **entecavir** (powerful).
+- **Recombinant HBsAg vaccine**, 3 doses. **HBIG** (immunoglobulin) after exposure and for **newborns of infected mothers**. Donor screening.
+# Hepatitis D (delta)
+- A **defective** (satellite) virus: small **circular RNA**, 35–40 nm. It borrows the **HBsAg** envelope, so it exists **only with HBV**.
+- Incubation 2–12 weeks. Same routes as HBV.
+|! | Coinfection | Superinfection |
+| When | HBV and HDV **together** | HDV in someone **already carrying HBV** |
+| Course | Severe acute hepatitis | Often **chronic**, severe liver disease |
+| Risk of chronic infection | **Low** | **High** |
+- Diagnosis: anti-delta antibodies by ELISA (IgM first, then IgG). Prevention: prevent hepatitis B.
++ hep-30 | Hepatitis D virus
++ hep-32 | HBV–HDV coinfection
++ hep-33 | HDV superinfection
+% Dane particle | 42 nm
+% Chronic infection after HBV at birth | 90 %
+% Chronic infection after HBV in childhood | 20 %
+% Chronic infection after HBV in adults | Less than 5 %
+$ First-line treatment of chronic hepatitis B | interferon, lamivudine, adefovir, entecavir | Today entecavir and tenofovir are preferred, because resistance is rare; lamivudine and adefovir are no longer first choice.
+$ What successful treatment does | HBsAg and HBV DNA disappear, with “seroconversion to HBeAg” | The seroconversion is from HBeAg to anti-HBe. Losing HBsAg is the ideal result but is uncommon.
+$ Number of people with chronic hepatitis B | more than 350 million | WHO's 2026 report gives about 240 million for 2024.
+$ Sexual transmission of hepatitis D | it does not appear to be sexually transmitted | Textbooks accept it as possible but less efficient than for HBV.
+$ Hepatitis B vaccine schedule and HBIG | doses at 0, 2 and 6 months; HBIG most effective within 48 hours | A common schedule is 0, 1 and 6 months. HBIG is given as soon as possible, preferably within 24 hours.
+? What is the Dane particle? = The complete, infectious hepatitis B virus, 42 nm.
+? Which hepatitis B marker appears first in the blood? = HBsAg.
+? What does HBeAg show? = Active replication and high infectivity.
+? Which marker shows immunity to hepatitis B? = Anti-HBs.
+? How do you tell immunity by vaccine from immunity by infection? = After vaccination only anti-HBs is positive; after infection anti-HBc is positive too.
+? How do you tell acute from chronic hepatitis B by serology? = Both have HBsAg and anti-HBc; IgM anti-HBc is positive in the acute form.
+? Why is HBcAg not looked for in the serum? = It does not circulate free; antibodies against it are measured instead.
+? What causes the liver damage in hepatitis B? = The cytotoxic T cell response against infected hepatocytes.
+? At what age is HBV infection most likely to become chronic? = At birth: about 90 %, against less than 5 % in adults.
+? Why can hepatitis D exist only with hepatitis B? = It is a defective virus that needs HBsAg for its envelope.
+? What is the difference between HDV coinfection and superinfection? = Coinfection: HBV and HDV at the same time, usually not chronic. Superinfection: HDV in an HBV carrier, usually chronic and severe.
+? What is given to the newborn of a mother with hepatitis B? = Hepatitis B immunoglobulin (HBIG) together with the vaccine.
+! HBsAg −, anti-HBc −, anti-HBs +. This person is: = Vaccinated | Cured after infection | A chronic carrier | Susceptible = Anti-HBc would be positive after an infection.
+! HBsAg +, IgM anti-HBc +, anti-HBs −. This is: = Acute hepatitis B | Chronic hepatitis B | Immunity by vaccine | Past infection = IgM anti-HBc marks a recent infection.
+! HBsAg +, total anti-HBc +, IgM anti-HBc −. This is: = Chronic hepatitis B | Acute hepatitis B | Immunity by infection | A susceptible person = The absence of IgM rules out a recent infection.
+! Which patient is the most infectious? = HBeAg positive | Anti-HBe positive | Anti-HBs positive | Isolated anti-HBc positive = HBeAg reflects active replication.
+! A stable HBV carrier suddenly gets severe hepatitis. Think of: = HDV superinfection | HAV coinfection only | Reaction to the vaccine | HEV reactivation = It often leads to chronic HDV infection.
+! Which HBV particle is infectious? = The Dane particle | The 22 nm sphere | The tubular form | Free HBeAg = Spheres and tubes contain only HBsAg.
+
+@ virhepc | virdis | Hepatitis C
+> Describe HCV, its transmission and natural history, and explain what each test and treatment is for.
+= Viral hepatitis lecture, slides 36 to 44
+# The virus
+- Family **Flaviviridae**, genus **Hepacivirus**: **enveloped**, **+ssRNA**, about 60 nm. Discovered in **1989**.
+- Very variable: **6 major genotypes**, more than 90 subtypes, and **quasispecies** in the same patient.
+- **Genotype 1** (1a, 1b) dominates in Europe, the USA and Japan; **genotype 4** in Egypt and North Africa; genotypes **1a and 3** in people who inject drugs.
++ hep-38 | Structure of hepatitis C virus
+# Transmission
+- **Blood**: **injecting drug use**, transfusion or transplant in the serological window, haemodialysis, accidental injuries.
+- **Mother to child**: only if the mother is **HCV RNA positive**, about **6 %**, more with HIV (**17 %**). Not linked to the type of delivery or to breastfeeding.
+- **Sexual**: low efficiency; more frequent in men who have sex with men, especially with HIV.
+# Natural history
+- Incubation 6–7 weeks. The acute phase is **silent in about 90 %**; jaundice is not frequent.
+- About **80 %** do not clear the virus: **chronic** when replication lasts **more than 6 months**.
+- About **20 %** of chronic patients develop **cirrhosis**, then possibly **hepatocellular carcinoma**, transplantation or death.
+- Worse with: alcohol, drugs, **HBV or HIV coinfection**, metabolic syndrome, steatosis.
+# Outside the liver
+- The most frequent is **mixed cryoglobulinaemia**. Also lymphoma, thyroid disorders, diabetes.
+# Diagnosis
+|! Test | Use |
+| **ELISA (anti-HCV)** | Screening, very sensitive. **Cannot tell** acute, chronic or cured infection |
+| **RT-PCR, qualitative** | **Active replication**; early diagnosis in the serological window |
+| **RT-PCR, quantitative** | Viral load: follows the **treatment** |
+- **SVR** (sustained virologic response) = success. **RVR** and **EVR** = rapid and early responses, which predict it.
+# Treatment
+- **Interferon + ribavirin**, 6–12 months: SVR in about **50 %**, with many side effects (depression, fatigue, anaemia, neutropenia, thyroiditis).
+- **Direct-acting antivirals (DAA)**: tablets aimed at viral proteins.
+- SVR lowers the risk of liver failure, carcinoma and death.
+* There is no vaccine against hepatitis C.
+% HCV infections that become chronic | About 80 % (50–80 % on another slide)
+% Chronic infections that reach cirrhosis | About 20 %
+% Mother-to-child transmission | About 6 % (17 % with HIV)
+$ Treatment of hepatitis C | interferon with ribavirin first, then direct-acting antivirals | Direct-acting antivirals have replaced interferon: 8 to 12 weeks of tablets cure more than 95 % (WHO).
+$ Number of people with chronic hepatitis C | 150 to 200 million | The WHO's 2026 figures are much lower: 287 million people with hepatitis B or C in 2024, of whom 240 million have hepatitis B.
+? Family and genome of hepatitis C virus? = Flaviviridae (Hepacivirus); enveloped, +ssRNA.
+? Why is there so much variation in HCV? = It has 6 major genotypes, many subtypes, and quasispecies within one patient.
+? What is the main route of HCV transmission? = Blood, above all injecting drug use.
+? What share of acute hepatitis C is silent? = About 90 %.
+? What share of HCV infections becomes chronic? = About 80 %.
+? What is the most frequent manifestation of HCV outside the liver? = Mixed cryoglobulinaemia.
+? What does a positive anti-HCV test not tell you? = Whether the infection is acute, chronic or cured; that needs HCV RNA.
+? Which test shows active HCV replication? = RT-PCR for HCV RNA.
+? What is SVR? = Sustained virologic response: the virus stays undetectable after treatment, which means success.
+? Is there a vaccine against hepatitis C? = No. Prevention rests on screened blood and clean equipment.
+! Anti-HCV positive, HCV RNA negative. The most likely explanation is: = A past, cleared infection | Active chronic infection | Vaccination | The incubation period = Antibodies remain after the virus is gone.
+! Which hepatitis virus most often becomes chronic in adults? = HCV | HBV | HAV | HEV = About 80 %, against less than 5 % for HBV in adults.
+! Which HCV genotype dominates in Egypt? = 4 | 1 | 3 | 6 = Genotype 1 dominates in Europe, the USA and Japan.
+! Which test follows the effect of HCV treatment? = Quantitative RT-PCR | ELISA for anti-HCV | Liver ultrasound | HBeAg = It measures the viral load.
+! Depression and thyroiditis are side effects of: = Interferon | Direct-acting antivirals | The HBV vaccine | HBIG = One reason why interferon was abandoned.
+
+@ virhiv | virdis | HIV: the virus and the infection
+> Describe HIV and its cycle, its routes of transmission, and the four stages from primary infection to AIDS.
+= LP7 lecture on HIV, slides 1 to 13
+# Origin and types
+- HIV comes from **SIV**, the immunodeficiency virus of monkeys and apes, probably through contact with infected blood when hunting.
+- **HIV-1**: from **chimpanzees** (SIVcpz). Very common, fast replication, subtypes A to J.
+- **HIV-2**: from the **sooty mangabey**, West Africa. Less common; about 40 % nucleotide homology with HIV-1.
+- AIDS was first described in the USA in **1981**.
+# Structure
+- **Retroviridae**, genus **Lentivirus**. Enveloped, 120 nm, **two copies of RNA** and **reverse transcriptase**.
+|! Protein | Role |
+| **gp120** | Binds CD4 and the co-receptor |
+| **gp41** | Fusion |
+| **p17** | Matrix |
+| **p24** | Capsid; measured in the blood for early diagnosis |
+| **p7** | Nucleocapsid |
+- gp120 and gp41 come from the precursor **gp160**.
++ hiv-4 | Structure of HIV
+# Transmission
+- **Sexual**, **blood** (shared needles, accidents at work, transfusion) and **mother to child** (delivery, breastfeeding, pregnancy).
+- Fluids: **blood, semen, vaginal secretions, breast milk**.
+- Since **1985**, screening and heat treatment have made transfusion cases rare.
+- Mother to child without treatment: **15–30 %**, mostly **during delivery**; the risk rises with the mother's **viral load**.
++ hiv-7 | Mother-to-child transmission rises with the viral load at delivery
+# Cells and cycle
+- Targets: cells with **CD4**: **helper T cells**, **monocytes and macrophages**, dendritic cells.
+1. gp120 binds **CD4**, then **CCR5 or CXCR4**.
+2. **Fusion** and entry.
+3. **Reverse transcription**: RNA → DNA.
+4. **Integration** into the cell's DNA (integrase).
+5. Transcription and translation.
+6. Assembly and **budding**.
+7. **Maturation**: the **protease** cuts the proteins; the virus becomes infectious.
++ hiv-9 | The HIV life cycle
+# The four stages
+|! Stage | What happens |
+| **1. Primary infection** | Very high viral load, **CD4 falls for a time**. No symptoms or a **mononucleosis-like** illness |
+| **2. Asymptomatic infection** | CD8⁺ T cells hold the virus back; it persists in **lymph nodes, CNS, genital tract** |
+| **3. AIDS-related complex** | CD4 cells run down, immune activation, first infections |
+| **4. AIDS** | **CD4 below 200/mm³**, severe **opportunistic infections**; death in about 2 years without treatment |
+* The virus can be transmitted at every stage.
+- **Reservoir**: long-lived **memory CD4 cells** with integrated proviral DNA. This is why the infection is not cured.
++ hiv-12 | CD4 count (blue) and viral load (red) over time
+% AIDS threshold | CD4 below 200/mm³
+% Mother-to-child transmission without treatment | 15–30 %
+% Antibodies appear | 4–6 weeks after infection
+$ Where HIV-1 comes from | chimpanzees of West Africa in the text, of Central Africa in the figure | HIV-1 comes from chimpanzees of west-central Africa (Pan troglodytes troglodytes); HIV-2 from West Africa.
+$ Tears as a transmission fluid | tears are listed after the other fluids | Tears, saliva and sweat are not considered to transmit HIV.
+$ Shape and classification of HIV | subfamily Lentivirus, icosahedral symmetry | Lentivirus is a genus, and the mature HIV capsid is usually described as conical.
+? Which family and genus does HIV belong to? = Retroviridae, Lentivirus.
+? What do gp120 and gp41 do? = gp120 binds CD4 and the co-receptor; gp41 carries out the fusion.
+? What is p24? = The major capsid protein of HIV, an early marker in the blood.
+? Which cells does HIV infect? = Cells with CD4: helper T cells, monocytes and macrophages, dendritic cells.
+? What does reverse transcriptase do? = It copies the viral RNA into DNA.
+? What does integrase do? = It inserts the viral DNA into the DNA of the cell.
+? What does the viral protease do? = It cuts the viral proteins so that the new virions mature and become infectious.
+? When does most mother-to-child transmission happen? = During delivery; the risk rises with the mother's viral load.
+? Name the four stages of HIV infection. = Primary infection, asymptomatic infection, AIDS-related complex, AIDS.
+? Below which CD4 count is it AIDS? = 200 cells per mm³.
+? Why does HIV persist despite the immune response? = Long-lived memory CD4 cells carry the integrated provirus, and the virus keeps changing.
+! Which protein binds CD4? = gp120 | gp41 | p24 | p17 = gp41 then drives the fusion.
+! HIV-2 comes from: = The sooty mangabey | The chimpanzee | The gorilla | The macaque = HIV-1 comes from chimpanzees.
+! In primary HIV infection: = The viral load is very high | The viral load is zero | CD4 is always below 200 | The patient cannot transmit the virus = Antibodies may still be absent.
+! Which fluid can transmit HIV? = Breast milk | Sweat | Tears | Urine = The others in the list are not recognised routes.
+! Which step makes the infection permanent in the cell? = Integration | Attachment | Budding | Maturation = The provirus stays in the DNA of the cell.
+
+@ virhivtx | virdis | HIV: diagnosis, treatment and prevention
+> Choose the right HIV test for the moment, match each drug class with its step in the cycle, and explain PrEP and PEP.
+= LP7 lecture on HIV, slides 11 and 14 to 17
+# Diagnosis
+|! Type | Tests |
+| **Indirect: screening** (high **sensitivity**) | **ELISA**, rapid tests |
+| **Indirect: confirmation** (high **specificity**) | **Western blot**, RIPA, immunofluorescence |
+| **Direct** | **p24 antigen**, **HIV RNA or proviral DNA**, viral isolation |
+- **Window period**: antibodies appear **4–6 weeks** after infection, while the viral load is already high. In this window use the **direct** tests.
+# Goals of treatment
+- Longer and better life; viral load **below the limit of detection** for as long as possible; immune function kept or restored.
+# Six drug classes
+|! Class | Blocks | Example |
+| **CCR5 antagonists** | Entry (co-receptor) | **Maraviroc** |
+| **Fusion inhibitors** | Fusion | **Enfuvirtide** (Fuzeon) |
+| **NRTI** | Reverse transcriptase | **Tenofovir**, emtricitabine |
+| **NNRTI** | Reverse transcriptase | **Not active on HIV-2** |
+| **INSTI** | Integration | **Raltegravir** |
+| **Protease inhibitors** | Maturation | Names end in **-navir**: indinavir, nelfinavir |
++ hiv-15 | Where the drug classes act
+# Before exposure: PrEP
+- People **without HIV** at high risk take a medicine to avoid infection.
+- **Tenofovir + emtricitabine**, one tablet a day: risk lowered by **44 %** in men who have sex with men, **73 %** in those who took it well. Approved in the USA in July **2012**.
+- **CAPRISA 004**: vaginal gel with tenofovir 1 %: risk lowered by **39 %**, **54 %** with good adherence.
+# After exposure: PEP
+- As soon as possible, **within 72 hours**.
+- **2–3 drugs** every day for **1 month**.
+% Start PEP within | 72 hours
+% Length of PEP | About 1 month (28 days)
+% Antibody window | 4–6 weeks
+$ Confirming a positive HIV screening test | Western blot | The CDC algorithm no longer includes Western blot: an antigen/antibody test comes first, then a test that separates HIV-1 from HIV-2 antibodies, then HIV RNA if they disagree. Check which answer the exam expects.
+? Which HIV tests are used for screening, and what matters most in them? = ELISA and rapid tests; high sensitivity.
+? Which test does the lecture use for confirmation? = Western blot (high specificity).
+? What is the window period of HIV? = The time, about 4 to 6 weeks, when the virus is present but antibodies are not yet detectable.
+? Which tests can detect HIV during the window period? = Direct tests: p24 antigen and HIV RNA.
+? Name the six classes of HIV drugs. = NRTI, NNRTI, protease inhibitors, fusion inhibitors, CCR5 antagonists and integrase inhibitors.
+? Which HIV drug class does not work on HIV-2? = NNRTI.
+? How do you recognise a protease inhibitor by its name? = It ends in -navir.
+? What does maraviroc block? = The CCR5 co-receptor, so the entry of the virus.
+? What is PrEP? = A medicine taken by people without HIV, at high risk, to avoid infection (tenofovir + emtricitabine).
+? What are the rules of PEP? = Start as soon as possible, within 72 hours; 2 to 3 drugs daily for one month.
+! A person had a risk 10 days ago. Which test is the most useful? = HIV RNA | Western blot | Antibody-only ELISA | CD4 count = Antibodies are not yet detectable.
+! Raltegravir blocks: = Integrase | Protease | Reverse transcriptase | CCR5 = It belongs to the INSTI class.
+! A nurse is pricked by a needle used on an HIV patient. PEP must start within: = 72 hours | 7 days | 2 weeks | 1 month = The sooner the better.
+! Enfuvirtide is: = A fusion inhibitor | A protease inhibitor | An NRTI | An integrase inhibitor = It acts on the step driven by gp41.
+! A screening test must above all be: = Sensitive | Specific | Cheap to repeat | Quantitative = It must not miss infected people; specificity matters for confirmation.
+
+@ virhpv | virdis | HPV: the virus and its cancers
+> Describe HPV and its genes, separate low-risk from high-risk types, and explain how E6 and E7 lead to cervical cancer.
+= LP7 lecture on HPV, slides 18 to 28
+# The virus
+- Small (**52–55 nm**), **naked**, **icosahedral**, **circular dsDNA** of about 8,000 base pairs.
+- Infects **skin and mucosa**. More than 100 types; 30–40 are sexually transmitted.
+- Very common: **lifetime risk above 80 %**, often soon after the start of sexual activity.
+# The genes
+- **Early**: E1, E2, E4, E5, **E6, E7**. **Late**: **L1, L2** (capsid). **LCR**: long control region.
+|! Oncoprotein | Target | Result |
+| **E6** | **p53** (degraded) | No brake after DNA damage |
+| **E7** | **pRb** (inactivated) | E2F is released, the cell goes into S phase |
+* E6 – p53, E7 – Rb: together they take away the control of the cell cycle.
++ hiv-20 | The genome of HPV 16
+# Low risk and high risk
+|! | Low risk | High risk |
+| Types | **6, 11** | **16, 18**, 31, 33, 45, 52, 58 |
+| Diseases | **Genital warts** (condyloma acuminatum), **laryngeal papillomas**, low-grade lesions | **Cervical**, anogenital and **oropharyngeal cancer**, precancers |
+- About 80 types infect the skin and cause common warts of the hands and feet.
+# From infection to cancer
+- **Transient infection**: no symptoms. **More than 90 %** clear, most in **1 to 2 years**.
+- **Persistent infection**: HPV DNA stays detectable. Favoured by **older age, high-risk types, immunodeficiency**.
+- **Infection → LSIL → HSIL → invasive cancer**. LSIL often regresses.
++ hiv-24 | From HPV infection to cervical cancer, with regression at each step
+# Necessary but not sufficient
+- Persistent infection with a high-risk type is **necessary** for cervical cancer, but **most infected women never get cancer**.
+- Established cofactors: long use of **hormonal contraceptives**, **many births**, **smoking**, **HIV**.
+- Probable cofactors: Chlamydia trachomatis, HSV-2, immunosuppression, some dietary deficiencies.
+% Lifetime risk of HPV infection | More than 80 %
+% Infections that clear | More than 90 %
+% Size of the genome | About 8,000 base pairs
+$ Family of HPV | Papovaviridae | This family was split: HPV is now in the Papillomaviridae. Lecture 1 also treats papillomaviruses and polyomaviruses as separate families.
+? Describe the structure of HPV. = Small, naked, icosahedral virus with circular double-stranded DNA.
+? What do L1 and L2 code for? = The capsid proteins.
+? What do E6 and E7 do? = E6 degrades p53; E7 inactivates pRb. The cell cycle loses its control.
+? Which HPV types cause genital warts? = Mainly 6 and 11 (low risk).
+? Which two HPV types are the best-known high-risk types? = 16 and 18.
+? What happens to most HPV infections? = They clear without treatment, usually within 1 to 2 years.
+? What favours persistent HPV infection? = Older age, high-risk types and immunodeficiency.
+? Why is HPV called a necessary but not sufficient cause of cervical cancer? = The cancer does not develop without persistent infection, but most infected women never get it: cofactors are needed.
+? Name the four established cofactors of cervical cancer. = Long use of hormonal contraceptives, many births, smoking and HIV coinfection.
+! E7 inactivates: = pRb | p53 | p24 | E2F = E6 targets p53.
+! Laryngeal papillomas are linked to: = HPV 6 and 11 | HPV 16 and 18 | HPV 31 and 33 | HPV 45 and 52 = These are low-risk types.
+! Which cancer besides cervical cancer is linked to high-risk HPV? = Oropharyngeal cancer | Hepatocellular carcinoma | Nasopharyngeal carcinoma | Kaposi sarcoma = The other three are linked to HBV and HCV, EBV and HHV-8.
+! The genome of HPV is: = Circular dsDNA | Linear dsDNA | +ssRNA | Circular ssRNA = It belongs to Baltimore group I.
+! Which lesion comes just before invasive cervical cancer? = HSIL | LSIL | ASC-US | Condyloma = HSIL is the high-grade precancer.
+
+@ virhpvdx | virdis | HPV: Pap smear, HPV tests and vaccines
+> Explain how a cervical smear is taken and read, what follows each result, and how HPV vaccines work.
+= LP7 lecture on HPV, slides 29 to 35
+# Taking the smear
+1. Sample cells from the **transformation zone** of the cervix: wooden **spatula**, endocervical **brush** or cervical **broom**.
+2. Spread them on a glass slide.
+3. **Fix at once**, with drops or a spray.
+- Stain: **Papanicolaou**.
+# What the cells show
+- **LSIL**: **perinuclear halos** (koilocytes), large dark nuclei with an irregular outline.
+- **HSIL**: isolated abnormal cells, **high nucleus-to-cytoplasm ratio**, irregular chromatin and nuclear envelope.
++ hiv-31 | Papanicolaou stain: LSIL (A) and HSIL (B)
+# What to do next
+|! Smear | Next step |
+| **Normal** | Continue regular screening |
+| **ASC-US** (atypical cells, meaning unclear) | Repeat the smear or **test for HPV DNA** |
+| **LSIL** | **Colposcopy with biopsy** |
+| **HSIL** | **Colposcopy with biopsy, and treat** |
+|! Biopsy | Meaning | Action |
+| **CIN I** | Mild dysplasia | Usually regresses by itself |
+| **CIN II** | Moderate dysplasia | Treat |
+| **CIN III**, carcinoma in situ | Severe dysplasia | Treat |
+| **Invasive cancer** | | Treat |
+# HPV tests
+- **DNA test**: finds high-risk HPV in cervical cells. **Genotyping**: says **which type** it is.
+# Vaccines
+- Made of the **L1** protein, without viral DNA: they cannot cause infection. Safe and very immunogenic.
+|! Vaccine | Types |
+| **Cervarix** | 16, 18 |
+| **Gardasil** | 6, 11, 16, 18 |
+| **Gardasil 9** | Nine types; could prevent about **90 %** of cervical, vulvar, vaginal and anal cancers |
+- Best given **before the first sexual contact**.
+* Vaccination does not replace screening or protection against other sexually transmitted infections.
+$ Number of doses of HPV vaccine | 3 doses in 6 months, at 12–18 years, protection for about 7½ years | WHO now accepts 1 or 2 doses from 9 to 20 years and 2 doses from 21; at least 2 and ideally 3 for immunocompromised people. National schedules differ.
+? Where on the cervix are cells taken for a Pap smear? = In the transformation zone.
+? What must be done right after spreading the smear? = Fix it at once.
+? Which cell change is typical of LSIL? = Perinuclear halos (koilocytes) with large, dark, irregular nuclei.
+? Which cell change is typical of HSIL? = Isolated cells with a high nucleus-to-cytoplasm ratio, irregular chromatin and nuclear envelope.
+? What follows an ASC-US result? = Repeat the smear or test for HPV DNA.
+? What follows an LSIL or HSIL result? = Colposcopy with biopsy; HSIL is also treated.
+? Which CIN grade usually regresses by itself? = CIN I.
+? Which viral protein is used in HPV vaccines? = L1, the major capsid protein.
+? Which HPV types does the quadrivalent vaccine cover? = 6, 11, 16 and 18.
+? Why must vaccinated women still be screened? = The vaccine does not cover every high-risk type and does not cure an infection already present.
+! The biopsy shows CIN III. What next? = Treat | Repeat the smear in 3 years | Vaccinate only | Nothing = CIN II, CIN III and carcinoma in situ are treated.
+! HPV vaccines cannot cause infection because they contain: = Only L1 protein | A weakened virus | Killed virus with DNA | Antibodies = There is no viral genome.
+! Koilocytes are typical of: = LSIL | HSIL | A normal smear | Invasive cancer = The halo is the cytopathic effect of the virus.
+! Which vaccine also protects against genital warts? = Gardasil | Cervarix | The hepatitis B vaccine | None = It contains types 6 and 11.
+! Which test names the exact HPV type? = Genotyping | Pap smear | Colposcopy | Biopsy = The DNA test alone may only say that a high-risk type is present.

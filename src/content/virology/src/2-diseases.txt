@@ -1,0 +1,269 @@
+// Year 2, semester 1: Virology. Viral diseases: slides 9 to 35 of "Virology: viral infection and major viral diseases".
+
+@ virflu | virdis | Influenza
+> Describe the influenza virus, explain drift and shift, and give the clinical picture, diagnosis and prevention.
+= Virology lecture 2, slides 9 to 13
+# The virus
+- Family **Orthomyxoviridae**: **enveloped**, **segmented**, **negative-sense** single-stranded RNA.
+- **Hemagglutinin (HA)**: attaches to **sialic acid** receptors and helps fusion.
+- **Neuraminidase (NA)**: helps the new virions **leave** the cell.
+- Types **A and B** cause the seasonal epidemics.
++ v2-10 | Structure of influenza A virus
+# Drift and shift
+|! | Antigenic drift | Antigenic shift |
+| Mechanism | Slow build-up of **mutations** in HA and NA | Major change, for example **reassortment** of genome segments |
+| Viruses | **A and B** | **A** only |
+| Result | Seasonal **epidemics** | Possible **pandemics** |
+- This is why the seasonal vaccine is adapted regularly.
++ v2-12 | Antigenic drift and shift
+# Disease
+- The virus multiplies in the **respiratory epithelium** and damages the **ciliated cells**.
+- **Sudden onset**: fever, myalgia, headache, fatigue, cough.
+- Complications: viral pneumonia, **secondary bacterial infection**, worsening of chronic diseases.
+- At risk: older adults, young children, pregnant women, people with other diseases or immunosuppression.
+# Diagnosis, treatment, prevention
+- **Nasopharyngeal swab**, then **RT-PCR (NAAT)**. Rapid antigen tests have variable sensitivity.
+- Antivirals when indicated: **neuraminidase inhibitors**.
+- **Seasonal vaccination**, hand hygiene, ventilation.
+? To which family does influenza virus belong? = Orthomyxoviridae.
+? Describe the influenza genome. = Segmented, single-stranded, negative-sense RNA.
+? What does hemagglutinin do? = It attaches the virus to sialic acid receptors and helps membrane fusion.
+? What does neuraminidase do? = It helps newly formed virions leave the cell.
+? What is antigenic drift? = A gradual accumulation of mutations, mainly in the HA and NA genes, in influenza A and B.
+? What is antigenic shift? = A major antigenic change in influenza A, for example by reassortment of genome segments; it can lead to a pandemic.
+? How does influenza typically begin? = Suddenly, with fever, myalgia, headache, fatigue and cough.
+? What is the best direct test for influenza? = RT-PCR (NAAT) on a respiratory specimen such as a nasopharyngeal swab.
+! Reassortment is possible because the influenza genome is: = Segmented | Circular | Double-stranded | Made of DNA = Two strains in one cell can exchange whole segments.
+! Which type of influenza virus undergoes shift? = A | B | A and B | Neither = Drift occurs in A and B; shift only in A.
+! Which drug group treats influenza? = Neuraminidase inhibitors | Protease inhibitors | Azoles | Integrase inhibitors = They block the release of new virions.
+! The receptor of hemagglutinin is: = Sialic acid | CD4 | ACE2 | ICAM-1 = ACE2 is used by SARS-CoV-2 and ICAM-1 by many rhinoviruses.
+! A common complication of influenza is: = Secondary bacterial pneumonia | Orchitis | Koplik spots | Hydrophobia = Damage to the ciliated cells opens the way to bacteria.
+
+@ virresp | virdis | Other respiratory viruses and COVID-19
+> Match parainfluenza virus, RSV, rhinovirus, adenovirus and coronaviruses with their family, genome and disease.
+= Virology lecture 2, slides 9 and 14 to 17
+# Overview
+|! Virus | Family | Envelope and genome | Typical disease |
+| **Parainfluenza** | Paramyxoviridae | Enveloped, −ssRNA | **Laryngotracheitis (croup)**, bronchitis, pneumonia |
+| **RSV** | Pneumoviridae | Enveloped, −ssRNA | **Bronchiolitis**, pneumonia |
+| **Rhinovirus** | Picornaviridae | Naked, +ssRNA | **Common cold** |
+| **Adenovirus** | Adenoviridae | Naked, dsDNA | Pharyngitis, **pharyngoconjunctival fever**, keratoconjunctivitis, gastroenteritis |
+| **Coronaviruses** | Coronaviridae | Enveloped, +ssRNA | Common cold to severe pneumonia |
+- Spread by respiratory particles, including aerosols, and by contact.
++ v2-15 | Rhinovirus (left) and adenovirus (right)
+# RSV and parainfluenza
+- **RSV** can form **syncytia** (fused cells) in culture. Most serious in **infants**, young children and older adults.
+- Vaccines and preventive **monoclonal antibodies** exist for certain groups.
+- Diagnosis: NAAT or RT-PCR on respiratory specimens.
++ v2-14 | Parainfluenza virus, electron microscopy
+# Coronaviruses
+- **229E, NL63, OC43, HKU1**: common colds.
+- **SARS-CoV, MERS-CoV, SARS-CoV-2**: may cause severe disease.
+- The **spike protein (S)** of SARS-CoV-2 binds the **ACE2** receptor.
++ v2-16 | Structure of SARS-CoV-2
+# COVID-19
+- From no symptoms to fever, cough, dyspnoea and pneumonia.
+- Severe forms: systemic inflammation, lung injury, **thrombosis**. Risk rises with **age** and other diseases.
+- **RT-PCR (NAAT)** or antigen tests on respiratory specimens.
+- Prevention: vaccination, ventilation, less exposure.
+? Which virus is a classic cause of croup? = Parainfluenza virus.
+? Which virus is the typical cause of bronchiolitis in infants? = Respiratory syncytial virus (RSV).
+? What are syncytia? = Large cells formed by the fusion of infected cells, seen for example with RSV.
+? Family and genome of rhinoviruses? = Picornaviridae; naked, positive-sense single-stranded RNA.
+? Which respiratory virus in this lecture has a DNA genome? = Adenovirus (dsDNA, naked).
+? What eye infections can adenovirus cause? = Pharyngoconjunctival fever and keratoconjunctivitis.
+? Which three coronaviruses may cause severe disease? = SARS-CoV, MERS-CoV and SARS-CoV-2.
+? Which receptor does the SARS-CoV-2 spike protein use? = ACE2.
+? What marks severe COVID-19? = Systemic inflammation, lung injury and thrombotic manifestations.
+! Which virus is naked? = Adenovirus | RSV | Parainfluenza virus | SARS-CoV-2 = The other three are enveloped.
+! RSV belongs to the family: = Pneumoviridae | Orthomyxoviridae | Picornaviridae | Coronaviridae = It was formerly placed with the Paramyxoviridae.
+! Which coronavirus usually causes only a common cold? = OC43 | MERS-CoV | SARS-CoV | SARS-CoV-2 = 229E, NL63, OC43 and HKU1 are the common cold coronaviruses.
+! The most frequent cause of the common cold is: = Rhinovirus | Influenza virus | Adenovirus | Measles virus = Rhinoviruses are picornaviruses.
+! The genome of coronaviruses is: = +ssRNA | −ssRNA | dsRNA | dsDNA = It can act directly as mRNA.
+
+@ virrash | virdis | Measles, mumps and rubella
+> Recognise the three diseases prevented by the MMR vaccine, their complications and the danger of rubella in pregnancy.
+= Virology lecture 2, slides 18 to 20
+# Side by side
+|! | Measles | Mumps | Rubella |
+| Family | Paramyxoviridae (**Morbillivirus**) | **Paramyxoviridae** | **Matonaviridae** |
+| Genome | −ssRNA, enveloped | −ssRNA, enveloped | **+ssRNA**, enveloped |
+| Sign to know | **Koplik spots** | Swollen **parotid** | **Postauricular and occipital nodes** |
+| Main danger | Pneumonia, encephalitis, **SSPE** | **Orchitis**, meningitis | **Congenital rubella** |
+- All three enter by the **respiratory route**, then spread. All three are prevented by the live **MMR** vaccine.
+# Measles
+- **Airborne**. Fever, cough, coryza, conjunctivitis.
+- **Koplik spots** on the buccal mucosa, then a **descending maculopapular rash**.
+- Complications: otitis, pneumonia, encephalitis, **subacute sclerosing panencephalitis (SSPE)**.
+- Diagnosis: RT-PCR on respiratory specimens, specific **IgM**.
++ v2-18 | Koplik spots
+# Mumps
+- Multiplies at the entry site, then reaches the salivary glands and other organs.
+- Fever and **painful swelling of one or both parotids**.
+- Complications: **orchitis**, aseptic meningitis, **pancreatitis**.
+- Diagnosis: RT-PCR on a **buccal swab**.
++ v2-19 | Parotid swelling in mumps
+# Rubella
+- Mild rash, postauricular and occipital lymph nodes, sometimes joint pain.
+- **Congenital infection**: crosses the placenta, worst in the **first trimester**. **Deafness, cataracts, heart malformations**.
+- Diagnosis: RT-PCR and serology read in context. Vaccinate **before** pregnancy.
++ v2-20 | Rubella rash
+? What are Koplik spots? = Spots on the buccal mucosa that are typical of measles.
+? How does the measles rash spread? = It is maculopapular and descends from the head downwards.
+? What is SSPE? = Subacute sclerosing panencephalitis, a late complication of measles.
+? Give three complications of mumps. = Orchitis, aseptic meningitis and pancreatitis.
+? Which specimen is used for RT-PCR in mumps? = A buccal swab.
+? What triad can congenital rubella cause? = Deafness, cataracts and heart malformations.
+? When is rubella most dangerous for the fetus? = In the first trimester.
+? Which family does rubella virus belong to? = Matonaviridae.
+? Why must rubella vaccination come before pregnancy? = MMR is a live attenuated vaccine, contraindicated during pregnancy.
+! Koplik spots are typical of: = Measles | Mumps | Rubella | Chickenpox = They appear on the buccal mucosa.
+! Which of the three viruses has positive-sense RNA? = Rubella virus | Measles virus | Mumps virus | None of them = Measles and mumps viruses are negative-sense.
+! Orchitis is a complication of: = Mumps | Measles | Rubella | Influenza = Aseptic meningitis and pancreatitis can also occur.
+! Swollen nodes behind the ears with a mild rash suggest: = Rubella | Mumps | Measles | Herpes zoster = Postauricular and occipital nodes are typical.
+! Measles is spread mainly by: = The airborne route | Food | Mosquitoes | Blood = It then disseminates through the body.
+
+@ virherpes | virdis | Herpesviruses I: HSV and varicella-zoster virus
+> Classify the human herpesviruses, explain latency and reactivation, and describe HSV-1, HSV-2 and VZV infections.
+= Virology lecture 2, slides 21 to 26
+# The family
+- **Linear dsDNA**, **icosahedral** capsid, **tegument**, **envelope**.
+|! Subfamily | Viruses | Remember |
+| **Alpha** | HSV-1, HSV-2, VZV | Latent in **sensory ganglia** |
+| **Beta** | CMV, HHV-6, HHV-7 | Varied cell tropism |
+| **Gamma** | EBV, HHV-8 | Lymphoproliferation, some **cancers** |
++ v2-21 | Structure of a herpesvirus
+# Primary infection, latency, reactivation
+- **Primary infection**: replication at the entry site, with or without symptoms.
+- **Latency**: the genome stays in certain cells, **without continuous production of virions**.
+- **Reactivation**: replication starts again, sometimes after stress, fever or immunosuppression.
+- **Recurrence**: a reactivation with symptoms; the patient can transmit the virus.
++ v2-22 | HSV: infection, latency and reactivation
+# HSV-1
+- Contact with saliva or lesions, through mucosa or damaged skin.
+- Primary infection: **gingivostomatitis** with painful vesicles and ulcers, sometimes keratoconjunctivitis.
+- Latent in the **trigeminal ganglion**; returns as **herpes labialis**.
+- Complications: herpetic **keratitis**, **whitlow** (finger), **encephalitis**, disseminated infection.
++ v2-23 | Recurrent herpes labialis
+# HSV-2 and neonatal herpes
+- Mainly **sexual** transmission: genital vesicles and ulcers, or no symptoms.
+- Latent in the **sacral ganglia**.
+- **Neonatal herpes**: mainly caught **at birth**; skin and mucosa, CNS or disseminated disease.
+# Varicella-zoster virus
+- **Varicella (chickenpox)**: primary infection, airborne or by contact. Generalized rash with **lesions at different stages**.
+- Latent in sensory ganglia.
+- **Herpes zoster (shingles)**: reactivation. Grouped painful vesicles, usually **unilateral**, along a **dermatome**.
+- Complication: **postherpetic neuralgia**, eye and nerve involvement. Vaccines exist for both diseases.
++ v2-25 | Varicella (left) and herpes zoster (right)
+# Laboratory diagnosis
+- Vesicle fluid or a swab from the **base of the lesion**; CSF if the CNS is suspected.
+- **PCR** is the preferred method. Cell culture shows a **cytopathic effect**, less often as lesions heal.
+- **IgG** shows past exposure only; it does not explain an active lesion.
++ v2-26 | Cytopathic effect of HSV in cell culture
+? Name the alphaherpesviruses. = HSV-1, HSV-2 and VZV.
+? Name the betaherpesviruses. = CMV, HHV-6 and HHV-7.
+? Name the gammaherpesviruses. = EBV and HHV-8.
+? What is latency? = The viral genome persists in certain cells without continuous production of virions.
+? Where is HSV-1 latent, and where HSV-2? = HSV-1: trigeminal ganglion. HSV-2: sacral ganglia.
+? What is the typical primary infection with HSV-1? = Gingivostomatitis with painful vesicles and ulcers.
+? What is a herpetic whitlow? = An HSV infection of a finger.
+? How is neonatal herpes usually acquired? = During birth (perinatal transmission).
+? What is herpes zoster? = Reactivation of VZV: grouped painful vesicles, usually on one side, along a dermatome.
+? What pain can persist after shingles? = Postherpetic neuralgia.
+? What is the preferred test for an active HSV or VZV lesion? = PCR on vesicle fluid or a swab from the base of the lesion.
+! Chickenpox differs from smallpox-like rashes because the lesions are: = At different stages | All at the same stage | Only on the palms | Always painless ulcers = Papules, vesicles and crusts are seen together.
+! The layer between capsid and envelope in herpesviruses is the: = Tegument | Matrix | Capsomere | Spike = It is a feature of the family.
+! Vesicles along one dermatome suggest: = Herpes zoster | Varicella | Measles | HSV-2 primary infection = VZV reactivates from one sensory ganglion.
+! Which virus is a gammaherpesvirus? = EBV | CMV | VZV | HSV-1 = EBV and HHV-8 are associated with some cancers.
+! A positive HSV IgG in a patient with an ulcer shows: = Past exposure only | That HSV caused the ulcer | A primary infection | Immunity to recurrence = The active lesion needs PCR.
+
+@ vircmv | virdis | Herpesviruses II: CMV, EBV, HHV-6, 7 and 8
+> Describe the diseases caused by CMV, EBV and HHV-6 to 8, and how they are diagnosed.
+= Virology lecture 2, slides 27 to 29
+# Cytomegalovirus (CMV)
+- Spread: saliva, urine, sex, blood, **transplantation**, mother to child.
+- Often silent. A mononucleosis-like syndrome is possible; **retinitis** and organ disease in **immunocompromised** patients.
+- **Congenital CMV**: **hearing loss** and neurological damage.
+- Diagnosis: PCR. IgG, IgM and **IgG avidity** help to date a primary infection.
+- Newborn: PCR on saliva, confirmed on **urine**, within the first **21 days** of life.
+- Tissue: **owl's eye** intranuclear inclusions.
++ v2-27 | Owl's eye inclusions of CMV
+# Epstein–Barr virus (EBV)
+- Spread by **saliva**; infects **B lymphocytes** and epithelial cells.
+- **Infectious mononucleosis**: fever, pharyngitis, lymph nodes, sometimes a large **spleen**, reactive lymphocytes (**Downey cells**).
+- Linked to **Burkitt lymphoma**, **nasopharyngeal carcinoma** and post-transplant lymphoproliferative disorder.
+|! Antibody | Usual meaning |
+| **Anti-VCA IgM** | Recent infection |
+| **Anti-VCA IgG** | Appears early and stays for life |
+| **Anti-EBNA IgG** | Appears late: past infection |
++ v2-28 | Infectious mononucleosis: clinical signs and blood smear
+# HHV-6, HHV-7 and HHV-8
+- **HHV-6**: **roseola infantum** (exanthem subitum). Fever first, then a rash.
+- **HHV-7**: similar illnesses; can reactivate.
+- **HHV-8**: **Kaposi sarcoma** and some lymphoproliferative disorders.
+* In immunocompromised patients, reactivation of these viruses matters most.
++ v2-29 | Kaposi sarcoma
+% Limit for proving congenital CMV | 21 days after birth
+? Which inclusions are typical of CMV? = Owl's eye intranuclear inclusions.
+? What can congenital CMV cause? = Hearing loss and neurological impairment.
+? How is congenital CMV confirmed? = PCR on saliva confirmed by PCR on urine, within the first 21 days of life.
+? What does IgG avidity help to decide? = Whether a CMV infection is recent (primary) or old.
+? Which cells does EBV infect? = B lymphocytes and epithelial cells.
+? What are Downey cells? = Reactive lymphocytes seen in infectious mononucleosis.
+? Which cancers are linked to EBV? = Burkitt lymphoma and nasopharyngeal carcinoma (also post-transplant lymphoproliferative disorder).
+? Which antibody shows a recent EBV infection, and which a past one? = Anti-VCA IgM: recent. Anti-EBNA IgG: past.
+? Which virus causes roseola infantum? = HHV-6.
+? Which herpesvirus is linked to Kaposi sarcoma? = HHV-8.
+! A transplant patient develops retinitis. Which herpesvirus is most likely? = CMV | HHV-6 | EBV | HHV-7 = CMV retinitis is typical of immunosuppression.
+! Fever for some days, then a rash as it falls, in an infant suggests: = HHV-6 | HHV-8 | CMV | HSV-2 = This is roseola infantum.
+! Nasopharyngeal carcinoma is associated with: = EBV | CMV | HSV-1 | VZV = EBV also infects epithelial cells.
+! Infectious mononucleosis is transmitted mainly by: = Saliva | Mosquitoes | Water | Air conditioning = It is sometimes called the kissing disease.
+! Anti-EBNA IgG positive with anti-VCA IgM negative suggests: = A past infection | A recent infection | No contact with EBV | A congenital infection = Anti-EBNA appears late and stays.
+
+@ vircns | virdis | Viral infections of the nervous system
+> Explain how viruses reach the CNS, separate meningitis from encephalitis, and describe enteroviruses, polio, West Nile virus and rabies.
+= Virology lecture 2, slides 30 to 35
+# Reaching the brain
+- **Neurotropism**: ability to infect nerve cells. **Neuroinvasiveness**: ability to enter the CNS. **Neurovirulence**: ability to cause damage there.
+- **Blood route**: the virus crosses the blood–brain barrier. **Nerve route**: transport along axons (**rabies**).
++ v2-30 | How viruses cross the blood–brain barrier
+# Meningitis or encephalitis
+|! | Meningitis | Encephalitis |
+| Site | Meninges | Brain tissue |
+| Signs | Fever, headache, photophobia, **stiff neck** (Kernig's sign) | **Altered consciousness**, **seizures**, focal signs |
+- CSF in viral meningitis: **lymphocytes**, **normal glucose**, protein moderately raised.
+- Cause: **PCR or RT-PCR on CSF** (HSV, enteroviruses); serology for some agents.
+# Enteroviruses
+- **Picornaviridae**: naked, icosahedral, +ssRNA. Often **fecal–oral**.
+- Coxsackieviruses and echoviruses: **aseptic meningitis**, **herpangina**, **hand, foot and mouth disease**, **myocarditis**, sometimes encephalitis.
++ v2-32 | Enterovirus, electron microscopy
+# Poliomyelitis
+- Poliovirus multiplies in the oropharynx and intestine; **rarely** it reaches the **motor neurons**.
+- Most infections are **asymptomatic**. Paralytic form: **acute flaccid paralysis**.
+- Virus found in the **stool**. Vaccines: **IPV** (inactivated) and **OPV** (oral, live).
++ v2-33 | Spread of poliovirus to the CNS
+# West Nile virus
+- An **arbovirus** (spread by arthropods). Cycle: **birds and mosquitoes**.
+- Often silent; fever, headache, sometimes meningitis, encephalitis or flaccid paralysis.
+- Diagnosis: **IgM** in serum or CSF. Prevention: vector control, repellents, clothing.
+# Rabies
+- **Lyssavirus**, family **Rhabdoviridae**: enveloped, **bullet-shaped**, −ssRNA.
+- Infected **saliva** enters a wound or mucosa; the virus travels **backwards along the nerves** to the CNS.
+- Encephalitis, **hydrophobia**, aerophobia, or a paralytic form. **Almost always fatal** once symptoms start.
+- After exposure: **wash the wound at once**, urgent assessment, **vaccine**, and **immunoglobulin** when indicated.
++ v2-35 | The bullet-shaped rabies virus
+? What is the difference between neurotropism and neurovirulence? = Neurotropism is the ability to infect nerve cells; neurovirulence is the ability to cause lesions and disease there.
+? What does the CSF show in viral meningitis? = Usually lymphocytes, normal glucose and moderately raised protein.
+? Which signs point to encephalitis rather than meningitis? = Altered consciousness, seizures and focal neurological signs.
+? Which diseases do coxsackieviruses and echoviruses cause? = Aseptic meningitis, herpangina, hand, foot and mouth disease, myocarditis, sometimes encephalitis.
+? What kind of paralysis does poliovirus cause? = Acute flaccid paralysis, by damage to motor neurons.
+? In which specimen is poliovirus sought? = Stool.
+? What is an arbovirus? = A virus transmitted by arthropods such as mosquitoes and ticks.
+? What is the natural cycle of West Nile virus? = Between birds and mosquitoes.
+? How does rabies virus reach the brain? = By retrograde transport along peripheral nerves.
+? What are the steps after a possible rabies exposure? = Immediate wound washing, urgent medical assessment, vaccination, and rabies immunoglobulin when indicated.
+! Normal CSF glucose with lymphocytes suggests: = Viral meningitis | Bacterial meningitis | A normal CSF | Brain haemorrhage = Bacterial meningitis usually lowers glucose and brings neutrophils.
+! Hydrophobia is typical of: = Rabies | Poliomyelitis | West Nile fever | Herpangina = It is due to encephalitis with spasms on swallowing.
+! Which virus is bullet-shaped? = Rabies virus | Poliovirus | West Nile virus | Echovirus = It belongs to the Rhabdoviridae.
+! Hand, foot and mouth disease is caused by: = Enteroviruses | Herpesviruses | Arboviruses | Rhabdoviruses = Coxsackieviruses are the usual agents.
+! Most poliovirus infections are: = Asymptomatic | Paralytic | Fatal | Chronic = Paralysis is rare.

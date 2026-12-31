@@ -32,6 +32,20 @@ export default {
   "about": "Lectures 1 to 7, Enterobacteriaceae and Neisseria, and the practical sessions: structure, growth, genetics, sterilization, antibiotics, flora, immunity, the main pathogens and how the laboratory identifies them.",
   "term": "y2s1"
  },
+ "virology": {
+  "name": "Virology and mycology",
+  "groups": {
+   "virgen": "General virology",
+   "virdis": "Viral diseases",
+   "myc": "Medical mycology: yeasts and molds",
+   "virrev": "Quick review"
+  },
+  "kinds": { "virrev": "review" },
+  "source": "From",
+  "said": "The lecture",
+  "about": "The two virology lectures, viral hepatitis, HIV and HPV, and the medically important yeasts and molds. Slide numbers are shown under each picture.",
+  "term": "y2s1"
+ },
  "histology": {
   "name": "Histology",
   "groups": {
