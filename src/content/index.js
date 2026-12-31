@@ -31,6 +31,7 @@ import medcomm from './year1/medcomm.js';
 import history from './year1/history.js';
 import anat1 from './year1/anat1.js';
 import anat2 from './year1/anat2.js';
+import anatomy1Figures from './year1/anatomy/figures.js';
 import biochem1 from './year1/biochem1.js';
 import cellbio from './year1/cellbio.js';
 import genetics from './year1/genetics.js';
@@ -69,7 +70,7 @@ const LESSONS = [
   ...genetics,
   ...stats,
 ];
-const FIGS = { ...physiologyFigures, ...physiologyFigures2, ...histologyFigures, ...histologyFigures2, ...virologyFigures };
+const FIGS = { ...physiologyFigures, ...physiologyFigures2, ...histologyFigures, ...histologyFigures2, ...virologyFigures, ...anatomy1Figures };
 const WIDGETS = { ...physiologyWidgets, ...histologyWidgets, ...anatomyWidgets, ...healthWidgets, ...sharedWidgets };
 
 export { DRAWINGS, FIGS, LESSONS, SUBJECTS, WIDGETS };

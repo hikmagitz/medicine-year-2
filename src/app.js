@@ -180,8 +180,8 @@ import { LANG, FR, T, setLang } from './lang.js';
 
   /* ---------- Lesson ---------- */
   const figure = f => {
-    const n = FIGS[f.f] || {};
-    return `<figure><button data-src="${n.src}" data-cap="${esc(f.c)} (${T('slide', 'diapositive')} ${n.slide})" aria-label="${T('Enlarge', 'Agrandir')} : ${esc(f.c)}"><img loading="lazy" src="${n.src}" width="${n.w}" height="${n.h}" alt="${esc(f.c)}"></button><figcaption>${f.c}. ${T('Slide', 'Diapositive')} ${n.slide}.</figcaption></figure>`;
+    const n = FIGS[f.f] || {}, from = n.slide ? `${T('slide', 'diapositive')} ${n.slide}` : T('class drawing', 'dessin de cours');
+    return `<figure><button data-src="${n.src}" data-cap="${esc(f.c)} (${from})" aria-label="${T('Enlarge', 'Agrandir')} : ${esc(f.c)}"><img loading="lazy" src="${n.src}" width="${n.w}" height="${n.h}" alt="${esc(f.c)}"></button><figcaption>${f.c}. ${from[0].toUpperCase()}${from.slice(1)}.</figcaption></figure>`;
   };
   const tile = id => `<a class="tile" data-system="${DR[id].l.system}" href="#atlas-${id}"><span class="thumb" aria-hidden="true">${DR[id].svg}</span><b>${DR[id].t}</b></a>`;
   const drawing = id => `<figure class="draw"><div class="dw">${DR[id].svg}</div><figcaption>${DR[id].t}. ${T('Simplified drawing.', 'Dessin simplifié.')}</figcaption><div class="row"><button data-hide aria-pressed="false">${T('Hide labels', 'Masquer les légendes')}</button><button data-big>${T('Enlarge', 'Agrandir')}</button></div></figure>`;
@@ -255,10 +255,10 @@ import { LANG, FR, T, setLang } from './lang.js';
         <div class="pager"><a href="#atlas-${to(-1)}"><span>${T('Previous', 'Précédent')}</span>${DR[to(-1)].t}</a><a class="nx" href="#atlas-${to(1)}"><span>${T('Next', 'Suivant')}</span>${DR[to(1)].t}</a></div>`;
       return wireDrawings(main);
     }
-    const slides = id === 'slides', pics = L.flatMap(l => l.sections.flatMap(s => (s.figs || []).map(f => ({ f, l }))));
-    main.innerHTML = `<h1>${T('Pictures', 'Images')}</h1><div class="row tabs"><a class="btn" href="#atlas" ${slides ? '' : 'aria-current="page"'}>${T('Labelled drawings', 'Dessins légendés')} (${drawIds.length})</a><a class="btn" href="#atlas-slides" ${slides ? 'aria-current="page"' : ''}>${T('Slide pictures', 'Images des diapositives')} (${pics.length})</a></div>
+    const slides = id === 'slides', figs = l => l.sections.flatMap(s => s.figs || []).filter(f => !f.again), pics = L.flatMap(figs); // "again": already shown with an earlier topic
+    main.innerHTML = `<h1>${T('Pictures', 'Images')}</h1><div class="row tabs"><a class="btn" href="#atlas" ${slides ? '' : 'aria-current="page"'}>${T('Labelled drawings', 'Dessins légendés')} (${drawIds.length})</a><a class="btn" href="#atlas-slides" ${slides ? 'aria-current="page"' : ''}>${T('Course pictures', 'Images des cours')} (${pics.length})</a></div>
       <p class="note">${slides ? T('Every picture taken from the lectures. Tap one to enlarge it, then use the arrows.', 'Toutes les images tirées des cours. Touchez-en une pour l’agrandir, puis utilisez les flèches.') : T('Open a drawing and hide its labels to test yourself.', 'Ouvrez un dessin et masquez ses légendes pour vous tester.')}</p>` +
-      names.map(n => { const b = slides ? of(n).filter(l => l.sections.some(s => s.figs)).map(l => `<h3>${l.title}</h3><div class="gallery">${l.sections.flatMap(s => s.figs || []).map(figure).join('')}</div>`).join('') : `<div class="gallery">${drawIds.filter(d => DR[d].l.subject === n).map(tile).join('')}</div>`; return b && b !== '<div class="gallery"></div>' ? `<section class="group"><h2>${SUB[n].name}</h2>${b}</section>` : ''; }).join('');
+      names.map(n => { const b = slides ? of(n).filter(l => figs(l).length).map(l => `<h3>${l.title}</h3><div class="gallery">${figs(l).map(figure).join('')}</div>`).join('') : `<div class="gallery">${drawIds.filter(d => DR[d].l.subject === n).map(tile).join('')}</div>`; return b && b !== '<div class="gallery"></div>' ? `<section class="group"><h2>${SUB[n].name}</h2>${b}</section>` : ''; }).join('');
     wireShots();
   }
 

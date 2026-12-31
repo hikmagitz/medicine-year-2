@@ -1,0 +1,197 @@
+// Notes from the year 1 anatomy lectures and practicals (PA11; larynx, pharynx and ear; lectures of 23 April, 27 April and 7 May 2026). Same format as class.txt.
+@ ya2t09
+# From class: vertical lines of the chest
+- From front to back: **midsternal**, **parasternal**, **midclavicular**, **axillary** (anterior, middle, posterior), **scapular**, **paravertebral** and **spinous (vertebral)** line.
+- They locate a point together with a rib or an intercostal space, for example the **heart apex**: 5th left space, midclavicular line.
+? Name the lines of the chest from front to back. = Midsternal, parasternal, midclavicular, axillary (three), scapular, paravertebral, spinous.
+
+@ ya2t15
+# From class: where the blood comes from and goes
+- **In front**: **internal thoracic artery** (sternal, mammary and pericardiacophrenic branches). **Behind**: **posterior intercostal arteries**; the upper spaces come from the **supreme intercostal artery** (costocervical trunk of the subclavian).
+- **Veins are not symmetrical**: **azygos** on the right, **hemiazygos** on the left and lower; the **ascending lumbar veins** join the abdominal and thoracic veins.
+- **Nerves**: anterior rami of the thoracic nerves. They stay **segmental** and form no plexus.
+? Which artery supplies the first intercostal spaces from behind? = The supreme intercostal artery, from the costocervical trunk.
+! Compared with the cervical and lumbar anterior rami, the thoracic ones… = Stay segmental, without a plexus | Form the largest plexus | Supply only the skin | Carry no motor fibres = Each intercostal nerve keeps its own strip.
+
+@ ya2t27
+# From class: what lies in each furrow
+|! Furrow | Deep | Superficial |
+| **Lateral** | Radial nerve, arteries of the lateral epicondyle anastomosis | Cephalic vein, lateral cutaneous nerve of the forearm (musculocutaneous) |
+| **Medial** | Brachial artery, median nerve, arteries of the medial epicondyle anastomosis | Basilic vein, medial cutaneous nerve of the forearm, cubital nodes |
+- **Floor**, from above down: **brachialis**, front of the **elbow joint**, **supinator**.
+? What lies deep in the medial bicipital furrow? = The brachial artery and the median nerve.
+? Which vein lies in each bicipital furrow? = Cephalic in the lateral one, basilic in the medial one.
+
+@ ya3t22
+# From class: the front of the thigh in one look
+- **Quadriceps**: vastus lateralis, vastus intermedius, vastus medialis, and **rectus femoris** in front of vastus intermedius. Deep to them: the small **articularis genus**.
+- **Femoral nerve injury**: loss of **knee extension**.
+? Which part of the quadriceps lies in front of vastus intermedius? = Rectus femoris.
+
+@ ya3t25
+# From class: adductor magnus and its hiatus
+- From the **inferior pubic ramus** and **ischial tuberosity** to the **back of the femur** and the **adductor tubercle** (medial epicondyle).
+- The gap between the two insertions is the **adductor hiatus**: the **femoral artery and vein** pass through it to the popliteal fossa.
+? What passes through the adductor hiatus? = The femoral artery and vein.
+
+@ ya3t27
+# From class: the saphenous nerve
+- The **saphenous nerve** is the **longest cutaneous nerve**: it runs in the adductor canal and reaches the **foot**. It does not pass through the adductor hiatus.
+$ Contents of the adductor canal | Only the saphenous nerve is listed | Femoral artery, femoral vein, saphenous nerve and the nerve to vastus medialis
+? Which is the longest cutaneous nerve of the body? = The saphenous nerve.
+
+@ ya3t48
+# From class: roots of the lumbar plexus
+|! Nerve | Roots |
+| Iliohypogastric, ilioinguinal | L1 |
+| Genitofemoral | L1–L2 |
+| Lateral femoral cutaneous | L2–L3 |
+| **Femoral** | **L2–L4** |
+| **Obturator** | **L2–L4** |
+- The plexus forms inside **psoas major**. L4 also sends a branch down to L5 (**lumbosacral trunk**).
+$ Roots of the obturator nerve | L2–L3 in the text, but L2, L3 and L4 in the drawing | L2–L4
+? Which two lumbar plexus nerves come from L2 to L4? = The femoral and obturator nerves.
+
+@ ya3t52
+# From class: roots of the sacral plexus
+|! Nerve | Roots |
+| **Sciatic** (tibial + common fibular) | **L4–S3** |
+| Posterior femoral cutaneous | S1–S3 |
+| Pudendal | S2–S4 |
+- The **lumbosacral trunk** (L4–L5) joins the sacral roots.
+? Which roots form the pudendal nerve? = S2 to S4.
+
+@ yb1t28
+# From class: roof and nodes
+- The **pharyngeal tonsil (of Luschka)** lies in the **vault** of the nasopharynx.
+- Lymph of the nasal part goes first to the **retropharyngeal nodes**; the oropharynx drains to the **jugular (deep cervical) nodes**.
+- **Arteries**: ascending pharyngeal, ascending palatine, superior thyroid.
+? Where is the pharyngeal tonsil of Luschka? = In the vault (roof) of the nasopharynx.
+
+@ yb1t30
+# From class: why the piriform recesses matter in babies
+- The larynx is high in babies. Milk flows **on each side of the laryngeal inlet, through the piriform recesses**, towards the oesophagus.
+? By which path does milk pass the larynx in a baby? = On each side of it, through the piriform recesses.
+
+@ yb1t33
+# From class: one nerve for each arch
+|! Nerve | Pharyngeal arch | Muscles |
+| **Superior laryngeal** | **4th** | Cricothyroid (with levator veli palatini and the pharyngeal constrictors, from the same arch) |
+| **Recurrent laryngeal** | **6th** | All other intrinsic muscles of the larynx |
+- Both are branches of the **vagus**, so all laryngeal muscles depend on it.
+? Which pharyngeal arch belongs to the recurrent laryngeal nerve? = The 6th arch.
+! The superior laryngeal nerve is the nerve of the… = 4th pharyngeal arch | 2nd pharyngeal arch | 3rd pharyngeal arch | 6th pharyngeal arch = The recurrent laryngeal nerve belongs to the 6th.
+
+@ yb2t01
+# From class: five muscles of the soft palate
+1. Levator veli palatini
+2. Tensor veli palatini
+3. Musculus uvulae
+4. Palatoglossus
+5. Palatopharyngeus
+? Name the five muscles of the soft palate. = Levator and tensor veli palatini, musculus uvulae, palatoglossus, palatopharyngeus.
+
+@ yb2t15
+# From class: the auditory and vestibular system in three parts
+- **Peripheral**: outer, middle and inner ear.
+- **Intermediate**: vestibulocochlear nerve (**CN VIII**).
+- **Central**: cortical and subcortical auditory centres and vestibular centres.
+- The **middle ear** has three parts: **tympanic cavity**, **auditory (Eustachian) tube** and **mastoid air cells**.
+? What are the three parts of the middle ear? = Tympanic cavity, auditory tube, mastoid air cells.
+
+@ yb2t53
+# From class: where to open the airway
+- **Coniotomy** (through the cricothyroid membrane): extreme emergency, for example laryngeal stenosis.
+- **High** or **low tracheotomy**: above or below the isthmus of the thyroid.
+- **In children**, the **thymus** and the **left brachiocephalic vein** lie close in front of the low trachea: danger of bleeding.
+? Which two structures endanger a low tracheotomy in a child? = The thymus and the left brachiocephalic vein.
+
+@ yb3t01
+# From class: from bronchi to acinus
+- **Trachea**: 16 to 20 incomplete rings; the soft back wall lets the **oesophagus** expand during swallowing.
+- Main bronchi → lobar (3 right, 2 left) → segmental → small bronchi with cartilage → terminal bronchioles → respiratory bronchioles → alveolar sacs. The **acinus** is the functional unit.
+$ Number of generations | Small bronchi up to the 15th, terminal bronchioles up to the 18th | Terminal bronchioles around the 16th, alveolar sacs around the 23rd
+? Why is the back wall of the trachea without cartilage? = It lets the oesophagus expand during swallowing.
+
+@ yb3t02
+# From class: the right root in one look
+- The **bronchus** is **highest and behind**, the **pulmonary artery** in front of and below it, the **superior pulmonary vein** in **front**, the **inferior pulmonary vein** **lowest**.
+? Which structure is highest in the right pulmonary root? = The bronchus (upper lobe bronchus).
+
+@ yb3t03
+# From class: the left root in one look
+- The **pulmonary artery** is **highest**, above the main bronchus; the **superior pulmonary vein** is in **front** and the **inferior pulmonary vein** **lowest**.
+! Which structure is highest in the left pulmonary root? = Left pulmonary artery | Left main bronchus | Superior pulmonary vein | Inferior pulmonary vein = On the right, the bronchus is highest.
+
+@ yb3t09
+# From class: segment numbers of the right lung
+|! Lobe | Segments |
+| **Superior** | S1 apical, S2 posterior, S3 anterior |
+| **Middle** | S4 lateral, S5 medial |
+| **Inferior** | S6 superior, S7 medial basal, S8 anterior basal, S9 lateral basal, S10 posterior basal |
+? Which segments form the middle lobe of the right lung? = S4 (lateral) and S5 (medial).
+
+@ yb3t13
+# From class: the layers of a pleural puncture
+- Skin → subcutaneous tissue → intercostal muscles → **endothoracic fascia** → **parietal pleura**.
+- Pressure in the pleural cavity is **negative**: air can be sucked in through the needle.
+- Pleural fluid may be serous, **blood** (haemothorax) or **pus** (pyothorax); air gives a **pneumothorax**.
+$ Place of a pleural puncture | Spaces 6–7, 7–8 or 8–9, “along anterior lines” | 7th to 9th space in the posterior axillary or scapular line
+? Why can air enter during a pleural puncture? = The pressure in the pleural cavity is negative.
+
+@ yb3t14
+# From class: points to mark on the chest
+|! | Right pleura | Left pleura |
+| 1 | Right sternoclavicular joint | Left sternoclavicular joint |
+| 2 | Middle of the sternum at the 2nd rib | Left border of the sternum at the 2nd rib |
+| 3 | 4th right rib at the sternum | 4th left rib at the sternum, then it turns out |
+| 4 | 6th right rib on the parasternal line | About 2 cm medial to the cardiac notch of the lung |
+- The **cardiac notch** of the left lung runs from the 4th rib to the **heart apex** (5th left space, midclavicular line).
+? How far is the left pleura from the cardiac notch of the lung? = About 2 cm.
+
+@ yb3t15
+# From class: six points of the recess
+|! Rib | Line |
+| **7th** | Midclavicular |
+| **8th** | Anterior axillary |
+| **9th** | Middle axillary |
+| **10th** | Posterior axillary |
+| **11th** | Scapular |
+| **12th** | Paravertebral |
+- One rib lower at each line, from front to back.
+$ Lower limit of the pleura | 7th rib on the midclavicular line, 9th on the middle axillary line | Often 8th and 10th: learn the numbers your exam expects
+? Where does the costodiaphragmatic recess cross the 12th rib? = At the paravertebral line.
+
+@ yb3t17
+# From class: the superior mediastinum layer by layer
+1. **Bone and muscle**: manubrium, sternohyoid, sternothyroid
+2. **Veins**: superior vena cava and brachiocephalic veins
+3. **Nerves**: phrenic and vagus
+4. **Arteries**: aortic arch
+5. **Organs**: trachea, then oesophagus
+? Give the layers of the superior mediastinum from front to back. = Bone and muscle, veins, nerves, arteries, organs (trachea, oesophagus).
+
+@ yb3t25
+# From class: size and rhythm
+- The heart is about the size of the person's **right fist** and weighs about **300 g**; **two thirds** lie on the left of the midline.
+- One cycle lasts **0.8 s**:
+|! Phase | Duration | Rest of the cycle |
+| Atrial systole | 0.1 s | Atria rest 0.7 s |
+| Ventricular systole | 0.3 s | Ventricles rest 0.5 s |
+| General diastole | 0.4 s | |
+- In each ventricle, the inlet and the outlet are both at the **top**, so blood follows a **U-shaped** path.
+% Cardiac cycle | 0.8 s
+? How long is ventricular systole in a 0.8 s cycle? = About 0.3 s.
+? Why does blood follow a U-shaped path in a ventricle? = The inlet and the outlet are both at its upper end.
+
+@ yb3t32
+# From class: papillary muscles
+- **Trabeculae** strengthen the wall without making the myocardium much thicker. **Papillary muscles** hold the cusps through the **chordae tendineae**.
+- The **tricuspid** valve has as many cusps as the right ventricle has walls (3), the **mitral** valve has 2.
+$ Role of the papillary muscles | They help to open the valves | They tighten the chordae in systole, so that the closed cusps do not turn back into the atrium
+
+@ yb3t33
+# From class: how the arterial valves work
+- The cusps are small **pockets, like swallows' nests**. High ventricular pressure opens them; when the ventricle relaxes, the column of blood falls back, fills the pockets and **closes** them.
+- Inlet and outlet valves of a ventricle are never open at the same time.
+? What closes the arterial valves? = The column of blood that falls back and fills the cusps when the ventricle relaxes.
