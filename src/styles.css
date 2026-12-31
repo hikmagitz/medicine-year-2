@@ -1,14 +1,18 @@
-/* One accent for the whole site (the blue of the logo). Each group of lessons also has a small marker colour, --tone. */
+/* Headings: Fraunces, kept with the site so it also works offline (src/fonts) */
+@font-face{font-family:Fraunces;font-weight:100 900;font-display:swap;src:url(./fonts/fraunces-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Fraunces;font-weight:100 900;font-display:swap;src:url(./fonts/fraunces-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* One accent for the whole site (violet). Each group of lessons also has a small marker colour, --tone. */
 :root{
-  --bg:#f6f7f9; --panel:#fff; --raise:#eef1f6; --ink:#1a1e27; --soft:#565e6f; --line:#dde1e8; --grid:#e8ebf0; --accent:#1f4fb0; --on:#fff; --tint:#e9effb;
+  --bg:#fbf8f5; --panel:#fff; --raise:#f3eef6; --ink:#1a212c; --soft:#535f74; --line:#e8e1ea; --grid:#eee8ef; --accent:#4f2a8c; --on:#fff; --tint:#f1ebfa; --shadow:0 1px 2px rgba(45,20,90,.05),0 8px 22px -10px rgba(45,20,90,.16);
   --heart:#b8283a; --lungs:#17649a; --circulation:#96400f; --rest:#4a459e; --senses:#1a6a57; --basics:#5b3a94; --epi:#b02c62; --ct:#1f6784; --special:#9a4312; --walls:#7a5410; --upper:#a3352b; --lower:#8a2f6b; --urinary:#1d6478; --genital:#4a4fa3; --embryo:#2d6a3e; --ex1:#2f6f73; --ex2:#8a4b1c; --ex3:#6a3f86; --bsbase:#7a3e8f; --bsbrain:#8c3b5a; --bssocial:#a0412d; --research:#2f5f8a; --life:#6b4a2b; --rights:#2d6b5c; --charter:#3c6e1f; --models:#1f6a6a; --phcsys:#1e5f8c; --phccom:#8a5a12; --phcmethods:#5a4fa0;  --ok:#1d7047; --okbg:#e3f3ea; --bad:#a32a1c; --badbg:#fbe9e6; --warnbg:#fff3d6; --warnink:#664500; --b1mol:#1f227a; --b1prot:#7a2a1f; --b1enz:#7a4b1f; --b1vit:#7a6c1f; --b1na:#1f4e7a; --cbcell:#3c7a1f; --cbmem:#1f7a2d; --cblab:#1f7a6f; --gnmendel:#1f4e7a; --gnchrom:#5d1f7a; --gnmol:#7a1f4b; --stbase:#7a2a1f; --p1blood:#1f7a2d; --p1resp:#1f7a6f; --p1heart:#1f227a; --b2horm:#5d1f7a; --b2met:#7a1f4b; --b2carb:#3c7a1f; --b2lip:#1f7a2d; --b2prot:#1f7a6f; --bpmech:#7a4b1f; --bpmol:#7a6c1f; --bpelec:#1f4e7a; --bpsense:#5d1f7a; --faall:#1f7a6f; --mcall:#7a1f4b; --hmall:#7a6c1f; --ya1:#1f227a; --ya2:#7a2a1f; --ya3:#7a4b1f; --yb1:#1f227a; --yb2:#7a2a1f; --yb3:#7a4b1f; --bacgen:#1f7a2d; --bacpath:#1f7a6f; --baclab:#1f227a; --bacrev:#7a2a1f; --virgen:#5d1f7a; --virdis:#7a1f4b; --myc:#3c7a1f; --virrev:#1f7a2d;
   --dr:#f3b9b5; --drs:#a93a3a; --db:#bfd9ee; --dbs:#2f6a9e; --dy:#f6dfa3; --dys:#8d6a10; --dg:#c4e2c6; --dgs:#37743f; --dv:#d8c9ee; --dvs:#6a479f; --dsk:#f2d3bd; --dss:#9b6242;
   --head:Bahnschrift,"DIN Alternate","Roboto Condensed","Segoe UI",sans-serif;
+  --display:Fraunces,Georgia,serif;
   --body:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
   color-scheme:light;
 }
 [data-theme=dark]{
-  --bg:#13151a; --panel:#1b1e25; --raise:#262a33; --ink:#e6e8ee; --soft:#a3a9b8; --line:#2f343f; --grid:#22262e; --accent:#9dbcff; --on:#101a30; --tint:#222c42;
+  --bg:#110f26; --panel:#1b1838; --raise:#29244f; --ink:#f0eefb; --soft:#b5b0d3; --line:#37316a; --grid:#262148; --accent:#b79cff; --on:#1a1040; --tint:#2e2560; --shadow:0 10px 26px -12px rgba(0,0,0,.6);
   --heart:#d98c93; --lungs:#8cbad9; --circulation:#d9a98c; --rest:#938cd9; --senses:#8cd9c2; --basics:#a68cd9; --epi:#d98ca9; --ct:#8cc4d9; --special:#d9a98c; --walls:#d9bf8c; --upper:#d9958c; --lower:#d98cbd; --urinary:#8cc8d9; --genital:#8c91d9; --embryo:#8cd9a2; --ex1:#8cd5d9; --ex2:#d9ac8c; --ex3:#b98cd9; --bsbase:#c38cd9; --bsbrain:#d98caa; --bssocial:#d99d8c; --research:#8cb5d9; --life:#d9b48c; --rights:#8cd9c4; --charter:#a7d98c; --models:#8cd9d9; --phcsys:#8cb8d9; --phccom:#d9bd8c; --phcmethods:#978cd9;  --ok:#85d3a5; --okbg:#1b3327; --bad:#ff9d92; --badbg:#3e2425; --warnbg:#33291a; --warnink:#eed7a3; --b1mol:#8c8fd9; --b1prot:#d9958c; --b1enz:#d9b18c; --b1vit:#d9cc8c; --b1na:#8cb3d9; --cbcell:#a4d98c; --cbmem:#8cd998; --cblab:#8cd9cf; --gnmendel:#8cb3d9; --gnchrom:#c08cd9; --gnmol:#d98cb1; --stbase:#d9958c; --p1blood:#8cd998; --p1resp:#8cd9cf; --p1heart:#8c8fd9; --b2horm:#c08cd9; --b2met:#d98cb1; --b2carb:#a4d98c; --b2lip:#8cd998; --b2prot:#8cd9cf; --bpmech:#d9b18c; --bpmol:#d9cc8c; --bpelec:#8cb3d9; --bpsense:#c08cd9; --faall:#8cd9cf; --mcall:#d98cb1; --hmall:#d9cc8c; --ya1:#8c8fd9; --ya2:#d9958c; --ya3:#d9b18c; --yb1:#8c8fd9; --yb2:#d9958c; --yb3:#d9b18c; --bacgen:#8cd998; --bacpath:#8cd9d0; --baclab:#8c8fd9; --bacrev:#d9958c; --virgen:#c08cd9; --virdis:#d98cb1; --myc:#a5d98c; --virrev:#8cd998;
   --dr:#5d3138; --drs:#ee9a98; --db:#2b4562; --dbs:#93bff0; --dy:#54471f; --dys:#dcc074; --dg:#2b4d38; --dgs:#92cda3; --dv:#43385f; --dvs:#bfabea; --dsk:#4a3d3a; --dss:#cfa892;
   color-scheme:dark;
@@ -201,8 +205,8 @@ nav details.term>summary::before{content:"▸";display:inline-block;width:16px;c
 /* My own cards: the "4 choices" box */
 .own label.tick{display:flex;gap:10px;align-items:center;font-weight:400;cursor:pointer}.own .tick input{display:inline-block;width:22px;height:22px;margin:0;flex:none;accent-color:var(--accent)}#ask b{align-self:center}
 /* Types of content (src/kinds.js). --k is the colour of the type, --kt its light background. */
-[data-kind=lesson]{--k:#1f4fb0}[data-kind=lab]{--k:#0b6b70}[data-kind=drawn]{--k:#a2420f}[data-kind=review]{--k:#7a5a00}[data-kind=cards]{--k:#6b3bb0}[data-kind=quiz]{--k:#b01f50}[data-kind=pictures]{--k:#2f6b2a}[data-kind=words]{--k:#4a5568}[data-kind=own]{--k:#8a2f7a}[data-kind=notes]{--k:#6b4a2b}[data-kind=checks]{--k:#4a5568}
-[data-theme=dark] [data-kind=lesson]{--k:#9dbcff}[data-theme=dark] [data-kind=lab]{--k:#7fd6d8}[data-theme=dark] [data-kind=drawn]{--k:#f0ab80}[data-theme=dark] [data-kind=review]{--k:#e6c765}[data-theme=dark] [data-kind=cards]{--k:#c6a8f5}[data-theme=dark] [data-kind=quiz]{--k:#f59ab8}[data-theme=dark] [data-kind=pictures]{--k:#9ad68f}[data-theme=dark] [data-kind=words]{--k:#b4bdcc}[data-theme=dark] [data-kind=own]{--k:#e6a3d8}[data-theme=dark] [data-kind=notes]{--k:#d9b48c}[data-theme=dark] [data-kind=checks]{--k:#b4bdcc}
+[data-kind=lesson]{--k:#5a2ea6}[data-kind=lab]{--k:#0b6b70}[data-kind=drawn]{--k:#a2420f}[data-kind=review]{--k:#7a5a00}[data-kind=cards]{--k:#1c5bb0}[data-kind=quiz]{--k:#b01f50}[data-kind=pictures]{--k:#2f6b2a}[data-kind=words]{--k:#4a5568}[data-kind=own]{--k:#8a2f7a}[data-kind=notes]{--k:#6b4a2b}[data-kind=checks]{--k:#4a5568}
+[data-theme=dark] [data-kind=lesson]{--k:#c3a6ff}[data-theme=dark] [data-kind=lab]{--k:#3fe0d6}[data-theme=dark] [data-kind=drawn]{--k:#ff9d5c}[data-theme=dark] [data-kind=review]{--k:#ffd23f}[data-theme=dark] [data-kind=cards]{--k:#5cb8ff}[data-theme=dark] [data-kind=quiz]{--k:#ff7aa8}[data-theme=dark] [data-kind=pictures]{--k:#6fe07c}[data-theme=dark] [data-kind=words]{--k:#a9bcff}[data-theme=dark] [data-kind=own]{--k:#f58be6}[data-theme=dark] [data-kind=notes]{--k:#ffb870}[data-theme=dark] [data-kind=checks]{--k:#a9bcff}
 [data-kind]{--kt:color-mix(in srgb,var(--k) 11%,var(--panel))}
 .ico{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .badge{display:inline-flex;align-items:center;gap:6px;padding:2px 9px 2px 7px;margin-right:8px;border-radius:6px;background:var(--kt);color:var(--k);font:600 14px/1.5 var(--body);vertical-align:middle}.badge .ico{width:16px;height:16px}
@@ -234,3 +238,22 @@ nav .kindgroup>summary{display:flex;align-items:center;gap:9px;list-style:none;f
 @media print{#kinds{display:none}}
 /* Legend of the numbered class drawings (year 1 anatomy) */
 .legend{margin:10px 0}.legend summary{cursor:pointer;font-weight:600}.prose .legend ul{list-style:none;padding:0;margin:8px 0;columns:230px;column-gap:24px}.legend li{break-inside:avoid;margin:3px 0}
+/* The look: serif titles, soft cards, round buttons */
+h1,h2,.practice .card .q{font-family:var(--display);letter-spacing:-.01em}h1{font-size:clamp(29px,3.6vw,42px)}h2{font-size:25px}.topicgroup>summary h2{font-size:20px}nav h2{font-family:var(--body);letter-spacing:0}.insubject,.where .name{font-family:var(--display)}
+.top{background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px)}nav{scrollbar-gutter:stable}
+.btn,main button,.top button,.search input,.find,.wf input{border-radius:22px}.opts button,figure button,figure.draw button,.az button,.words button{border-radius:12px}figure.draw button,.widget button{border-radius:20px}
+.search input{background:var(--panel)}.kindtabs a{border-radius:22px;padding:6px 14px}.pick.terms{border-radius:26px}.pick.terms button{border-radius:22px}
+.subject,.tiles li,.types a,.continue,.tile,.topicgroup,.pager a,.draw,.widget,.own .panel{border-radius:16px;box-shadow:var(--shadow)}.subject h3 a::after{border-radius:16px}.subject .links a,.badge{border-radius:10px}
+.types .ico,.typed .ico{border-radius:13px}.subject,.tiles li,.types a,.tile{transition:transform .15s,border-color .15s}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.subject:hover,.tiles li:hover,.types a:hover,.tile:hover{transform:translateY(-2px)}}
+[data-theme=light] [data-kind=review]{--k:#8a5200;--kt:#fdf3dc}
+/* Dark mode: deep indigo, with the colours of the types at full strength */
+[data-theme=dark] body{background:radial-gradient(900px 520px at 88% -80px,rgba(214,64,160,.24),transparent 70%),radial-gradient(900px 620px at 8% 0,rgba(74,92,255,.26),transparent 70%),var(--bg);background-attachment:fixed}
+[data-theme=dark] [data-kind]{--kt:color-mix(in srgb,var(--k) 20%,var(--panel))}
+[data-theme=dark] .bar i,[data-theme=dark] .meter i,[data-theme=dark] #readbar{background:linear-gradient(90deg,#7c8bff,#c77dff,#ff7aa8)}
+[data-theme=dark] .primary{background:linear-gradient(100deg,#a78bff,#f08be0);border-color:transparent}
+[data-theme=dark] .continue{border-color:transparent;background:linear-gradient(110deg,#4a2fa8,#8a2f98 60%,#b83a78)}[data-theme=dark] .continue span,[data-theme=dark] .continue .ico,[data-theme=dark] .continue b{color:#fff}[data-theme=dark] .continue em{color:#f0dcff}
+[data-theme=dark] .types a,[data-theme=dark] .tiles [data-kind]{border-color:color-mix(in srgb,var(--k) 38%,var(--line))}[data-theme=dark] .types .ico{background:var(--k);color:var(--panel)}[data-theme=dark] .tiles .badge{background:var(--k);color:var(--panel)}
+[data-theme=dark] .typed>span{background:linear-gradient(95deg,var(--ink) 20%,var(--k));background-clip:text;-webkit-background-clip:text;color:transparent}
+[data-theme=dark] .az{background:var(--bg)}
+@media print{.subject,.tiles li,.topicgroup{box-shadow:none}[data-theme=dark] body{background:#fff}}
