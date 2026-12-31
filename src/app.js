@@ -4,6 +4,7 @@ import { SYNC } from './sync.js';
 import { startAccounts } from './signin.js';
 import { CARDS_BEFORE } from './content/cards-before.js';
 import { LANG, FR, T, setLang } from './lang.js';
+import { KINDS, LESSON_KINDS } from './kinds.js';
 
 (async () => {
   for (const l of LESSONS) l.hideGoal = /^Exam topic/.test(l.goal); // exam topic pages have no lead sentence
@@ -28,6 +29,13 @@ import { LANG, FR, T, setLang } from './lang.js';
   for (const n of names) SUB[n].full = `${SUB[n].name} (${tag(n)})`; // the name with its year, where subjects of several years are mixed
   for (const n of names) SUB[n].list = Object.keys(SUB[n].groups).flatMap(g => L.filter(l => l.system === g).map(l => Object.assign(l, { subject: n })));
   const of = s => SUB[s].list;
+  // The type of a lesson, and the lesson types a subject has. The first one is the subject's opening page.
+  const kindOf = l => SUB[l.subject].kinds?.[l.system] || 'lesson';
+  const kindsOf = s => LESSON_KINDS.filter(k => of(s).some(l => kindOf(l) === k));
+  const badge = (k, text) => `<span class="badge" data-kind="${k}">${KINDS[k].icon}${text || KINDS[k].one}</span>`;
+  const typedTitle = (k, text) => `<h1 class="typed" data-kind="${k}">${KINDS[k].icon}<span>${text || KINDS[k].name}</span></h1>`;
+  // "Drawings: Development" is only "Development" once it stands under Drawing lessons.
+  const groupName = (s, g) => { const n = SUB[s].groups[g]; if (SUB[s].kinds?.[g] !== 'drawn') return n; const x = n.replace(/^[^:]+?\s*:\s*/, ''); return x[0].toUpperCase() + x.slice(1); };
 
   // Drawings: connect each one to the lesson that shows it.
   const DR = DRAWINGS;
@@ -84,9 +92,9 @@ import { LANG, FR, T, setLang } from './lang.js';
   // The fixed texts of index.html, in the reader's language.
   document.documentElement.lang = LANG;
   if (FR) {
-    $('.skip').textContent = 'Aller au contenu'; $('#menu').textContent = 'Leçons'; $('.brand span').textContent = 'Médecine · Années 1 et 2';
+    $('.skip').textContent = 'Aller au contenu'; $('#menu').textContent = 'Menu'; $('#kinds').setAttribute('aria-label', 'Matière'); $('.brand span').textContent = 'Médecine · Années 1 et 2';
     $('.search .sr').textContent = 'Rechercher dans toutes les leçons'; $('#search').placeholder = 'Rechercher, ex. rein'; $('#nav').setAttribute('aria-label', 'Leçons');
-    const tabs = ['Accueil', 'Leçons', 'Cartes', 'Quiz', 'Images'];
+    const tabs = ['Accueil', 'Menu', 'Cartes', 'Quiz', 'Images'];
     [...$('#tabs').children].forEach((x, i) => { const n = [...x.childNodes].find(c => c.nodeType === 3 && c.data.trim()); if (n) n.data = tabs[i]; });
     $('#tabs').setAttribute('aria-label', 'Menu principal');
     $('#zoom').querySelectorAll('button').forEach((b, i) => { b.textContent = ['Fermer', 'Précédente', 'Suivante'][i]; });
@@ -123,12 +131,42 @@ import { LANG, FR, T, setLang } from './lang.js';
   /* ---------- Navigation ---------- */
   let here = '', subject = null, notes = []; // notes: the reader's own PDFs, see notes.js
   const notesOf = s => notes.filter(x => x.subject === s); // the PDFs added to one subject
+  let kind = ''; // the type of content on the page, see kinds.js
+  // Everything one subject offers, by type: [group, [[type, address], …]]
+  const offers = s => [
+    [T('Read', 'Lire'), [...kindsOf(s).map((k, i) => [k, i ? `${s}-${k}` : s]), ...(kindsOf(s).includes('review') ? [] : [['review', `sheet-${s}`]])]],
+    [T('Test yourself', 'Se tester'), [['cards', `cards-${s}`], ['quiz', `quiz-${s}`]]],
+    [T('Look up', 'Consulter'), [...(hasPictures(s) ? [['pictures', `atlas-${s}`]] : []), ['words', `words-${s}`]]]
+  ];
+  const hasPictures = s => of(s).some(l => l.sections.some(x => x.figs || x.draw));
+  // The bar above a subject's pages: one tab for each type of content.
+  function kindBar() {
+    const s = subject, box = $('#kinds'); box.hidden = !s || !!SUB[s].notes; if (box.hidden) return;
+    box.innerHTML = `<p class="where"><a href="#home">${TERMS[SUB[s].term]}</a> / <a class="name" href="#${s}">${SUB[s].name}</a></p>
+      <div class="kindtabs">${offers(s).map(([g, list]) => `<div role="group" aria-label="${g}"><span aria-hidden="true">${g}</span><div>${list.map(([k, h]) => `<a data-kind="${k}" href="#${h}" ${k === kind ? 'aria-current="true"' : ''}>${KINDS[k].icon}${KINDS[k].name}</a>`).join('')}</div></div>`).join('')}</div>`;
+  }
+  // The side menu shows the subjects, or, inside a subject, only what belongs to that subject.
   function nav(cur) {
     here = cur;
-    const a = (h, t) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}</a>`;
-    const top = (h, t, n) => `<a href="#${h || 'home'}" ${cur === h ? 'aria-current="page"' : ''}>${t}${n ? ` <b class="count">${n}</b>` : ''}</a>`;
-    $('#nav').innerHTML = top('', T('Home', 'Accueil')) + Object.entries(TERMS).map(([k, name]) => `<details class="term" ${k === term ? 'open' : ''}><summary>${name}</summary>${ORDER[k].map(n => `<details ${n === subject ? 'open' : ''}><summary>${SUB[n].name}</summary>${a(n, T(`${SUB[n].name} overview`, `${SUB[n].name} : vue d’ensemble`))}${notesOf(n).map(x => a(`notes-${x.id}`, esc(x.name))).join('')}${Object.entries(SUB[n].groups).map(([s, t]) => { const ls = of(n).filter(l => l.system === s), links = ls.map(l => `<a href="#lesson-${l.id}" ${cur === `lesson-${l.id}` ? 'aria-current="page"' : ''}><i class="dot ${state(l)}"></i>${l.title}</a>`).join(''); return ls.length > 12 ? `<div data-system="${s}"><details class="sub" ${ls.some(l => cur === `lesson-${l.id}`) ? 'open' : ''}><summary>${t} (${ls.length})</summary>${links}</details></div>` : `<div data-system="${s}"><h2>${t}</h2>${links}</div>`; }).join('')}</details>`).join('')}</details>`).join('') + `<div class="tools">` +
-      top('cards', T('Flashcards', 'Cartes mémoire')) + top('words', T('Key words', 'Mots clés')) + top('own', T('My own cards', 'Mes propres cartes')) + top('notes', T('My notes', 'Mes notes')) + notes.filter(x => !SUB[x.subject]).map(x => a(`notes-${x.id}`, esc(x.name))).join('') + top('quiz', T('Mixed quiz', 'Quiz mélangé')) + top('atlas', T('Pictures', 'Images')) + top('checks', T('Ask your lecturer', 'À demander au professeur')) + '</div>';
+    const a = (h, t, on = cur === h) => `<a href="#${h || 'home'}" ${on ? 'aria-current="page"' : ''}>${t}</a>`;
+    const typed = (k, h, on) => `<a data-kind="${k}" href="#${h}" ${on ? 'aria-current="page"' : ''}>${KINDS[k].icon}${KINDS[k].name}</a>`;
+    const lessonLink = l => a(`lesson-${l.id}`, `<i class="dot ${state(l)}"></i>${l.title}`);
+    const s = subject;
+    if (s) {
+      const groups = k => Object.keys(SUB[s].groups).filter(g => (SUB[s].kinds?.[g] || 'lesson') === k).map(g => {
+        const ls = of(s).filter(l => l.system === g), links = ls.map(lessonLink).join(''); if (!ls.length) return '';
+        return ls.length > 12 ? `<details class="sub" ${ls.some(l => cur === `lesson-${l.id}`) ? 'open' : ''}><summary>${groupName(s, g)} (${ls.length})</summary>${links}</details>` : `${groupName(s, g) === KINDS[k].name ? '' : `<h2>${groupName(s, g)}</h2>`}${links}`;
+      }).join('');
+      const own = notesOf(s).map(x => a(`notes-${x.id}`, esc(x.name))).join('');
+      $('#nav').innerHTML = `<a class="back" href="#home">← ${T('All subjects', 'Toutes les matières')}</a><p class="insubject"><a href="#${s}">${SUB[s].name}</a></p>` + (SUB[s].notes ? own :
+        kindsOf(s).map(k => `<details class="kindgroup" data-kind="${k}" ${k === kind ? 'open' : ''}><summary>${KINDS[k].icon}${KINDS[k].name}<small>${of(s).filter(l => kindOf(l) === k).length}</small></summary>${groups(k)}${k === 'review' ? a(`sheet-${s}`, T('Revision sheet', 'Fiche de révision'), location.hash === `#sheet-${s}`) : ''}</details>`).join('') +
+        `<div class="tools">${offers(s).flatMap(([, list]) => list).filter(([k]) => !kindsOf(s).includes(k)).map(([k, h]) => typed(k, h, k === kind)).join('')}</div>${own ? `<div class="tools"><h2>${T('My notes', 'Mes notes')}</h2>${own}</div>` : ''}`);
+    } else {
+      const block = (name, ks) => `<div class="tools"><h2>${name}</h2>${ks.map(([k, h]) => typed(k, h, cur === h)).join('')}`;
+      $('#nav').innerHTML = a('', T('Home', 'Accueil')) + Object.entries(TERMS).map(([k, name]) => `<details class="term" ${k === term ? 'open' : ''}><summary>${name}</summary>${ORDER[k].map(n => a(n, SUB[n].name)).join('')}</details>`).join('') +
+        block(T('Test yourself', 'Se tester'), [['cards', 'cards'], ['quiz', 'quiz']]) + '</div>' + block(T('Look up', 'Consulter'), [['pictures', 'atlas'], ['words', 'words'], ['checks', 'checks']]) + '</div>' +
+        block(T('My own material', 'Mes documents'), [['own', 'own'], ['notes', 'notes']]) + notes.filter(x => !SUB[x.subject]).map(x => a(`notes-${x.id}`, esc(x.name))).join('') + '</div>';
+    }
     document.querySelectorAll('#tabs a').forEach(x => x.toggleAttribute('aria-current', x.hash === (cur === '' ? '#home' : `#${cur}`)));
     const on = $('#nav').querySelector('[aria-current]'); if (on) $('#nav').scrollTop += on.getBoundingClientRect().top - $('#nav').getBoundingClientRect().top - innerHeight / 3;
   }
@@ -141,33 +179,39 @@ import { LANG, FR, T, setLang } from './lang.js';
   const bar = s => { const ls = of(s), pct = k => ls.filter(l => state(l) === k).length / ls.length * 100; return `<div class="bar" role="img" aria-label="${count(s)} ${T('lessons mastered', 'leçons maîtrisées')}"><i style="width:${pct('done')}%"></i><i style="width:${pct('part')}%"></i></div>`; };
   const chip = l => `<span class="chip ${state(l)}">${mastered(l) ? T('Mastered', 'Maîtrisée') : S.read[l.id] ? T('Read', 'Lue') : T('Not read', 'Non lue')}</span>${l.id in S.best ? `<span class="chip">Quiz ${S.best[l.id]} %</span>` : ''}${l.new && state(l) === 'new' ? `<span class="chip fresh">${T('New', 'Nouveau')}</span>` : ''}`;
   const thumb = l => { const d = l.sections.flatMap(s => s.draw || [])[0], f = l.sections.flatMap(s => s.figs || [])[0], g = f && FIGS[f.f]; return `<span class="thumb" aria-hidden="true">${d ? DR[d].svg : g ? `<img loading="lazy" src="${g.src}" alt="">` : ''}</span>`; };
+  // One type of lesson at a time; the tabs above lead to the others.
   function subjectPage(s) {
     if (SUB[s].notes) { notesPage('', s); return; }
-    const ls = of(s), n = due(s).length, l0 = last.get(), open = (l0 && l0.subject === s ? l0 : ls[0]).system;
-    main.innerHTML = `<p class="crumb">${TERMS[SUB[s].term]}</p><h1>${SUB[s].name}</h1><p class="lead">${SUB[s].about}</p>
-      <div class="row"><a class="btn primary" href="#cards-${s}">${T(`Review flashcards (${n} due)`, `Réviser les cartes (${n} à revoir)`)}</a><a class="btn" href="#quiz-${s}">${T(`${SUB[s].name} quiz`, `Quiz : ${SUB[s].name}`)}</a><a class="btn" href="#sheet-${s}">${T('Revision sheet', 'Fiche de révision')}</a><a class="btn" href="#words-${s}">${T('Key words', 'Mots clés')}</a></div>
-      ${bar(s)}<p class="note">${T(`${count(s)} lessons mastered. A lesson is mastered when you have marked it read and scored at least 80% on its quiz.`, `${count(s)} leçons maîtrisées. Une leçon est maîtrisée quand vous l’avez marquée comme lue et avez obtenu au moins 80 % à son quiz.`)}</p>` +
+    const ls = of(s).filter(l => kindOf(l) === kind), n = due(s).length, l0 = last.get(), open = (l0 && ls.includes(l0) ? l0 : ls[0]).system, first = kind === kindsOf(s)[0];
+    const tileOf = (l, i) => `<li data-kind="${kind}"><a href="#lesson-${l.id}">${thumb(l)}${badge(kind, kind === 'lesson' || kind === 'lab' ? `${KINDS[kind].one} ${i + 1}` : '')}<b>${l.title}</b><span>${l.goal}</span></a><p>${chip(l)}</p></li>`;
+    const sheetTile = `<li data-kind="review"><a href="#sheet-${s}">${badge('review', T('Revision sheet', 'Fiche de révision'))}<b>${T('Everything on one page', 'Tout sur une page')}</b><span>${T('The key points, numbers and questions of every lesson, ready to print.', 'Les points clés, les chiffres et les questions de toutes les leçons, à imprimer si besoin.')}</span></a></li>`;
+    const groups = Object.keys(SUB[s].groups).filter(g => ls.some(l => l.system === g));
+    main.innerHTML = `${typedTitle(kind)}<p class="lead">${KINDS[kind].about}</p>` +
+      (first ? `<p class="note prose">${SUB[s].about}</p>${bar(s)}<p class="note">${T(`${count(s)} lessons mastered (marked as read, with at least 80% on the quiz).`, `${count(s)} leçons maîtrisées (marquées comme lues, avec au moins 80 % au quiz).`)}${n ? ` <a href="#cards-${s}">${T(`${n} flashcards to review`, `${n} cartes à réviser`)}</a>` : ''}</p>` : '') +
       (ls.some(l => l.topic) ? `<label><span class="sr">${T('Find a topic', 'Trouver un sujet')}</span><input class="find" type="search" placeholder="${T('Find a topic, e.g. femoral', 'Trouver un sujet, ex. fémoral')}" autocomplete="off"></label>` : '') +
-      Object.entries(SUB[s].groups).map(([g, t]) => { const own = ls.filter(l => l.system === g); return own[0]?.topic ? `<details class="topicgroup" data-system="${g}" ${g === open ? 'open' : ''}><summary><i></i><h2>${t}</h2><span class="note">${T(`${own.filter(mastered).length} of ${own.length} mastered`, `${own.filter(mastered).length} sur ${own.length} maîtrisées`)}</span></summary><ol class="topics">${own.map(l => `<li><a href="#lesson-${l.id}"><i class="dot ${state(l)}"></i>${l.title}</a></li>`).join('')}</ol></details>` : `<section class="group" data-system="${g}"><h2>${t}</h2><ul class="tiles">${ls.map((l, i) => l.system !== g ? '' :
-        `<li><a href="#lesson-${l.id}">${thumb(l)}<b>${i + 1}. ${l.title}</b><span>${l.goal}</span></a><p>${chip(l)}</p></li>`).join('')}</ul></section>`; }).join('');
+      groups.map(g => { const own = ls.filter(l => l.system === g), t = groupName(s, g); return own[0].topic ? `<details class="topicgroup" data-system="${g}" ${g === open ? 'open' : ''}><summary><h2>${t}</h2><span class="note">${T(`${own.filter(mastered).length} of ${own.length} mastered`, `${own.filter(mastered).length} sur ${own.length} maîtrisées`)}</span></summary><ol class="topics">${own.map(l => `<li><a href="#lesson-${l.id}"><i class="dot ${state(l)}"></i>${l.title}</a></li>`).join('')}</ol></details>` : `<section class="group">${groups.length > 1 ? `<h2>${t}</h2>` : ''}<ul class="tiles">${own.map(l => tileOf(l, ls.indexOf(l))).join('')}${kind === 'review' ? sheetTile : ''}</ul></section>`; }).join('');
     const find = main.querySelector('.find'), lists = [...main.querySelectorAll('.topicgroup')];
     if (find) find.oninput = () => {
       const v = find.value.trim().toLowerCase();
       lists.forEach(d => { let n = 0; d.querySelectorAll('li').forEach(li => { li.hidden = v && !li.textContent.toLowerCase().includes(v); if (!li.hidden) n++; }); d.hidden = !n; d.open = v ? true : d.dataset.system === open; });
     };
   }
+  const typeTile = (k, h, text) => `<a data-kind="${k}" href="#${h}">${KINDS[k].icon}<b>${KINDS[k].name}</b><span>${text}</span></a>`;
   function home() {
     const l = last.get() || of(ORDER[term].find(s => SUB[s]))[0], d = due(term).length, miss = allQ(term).filter(q => S.missed[q.key]).length, next = of(l.subject)[of(l.subject).indexOf(l) + 1];
     const go = mastered(l) && next ? next : l;
     main.innerHTML = `<h1>${last.get() ? T('Welcome back', 'Bon retour') : T('Your lectures, ready to revise', 'Vos cours, prêts à réviser')}</h1>
       <div class="pick terms" role="group" aria-label="${T('Year and semester', 'Année et semestre')}">${Object.entries(TERMS).map(([k, n]) => `<button data-term="${k}" ${k === term ? 'aria-pressed="true"' : 'aria-pressed="false"'}>${n}</button>`).join('')}</div>
-      <div class="today"><a class="go" data-system="${go.system}" href="#lesson-${go.id}"><span>${last.get() ? go === l ? T('Continue reading', 'Continuer la lecture') : T('Next lesson', 'Leçon suivante') : T('Start here', 'Commencer ici')}</span><b>${go.title}</b><em>${SUB[go.subject].full}</em></a>
-        <a href="#cards-${term}"><span>${T('Flashcards', 'Cartes mémoire')}</span><b>${T(`${d} due`, `${d} à revoir`)}</b><em>${d ? T('About 20 cards per session', 'Environ 20 cartes par séance') : T('Nothing to review now', 'Rien à revoir pour le moment')}</em></a>
-        <a href="#quiz-${term}"><span>Quiz</span><b>${miss ? T(`${miss} missed`, `${miss} manquées`) : T('Mixed quiz', 'Quiz mélangé')}</b><em>${miss ? T('Retry the ones you missed', 'Reprendre celles que vous avez manquées') : T(`Questions from ${TERMS[term]}`, `Questions de ${TERMS[term]}`)}</em></a></div>` +
-      `<h2>${T('Subjects', 'Matières')}</h2><div class="subjects">${ORDER[term].map(s => SUB[s].notes ? `<section class="subject"><h2><a href="#${s}">${SUB[s].name}</a></h2><p class="note">${T('Your own notes, kept on this device.', 'Vos propres notes, gardées sur cet appareil.')}</p><div class="links">${notesOf(s).map(x => `<a href="#notes-${x.id}">${esc(x.name)}</a>`).join('')}<a href="#${s}">${notesOf(s).length ? T('Add or remove notes', 'Ajouter ou retirer des notes') : T('Add my notes', 'Ajouter mes notes')}</a></div></section>` : `<section class="subject"><h2><a href="#${s}">${SUB[s].name}</a></h2>${bar(s)}<p class="note">${count(s)} ${T('lessons mastered', 'leçons maîtrisées')}</p><div class="links"><a href="#cards-${s}">${T('Cards', 'Cartes')}</a><a href="#quiz-${s}">Quiz</a><a href="#sheet-${s}">${T('Revision sheet', 'Fiche de révision')}</a></div></section>`).join('')}</div>` +
-      `<section class="group"><h2>${T('Pictures', 'Images')}</h2><p class="note">${T('Labelled drawings. Open one and hide its labels to test yourself.', 'Dessins légendés. Ouvrez-en un et masquez ses légendes pour vous tester.')}</p><div class="strip">${drawIds.filter(d => SUB[DR[d].l.subject].term === term).filter((_, i, a) => i % Math.ceil(a.length / 8) === 0).map(tile).join('')}</div><p><a href="#atlas">${T(`See all ${drawIds.length} drawings`, `Voir les ${drawIds.length} dessins`)}</a></p></section>
-      <section class="group"><h2>${T('My own cards', 'Mes propres cartes')}</h2><p class="note">${T('Write or paste questions from any course. They are reviewed together with the other flashcards.', 'Écrivez ou collez des questions de n’importe quel cours. Elles sont révisées avec les autres cartes.')}</p><a class="btn" href="#own">${T('Open my cards', 'Ouvrir mes cartes')}</a></section>
-      <section class="group"><h2>${T('My notes', 'Mes notes')}</h2><p class="note">${T('Read your own PDF notes here. They stay on this device.', 'Lisez ici vos propres notes en PDF. Elles restent sur cet appareil.')}</p><div class="row">${notes.map(x => `<a class="btn" href="#notes-${x.id}">${esc(x.name)}</a>`).join('')}<a class="btn" href="#notes">${notes.length ? T('Add or remove notes', 'Ajouter ou retirer des notes') : T('Add my notes', 'Ajouter mes notes')}</a></div></section>
+      <a class="continue" data-kind="${kindOf(go)}" href="#lesson-${go.id}">${KINDS[kindOf(go)].icon}<div><span>${last.get() ? go === l ? T('Continue reading', 'Continuer la lecture') : T('Next lesson', 'Leçon suivante') : T('Start here', 'Commencer ici')}</span><b>${go.title}</b><em>${SUB[go.subject].full}</em></div></a>
+      <section class="group"><h2>${T('Subjects', 'Matières')}</h2><div class="subjects">${ORDER[term].map(s => SUB[s].notes ? `<section class="subject"><h3><a href="#${s}">${SUB[s].name}</a></h3><p class="note">${T('Your own notes, kept on this device.', 'Vos propres notes, gardées sur cet appareil.')}</p><div class="links"><a data-kind="notes" href="#${s}">${KINDS.notes.icon}${notesOf(s).length ? T('Open my notes', 'Ouvrir mes notes') : T('Add my notes', 'Ajouter mes notes')}</a></div></section>` : `<section class="subject"><h3><a href="#${s}">${SUB[s].name}</a></h3>${bar(s)}<p class="note">${count(s)} ${T('lessons mastered', 'leçons maîtrisées')}</p><div class="links">${offers(s).flatMap(([, x]) => x).filter(([k]) => ['lesson', 'review', 'cards', 'quiz'].includes(k)).map(([k, h]) => `<a data-kind="${k}" href="#${h}">${KINDS[k].icon}${KINDS[k].name}</a>`).join('')}</div></section>`).join('')}</div></section>
+      <section class="group"><h2>${T('Revise all subjects together', 'Réviser toutes les matières ensemble')}</h2><div class="types">
+        ${typeTile('cards', `cards-${term}`, d ? T(`${d} to review, about 20 per session`, `${d} à revoir, environ 20 par séance`) : T('Nothing to review now', 'Rien à revoir pour le moment'))}
+        ${typeTile('quiz', `quiz-${term}`, miss ? T(`${miss} missed questions to retry`, `${miss} questions manquées à reprendre`) : T('Mixed questions from this semester', 'Questions mélangées de ce semestre'))}
+        ${typeTile('pictures', 'atlas', T('Labelled drawings and slides', 'Dessins légendés et diapositives'))}
+        ${typeTile('words', 'words', T('Every important term, A to Z', 'Tous les termes importants, de A à Z'))}</div></section>
+      <section class="group"><h2>${T('My own material', 'Mes documents')}</h2><div class="types">
+        ${typeTile('own', 'own', T('Write or paste your own questions', 'Écrivez ou collez vos propres questions'))}
+        ${typeTile('notes', 'notes', T('Your PDFs, kept on this device', 'Vos PDF, gardés sur cet appareil'))}</div></section>
       <div class="row" style="margin-top:40px"><button id="reset" class="quiet">${T('Reset all progress', 'Effacer toute la progression')}</button></div><p class="note" id="sync"></p>`;
     syncNote();
     main.querySelectorAll('[data-term]').forEach(b => b.onclick = () => { setTerm(b.dataset.term); nav(here); home(); });
@@ -217,13 +261,13 @@ import { LANG, FR, T, setLang } from './lang.js';
   function lesson(l, at) {
     last.set(l.id);
     const ls = of(l.subject), k = ls.indexOf(l), prev = ls[k - 1], next = ls[k + 1], heads = [...l.sections.map((s, i) => [`s${i}`, s.h]), ...(l.numbers.length ? [['num', l.numHead || T('Numbers to know', 'Chiffres à retenir')]] : []), ...(l.checks.length ? [['ask', T('Ask your lecturer', 'À demander au professeur')]] : [])];
-    main.innerHTML = `<div class="reader"><article class="lesson"><p class="crumb"><i></i>${TERMS[SUB[l.subject].term]} / <a href="#${l.subject}">${SUB[l.subject].name}</a> / ${SUB[l.subject].groups[l.system]}</p><h1>${l.title}</h1>${l.hideGoal ? '' : `<p class="lead">${l.goal}</p>`}
-      <div class="row"><a class="btn primary" href="#quiz-${l.id}">${T('Take the quiz', 'Faire le quiz')}</a><a class="btn" href="#cards-${l.id}">${T('Flashcards', 'Cartes mémoire')}</a></div>
+    main.innerHTML = `<div class="reader"><article class="lesson"><p class="crumb">${badge(kindOf(l))}${groupName(l.subject, l.system) === KINDS[kindOf(l)].name ? '' : groupName(l.subject, l.system)}</p><h1>${l.title}</h1>${l.hideGoal ? '' : `<p class="lead">${l.goal}</p>`}
+      <div class="row"><a class="btn typedbtn" data-kind="quiz" href="#quiz-${l.id}">${KINDS.quiz.icon}${T('Take the quiz', 'Faire le quiz')}</a><a class="btn typedbtn" data-kind="cards" href="#cards-${l.id}">${KINDS.cards.icon}${T('Flashcards', 'Cartes mémoire')}</a></div>
       ${l.topic ? '' : `<p class="note">${SUB[l.subject].source} : ${esc(l.deck)}</p>`}
       ${l.sections.map((s, i) => `<section id="s${i}"><h2>${s.h}</h2><div class="prose">${s.html.replace(/<table>/g, '<div class="tw"><table>').replace(/<\/table>/g, '</table></div>')}</div> ${(s.draw || []).map(drawing).join('')}${s.widget ? `<div class="widget" data-widget="${s.widget}"></div>` : ''}${s.figs ? `<div class="figs">${s.figs.map(figure).join('')}</div>` : ''}</section>`).join('')}
       ${l.rel && byId(l.rel) ? `<p class="related">${T('Labelled drawings and more detail', 'Dessins légendés et plus de détails')} : <a href="#lesson-${l.rel}">${byId(l.rel).title}</a></p>` : ''}${l.numbers.length ? `<section id="num"><h2>${l.numHead || T('Numbers to know', 'Chiffres à retenir')}</h2><dl class="numbers">${l.numbers.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></section>` : ''}
       ${l.checks.length ? `<section class="prose" id="ask"><h2>${T('Ask your lecturer', 'À demander au professeur')}</h2><p>${T('These points differ from standard textbooks. Find out which version the exam expects.', 'Ces points diffèrent des manuels de référence. Demandez quelle version l’examen attend.')}</p>${l.checks.map(checkBox(l)).join('')}</section>` : ''}
-      <div class="row" style="margin-top:40px"><button id="read"></button><a class="btn primary" href="#quiz-${l.id}">${T('Take the quiz', 'Faire le quiz')}</a></div>
+      <div class="row" style="margin-top:40px"><button id="read"></button><a class="btn typedbtn" data-kind="quiz" href="#quiz-${l.id}">${KINDS.quiz.icon}${T('Take the quiz', 'Faire le quiz')}</a></div>
       <div class="pager">${prev ? `<a data-system="${prev.system}" href="#lesson-${prev.id}"><span>${T('Previous', 'Précédente')}</span>${prev.title}</a>` : '<i></i>'}${next ? `<a class="nx" data-system="${next.system}" href="#lesson-${next.id}"><span>${T('Next', 'Suivante')}</span>${next.title}</a>` : ''}</div></article>
       <aside class="toc" aria-label="${T('In this lesson', 'Dans cette leçon')}"><h2>${T('In this lesson', 'Dans cette leçon')}</h2>${heads.map(([id, h]) => `<a href="#lesson-${l.id}-${id}" data-to="${id}">${h}</a>`).join('')}</aside></div>`;
     wireDrawings(main); wireShots(); follow();
@@ -251,14 +295,18 @@ import { LANG, FR, T, setLang } from './lang.js';
     if (DR[id]) {
       const i = drawIds.indexOf(id), d = DR[id], to = k => drawIds[(i + k + drawIds.length) % drawIds.length];
       main.dataset.system = d.l.system;
-      main.innerHTML = `<p class="crumb"><a href="#atlas">${T('Pictures', 'Images')}</a> / ${SUB[d.l.subject].full}</p><h1>${d.t}</h1>${drawing(id)}<p>${T('Explained in', 'Expliqué dans')} <a href="#lesson-${d.l.id}-s${d.i}">${d.l.title}</a>.</p>
+      main.innerHTML = `<p class="crumb">${badge('pictures')}<a href="#atlas-${d.l.subject}">${T('All pictures of this subject', 'Toutes les images de cette matière')}</a></p><h1>${d.t}</h1>${drawing(id)}<p>${T('Explained in', 'Expliqué dans')} <a href="#lesson-${d.l.id}-s${d.i}">${d.l.title}</a>.</p>
         <div class="pager"><a href="#atlas-${to(-1)}"><span>${T('Previous', 'Précédent')}</span>${DR[to(-1)].t}</a><a class="nx" href="#atlas-${to(1)}"><span>${T('Next', 'Suivant')}</span>${DR[to(1)].t}</a></div>`;
       return wireDrawings(main);
     }
-    const slides = id === 'slides', figs = l => l.sections.flatMap(s => s.figs || []).filter(f => !f.again), pics = L.flatMap(figs); // "again": already shown with an earlier topic
-    main.innerHTML = `<h1>${T('Pictures', 'Images')}</h1><div class="row tabs"><a class="btn" href="#atlas" ${slides ? '' : 'aria-current="page"'}>${T('Labelled drawings', 'Dessins légendés')} (${drawIds.length})</a><a class="btn" href="#atlas-slides" ${slides ? 'aria-current="page"' : ''}>${T('Course pictures', 'Images des cours')} (${pics.length})</a></div>
-      <p class="note">${slides ? T('Every picture taken from the lectures. Tap one to enlarge it, then use the arrows.', 'Toutes les images tirées des cours. Touchez-en une pour l’agrandir, puis utilisez les flèches.') : T('Open a drawing and hide its labels to test yourself.', 'Ouvrez un dessin et masquez ses légendes pour vous tester.')}</p>` +
-      names.map(n => { const b = slides ? of(n).filter(l => figs(l).length).map(l => `<h3>${l.title}</h3><div class="gallery">${figs(l).map(figure).join('')}</div>`).join('') : `<div class="gallery">${drawIds.filter(d => DR[d].l.subject === n).map(tile).join('')}</div>`; return b && b !== '<div class="gallery"></div>' ? `<section class="group"><h2>${SUB[n].name}</h2>${b}</section>` : ''; }).join('');
+    const drawn = n => drawIds.filter(d => DR[d].l.subject === n), figs = l => l.sections.flatMap(s => s.figs || []).filter(f => !f.again), slides = n => of(n).filter(l => figs(l).length); // "again": already shown with an earlier topic
+    if (SUB[id] && hasPictures(id)) { // one subject: all its drawings, then its slides, lesson by lesson
+      main.innerHTML = `${typedTitle('pictures')}<p class="lead">${T('Open a drawing and hide its labels to test yourself.', 'Ouvrez un dessin et masquez ses légendes pour vous tester.')}</p>` +
+        (drawn(id).length ? `<section class="group"><h2>${T('Labelled drawings', 'Dessins légendés')} (${drawn(id).length})</h2><div class="gallery">${drawn(id).map(tile).join('')}</div></section>` : '') +
+        (slides(id).length ? `<section class="group"><h2>${T('Course pictures', 'Images des cours')} (${slides(id).flatMap(figs).length})</h2>${slides(id).map(l => `<h3>${l.title}</h3><div class="gallery">${figs(l).map(figure).join('')}</div>`).join('')}</section>` : '');
+    } else // all subjects: a first look at each, with a link to the rest
+      main.innerHTML = `${typedTitle('pictures')}<p class="lead">${T('Choose a subject to see all its drawings and slides.', 'Choisissez une matière pour voir tous ses dessins et diapositives.')}</p>` +
+        names.filter(n => of(n).length && hasPictures(n)).map(n => { const all = drawn(n).length + slides(n).flatMap(figs).length; return `<section class="group"><h2><a href="#atlas-${n}">${SUB[n].full}</a></h2><div class="gallery">${drawn(n).length ? drawn(n).slice(0, 4).map(tile).join('') : slides(n).flatMap(figs).slice(0, 4).map(figure).join('')}</div>${all > 4 ? `<a class="btn" href="#atlas-${n}">${T(`See all ${all} pictures`, `Voir les ${all} images`)}</a>` : ''}</section>`; }).join('');
     wireShots();
   }
 
@@ -266,7 +314,7 @@ import { LANG, FR, T, setLang } from './lang.js';
   function quiz(id) {
     const l = id && byId(id), s = SUB[id], missed = allQ(id).filter(q => S.missed[q.key]), title = s ? T(`${s.full} quiz`, `Quiz : ${s.full}`) : TERMS[id] ? T(`Mixed quiz: ${TERMS[id]}`, `Quiz mélangé : ${TERMS[id]}`) : T('Mixed quiz', 'Quiz mélangé');
     if (l) return runQuiz(shuffle(allQ(id)), l.title, id);
-    main.innerHTML = `<div class="practice"><h1>${title}</h1><p class="lead">${T(`Questions from every ${s ? `${s.name.toLowerCase()} lesson` : 'subject'}, in random order. Mixing topics makes recall harder now and stronger later.`, `Des questions de ${s ? `toutes les leçons de ${s.name.toLowerCase()}` : 'toutes les matières'}, dans un ordre aléatoire. Mélanger les sujets rend le rappel plus difficile maintenant et plus solide ensuite.`)}</p>
+    main.innerHTML = `<div class="practice">${typedTitle('quiz', title)}<p class="lead">${T(`Questions from every ${s ? `${s.name.toLowerCase()} lesson` : 'subject'}, in random order. Mixing topics makes recall harder now and stronger later.`, `Des questions de ${s ? `toutes les leçons de ${s.name.toLowerCase()}` : 'toutes les matières'}, dans un ordre aléatoire. Mélanger les sujets rend le rappel plus difficile maintenant et plus solide ensuite.`)}</p>
       <div class="row"><button class="primary" data-n="10">10 questions</button><button data-n="20">20 questions</button><button data-n="999">${T('All', 'Toutes')} (${allQ(id).length})</button>${missed.length ? `<button data-m>${T(`Retry ${missed.length} missed`, `Reprendre les ${missed.length} manquées`)}</button>` : ''}</div></div>`;
     main.querySelectorAll('[data-n]').forEach(b => b.onclick = () => runQuiz(shuffle(allQ(id)).slice(0, +b.dataset.n), title));
     const m = main.querySelector('[data-m]'); if (m) m.onclick = () => runQuiz(shuffle(missed), T('Missed questions', 'Questions manquées'));
@@ -277,7 +325,7 @@ import { LANG, FR, T, setLang } from './lang.js';
     const step = () => {
       if (i >= qs.length) return end();
       const q = qs[i], opts = shuffle(q.o.map((t, k) => ({ t, ok: k === 0 }))); // the first option in the content file is the correct one
-      main.innerHTML = `<div class="practice" data-system="${q.l.system}"><p class="note">${title} : ${T(`question ${i + 1} of ${qs.length}${i ? `, ${score} correct so far` : ''}`, `question ${i + 1} sur ${qs.length}${i ? `, ${score} juste${score > 1 ? 's' : ''} pour l’instant` : ''}`)}</p><div class="meter"><i style="width:${i / qs.length * 100}%"></i></div>
+      main.innerHTML = `<div class="practice" data-system="${q.l.system}"><p class="note">${badge('quiz')}${title} : ${T(`question ${i + 1} of ${qs.length}${i ? `, ${score} correct so far` : ''}`, `question ${i + 1} sur ${qs.length}${i ? `, ${score} juste${score > 1 ? 's' : ''} pour l’instant` : ''}`)}</p><div class="meter"><i style="width:${i / qs.length * 100}%"></i></div>
         <h2 tabindex="-1">${q.q}</h2><div class="opts">${opts.map((o, k) => `<button><kbd>${k + 1}</kbd><span>${o.t}</span></button>`).join('')}</div><div aria-live="polite" id="fb"></div></div>`;
       const bs = [...main.querySelectorAll('.opts button')];
       keys = e => { if (!e.target.matches('input') && bs[e.key - 1] && !bs[0].disabled) bs[e.key - 1].click(); };
@@ -313,7 +361,7 @@ import { LANG, FR, T, setLang } from './lang.js';
     if (cardsFor && !SUB[cardsFor] && cardsFor !== 'own') cardsFor = '';
     const id = cardsFor || undefined, fresh_ = only(allCards(id), 'new').length, old = only(due(id), 'old').length, all = allCards(id).length;
     const opt = (v, t) => `<option value="${v}" ${v === cardsFor ? 'selected' : ''}>${t}</option>`;
-    main.innerHTML = `<div class="own"><h1>${T('Flashcards', 'Cartes mémoire')}</h1>
+    main.innerHTML = `<div class="own">${typedTitle('cards')}
       <label>${T('Course', 'Cours')}<select id="cfor">${opt('', T('All courses', 'Tous les cours'))}${Object.entries(TERMS).map(([k, name]) => `<optgroup label="${name}">${ORDER[k].filter(s => !SUB[s].notes).map(s => opt(s, SUB[s].name)).join('')}</optgroup>`).join('')}${opt('own', T('My own cards', 'Mes propres cartes'))}</select></label>
       ${cardsFor === 'own' ? '' : `<section class="group"><h2>${T('New cards', 'Nouvelles cartes')}</h2><p class="note">${T('Added to the site since 23 December 2026 and not studied yet.', 'Ajoutées au site depuis le 23 décembre 2026 et pas encore étudiées.')}</p>
         ${fresh_ ? `<button class="primary" data-go="new">${T(`Study ${fresh_} new cards`, `Étudier ${fresh_} nouvelles cartes`)}</button>` : `<p>${T('No new cards for now.', 'Pas de nouvelles cartes pour le moment.')}</p>`}</section>`}
@@ -337,7 +385,7 @@ import { LANG, FR, T, setLang } from './lang.js';
         if ($('#more')) $('#more').onclick = () => cards(id, false, kind, from); $('#all').onclick = () => cards(id, true, kind, from); return;
       }
       const c = deck[0];
-      main.innerHTML = `<div class="practice" data-system="${c.l.system}"><p class="note">${title} : ${T(`${done} of ${total} learned in this session`, `${done} sur ${total} apprises pendant cette séance`)}</p><div class="meter"><i style="width:${done / total * 100}%"></i></div>
+      main.innerHTML = `<div class="practice" data-system="${c.l.system}"><p class="note">${badge('cards')}${title} : ${T(`${done} of ${total} learned in this session`, `${done} sur ${total} apprises pendant cette séance`)}</p><div class="meter"><i style="width:${done / total * 100}%"></i></div>
         <div class="card" aria-live="polite"><p class="q">${c.q}</p>${c.o ? '' : `<p class="a" hidden>${c.a}</p>`}</div>
         ${c.o ? `<div class="opts">${(c.pick = shuffle([c.a, ...c.o])).map((t, k) => `<button><kbd>${k + 1}</kbd><span>${t}</span></button>`).join('')}</div><div class="row" id="ask" hidden></div>` : `<div class="row" id="ask"><button class="primary">${T('Show answer', 'Voir la réponse')}</button><span class="note">${T('or press Space', 'ou appuyez sur Espace')}</span></div>`}
         <div class="row" id="rate" hidden><button>${T('1. I did not know', '1. Je ne savais pas')}</button><button class="primary">${T('2. I knew it', '2. Je savais')}</button></div>
@@ -399,7 +447,7 @@ import { LANG, FR, T, setLang } from './lang.js';
     const all = own.get(), topics = [...new Set(all.map(c => c.s))].sort((a, b) => a.localeCompare(b)), n = due('own').length;
     if (!topics.includes(filter)) filter = '';
     const many = k => T(`${k} card${k === 1 ? '' : 's'}`, `${k} carte${k > 1 ? 's' : ''}`), shown = all.filter(c => !filter || c.s === filter).reverse();
-    main.innerHTML = `<div class="own"><h1>${T('My own cards', 'Mes propres cartes')}</h1><p class="lead">${T('Add questions from any course. They come back for review just before you forget them.', 'Ajoutez des questions de n’importe quel cours. Elles reviennent en révision juste avant que vous les oubliiez.')}</p>
+    main.innerHTML = `<div class="own">${typedTitle('own')}<p class="lead">${T('Add questions from any course. They come back for review just before you forget them.', 'Ajoutez des questions de n’importe quel cours. Elles reviennent en révision juste avant que vous les oubliiez.')}</p>
       ${all.length ? `<div class="row"><a class="btn primary" href="#cards-own">${T(`Review my cards (${n} due)`, `Réviser mes cartes (${n} à revoir)`)}</a></div>` : ''}
       <p id="say" role="status">${say}</p>${undo ? `<button id="undo">${T('Undo', 'Annuler')}</button>` : ''}
       <section class="panel"><h2>${T('Add cards', 'Ajouter des cartes')}</h2>
@@ -473,7 +521,7 @@ import { LANG, FR, T, setLang } from './lang.js';
 
   /* ---------- Lecturer list and search ---------- */
   function checks() {
-    main.innerHTML = `<div class="prose"><h1>${T('Ask your lecturer', 'À demander au professeur')}</h1><p class="lead">${T('Points where the course material differs from standard textbooks. Bring this list to class and confirm which version the exam expects.', 'Points où le cours diffère des manuels de référence. Apportez cette liste en cours et confirmez la version attendue à l’examen.')}</p>${L.filter(l => l.checks.length).map(l => `<section class="group" data-system="${l.system}"><h2>${l.title}</h2>${l.checks.map(checkBox(l)).join('')}</section>`).join('')}</div>`;
+    main.innerHTML = `<div class="prose">${typedTitle('checks')}<p class="lead">${T('Points where the course material differs from standard textbooks. Bring this list to class and confirm which version the exam expects.', 'Points où le cours diffère des manuels de référence. Apportez cette liste en cours et confirmez la version attendue à l’examen.')}</p>${L.filter(l => l.checks.length).map(l => `<section class="group" data-system="${l.system}"><h2>${l.title}</h2>${l.checks.map(checkBox(l)).join('')}</section>`).join('')}</div>`;
   }
   /* ---------- Search, key words and revision sheets ---------- */
   const strip_ = h => h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
@@ -500,6 +548,7 @@ import { LANG, FR, T, setLang } from './lang.js';
   const index = [...L.flatMap(l => [{ k: 'Lesson', l, h: l.title, t: l.goal }, ...l.sections.map((s, i) => ({ k: 'Section', l, i, h: strip_(s.h), t: strip_(s.html) })), ...l.cards.map(c => ({ k: 'Flashcard', l, h: strip_(c[0]), t: strip_(c[1]) }))]),
     ...WORDS.map(x => ({ k: 'Key word', term: 1, l: x.at[0].l, i: x.at[0].i, h: x.term, t: x.at[0].ctx }))].map(prep);
   const KIND = { Lesson: T('Lesson', 'Leçon'), Section: 'Section', Flashcard: T('Flashcard', 'Carte'), 'Key word': T('Key word', 'Mot clé'), 'My card': T('My card', 'Ma carte') };
+  const TYPE = { Flashcard: 'cards', 'Key word': 'words', 'My card': 'own' }; // a lesson or section has the type of its lesson
   const href = x => x.own ? '#own' : `#lesson-${x.l.id}${x.i != null ? `-s${x.i}` : ''}`;
 
   let searchIn = '', glowWords = null;
@@ -522,7 +571,7 @@ import { LANG, FR, T, setLang } from './lang.js';
         : `<p class="lead">${T('Nothing found. Try a shorter word, such as “stress” or “kidney”, or browse the <a href="#words">key words</a>.', 'Aucun résultat. Essayez un mot plus court, comme « stress » ou « rein », ou parcourez les <a href="#words">mots clés</a>.')}</p>`}
       <ul class="hits">${hits.map(x => {
         const w = words.find(w => x.T.includes(w)), p = w ? Math.max(0, x.T.indexOf(w) - 70) : 0;
-        return `<li data-system="${x.l.system}"><span class="kind">${KIND[x.k]}</span> <a href="${href(x)}">${hl(x.h)}</a><br><span class="note">${x.own ? T('My own cards', 'Mes propres cartes') : `${SUB[x.l.subject].full}: ${x.l.title}`}</span>${x.t ? `<br>${p ? '…' : ''}${hl(x.t.slice(p, p + 200))}${x.t.length > p + 200 ? '…' : ''}` : ''}</li>`;
+        return `<li data-system="${x.l.system}">${badge(TYPE[x.k] || kindOf(x.l), x.k === 'Lesson' ? '' : KIND[x.k])} <a href="${href(x)}">${hl(x.h)}</a><br><span class="note">${x.own ? T('My own cards', 'Mes propres cartes') : `${SUB[x.l.subject].full}: ${x.l.title}`}</span>${x.t ? `<br>${p ? '…' : ''}${hl(x.t.slice(p, p + 200))}${x.t.length > p + 200 ? '…' : ''}` : ''}</li>`;
       }).join('')}</ul></div>`;
     main.querySelector('.filters')?.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { searchIn = b.dataset.in; search(v); } });
     main.querySelector('.hits').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; glowWords = words; if (a.hash === location.hash) { e.preventDefault(); $('#search').value = ''; route(); } });
@@ -536,7 +585,7 @@ import { LANG, FR, T, setLang } from './lang.js';
     while (walk.nextNode() && nodes.length < 300) nodes.push(walk.currentNode);
     for (const n of nodes) { const f = document.createDocumentFragment(); n.data.split(rx).forEach((p, i) => p && f.append(i % 2 ? Object.assign(document.createElement('mark'), { textContent: p }) : p)); n.replaceWith(f); }
   }
-  $('#search').oninput = e => { const v = e.target.value.trim(); keys = null; onscroll = null; if (v.length > 1) { main.removeAttribute('data-system'); search(v); } else if (!v) route(); };
+  $('#search').oninput = e => { const v = e.target.value.trim(); keys = null; onscroll = null; if (v.length > 1) { main.removeAttribute('data-system'); main.removeAttribute('data-kind'); $('#kinds').hidden = true; search(v); } else if (!v) route(); };
   $('#search').onkeydown = e => {
     if (e.key === 'Enter') { const a = main.querySelector('.hits a'); if (a) { e.preventDefault(); e.target.blur(); a.click(); } }
     else if (e.key === 'Escape') { e.target.value = ''; route(); }
@@ -544,8 +593,8 @@ import { LANG, FR, T, setLang } from './lang.js';
 
   function words(s) {
     const list = WORDS.filter(x => !s || x.at.some(a => a.l.subject === s));
-    main.innerHTML = `<div class="prose words"><h1>${T('Key words', 'Mots clés')}${s ? ` : ${SUB[s].full}` : ''}</h1><p class="lead">${T('Every term in bold in the lessons, from A to Z. Open one to read it in context and jump to its lesson.', 'Tous les termes en gras des leçons, de A à Z. Ouvrez-en un pour le lire dans son contexte et aller à sa leçon.')}</p>
-      <div class="pick filters" role="group" aria-label="${T('Subject', 'Matière')}"><a class="btn" href="#words" ${s ? '' : 'aria-current="page"'}>${T('All', 'Tous')}</a>${ORDER[term].filter(n => of(n).length).map(n => `<a class="btn" href="#words-${n}" ${n === s ? 'aria-current="page"' : ''}>${SUB[n].name}</a>`).join('')}</div>
+    main.innerHTML = `<div class="prose words">${typedTitle('words')}<p class="lead">${T('Every term in bold in the lessons, from A to Z. Open one to read it in context and jump to its lesson.', 'Tous les termes en gras des leçons, de A à Z. Ouvrez-en un pour le lire dans son contexte et aller à sa leçon.')}</p>
+      ${s ? '' : `<div class="pick filters" role="group" aria-label="${T('Subject', 'Matière')}"><a class="btn" href="#words" aria-current="page">${T('All', 'Tous')}</a>${ORDER[term].filter(n => of(n).length).map(n => `<a class="btn" href="#words-${n}">${SUB[n].name}</a>`).join('')}</div>`}
       <label class="wf"><span class="sr">${T('Filter key words', 'Filtrer les mots clés')}</span><input type="search" placeholder="${T(`Filter ${list.length} key words`, `Filtrer ${list.length} mots clés`)}" autocomplete="off"></label>
       <p class="az" aria-label="${T('Jump to a letter', 'Aller à une lettre')}"></p><div id="wl"></div></div>`;
     const draw = q => {
@@ -564,7 +613,7 @@ import { LANG, FR, T, setLang } from './lang.js';
 
   function sheet(s) {
     const keyPoints = l => l.sections.flatMap(x => [...x.html.matchAll(/<(p|div) class="key">([\s\S]*?)<\/\1>/g)].map(m => m[2]));
-    main.innerHTML = `<div class="prose sheet"><p class="crumb">${TERMS[SUB[s].term]} / <a href="#${s}">${SUB[s].name}</a></p><h1>${T('Revision sheet', 'Fiche de révision')} : ${SUB[s].full}</h1>
+    main.innerHTML = `<div class="prose sheet">${typedTitle('review', `${T('Revision sheet', 'Fiche de révision')} : ${SUB[s].full}`)}
       <p class="lead">${T('The key points, numbers and questions of every lesson on one page. Hide the answers to test yourself, then tap an answer to see it.', 'Les points clés, les chiffres et les questions de toutes les leçons sur une page. Masquez les réponses pour vous tester, puis touchez une réponse pour la voir.')}</p>
       <div class="row"><button id="hide" aria-pressed="false">${T('Hide answers', 'Masquer les réponses')}</button><button id="print">${T('Print', 'Imprimer')}</button><a class="btn" href="#cards-${s}">${T('Flashcards', 'Cartes mémoire')}</a></div>` +
       of(s).map(l => `<section class="group" data-system="${l.system}"><h2><a href="#lesson-${l.id}">${l.title}</a></h2>
@@ -581,7 +630,7 @@ import { LANG, FR, T, setLang } from './lang.js';
   // s: a subject made of the reader's own notes ("notes": true in subjects.js). Without it, the page lists every PDF.
   function notesPage(say = '', s = '') {
     const mine = s ? notesOf(s) : notes, others = s ? notes.filter(x => !SUB[x.subject]) : [];
-    main.innerHTML = `<div class="own">${s ? `<p class="crumb">${TERMS[SUB[s].term]}</p>` : ''}<h1>${s ? SUB[s].name : T('My notes', 'Mes notes')}</h1><p class="lead">${s ? SUB[s].about : T('Read your own PDF notes here, next to your lessons.', 'Lisez ici vos propres notes en PDF, à côté de vos leçons.')}</p><p id="say" role="status">${say}</p>
+    main.innerHTML = `<div class="own">${s ? `<p class="crumb">${TERMS[SUB[s].term]}</p>` : ''}${typedTitle('notes', s ? SUB[s].name : '')}<p class="lead">${s ? SUB[s].about : T('Read your own PDF notes here, next to your lessons.', 'Lisez ici vos propres notes en PDF, à côté de vos leçons.')}</p><p id="say" role="status">${say}</p>
       ${mine.length ? `<ul class="mine">${mine.map(x => `<li data-id="${x.id}"><div><b><a href="#notes-${x.id}">${esc(x.name)}</a></b><p>${[x.pages && `${x.pages} pages`, x.marks.length && T(`${x.marks.length} lectures`, `${x.marks.length} cours`)].filter(Boolean).join(', ')}</p></div><div class="row"><button data-del>${T('Remove', 'Retirer')}</button></div></li>`).join('')}</ul>` : ''}
       ${others.length ? `<h2>${T('Already in My notes', 'Déjà dans Mes notes')}</h2><ul class="mine">${others.map(x => `<li data-id="${x.id}"><div><b>${esc(x.name)}</b></div><div class="row"><button data-move>${T(`Move to ${SUB[s].name}`, `Déplacer vers ${SUB[s].name}`)}</button></div></li>`).join('')}</ul>` : ''}
       ${s ? `<div class="row"><a class="btn" href="#own" id="mcard">${T('Write a card', 'Écrire une carte')}</a>${ownCards(`own/${SUB[s].name}`).length ? `<a class="btn" href="${ownLink(SUB[s].name)}">${T('Review my cards', 'Réviser mes cartes')}</a>` : ''}</div>` : ''}
@@ -637,10 +686,12 @@ import { LANG, FR, T, setLang } from './lang.js';
     const [p, raw, at] = location.hash.replace(/^#(home$)?/, '').split('-'); let id = raw; try { id = raw && decodeURIComponent(raw); } catch { }
     const l = byId(id);
     main.removeAttribute('data-system'); if (l) main.dataset.system = l.system;
-    subject = l ? l.subject : SUB[id] ? id : SUB[p] ? p : p === 'notes' && notes.find(n => n.id === id)?.subject || null;
+    subject = l ? l.subject : SUB[id] ? id : SUB[p] ? p : p === 'atlas' && DR[id] ? DR[id].l.subject : p === 'notes' && notes.find(n => n.id === id)?.subject || null;
+    kind = p === 'lesson' && l ? kindOf(l) : SUB[p] && !SUB[p].notes ? kindsOf(p).includes(id) ? id : kindsOf(p)[0] : { cards: 'cards', quiz: 'quiz', atlas: 'pictures', words: 'words', sheet: 'review', own: 'own', notes: 'notes', checks: 'checks' }[p] || '';
+    main.dataset.kind = kind; $('#kinds').classList.toggle('deep', p === 'lesson' || p === 'cards' || p === 'quiz' || !!DR[id]);
     setTerm(termOf(subject || (TERMS[id] ? id : '')));
-    nav(p === 'notes' && id ? `notes-${id}` : p === 'lesson' ? `lesson-${id}` : p === 'atlas' || p === 'words' ? p : id ? null : p || ''); scrollTo(0, 0);
-    document.title = `${p === 'words' ? T('Key words', 'Mots clés') : p === 'sheet' ? `${T('Revision sheet', 'Fiche de révision')} : ${SUB[id] ? SUB[id].full : ''}` : p === 'atlas' ? T('Pictures', 'Images') : p === 'own' || isOwn(id) ? T('My own cards', 'Mes propres cartes') : p === 'notes' ? T('My notes', 'Mes notes') : l ? l.title : SUB[id] || SUB[p] ? SUB[id || p].full : TERMS[id] ? TERMS[id] : T('Medicine: years 1 and 2', 'Médecine : années 1 et 2')}`;
+    nav(p === 'notes' && id ? `notes-${id}` : p === 'lesson' ? `lesson-${id}` : subject && p !== subject ? null : p === 'atlas' || p === 'words' ? p : id ? null : p || ''); kindBar(); scrollTo(0, 0);
+    document.title = `${p === 'words' ? T('Key words', 'Mots clés') : p === 'sheet' ? `${T('Revision sheet', 'Fiche de révision')} : ${SUB[id] ? SUB[id].full : ''}` : p === 'atlas' ? T('Pictures', 'Images') : p === 'own' || isOwn(id) ? T('My own cards', 'Mes propres cartes') : p === 'notes' ? T('My notes', 'Mes notes') : l ? l.title : SUB[id] || SUB[p] ? (SUB[id] || SUB[p]).full : TERMS[id] ? TERMS[id] : T('Medicine: years 1 and 2', 'Médecine : années 1 et 2')}`;
     if (SUB[id]?.notes) subjectPage(id); else if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id] || TERMS[id]) && id); else if (p === 'cards' && !id) cardsHome(); else if (p === 'cards') cards((l || SUB[id] || TERMS[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own') ownPage(); else if (p === 'notes') id ? noteReader(id) : notesPage(); else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
   }
   addEventListener('hashchange', () => { $('#search').value = ''; route(); });

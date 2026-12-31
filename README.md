@@ -15,6 +15,8 @@ Built with [Vite](https://vite.dev). Needs Node.js 20.19+ or 22.12+.
 - `npm run build`: makes the finished site in `dist/`; `npm run preview` shows it.
 - Each push to `main` publishes the site (`.github/workflows/deploy.yml`; Settings > Pages > Source must be "GitHub Actions").
 
+`src/kinds.js` lists the types of content (lessons, practicals, drawing lessons, quick review, flashcards, quiz, pictures, key words) with their names and icons; their colours are at the end of `src/styles.css`. In `src/content/subjects.js`, `"kinds"` gives a lesson group a type other than "lesson".
+
 `src/app.js` is the app, `src/content/index.js` puts the lessons together (add new content files there) and `public/` holds the pictures.
 
 - Each subject has its own folder in `src/content/` with `content.js` (lessons, quizzes, flashcards) and `widgets.js` (interactive tools). In quizzes, the first option is the correct one; the site shuffles them.

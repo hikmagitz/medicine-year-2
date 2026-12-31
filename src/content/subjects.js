@@ -1,4 +1,4 @@
-// The subjects of this site: names, lesson groups and wording. Lessons belong to the subject whose groups contain their "system".
+// The subjects of this site: names, lesson groups and wording. "kinds" gives a group another type than "lesson" (see src/kinds.js). Lessons belong to the subject whose groups contain their "system".
 export default {
  "physiology": {
   "name": "Physiology",
@@ -27,6 +27,7 @@ export default {
    "baclab": "Laboratory practicals",
    "bacrev": "Quick review"
   },
+  "kinds": { "baclab": "lab", "bacrev": "review" },
   "source": "From",
   "said": "The lecture",
   "about": "Lectures 1 to 7, Enterobacteriaceae and Neisseria, and the practical sessions: structure, growth, genetics, sterilization, antibiotics, flora, immunity, the main pathogens and how the laboratory identifies them.",
@@ -72,6 +73,7 @@ export default {
    "genital": "Drawings: Pelvis and genital organs",
    "embryo": "Drawings: Development"
   },
+  "kinds": { "walls": "drawn", "upper": "drawn", "lower": "drawn", "urinary": "drawn", "genital": "drawn", "embryo": "drawn" },
   "source": "Covers",
   "said": "Class notes",
   "about": "All 135 final exam topics of the first semester, one page each (lists I, II and III), followed by the overview lessons with labelled drawings. Most explanations come from standard anatomy; the sections called “From the books” come from medical books, with the page to read. Check details with your own course.",
@@ -181,6 +183,7 @@ export default {
    "cbmem": "Membrane, transport and junctions",
    "cblab": "Practical labs"
   },
+  "kinds": { "cblab": "lab" },
   "source": "From",
   "said": "The course",
   "about": "Lectures on the cell, membrane, transport, junctions, cytoskeleton, signalling and nucleus, plus the microscopy, staining and cell culture labs."
