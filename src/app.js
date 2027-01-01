@@ -103,15 +103,22 @@ import { KINDS, LESSON_KINDS, block } from './kinds.js';
   $('#lang').setAttribute('lang', FR ? 'en' : 'fr');
   $('#lang').setAttribute('aria-label', FR ? 'Read in English' : 'Lire en français');
   $('#lang').onclick = () => setLang(FR ? 'en' : 'fr');
-  // On phones the button shows only a sun or a moon (styles.css); the word stays for screen readers.
+  $('#settings .lbl').textContent = T('Settings', 'Réglages');
+  $('#settings').setAttribute('aria-label', T('Settings', 'Réglages'));
+  // Light unless the reader chose dark on the Settings page; the device's own mode is not used.
   function theme(t) {
     document.documentElement.dataset.theme = t;
-    const w = t === 'dark' ? T('Light', 'Clair') : T('Dark', 'Sombre');
-    $('#theme').innerHTML = `${t === 'dark' ? '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>' : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>'}<span class="lbl">${w}</span>`;
-    $('#theme').setAttribute('aria-label', w);
+    $('meta[name=theme-color]').content = t === 'dark' ? '#1b2439' : '#f6f1e7';
   }
-  theme(S.theme || document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
-  $('#theme').onclick = () => { S.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; theme(S.theme); save(); };
+  theme(S.theme === 'dark' ? 'dark' : 'light');
+  function settings() {
+    main.innerHTML = `<h1>${T('Settings', 'Réglages')}</h1><section class="group"><h2>${T('Appearance', 'Apparence')}</h2>
+      <div class="pick terms" role="group" aria-label="${T('Appearance', 'Apparence')}"><button data-theme-set="light">${T('Light', 'Clair')}</button><button data-theme-set="dark">${T('Dark', 'Sombre')}</button></div>
+      <p class="note">${T('Your choice is kept on this device.', 'Votre choix est gardé sur cet appareil.')}</p></section>`;
+    const all = [...main.querySelectorAll('[data-theme-set]')], show = () => all.forEach(b => b.setAttribute('aria-pressed', b.dataset.themeSet === document.documentElement.dataset.theme));
+    all.forEach(b => b.onclick = () => { S.theme = b.dataset.themeSet; theme(S.theme); save(); show(); });
+    show();
+  }
 
   // The account line at the bottom of the home page. acc: accounts (null when turned off); who: the signed-in student.
   let acc = null, who = null;
@@ -168,6 +175,7 @@ import { KINDS, LESSON_KINDS, block } from './kinds.js';
         block(T('My own material', 'Mes documents'), [['own', 'own'], ['notes', 'notes']]) + notes.filter(x => !SUB[x.subject]).map(x => a(`notes-${x.id}`, esc(x.name))).join('') + '</div>';
     }
     document.querySelectorAll('#tabs a').forEach(x => x.toggleAttribute('aria-current', x.hash === (cur === '' ? '#home' : `#${cur}`)));
+    if (cur === 'settings') $('#settings').setAttribute('aria-current', 'page'); else $('#settings').removeAttribute('aria-current');
     const on = $('#nav').querySelector('[aria-current]'); if (on) $('#nav').scrollTop += on.getBoundingClientRect().top - $('#nav').getBoundingClientRect().top - innerHeight / 3;
   }
   const closeMenu = () => { $('#nav').classList.remove('open'); $('#menu').setAttribute('aria-expanded', 'false'); };
@@ -694,8 +702,8 @@ import { KINDS, LESSON_KINDS, block } from './kinds.js';
     main.dataset.kind = kind; $('#kinds').classList.toggle('deep', p === 'lesson' || p === 'cards' || p === 'quiz' || !!DR[id]);
     setTerm(termOf(subject || (TERMS[id] ? id : '')));
     nav(p === 'notes' && id ? `notes-${id}` : p === 'lesson' ? `lesson-${id}` : subject && p !== subject ? null : p === 'atlas' || p === 'words' ? p : id ? null : p || ''); kindBar(); scrollTo(0, 0);
-    document.title = `${p === 'words' ? T('Key words', 'Mots clés') : p === 'sheet' ? `${T('Revision sheet', 'Fiche de révision')} : ${SUB[id] ? SUB[id].full : ''}` : p === 'atlas' ? T('Pictures', 'Images') : p === 'own' || isOwn(id) ? T('My own cards', 'Mes propres cartes') : p === 'notes' ? T('My notes', 'Mes notes') : l ? l.title : SUB[id] || SUB[p] ? (SUB[id] || SUB[p]).full : TERMS[id] ? TERMS[id] : T('Medicine: years 1 and 2', 'Médecine : années 1 et 2')}`;
-    if (SUB[id]?.notes) subjectPage(id); else if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id] || TERMS[id]) && id); else if (p === 'cards' && !id) cardsHome(); else if (p === 'cards') cards((l || SUB[id] || TERMS[id] || isOwn(id)) && id); else if (p === 'checks') checks(); else if (p === 'own') ownPage(); else if (p === 'notes') id ? noteReader(id) : notesPage(); else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
+    document.title = `${p === 'words' ? T('Key words', 'Mots clés') : p === 'sheet' ? `${T('Revision sheet', 'Fiche de révision')} : ${SUB[id] ? SUB[id].full : ''}` : p === 'atlas' ? T('Pictures', 'Images') : p === 'own' || isOwn(id) ? T('My own cards', 'Mes propres cartes') : p === 'notes' ? T('My notes', 'Mes notes') : p === 'settings' ? T('Settings', 'Réglages') : l ? l.title : SUB[id] || SUB[p] ? (SUB[id] || SUB[p]).full : TERMS[id] ? TERMS[id] : T('Medicine: years 1 and 2', 'Médecine : années 1 et 2')}`;
+    if (SUB[id]?.notes) subjectPage(id); else if (p === 'lesson' && l) { lesson(l, at); glow(); } else if (p === 'quiz') quiz((l || SUB[id] || TERMS[id]) && id); else if (p === 'cards' && !id) cardsHome(); else if (p === 'cards') cards((l || SUB[id] || TERMS[id] || isOwn(id)) && id); else if (p === 'settings') settings(); else if (p === 'checks') checks(); else if (p === 'own') ownPage(); else if (p === 'notes') id ? noteReader(id) : notesPage(); else if (p === 'atlas') atlas(id); else if (p === 'words') words(SUB[id] ? id : ''); else if (p === 'sheet' && SUB[id]) sheet(id); else if (SUB[p]) subjectPage(p); else home();
   }
   addEventListener('hashchange', () => { $('#search').value = ''; route(); });
   // A session started from the Flashcards page keeps #cards: the Cards links then go back to that page.
